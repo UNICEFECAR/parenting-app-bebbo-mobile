@@ -541,27 +541,29 @@ const UZkaa = {
     newAppAlertEditBtn: 'Artqa',
     newAppAlertContinueBtn: 'Dawam etiw',
     newAppAlertDownloadBtn: 'Qosımshanı júklep alıw',
+    backupProtectWithPassphrase: 'Parol menen qorǵaw (usınıladı)',
+    backupWithoutPassphrase: 'Parolsız dawam etiw',
+    backupUnprotectedWarning: 'Bul rezerv nusqa parol menen qorǵalmaydı. Faylǵa kiriw imkaniyatı bar hár bir adam ondaǵı maǵlıwmatlardı oqıy hám súwretlerdi kóre aladı. Qosımshanıń eski versiyaları bul rezerv nusqanı asha almaydı.',
     backupPassphraseHelp:
       'Keminde 6 belgiden paydalanıń. Paroldı qáwipsiz jerde saqlań: ol qosımshada saqlanbaydı hám onı qayta tiklew múmkin emes. Ol sizge basqa qurılmada kerek boladı. Qosımshanıń eski versiyaları jańa rezerv nusqalardı asha almaydı.',
+    backupUnlockPassphraseHelp: 'Bul rezerv nusqanı jaratqanda paydalanǵan parolıńızdı kirgiziń. Qosımsha umıtılǵan paroldı qayta tikley almaydı.',
+    backupShowPassphrase: "Parol sóz dizbegin kórsetiw",
+    backupHidePassphrase: "Parol sóz dizbegin jasırıw",
+    backupPassphraseMismatch: 'Parollar sáykes kelmeydi.',
     backupPassphrase: 'Rezerv nusqa parolı',
     backupRepeatPassphrase: 'Paroldı qaytalań',
-    backupRecoveryHelp:
-      'Qayta tiklew tamamlanbadı. Kerek bolsa, yadta orın bosatıń hám qayta urınıp kóriń. Qayta tiklewden aldın bul qurılmada bolǵan maǵlıwmatlardı da saqlap qala alasız. Qayta tiklew tamamlanǵansha qosımsha usı ekranda qaladı.',
+    backupRecoveryTitle: 'Qayta tiklew tamamlanbadı',
+    backupRecoveryDescription:
+      'Qayta tiklewden aldın bul qurılmada bolǵan maǵlıwmatlardı da saqlap qala alasız. Qayta tiklew tamamlanǵansha qosımsha usı ekranda qaladı.',
     backupKeepPrevious: 'Aldınǵı maǵlıwmatlardı saqlap qalıw',
     backupRestoreReplaceWarningV3:
       'Qayta tiklew bul qurılmadaǵı barlıq bala hám júklilik profillerin hám olardıń jazbaların almastıradı. Rezerv nusqadaǵı súwretler, baǵıwshı haqqında maǵlıwmatlar hám esletpe sazlawları da qayta tiklenedi. Dáslep házirgi maǵlıwmatlardıń rezerv nusqasın jaratıń. Tek isenimli fayllardı qayta tikleń. Jazbalar birlestirilmeydi. Dawam etilsin be?',
     backupPreviewExpired:
       'Rezerv nusqanı aldın ala kóriw múddeti tamamlandı. Rezerv nusqanı qayta tańlań',
-    backupLegacyUnlockFailed:
-      'Qosımsha eski rezerv nusqanıń qulpın asha almadı. Bul versiyada rezerv nusqanıń dáslepki shifrlew sazlawları bar ekenin hám fayldıń tolıq ekenin tekseriń.',
-    backupDamaged: 'Qollap-quwatlanbaytuǵın yamasa buzılǵan rezerv nusqa',
-    backupUnlockFailed: 'Parol nadurıs yamasa rezerv nusqa buzılǵan',
+    backupExportFailed: 'Rezerv nusqańızdı jarata almadıq. Qayta urınıp kóriń. Mashqala dawam etse, qollap-quwatlaw xızmetine múrájat etiń.',
+    backupImportFailed: 'Bul rezerv nusqadan maǵlıwmatlardı qayta tikley almadıq. Qayta urınıp kóriń. Mashqala dawam etse, basqa rezerv nusqanı tańlań yamasa qollap-quwatlaw xızmetine múrájat etiń.',
+    backupUnlockFailed: 'Bul rezerv nusqanıń qulpın asha almadıq. Parolıńızdı tekseriń hám qayta urınıp kóriń.',
     backupPassphraseTooShort: 'Rezerv nusqa parolı keminde 6 belgiden ibarat bolıwı kerek',
-    backupSizeLimit: 'Rezerv nusqa kólemi ruxsat etilgen shekten asqan',
-    backupPhotoUnavailable: 'Profil súwreti joq yamasa onıń kólemi 8 MB tan úlken',
-    backupPhotoFormat:
-      'Profil súwretleri 4096 pikselge shekemgi JPEG yamasa PNG súwretleri bolıwı kerek',
-    backupPhotoSizeLimit: 'Rezerv nusqadaǵı súwretler kólemi ruxsat etilgen shekten asqan',
     backupRecoveryRequired:
       'Qayta tiklew toqtatıldı: qayta urınıp kóriń yamasa aldınǵı maǵlıwmatlardı saqlap qalıń',
   },

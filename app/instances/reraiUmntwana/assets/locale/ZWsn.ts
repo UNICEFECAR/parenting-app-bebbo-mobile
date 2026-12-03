@@ -545,28 +545,30 @@ const ZWsn = {
     newAppAlertEditBtn: 'Dzokera',
     newAppAlertContinueBtn: 'Enderera',
     newAppAlertDownloadBtn: 'Dhaunirodha app',
+    backupProtectWithPassphrase: 'Chengetedza nepasiwedhi (zvinokurudzirwa)',
+    backupWithoutPassphrase: 'Enderera usina pasiwedhi',
+    backupUnprotectedWarning: 'Kopi iyi haizodzivirirwi nepasiwedhi. Munhu wese anowana faira iri anogona kuverenga mashoko nekuona mifananidzo iri mariri. Mhando dzekare dzeapp hadzigoni kuvhura kopi iyi.',
     backupPassphraseHelp:
       'Shandisa mavara kana zviratidzo zvinenge 6 kana kupfuura. Chengeta pasiwedhi panzvimbo yakachengeteka: haichengetwi muapp uye haigoni kudzorerwa. Uchaida pane chimwe chishandiso. Mavhezheni ekare eapp haagoni kuvhura makopi matsva ekuchengetedza.',
+    backupUnlockPassphraseHelp: 'Isa pasiwedhi yawakashandisa pawakagadzira kopi iyi. App haigoni kudzosa pasiwedhi yakanganwika.',
+    backupShowPassphrase: "Ratidza mutsara wepasiwedhi",
+    backupHidePassphrase: "Viga mutsara wepasiwedhi",
+    backupPassphraseMismatch: 'Mapasiwedhi haana kufanana.',
     backupPassphrase: 'Pasiwedhi yekopi yekuchengetedza',
     backupRepeatPassphrase: 'Dzokorora pasiwedhi',
-    backupRecoveryHelp:
-      'Kudzorera mashoko hakuna kupera. Sunungura nzvimbo yekuchengetera kana zvichidiwa, woedza zvakare. Unogonawo kuchengeta mashoko aiva pachishandiso ichi kudzorerwa kusati kwatanga. App icharamba iri papeji ino kusvikira kudzorerwa kwapera.',
+    backupRecoveryTitle: 'Kudzorera mashoko hakuna kupera',
+    backupRecoveryDescription:
+      'Unogonawo kuchengeta mashoko aiva pachishandiso ichi kudzorerwa kusati kwatanga. App icharamba iri papeji ino kusvikira kudzorerwa kwapera.',
     backupKeepPrevious: 'Chengeta mashoko ekare',
     backupRestoreReplaceWarningV3:
       'Kudzorera kunotsiva mapurofayiri ese evana neepamuviri nemarekodhi awo pachishandiso ichi. Mifananidzo, mashoko emuchengeti uye marongero ezviyeuchidzo zviri mukopi yekuchengetedza zvinodzorerwawo. Tanga wagadzira kopi yekuchengetedza mashoko aripo. Dzorera mafaira aunovimba nawo chete. Marekodhi haabatanidzwi. Woenderera here?',
     backupPreviewExpired:
       'Nguva yekutarisa kopi yekuchengetedza yapera. Sarudza kopi yekuchengetedza zvakare',
-    backupLegacyUnlockFailed:
-      'App haina kukwanisa kuvhura kopi yekuchengetedza yekare. Tarisa kuti vhezheni iyi ine marongero ekutanga ekuvharira mashoko ekopi yekuchengetedza uye kuti faira rakakwana.',
-    backupDamaged: 'Kopi yekuchengetedza isingatsigirwi kana yakakanganisika',
-    backupUnlockFailed: 'Pasiwedhi isiri iyo kana kopi yekuchengetedza yakakanganisika',
+    backupExportFailed: 'Hatina kukwanisa kugadzira kopi yako yekuchengetedza. Edza zvakare. Kana dambudziko rikaramba riripo, taura nevanoona nezverubatsiro.',
+    backupImportFailed: 'Hatina kukwanisa kudzoreredza mashoko ari mukopi iyi. Edza zvakare. Kana dambudziko rikaramba riripo, sarudza imwe kopi kana kuti taura nevanoona nezverubatsiro.',
+    backupUnlockFailed: 'Hatina kukwanisa kuvhura kopi iyi. Tarisa pasiwedhi yako woedza zvakare.',
     backupPassphraseTooShort:
       'Pasiwedhi yekopi yekuchengetedza inofanira kuva nemavara kana zviratidzo zvinenge 6',
-    backupSizeLimit: 'Kopi yekuchengetedza yakakura kupfuura saizi inotsigirwa',
-    backupPhotoUnavailable: 'Mufananidzo wepurofayiri haupo kana kuti wakakura kupfuura 8 MB',
-    backupPhotoFormat:
-      'Mifananidzo yepurofayiri inofanira kuva JPEG kana PNG isingapfuuri 4096 pixels',
-    backupPhotoSizeLimit: 'Mifananidzo yekopi yekuchengetedza yakakura kupfuura saizi inotsigirwa',
     backupRecoveryRequired: 'Kudzorera kwamiswa: edza zvakare kana chengeta mashoko ekare',
   },
 };

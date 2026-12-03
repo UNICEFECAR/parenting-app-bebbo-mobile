@@ -2,6 +2,26 @@
 
 14 November 2026. Implementation and source-specific validation; current results are in the [non-Firebase completion follow-up](non-firebase-follow-up.md). Firebase console/delivery verification is deliberately outside this follow-up.
 
+## Optional passphrases — 1 December 2026
+
+New local-file and Drive exports use envelope version 4 with an explicit
+`protection` field. `passphrase` remains the default and uses the existing
+PBKDF2/AES/HMAC algorithms, with version-4 authentication domains that bind the
+protection mode. `none` contains a readable snapshot in `payload`; the export
+dialog warns that anyone with the file can read its records and photos and
+requires a separate confirmation to continue without protection. Cancel and
+background dismissal never authorize an unprotected export. No passphrase or
+derived key is saved in either format.
+
+Import detects the envelope mode before requesting a passphrase. Version 3
+protected backups and the legacy readers remain supported. Unknown versions,
+unknown modes, and mixed plaintext/ciphertext envelopes are rejected; a failed
+protected import never falls back to an unprotected import. Both modes retain
+snapshot validation, size bounds, replacement confirmation, and restore recovery.
+Older app versions cannot read version-4 exports. Tests cover both modes,
+Android JSON quoting, Drive/local paths, cancellation, wrong passphrases, and
+malformed protection metadata; native device acceptance remains separate.
+
 ## Implemented
 
 - All user-facing new local-file/Drive exports use version 3: a user-supplied passphrase, PBKDF2-HMAC-SHA256 (600,000 iterations), independent random 256-bit salt and 128-bit IV, AES-256-CBC with encrypt-then-HMAC authentication and a domain-separated authentication key. The envelope authenticates its version/KDF/work factor/salt/IV/ciphertext. No fallback to the embedded application key is used for new exports. Legacy v2/fixed-IV JSON and binary Realm readers remain.

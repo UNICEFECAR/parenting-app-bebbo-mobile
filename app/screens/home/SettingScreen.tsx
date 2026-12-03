@@ -206,7 +206,7 @@ const SettingScreen = (props: any): any => {
     } catch (error) {
       if (!(error instanceof Error && error.message === "loginCanceled")) {
         void recordError(error instanceof Error ? error : 'Backup operation failed');
-        Alert.alert("", backupErrorMessage(error, t));
+        Alert.alert("", backupErrorMessage(error, t, 'import'));
       }
     } finally {
       driveOperationRunning.current = false;
@@ -223,7 +223,7 @@ const SettingScreen = (props: any): any => {
       if (await backup.exportToFile()) Alert.alert("", t("settingExportSuccess"));
     } catch (error) {
       void recordError(error instanceof Error ? error : 'Backup operation failed');
-      Alert.alert("", backupErrorMessage(error, t));
+      Alert.alert("", backupErrorMessage(error, t, 'export'));
     } finally {
       driveOperationRunning.current = false;
       setIsExportRunning(false);
@@ -244,7 +244,7 @@ const SettingScreen = (props: any): any => {
       if (success) Alert.alert("", t("settingExportSuccess"));
     } catch (error) {
       void recordError(error instanceof Error ? error : 'Backup operation failed');
-      Alert.alert("", backupErrorMessage(error, t));
+      Alert.alert("", backupErrorMessage(error, t, 'export'));
     } finally {
       driveOperationRunning.current = false;
       setIsExportRunning(false);
@@ -778,7 +778,7 @@ const SettingScreen = (props: any): any => {
       if (result !== "Imported") throw new Error("Backup restore was not confirmed");
     } catch (error) {
       void recordError(error instanceof Error ? error : 'Backup operation failed');
-      Alert.alert("", backupErrorMessage(error, t));
+      Alert.alert("", backupErrorMessage(error, t, 'import'));
     } finally {
       driveOperationRunning.current = false;
       setIsImportRunning(false);

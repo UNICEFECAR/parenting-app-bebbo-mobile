@@ -1,12 +1,16 @@
 export type BackupPasswordMode = 'create' | 'unlock';
-type Handler = (mode: BackupPasswordMode) => Promise<string | null>;
+export type BackupPasswordResult =
+  | {protection: 'passphrase'; passphrase: string}
+  | {protection: 'none'}
+  | {protection: 'cancel'};
+type Handler = (mode: BackupPasswordMode) => Promise<BackupPasswordResult>;
 let handler: Handler | undefined;
 export function installBackupPasswordHandler(next: Handler): () => void {
   handler = next;
   return () => {if (handler === next) handler = undefined;};
 }
 /** Secrets stay in the mounted prompt/operation, never Redux, navigation or disk. */
-export function requestBackupPassword(mode: BackupPasswordMode): Promise<string | null> {
+export function requestBackupPassword(mode: BackupPasswordMode): Promise<BackupPasswordResult> {
   if (!handler) return Promise.reject(new Error('Backup passphrase prompt unavailable'));
   return handler(mode);
 }

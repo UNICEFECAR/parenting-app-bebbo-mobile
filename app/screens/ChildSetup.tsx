@@ -228,7 +228,7 @@ const ChildSetup = ({ navigation }: Props): any => {
     } catch (error) {
       if (!(error instanceof Error && error.message === "loginCanceled")) {
         console.error("Backup import failed", diagnosticError(error instanceof Error ? error : "Backup operation failed"));
-        Alert.alert("", backupErrorMessage(error, t));
+        Alert.alert("", backupErrorMessage(error, t, 'import'));
       }
     } finally {
       importRunning.current = false;

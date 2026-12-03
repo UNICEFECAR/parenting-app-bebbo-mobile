@@ -34,6 +34,7 @@ import {
   Text,
   View,
 } from "react-native";
+import { KeyboardAwareScrollView } from "react-native-keyboard-controller";
 import { ThemeContext } from "styled-components/native";
 import { useAppDispatch, useAppSelector } from "../../App";
 import { addChild, deleteChild, getNewChild } from "../services/childCRUD";
@@ -64,6 +65,7 @@ type Props = {
 };
 const styles = StyleSheet.create({
   flex1: { flex: 1 },
+  scrollContent: { paddingBottom: 24 },
   padding0: { padding: 0 },
   headerRowView: {
     maxHeight: 50,
@@ -325,112 +327,118 @@ const AddExpectingChildProfile = ({ route, navigation }: Props): any => {
           ) : null}
         </HeaderRowView>
 
-        <MainManageProfileContainer>
-          <FormDateContainer>
-            <FormInputGroup onPress={showdobDatepicker}>
-              <LabelText> {t("expectChildDueDateTxt")}</LabelText>
+        <KeyboardAwareScrollView
+          style={styles.flex1}
+          contentContainerStyle={styles.scrollContent}
+          bottomOffset={20}
+          keyboardShouldPersistTaps="handled">
+          <MainManageProfileContainer>
+            <FormDateContainer>
+              <FormInputGroup onPress={showdobDatepicker}>
+                <LabelText> {t("expectChildDueDateTxt")}</LabelText>
+                <FormInputBox>
+                  <FormDateText>
+                    {plannedTermDate ? (
+                      <Text>{formatStringDate(plannedTermDate)}</Text>
+                    ) : (
+                      ""
+                    )}
+                  </FormDateText>
+                  <FormDateAction>
+                    <Icon name="ic_calendar" size={20} color="#000" />
+                  </FormDateAction>
+                </FormInputBox>
+              </FormInputGroup>
+            </FormDateContainer>
+
+            <View>
+              {showdob &&
+                (Platform.OS != "ios" ? (
+                  <DateTimePicker
+                    testID="dobdatePicker"
+                    minimumDate={
+                      new Date(DateTime.local().plus({ days: 1 }).toISODate())
+                    }
+                    maximumDate={new Date(dobMax)}
+                    value={plannedTermDate != null ? plannedTermDate : new Date()}
+                    mode={"date"}
+                    locale={locale}
+                    display="spinner"
+                    onChange={ondobChange}
+                  />
+                ) : (
+                  <DateTimePickerModal
+                    isVisible={isDobDatePickerVisible}
+                    mode="date"
+                    locale={locale}
+                    onConfirm={handleDobConfirm}
+                    date={
+                      plannedTermDate != null
+                        ? plannedTermDate
+                        : new Date(DateTime.local().plus({ days: 1 }).toISODate())
+                    }
+                    onCancel={(): any => {
+                      setDobDatePickerVisibility(false);
+                    }}
+                    minimumDate={
+                      new Date(DateTime.local().plus({ days: 1 }).toISODate())
+                    }
+                    maximumDate={new Date(dobMax)}
+                  />
+                ))}
+            </View>
+
+            <FormContainer>
+              <LabelText>{t("expectPreferNametxt")}</LabelText>
               <FormInputBox>
-                <FormDateText>
-                  {plannedTermDate ? (
-                    <Text>{formatStringDate(plannedTermDate)}</Text>
-                  ) : (
-                    ""
-                  )}
-                </FormDateText>
-                <FormDateAction>
-                  <Icon name="ic_calendar" size={20} color="#000" />
-                </FormDateAction>
-              </FormInputBox>
-            </FormInputGroup>
-          </FormDateContainer>
-
-          <View>
-            {showdob &&
-              (Platform.OS != "ios" ? (
-                <DateTimePicker
-                  testID="dobdatePicker"
-                  minimumDate={
-                    new Date(DateTime.local().plus({ days: 1 }).toISODate())
-                  }
-                  maximumDate={new Date(dobMax)}
-                  value={plannedTermDate != null ? plannedTermDate : new Date()}
-                  mode={"date"}
-                  locale={locale}
-                  display="spinner"
-                  onChange={ondobChange}
-                />
-              ) : (
-                <DateTimePickerModal
-                  isVisible={isDobDatePickerVisible}
-                  mode="date"
-                  locale={locale}
-                  onConfirm={handleDobConfirm}
-                  date={
-                    plannedTermDate != null
-                      ? plannedTermDate
-                      : new Date(DateTime.local().plus({ days: 1 }).toISODate())
-                  }
-                  onCancel={(): any => {
-                    setDobDatePickerVisibility(false);
+                <TextInputML
+                  style={styles.textInputML}
+                  autoCapitalize="none"
+                  autoCorrect={false}
+                  maxLength={30}
+                  onChangeText={(value): any => {
+                    if (value.replace(/\s/g, "") == "") {
+                      setName(value.replace(/\s/g, ""));
+                    } else {
+                      setName(
+                        value.replace(appConfig.regexpEmojiPresentation, "")
+                      );
+                    }
                   }}
-                  minimumDate={
-                    new Date(DateTime.local().plus({ days: 1 }).toISODate())
-                  }
-                  maximumDate={new Date(dobMax)}
+                  value={name}
+                  //placeholder={t('expectPreferNamePlacetxt')}
+                  //placeholderTextColor={"#77777779"}
+                  allowFontScaling={false}
                 />
-              ))}
-          </View>
-
-          <FormContainer>
-            <LabelText>{t("expectPreferNametxt")}</LabelText>
-            <FormInputBox>
-              <TextInputML
-                style={styles.textInputML}
-                autoCapitalize="none"
-                autoCorrect={false}
-                maxLength={30}
-                onChangeText={(value): any => {
-                  if (value.replace(/\s/g, "") == "") {
-                    setName(value.replace(/\s/g, ""));
-                  } else {
-                    setName(
-                      value.replace(appConfig.regexpEmojiPresentation, "")
-                    );
-                  }
+              </FormInputBox>
+            </FormContainer>
+          </MainManageProfileContainer>
+          <ShiftFromTop10>
+            <ButtonMangeProfileContainer>
+              <ButtonPrimary
+                disabled={
+                  plannedTermDate == null ||
+                  plannedTermDate == undefined ||
+                  clicked
+                    ? true
+                    : false
+                }
+                onPress={(): any => {
+                  setClicked(true);
+                  setTimeout(() => {
+                    AddChild();
+                  }, 0);
                 }}
-                value={name}
-                //placeholder={t('expectPreferNamePlacetxt')}
-                //placeholderTextColor={"#77777779"}
-                allowFontScaling={false}
-              />
-            </FormInputBox>
-          </FormContainer>
-        </MainManageProfileContainer>
-        <ShiftFromTop10>
-          <ButtonMangeProfileContainer>
-            <ButtonPrimary
-              disabled={
-                plannedTermDate == null ||
-                plannedTermDate == undefined ||
-                clicked
-                  ? true
-                  : false
-              }
-              onPress={(): any => {
-                setClicked(true);
-                setTimeout(() => {
-                  AddChild();
-                }, 0);
-              }}
-            >
-              <ButtonUpperCaseText numberOfLines={2}>
-                {childData && childData?.uuid != ""
-                  ? t("editProfileBtn")
-                  : t("growthScreensaveMeasures")}
-              </ButtonUpperCaseText>
-            </ButtonPrimary>
-          </ButtonMangeProfileContainer>
-        </ShiftFromTop10>
+              >
+                <ButtonUpperCaseText numberOfLines={2}>
+                  {childData && childData?.uuid != ""
+                    ? t("editProfileBtn")
+                    : t("growthScreensaveMeasures")}
+                </ButtonUpperCaseText>
+              </ButtonPrimary>
+            </ButtonMangeProfileContainer>
+          </ShiftFromTop10>
+        </KeyboardAwareScrollView>
       </View>
     </>
   );

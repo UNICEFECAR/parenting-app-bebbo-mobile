@@ -39,7 +39,6 @@ import { validateForm } from "../services/Utils";
 import {
   Heading1Centerw,
   ShiftFromTop20,
-  ShiftFromTop5,
 } from '@styles/typography';
 import useNetInfoHook from "../customHooks/useNetInfoHook";
 import { selectChildAge, selectChildGenders } from "../services/selectors";
@@ -61,6 +60,9 @@ const styles = StyleSheet.create({
     padding: 0,
     paddingTop: 0,
   },
+  siblingHeader: { alignItems: "center", gap: 8 },
+  siblingTitle: { flex: 1, minWidth: 0 },
+  closeButton: { width: 44, minHeight: 44, flexShrink: 0, alignItems: "center", justifyContent: "center" },
   textInputStyle: {
     width: "100%",
   },
@@ -185,17 +187,17 @@ const AddSiblingData = ({ route, navigation }: Props): any => {
           <OnboardingContainer>
             <View>
               <OnboardingHeading>
-                <ChildAddTop>
-                  <Heading1Centerw>{headerTitle}</Heading1Centerw>
-                  <ShiftFromTop5>
-                    <Pressable
-                      onPress={(): any => {
-                        navigation.goBack();
-                      }}
-                    >
-                      <Icon name="ic_close" size={20} color="#000" />
-                    </Pressable>
-                  </ShiftFromTop5>
+                <ChildAddTop style={styles.siblingHeader}>
+                  <Heading1Centerw style={styles.siblingTitle}>{headerTitle}</Heading1Centerw>
+                  <Pressable
+                    style={styles.closeButton}
+                    accessibilityRole="button"
+                    onPress={(): any => {
+                      navigation.goBack();
+                    }}
+                  >
+                    <Icon name="ic_close" size={20} color="#000" />
+                  </Pressable>
                 </ChildAddTop>
               </OnboardingHeading>
               <ChildDate

@@ -542,27 +542,29 @@ const en = {
     newAppAlertEditBtn: 'Back',
     newAppAlertContinueBtn: 'Continue',
     newAppAlertDownloadBtn: "Download App",
+    backupProtectWithPassphrase: 'Protect with a passphrase (recommended)',
+    backupWithoutPassphrase: 'Continue without a passphrase',
+    backupUnprotectedWarning: 'This backup will not be password-protected. Anyone with access to the file can read the information and photos it contains. Older app versions cannot open this backup.',
     backupPassphraseHelp:
       'Use at least 6 characters. Keep it somewhere safe: it is not saved in the app and cannot be recovered. You will need it on another device. Older app versions cannot open new backups.',
+    backupUnlockPassphraseHelp: 'Enter the passphrase you used when you created this backup. The app cannot recover a forgotten passphrase.',
+    backupShowPassphrase: "Show passphrase",
+    backupHidePassphrase: "Hide passphrase",
+    backupPassphraseMismatch: 'The passphrases don’t match.',
     backupPassphrase: 'Backup passphrase',
     backupRepeatPassphrase: 'Repeat passphrase',
-    backupRecoveryHelp:
-      'The restore did not finish. Free some storage if necessary, then retry. You can also keep the data that was on this device before the restore. The app will remain here until recovery finishes.',
+    backupRecoveryTitle: 'Restore incomplete',
+    backupRecoveryDescription:
+      'We couldn’t finish restoring your backup. Try again, or restore the data that was on this device before you started.',
     backupKeepPrevious: 'Keep previous data',
     backupRestoreReplaceWarningV3:
       'Restoring replaces all child and pregnancy profiles and their records on this device. Photos, caregiver details and reminder preferences included in the backup are also restored. Back up current data first. Only restore files you trust. This does not merge records. Continue?',
     backupPreviewExpired: 'Backup preview expired. Select the backup again',
-    backupLegacyUnlockFailed:
-      'This app could not unlock the older backup. Check that the build includes the original backup encryption settings and that the file is complete.',
-    backupDamaged: 'Unsupported or damaged backup',
-    backupUnlockFailed: 'Incorrect passphrase or damaged backup',
+    backupExportFailed: 'We couldn’t create your backup. Please try again. If the problem continues, contact support.',
+    backupImportFailed: 'We couldn’t restore this backup. Please try again. If the problem continues, select another backup or contact support.',
+    backupUnlockFailed: 'We couldn’t unlock this backup. Check your passphrase and try again.',
     backupPassphraseTooShort:
       'A backup passphrase must contain at least 6 characters',
-    backupSizeLimit: 'Backup exceeds the supported size',
-    backupPhotoUnavailable: 'A profile photo is missing or exceeds 8 MB',
-    backupPhotoFormat:
-      'Profile photos must be JPEG or PNG images up to 4096 pixels',
-    backupPhotoSizeLimit: 'Backup photos exceed the supported size',
     backupRecoveryRequired:
       'Restore interrupted: retry recovery or keep the previous data',
   },

@@ -552,25 +552,28 @@ const sk = {
     newAppAlertEditBtn: 'Späť',
     newAppAlertContinueBtn: 'Pokračovať',
     newAppAlertDownloadBtn: 'Stiahnuť aplikáciu',
+    backupProtectWithPassphrase: 'Chrániť heslom (odporúčané)',
+    backupWithoutPassphrase: 'Pokračovať bez hesla',
+    backupUnprotectedWarning: 'Táto záloha nebude chránená heslom. Každý, kto má prístup k súboru, si môže prečítať údaje a prezerať fotografie, ktoré obsahuje. Staršie verzie aplikácie nedokážu túto zálohu otvoriť.',
     backupPassphraseHelp:
       'Použite aspoň 6 znakov. Heslo si uložte na bezpečnom mieste: v aplikácii sa neukladá a nedá sa obnoviť. Budete ho potrebovať na inom zariadení. Staršie verzie aplikácie nedokážu otvoriť nové zálohy.',
+    backupUnlockPassphraseHelp: 'Zadajte heslo, ktoré ste použili pri vytváraní tejto zálohy. Aplikácia nedokáže obnoviť zabudnuté heslo.',
+    backupShowPassphrase: "Zobraziť prístupovú frázu",
+    backupHidePassphrase: "Skryť prístupovú frázu",
+    backupPassphraseMismatch: 'Heslá sa nezhodujú.',
     backupPassphrase: 'Heslo zálohy',
     backupRepeatPassphrase: 'Zopakujte heslo',
-    backupRecoveryHelp:
-      'Obnovenie sa nedokončilo. V prípade potreby uvoľnite miesto a skúste to znova. Môžete si tiež ponechať údaje, ktoré boli v tomto zariadení pred obnovením. Aplikácia zostane na tejto obrazovke, kým sa obnova nedokončí.',
+    backupRecoveryTitle: 'Obnovenie sa nedokončilo',
+    backupRecoveryDescription:
+      'Môžete si tiež ponechať údaje, ktoré boli v tomto zariadení pred obnovením. Aplikácia zostane na tejto obrazovke, kým sa obnova nedokončí.',
     backupKeepPrevious: 'Ponechať predchádzajúce údaje',
     backupRestoreReplaceWarningV3:
       'Obnovením sa nahradia všetky profily detí a tehotenstva aj ich záznamy v tomto zariadení. Obnovia sa aj fotografie, údaje opatrovateľa a nastavenia pripomienok zahrnuté v zálohe. Najprv zálohujte aktuálne údaje. Obnovujte iba dôveryhodné súbory. Záznamy sa nezlučujú. Pokračovať?',
     backupPreviewExpired: 'Platnosť náhľadu zálohy vypršala. Vyberte zálohu znova',
-    backupLegacyUnlockFailed:
-      'Aplikácia nedokázala odomknúť staršiu zálohu. Skontrolujte, či zostava obsahuje pôvodné nastavenia šifrovania zálohy a či je súbor úplný.',
-    backupDamaged: 'Nepodporovaná alebo poškodená záloha',
-    backupUnlockFailed: 'Nesprávne heslo alebo poškodená záloha',
+    backupExportFailed: 'Nepodarilo sa vytvoriť zálohu. Skúste to znova. Ak problém pretrváva, kontaktujte podporu.',
+    backupImportFailed: 'Nepodarilo sa obnoviť údaje z tejto zálohy. Skúste to znova. Ak problém pretrváva, vyberte inú zálohu alebo kontaktujte podporu.',
+    backupUnlockFailed: 'Nepodarilo sa odomknúť túto zálohu. Skontrolujte heslo a skúste to znova.',
     backupPassphraseTooShort: 'Heslo zálohy musí obsahovať aspoň 6 znakov',
-    backupSizeLimit: 'Záloha prekračuje podporovanú veľkosť',
-    backupPhotoUnavailable: 'Profilová fotografia chýba alebo je väčšia ako 8 MB',
-    backupPhotoFormat: 'Profilové fotografie musia byť obrázky JPEG alebo PNG do 4096 pixelov',
-    backupPhotoSizeLimit: 'Fotografie v zálohe prekračujú podporovanú veľkosť',
     backupRecoveryRequired:
       'Obnovenie bolo prerušené: skúste obnovu znova alebo ponechajte predchádzajúce údaje',
   },

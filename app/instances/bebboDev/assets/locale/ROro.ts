@@ -571,27 +571,29 @@ const ROro = {
     newAppAlertEditBtn: 'Înapoi',
     newAppAlertContinueBtn: 'Continuă',
     newAppAlertDownloadBtn: 'Descarcă aplicația',
+    backupProtectWithPassphrase: 'Protejează cu parolă (recomandat)',
+    backupWithoutPassphrase: 'Continuă fără parolă',
+    backupUnprotectedWarning: 'Această copie de rezervă nu va fi protejată cu parolă. Oricine are acces la fișier poate citi informațiile și vedea fotografiile pe care le conține. Versiunile mai vechi ale aplicației nu pot deschide această copie de rezervă.',
     backupPassphraseHelp:
       'Folosește cel puțin 6 caractere. Păstrează parola într-un loc sigur: nu este salvată în aplicație și nu poate fi recuperată. Vei avea nevoie de ea pe un alt dispozitiv. Versiunile mai vechi ale aplicației nu pot deschide noile copii de rezervă.',
+    backupUnlockPassphraseHelp: 'Introdu parola folosită la crearea acestei copii de rezervă. Aplicația nu poate recupera o parolă uitată.',
+    backupShowPassphrase: "Afișează fraza de acces",
+    backupHidePassphrase: "Ascunde fraza de acces",
+    backupPassphraseMismatch: 'Parolele nu coincid.',
     backupPassphrase: 'Parola copiei de rezervă',
     backupRepeatPassphrase: 'Repetă parola',
-    backupRecoveryHelp:
-      'Restaurarea nu s-a încheiat. Eliberează spațiu de stocare dacă este necesar, apoi încearcă din nou. Poți păstra și datele care erau pe acest dispozitiv înainte de restaurare. Aplicația va rămâne pe acest ecran până la finalizarea recuperării.',
+    backupRecoveryTitle: 'Restaurarea nu s-a încheiat',
+    backupRecoveryDescription:
+      'Poți păstra și datele care erau pe acest dispozitiv înainte de restaurare. Aplicația va rămâne pe acest ecran până la finalizarea recuperării.',
     backupKeepPrevious: 'Păstrează datele anterioare',
     backupRestoreReplaceWarningV3:
       'Restaurarea înlocuiește toate profilurile de copii și de sarcină și înregistrările lor de pe acest dispozitiv. Sunt restaurate și fotografiile, datele îngrijitorului și preferințele pentru mementouri incluse în copia de rezervă. Creează mai întâi o copie de rezervă a datelor actuale. Restaurează doar fișiere de încredere. Înregistrările nu sunt îmbinate. Continui?',
     backupPreviewExpired:
       'Previzualizarea copiei de rezervă a expirat. Selectează din nou copia de rezervă',
-    backupLegacyUnlockFailed:
-      'Aplicația nu a putut debloca vechea copie de rezervă. Verifică dacă versiunea aplicației include setările originale de criptare și dacă fișierul este complet.',
-    backupDamaged: 'Copie de rezervă neacceptată sau deteriorată',
-    backupUnlockFailed: 'Parolă incorectă sau copie de rezervă deteriorată',
+    backupExportFailed: 'Nu am putut crea copia de rezervă. Te rugăm să încerci din nou. Dacă problema persistă, contactează serviciul de asistență.',
+    backupImportFailed: 'Nu am putut restaura această copie de rezervă. Te rugăm să încerci din nou. Dacă problema persistă, selectează o altă copie de rezervă sau contactează serviciul de asistență.',
+    backupUnlockFailed: 'Nu am putut debloca această copie de rezervă. Verifică parola și încearcă din nou.',
     backupPassphraseTooShort: 'Parola copiei de rezervă trebuie să conțină cel puțin 6 caractere',
-    backupSizeLimit: 'Copia de rezervă depășește dimensiunea acceptată',
-    backupPhotoUnavailable: 'O fotografie de profil lipsește sau depășește 8 MB',
-    backupPhotoFormat:
-      'Fotografiile de profil trebuie să fie imagini JPEG sau PNG de până la 4096 de pixeli',
-    backupPhotoSizeLimit: 'Fotografiile din copia de rezervă depășesc dimensiunea acceptată',
     backupRecoveryRequired:
       'Restaurare întreruptă: reîncearcă recuperarea sau păstrează datele anterioare',
   },

@@ -6,6 +6,7 @@ import ChildDate from '../../components/ChildDate';
 import ToggleRadios from '../../components/ToggleRadios';
 import {appTheme} from '../../instances/bebbo/styles/theme';
 
+jest.mock('react-native-keyboard-controller', () => ({KeyboardAwareScrollView: require('react-native').ScrollView}));
 jest.mock('../../../App', () => ({useAppSelector: (select: any) => select({selectedCountry: {languageCode: 'en'}, utilsData: {taxonomyIds: {girlChildGender: 'girl'}}}), useAppDispatch: () => jest.fn()}));
 jest.mock('../selectors', () => ({selectChildAge: () => [], selectChildList: () => [], selectChildGenders: () => [{id: 1, unique_name: 'girl'}, {id: 2, unique_name: 'boy'}]}));
 jest.mock('../../instances', () => ({appConfig: {}, cameraProfileImage: 1}));

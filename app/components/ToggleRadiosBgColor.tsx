@@ -12,7 +12,7 @@ const styles = StyleSheet.create({
   checkbox: { borderRadius: 50, borderWidth: 1 },
   checkboxItem: { borderRadius: 50 },
   heading3: { flexShrink: 1 },
-  lastView: { flexDirection: "row", flex: 1 },
+  lastView: { flexDirection: "row", flex: 1, minWidth: 0 },
 });
 
 const ToggleRadiosBgColor = (props: any): any => {
@@ -54,13 +54,12 @@ const ToggleRadiosBgColor = (props: any): any => {
                   </CheckboxItem>
                   <View style={styles.lastView}>
                     {checkedItem?.title && checkedItem.title == item.title ? (
-                      <Heading3 style={styles.heading3} numberOfLines={2}>
+                      <Heading3 style={styles.heading3}>
                         {item.title}{" "}
                       </Heading3>
                     ) : (
                       <Heading3Regular
                         style={styles.heading3}
-                        numberOfLines={2}
                       >
                         {item.title}{" "}
                       </Heading3Regular>

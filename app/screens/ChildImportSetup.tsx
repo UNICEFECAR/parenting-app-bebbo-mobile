@@ -132,7 +132,7 @@ const ChildImportSetup = (props: any): any => {
     else props.navigation.replace("ChildSetup");
   };
   const reportPreviewExpired = (error: unknown) => {
-    Alert.alert("", backupErrorMessage(error, t), [
+    Alert.alert("", backupErrorMessage(error, t, 'import'), [
       {text: String(t("retryRetryBtn")), onPress: returnToBackupSelection},
     ], {cancelable: false});
   };
@@ -227,7 +227,7 @@ const ChildImportSetup = (props: any): any => {
       if (error instanceof BackupPreviewExpiredError) reportPreviewExpired(error);
       else {
         void recordError(error instanceof Error ? error : 'Backup operation failed');
-        Alert.alert("", backupErrorMessage(error, t));
+        Alert.alert("", backupErrorMessage(error, t, 'import'));
       }
     } finally {
       restoreRunning.current = false;

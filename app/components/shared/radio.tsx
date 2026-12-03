@@ -69,7 +69,7 @@ export const RadioInnerBox = styled.Pressable`
   border-radius:4px;
   border-color:#2D2926;
   padding:5px 10px;
-  height:52px;
+  min-height:52px;
   
 `;
 export const RadioLabelText = styled.Text`

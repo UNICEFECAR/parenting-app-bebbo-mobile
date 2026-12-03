@@ -552,27 +552,30 @@ const ESec = {
     newAppAlertEditBtn: "Atrás",
     newAppAlertContinueBtn: "Continuar",
     newAppAlertDownloadBtn: "Descargar aplicación",
+    backupProtectWithPassphrase: 'Proteger con contraseña (recomendado)',
+    backupWithoutPassphrase: 'Continuar sin contraseña',
+    backupUnprotectedWarning: 'Esta copia de seguridad no estará protegida con contraseña. Cualquiera que tenga acceso al archivo podrá leer la información y ver las fotos que contiene. Las versiones anteriores de la aplicación no pueden abrir esta copia de seguridad.',
     backupPassphraseHelp:
       "Usa al menos 6 caracteres. Guárdala en un lugar seguro: no se guarda en la aplicación y no se puede recuperar. La necesitarás en otro dispositivo. Las versiones anteriores de la aplicación no pueden abrir las nuevas copias de seguridad.",
+    backupUnlockPassphraseHelp: 'Introduce la contraseña que usaste al crear esta copia de seguridad. La aplicación no puede recuperar una contraseña olvidada.',
+    backupShowPassphrase: "Mostrar frase de contraseña",
+    backupHidePassphrase: "Ocultar frase de contraseña",
+    backupPassphraseMismatch: 'Las contraseñas no coinciden.',
     backupPassphrase: "Contraseña de la copia de seguridad",
     backupRepeatPassphrase: "Repetir contraseña",
-    backupRecoveryHelp:
-      "La restauración no terminó. Libera espacio de almacenamiento si es necesario y vuelve a intentarlo. También puedes conservar los datos que había en este dispositivo antes de la restauración. La aplicación permanecerá en esta pantalla hasta que termine la recuperación.",
+    backupRecoveryTitle: "La restauración no terminó",
+    backupRecoveryDescription:
+      "También puedes conservar los datos que había en este dispositivo antes de la restauración. La aplicación permanecerá en esta pantalla hasta que termine la recuperación.",
     backupKeepPrevious: "Conservar datos anteriores",
     backupRestoreReplaceWarningV3:
       "La restauración reemplaza todos los perfiles de niños y embarazos y sus registros en este dispositivo. También restaura las fotos, los datos del cuidador y las preferencias de recordatorios incluidos en la copia de seguridad. Primero haz una copia de seguridad de los datos actuales. Restaura solo archivos de confianza. Los registros no se combinan. ¿Continuar?",
     backupPreviewExpired:
       "La vista previa de la copia de seguridad caducó. Selecciona la copia de seguridad de nuevo",
-    backupLegacyUnlockFailed:
-      "Esta aplicación no pudo desbloquear la copia de seguridad anterior. Comprueba que esta versión incluya la configuración de cifrado original y que el archivo esté completo.",
-    backupDamaged: "Copia de seguridad no compatible o dañada",
-    backupUnlockFailed: "Contraseña incorrecta o copia de seguridad dañada",
+    backupExportFailed: 'No pudimos crear tu copia de seguridad. Vuelve a intentarlo. Si el problema continúa, contacta con el servicio de asistencia.',
+    backupImportFailed: 'No pudimos restaurar esta copia de seguridad. Vuelve a intentarlo. Si el problema continúa, selecciona otra copia de seguridad o contacta con el servicio de asistencia.',
+    backupUnlockFailed: 'No pudimos desbloquear esta copia de seguridad. Revisa tu contraseña y vuelve a intentarlo.',
     backupPassphraseTooShort:
       "La contraseña de la copia de seguridad debe tener al menos 6 caracteres",
-    backupSizeLimit: "La copia de seguridad supera el tamaño permitido",
-    backupPhotoUnavailable: "Falta una foto de perfil o supera los 8 MB",
-    backupPhotoFormat: "Las fotos de perfil deben ser imágenes JPEG o PNG de hasta 4096 píxeles",
-    backupPhotoSizeLimit: "Las fotos de la copia de seguridad superan el tamaño permitido",
     backupRecoveryRequired:
       "Restauración interrumpida: vuelve a intentar la recuperación o conserva los datos anteriores",
   },

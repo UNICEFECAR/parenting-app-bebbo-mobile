@@ -474,26 +474,28 @@ const tr = {
     newAppAlertEditBtn: "Geri",
     newAppAlertContinueBtn: "Devam et",
     newAppAlertDownloadBtn: "Uygulamayı indir",
+    backupProtectWithPassphrase: 'Parola ile koru (önerilir)',
+    backupWithoutPassphrase: 'Parola olmadan devam et',
+    backupUnprotectedWarning: 'Bu yedek parola ile korunmayacaktır. Dosyaya erişimi olan herkes içindeki bilgileri okuyabilir ve fotoğrafları görebilir. Uygulamanın eski sürümleri bu yedeği açamaz.',
     backupPassphraseHelp:
       "En az 6 karakter kullanın. Parolayı güvenli bir yerde saklayın: uygulamada kaydedilmez ve kurtarılamaz. Başka bir cihazda buna ihtiyacınız olacak. Uygulamanın eski sürümleri yeni yedekleri açamaz.",
+    backupUnlockPassphraseHelp: 'Bu yedeği oluştururken kullandığınız parolayı girin. Uygulama unutulan bir parolayı kurtaramaz.',
+    backupShowPassphrase: "Parolayı göster",
+    backupHidePassphrase: "Parolayı gizle",
+    backupPassphraseMismatch: 'Parolalar eşleşmiyor.',
     backupPassphrase: "Yedek parolası",
     backupRepeatPassphrase: "Parolayı tekrarlayın",
-    backupRecoveryHelp:
-      "Geri yükleme tamamlanmadı. Gerekirse depolama alanı açıp tekrar deneyin. Geri yüklemeden önce bu cihazda bulunan verileri de koruyabilirsiniz. Kurtarma tamamlanana kadar uygulama bu ekranda kalacaktır.",
+    backupRecoveryTitle: "Geri yükleme tamamlanmadı",
+    backupRecoveryDescription:
+      "Geri yüklemeden önce bu cihazda bulunan verileri de koruyabilirsiniz. Kurtarma tamamlanana kadar uygulama bu ekranda kalacaktır.",
     backupKeepPrevious: "Önceki verileri koru",
     backupRestoreReplaceWarningV3:
       "Geri yükleme, bu cihazdaki tüm çocuk ve gebelik profillerini ve bunlara ait kayıtları değiştirir. Yedekte bulunan fotoğraflar, bakım veren bilgileri ve hatırlatıcı tercihleri de geri yüklenir. Önce mevcut verilerinizi yedekleyin. Yalnızca güvendiğiniz dosyaları geri yükleyin. Kayıtlar birleştirilmez. Devam edilsin mi?",
     backupPreviewExpired: "Yedek önizlemesinin süresi doldu. Yedeği yeniden seçin",
-    backupLegacyUnlockFailed:
-      "Uygulama eski yedeğin kilidini açamadı. Bu sürümün özgün yedek şifreleme ayarlarını içerdiğini ve dosyanın eksiksiz olduğunu kontrol edin.",
-    backupDamaged: "Desteklenmeyen veya bozuk yedek",
-    backupUnlockFailed: "Yanlış parola veya bozuk yedek",
+    backupExportFailed: 'Yedeğinizi oluşturamadık. Lütfen tekrar deneyin. Sorun devam ederse destek ekibiyle iletişime geçin.',
+    backupImportFailed: 'Bu yedeği geri yükleyemedik. Lütfen tekrar deneyin. Sorun devam ederse başka bir yedek seçin veya destek ekibiyle iletişime geçin.',
+    backupUnlockFailed: 'Bu yedeğin kilidini açamadık. Parolanızı kontrol edip tekrar deneyin.',
     backupPassphraseTooShort: "Yedek parolası en az 6 karakter içermelidir",
-    backupSizeLimit: "Yedek, desteklenen boyutu aşıyor",
-    backupPhotoUnavailable: "Bir profil fotoğrafı eksik veya 8 MB’tan büyük",
-    backupPhotoFormat:
-      "Profil fotoğrafları en fazla 4096 piksellik JPEG veya PNG görüntüler olmalıdır",
-    backupPhotoSizeLimit: "Yedekteki fotoğraflar desteklenen boyutu aşıyor",
     backupRecoveryRequired:
       "Geri yükleme kesildi: kurtarmayı yeniden deneyin veya önceki verileri koruyun",
   }

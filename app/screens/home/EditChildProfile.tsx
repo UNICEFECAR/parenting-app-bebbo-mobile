@@ -51,13 +51,13 @@ import {
   BackHandler,
   ImageBackground,
   Pressable,
-  ScrollView,
   StyleSheet,
   View,
 } from "react-native";
 import ActionSheet, {type AppActionSheetRef} from "@components/shared/AppActionSheet";
 import { copyFile, exists, mkdir, unlink } from "@dr.pogodin/react-native-fs";
 import { Image as ImageObject } from "react-native-image-crop-picker";
+import { KeyboardAwareScrollView } from "react-native-keyboard-controller";
 import { ThemeContext } from "styled-components/native";
 import { useAppDispatch, useAppSelector } from "../../../App";
 import { deleteImageFile } from "../../downloadImages/ImageStorage";
@@ -91,7 +91,7 @@ const styles = StyleSheet.create({
     height: 180,
   },
   flex1: { flex: 1 },
-  flex4: { flex: 4 },
+  scrollContent: { paddingBottom: 24 },
   headerRowView: { maxHeight: 50 },
   headetTitleText: {
     color: bgcolorWhite,
@@ -495,7 +495,11 @@ const EditChildProfile = ({ route, navigation }: Props): any => {
           ) : null}
         </HeaderRowView>
         <OverlayLoadingComponent loading={loading} />
-        <ScrollView style={styles.flex4}>
+        <KeyboardAwareScrollView
+          style={styles.flex1}
+          contentContainerStyle={styles.scrollContent}
+          bottomOffset={20}
+          keyboardShouldPersistTaps="handled">
           <FlexCol>
             {capturedPhoto != "" &&
               capturedPhoto != null &&
@@ -693,7 +697,7 @@ const EditChildProfile = ({ route, navigation }: Props): any => {
               </View>
             </MainContainer>
           </ActionSheet>
-        </ScrollView>
+        </KeyboardAwareScrollView>
       </View>
     </>
   );

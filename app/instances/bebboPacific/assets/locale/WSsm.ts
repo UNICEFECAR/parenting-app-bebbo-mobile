@@ -547,28 +547,30 @@ const WSsm = {
     newAppAlertEditBtn: 'Toe fo‘i',
     newAppAlertContinueBtn: 'Faaauau',
     newAppAlertDownloadBtn: 'La‘u mai le polokalame',
+    backupProtectWithPassphrase: 'Puipui i se upu faalilolilo (fautuaina)',
+    backupWithoutPassphrase: 'Faaauau e aunoa ma se upu faalilolilo',
+    backupUnprotectedWarning: 'O lenei kopi faaleoleo o le a lē puipuia i se upu faalilolilo. Soo se tasi e mafai ona maua le faila e mafai ona faitau faamatalaga ma vaai i ata o loo iai. E lē mafai e lomiga tuai o le polokalame ona tatala lenei kopi faaleoleo.',
     backupPassphraseHelp:
       'Faaaogā ia lē itiiti ifo i le 6 mataitusi po o faailoga. Teu le upu faalilolilo i se nofoaga saogalemu: e lē teuina i le polokalame ma e lē mafai ona toe maua. E te mana‘omia i se isi masini. E lē mafai e lomiga tuai o le polokalame ona tatala kopi faaleoleo fou.',
+    backupUnlockPassphraseHelp: 'Ulufale le upu faalilolilo na e faaaogāina ina ua e faia lenei kopi faaleoleo. E lē mafai e le polokalame ona toe maua se upu faalilolilo ua galo.',
+    backupShowPassphrase: "Faʻaali le fuaitau faalilolilo",
+    backupHidePassphrase: "Nana le fuaitau faalilolilo",
+    backupPassphraseMismatch: 'E lē tutusa upu faalilolilo.',
     backupPassphrase: 'Upu faalilolilo o le kopi faaleoleo',
     backupRepeatPassphrase: 'Toe tusi le upu faalilolilo',
-    backupRecoveryHelp:
-      'E le‘i mae‘a le toe faafo‘isia. Faavanoa se avanoa e teu ai pe a mana‘omia, ona toe taumafai lea. E mafai fo‘i ona e taofi faamatalaga sa iai i lenei masini a o le‘i toe faafo‘isia. O le a tumau le polokalame i lenei itulau se‘ia mae‘a le toe faaleleia.',
+    backupRecoveryTitle: 'E le‘i mae‘a le toe faafo‘isia',
+    backupRecoveryDescription:
+      'E mafai fo‘i ona e taofi faamatalaga sa iai i lenei masini a o le‘i toe faafo‘isia. O le a tumau le polokalame i lenei itulau se‘ia mae‘a le toe faaleleia.',
     backupKeepPrevious: 'Taofi faamatalaga muamua',
     backupRestoreReplaceWarningV3:
       'O le toe faafo‘isia e suia uma ai talaaga o tamaiti ma maitaga ma a latou faamaumauga i lenei masini. E toe faafo‘i fo‘i ata, faamatalaga o le tagata tausi ma faatulagaga o faamanatu o loo i le kopi faaleoleo. Fai muamua se kopi faaleoleo o faamatalaga o iai nei. Faaaogā na o faila e te faatuatuaina. E lē tuufaatasia faamaumauga. Faaauau?',
     backupPreviewExpired:
       'Ua uma le taimi o le vaaiga muamua o le kopi faaleoleo. Toe filifili le kopi faaleoleo',
-    backupLegacyUnlockFailed:
-      'E le‘i mafai e le polokalame ona tatala le kopi faaleoleo tuai. Siaki pe o iai i lenei lomiga faatulagaga muamua o le faailogaina faalilolilo o le kopi faaleoleo ma pe o atoatoa le faila.',
-    backupDamaged: 'Kopi faaleoleo e lē lagolagoina pe ua faaleagaina',
-    backupUnlockFailed: 'Upu faalilolilo sesē po o se kopi faaleoleo ua faaleagaina',
+    backupExportFailed: 'E leʻi mafai ona matou faia lau kopi faaleoleo. Faamolemole toe taumafai. Afai e faaauau pea le faafitauli, faafesootai le vaega fesoasoani.',
+    backupImportFailed: 'E leʻi mafai ona matou toe faafoʻisia lenei kopi faaleoleo. Faamolemole toe taumafai. Afai e faaauau pea le faafitauli, filifili se isi kopi faaleoleo pe faafesootai le vaega fesoasoani.',
+    backupUnlockFailed: 'E leʻi mafai ona matou tatalaina lenei kopi faaleoleo. Siaki lau upu faalilolilo ma toe taumafai.',
     backupPassphraseTooShort:
       'E tatau ona iai ia lē itiiti ifo i le 6 mataitusi po o faailoga i le upu faalilolilo o le kopi faaleoleo',
-    backupSizeLimit: 'Ua sili atu le telē o le kopi faaleoleo i le tapulaa e lagolagoina',
-    backupPhotoUnavailable: 'E lē o iai se ata o le talaaga pe ua sili atu i le 8 MB',
-    backupPhotoFormat:
-      'E tatau ona avea ata o le talaaga ma ata JPEG po o PNG e lē sili atu i le 4096 pixels',
-    backupPhotoSizeLimit: 'Ua sili atu le telē o ata i le kopi faaleoleo i le tapulaa e lagolagoina',
     backupRecoveryRequired: 'Ua motusia le toe faafo‘isia: toe taumafai pe taofi faamatalaga muamua',
   },
 };

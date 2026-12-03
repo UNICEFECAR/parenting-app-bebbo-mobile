@@ -546,28 +546,30 @@ const ZWnd = {
     newAppAlertEditBtn: 'Emuva',
     newAppAlertContinueBtn: 'Qhubeka',
     newAppAlertDownloadBtn: 'Thatha i-app',
+    backupProtectWithPassphrase: 'Vikela ngephasiwedi (kuyakhuthazwa)',
+    backupWithoutPassphrase: 'Qhubeka ungafakanga iphasiwedi',
+    backupUnprotectedWarning: 'Ikhophi le ayizukuvikelwa ngephasiwedi. Wonke umuntu olefayela leli angafunda ulwazi abone lezithombe ezikulo. Izinhlobo ezindala ze-app azikwazi ukuvula ikhophi le.',
     backupPassphraseHelp:
       'Sebenzisa izinhlamvu kumbe izimpawu eziyisithupha kumbe ezingaphezulu. Gcina iphasiwedi endaweni ephephileyo: kayigcinwa ku-app njalo kayikwazi ukubuyiselwa. Uzayidinga kwenye idivayisi. Izinhlobo ezindala ze-app kazikwazi ukuvula amakhophi amatsha okulondoloza.',
+    backupUnlockPassphraseHelp: 'Faka iphasiwedi owayisebenzisa usenza ikhophi le. I-app ayikwazi ukubuyisa iphasiwedi oyikhohliwe.',
+    backupShowPassphrase: "Veza umutsho wokungena",
+    backupHidePassphrase: "Fihla umutsho wokungena",
+    backupPassphraseMismatch: 'Amaphasiwedi awafani.',
     backupPassphrase: 'Iphasiwedi yekhophi yokulondoloza',
     backupRepeatPassphrase: 'Phinda iphasiwedi',
-    backupRecoveryHelp:
-      'Ukubuyisela akuphelanga. Khulula indawo yokugcina nxa kudingeka, ubusuzama futhi. Ungagcina lolwazi obelukudivayisi le kungakaqalwa ukubuyisela. I-app izahlala ekhasini leli kuze kuphele ukubuyisela.',
+    backupRecoveryTitle: 'Ukubuyisela akuphelanga',
+    backupRecoveryDescription:
+      'Ungagcina lolwazi obelukudivayisi le kungakaqalwa ukubuyisela. I-app izahlala ekhasini leli kuze kuphele ukubuyisela.',
     backupKeepPrevious: 'Gcina ulwazi lwangaphambili',
     backupRestoreReplaceWarningV3:
       'Ukubuyisela kuthatha indawo yawo wonke amaphrofayili abantwana lawokukhulelwa lamarekhodi awo kudivayisi le. Izithombe, ulwazi lomnakekeli lezilungiselelo zezikhumbuzo ezisekhophini yokulondoloza lakho kuyabuyiselwa. Qala wenze ikhophi yokulondoloza ulwazi olukhona. Buyisela amafayili owathembayo kuphela. Amarekhodi kawahlanganiswa. Uyaqhubeka?',
     backupPreviewExpired:
       'Isikhathi sokubona kuqala ikhophi yokulondoloza sesiphelile. Khetha ikhophi yokulondoloza futhi',
-    backupLegacyUnlockFailed:
-      'I-app yehlulekile ukuvula ikhophi endala yokulondoloza. Hlola ukuthi inguqulo le ilezilungiselelo zokuqala zokubethela ulwazi lwekhophi yokulondoloza lokuthi ifayili liphelele.',
-    backupDamaged: 'Ikhophi yokulondoloza engasekelwayo kumbe eyonakeleyo',
-    backupUnlockFailed: 'Iphasiwedi engaqondanga kumbe ikhophi yokulondoloza eyonakeleyo',
+    backupExportFailed: 'Sehlulekile ukwenza ikhophi yakho yokugcina. Sicela uzame futhi. Nxa inkinga iqhubeka, xhumana labasekeli.',
+    backupImportFailed: 'Sehlulekile ukubuyisela ulwazi olukukhophi le. Sicela uzame futhi. Nxa inkinga iqhubeka, khetha enye ikhophi kumbe uxhumane labasekeli.',
+    backupUnlockFailed: 'Sehlulekile ukuvula ikhophi le. Hlola iphasiwedi yakho ubusuzama futhi.',
     backupPassphraseTooShort:
       'Iphasiwedi yekhophi yokulondoloza kumele ibe lezinhlamvu kumbe izimpawu eziyisithupha kumbe ezingaphezulu',
-    backupSizeLimit: 'Ikhophi yokulondoloza idlula ubukhulu obusekelwayo',
-    backupPhotoUnavailable: 'Isithombe sephrofayili asikho kumbe sidlula i-8 MB',
-    backupPhotoFormat:
-      'Izithombe zephrofayili kumele zibe yi-JPEG kumbe i-PNG ezingadluli ama-pixel angu-4096',
-    backupPhotoSizeLimit: 'Izithombe zekhophini yokulondoloza zidlula ubukhulu obusekelwayo',
     backupRecoveryRequired:
       'Ukubuyisela kuphazamisekile: zama futhi kumbe ugcine ulwazi lwangaphambili',
   },

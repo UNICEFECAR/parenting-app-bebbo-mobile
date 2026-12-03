@@ -566,26 +566,29 @@ const ALsq = {
     newAppAlertEditBtn: 'Prapa',
     newAppAlertContinueBtn: 'Vazhdoni',
     newAppAlertDownloadBtn: 'Shkarkoni aplikacionin',
+    backupProtectWithPassphrase: 'Mbrojeni me fjalëkalim (rekomandohet)',
+    backupWithoutPassphrase: 'Vazhdo pa fjalëkalim',
+    backupUnprotectedWarning: 'Kjo kopje rezervë nuk do të mbrohet me fjalëkalim. Kushdo që ka qasje te skedari mund të lexojë informacionin dhe të shohë fotot që përmban. Versionet më të vjetra të aplikacionit nuk mund ta hapin këtë kopje rezervë.',
     backupPassphraseHelp:
       'Përdorni të paktën 6 karaktere. Mbajeni fjalëkalimin në një vend të sigurt: ai nuk ruhet në aplikacion dhe nuk mund të rikuperohet. Do t’ju duhet në një pajisje tjetër. Versionet e vjetra të aplikacionit nuk mund t’i hapin kopjet e reja rezervë.',
+    backupUnlockPassphraseHelp: 'Vendosni fjalëkalimin që përdorët kur krijuat këtë kopje rezervë. Aplikacioni nuk mund të rikuperojë një fjalëkalim të harruar.',
+    backupShowPassphrase: "Shfaq frazën e kalimit",
+    backupHidePassphrase: "Fshih frazën e kalimit",
+    backupPassphraseMismatch: 'Fjalëkalimet nuk përputhen.',
     backupPassphrase: 'Fjalëkalimi i kopjes rezervë',
     backupRepeatPassphrase: 'Përsëritni fjalëkalimin',
-    backupRecoveryHelp:
-      'Rikthimi nuk përfundoi. Lironi hapësirë ruajtjeje nëse është e nevojshme dhe provoni sërish. Mund të mbani edhe të dhënat që ishin në këtë pajisje para rikthimit. Aplikacioni do të qëndrojë në këtë ekran derisa të përfundojë rikuperimi.',
+    backupRecoveryTitle: 'Rikthimi nuk përfundoi',
+    backupRecoveryDescription:
+      'Mund të mbani edhe të dhënat që ishin në këtë pajisje para rikthimit. Aplikacioni do të qëndrojë në këtë ekran derisa të përfundojë rikuperimi.',
     backupKeepPrevious: 'Mbani të dhënat e mëparshme',
     backupRestoreReplaceWarningV3:
       'Rikthimi zëvendëson të gjitha profilet e fëmijëve dhe të shtatzënisë dhe regjistrimet e tyre në këtë pajisje. Rikthehen edhe fotografitë, të dhënat e kujdestarit dhe preferencat e kujtesave të përfshira në kopjen rezervë. Fillimisht krijoni një kopje rezervë të të dhënave aktuale. Riktheni vetëm skedarë të besuar. Regjistrimet nuk bashkohen. Dëshironi të vazhdoni?',
     backupPreviewExpired:
       'Pamja paraprake e kopjes rezervë ka skaduar. Zgjidhni përsëri kopjen rezervë',
-    backupLegacyUnlockFailed:
-      'Aplikacioni nuk mundi ta zhbllokonte kopjen e vjetër rezervë. Kontrolloni që versioni të përfshijë cilësimet origjinale të enkriptimit dhe që skedari të jetë i plotë.',
-    backupDamaged: 'Kopje rezervë e pambështetur ose e dëmtuar',
-    backupUnlockFailed: 'Fjalëkalim i pasaktë ose kopje rezervë e dëmtuar',
+    backupExportFailed: 'Nuk mundëm të krijonim kopjen rezervë. Ju lutemi, provoni sërish. Nëse problemi vazhdon, kontaktoni mbështetjen.',
+    backupImportFailed: 'Nuk mundëm të rikthenim të dhënat nga kjo kopje rezervë. Ju lutemi, provoni sërish. Nëse problemi vazhdon, zgjidhni një kopje tjetër rezervë ose kontaktoni mbështetjen.',
+    backupUnlockFailed: 'Nuk mundëm ta zhbllokonim këtë kopje rezervë. Kontrolloni fjalëkalimin dhe provoni sërish.',
     backupPassphraseTooShort: 'Fjalëkalimi i kopjes rezervë duhet të ketë të paktën 6 karaktere',
-    backupSizeLimit: 'Kopja rezervë tejkalon madhësinë e lejuar',
-    backupPhotoUnavailable: 'Një fotografi profili mungon ose është më e madhe se 8 MB',
-    backupPhotoFormat: 'Fotografitë e profilit duhet të jenë imazhe JPEG ose PNG deri në 4096 pikselë',
-    backupPhotoSizeLimit: 'Fotografitë e kopjes rezervë tejkalojnë madhësinë e lejuar',
     backupRecoveryRequired:
       'Rikthimi u ndërpre: provoni sërish rikuperimin ose mbani të dhënat e mëparshme',
   },

@@ -559,27 +559,29 @@ const UZuz = {
     newAppAlertEditBtn: 'Orqaga',
     newAppAlertContinueBtn: 'Davom etish',
     newAppAlertDownloadBtn: 'Ilovani yuklab olish',
+    backupProtectWithPassphrase: 'Parol bilan himoyalash (tavsiya etiladi)',
+    backupWithoutPassphrase: 'Parolsiz davom etish',
+    backupUnprotectedWarning: 'Ushbu zaxira nusxasi parol bilan himoyalanmaydi. Faylga kirish huquqiga ega har kim undagi ma’lumotlarni o‘qishi va rasmlarni ko‘rishi mumkin. Ilovaning eski versiyalari ushbu zaxira nusxasini ocha olmaydi.',
     backupPassphraseHelp:
       'Kamida 6 ta belgidan foydalaning. Parolni xavfsiz joyda saqlang: u ilovada saqlanmaydi va uni tiklab bo‘lmaydi. U sizga boshqa qurilmada kerak bo‘ladi. Ilovaning eski versiyalari yangi zaxira nusxalarni ocha olmaydi.',
+    backupUnlockPassphraseHelp: 'Ushbu zaxira nusxasini yaratishda ishlatgan parolingizni kiriting. Ilova unutilgan parolni tiklay olmaydi.',
+    backupShowPassphrase: "Parol iborasini ko‘rsatish",
+    backupHidePassphrase: "Parol iborasini yashirish",
+    backupPassphraseMismatch: 'Parollar mos kelmaydi.',
     backupPassphrase: 'Zaxira nusxa paroli',
     backupRepeatPassphrase: 'Parolni takrorlang',
-    backupRecoveryHelp:
-      'Tiklash tugallanmadi. Zarur bo‘lsa, xotiradan joy bo‘shating va qayta urinib ko‘ring. Tiklashdan oldin ushbu qurilmada bo‘lgan ma’lumotlarni ham saqlab qolishingiz mumkin. Tiklash tugaguncha ilova shu ekranda qoladi.',
+    backupRecoveryTitle: 'Tiklash tugallanmadi',
+    backupRecoveryDescription:
+      'Tiklashdan oldin ushbu qurilmada bo‘lgan ma’lumotlarni ham saqlab qolishingiz mumkin. Tiklash tugaguncha ilova shu ekranda qoladi.',
     backupKeepPrevious: 'Oldingi ma’lumotlarni saqlab qolish',
     backupRestoreReplaceWarningV3:
       'Tiklash ushbu qurilmadagi barcha bola va homiladorlik profillarini hamda ularning yozuvlarini almashtiradi. Zaxira nusxadagi suratlar, parvarishlovchi haqidagi ma’lumotlar va eslatma sozlamalari ham tiklanadi. Avval joriy ma’lumotlarning zaxira nusxasini yarating. Faqat ishonchli fayllarni tiklang. Yozuvlar birlashtirilmaydi. Davom etilsinmi?',
     backupPreviewExpired:
       'Zaxira nusxani oldindan ko‘rish muddati tugadi. Zaxira nusxani qayta tanlang',
-    backupLegacyUnlockFailed:
-      'Ilova eski zaxira nusxani qulfdan chiqara olmadi. Ilova versiyasida zaxira nusxaning dastlabki shifrlash sozlamalari mavjudligini va fayl to‘liqligini tekshiring.',
-    backupDamaged: 'Qo‘llab-quvvatlanmaydigan yoki shikastlangan zaxira nusxa',
-    backupUnlockFailed: 'Parol noto‘g‘ri yoki zaxira nusxa shikastlangan',
+    backupExportFailed: 'Zaxira nusxangizni yarata olmadik. Qayta urinib ko‘ring. Muammo davom etsa, qo‘llab-quvvatlash xizmatiga murojaat qiling.',
+    backupImportFailed: 'Ushbu zaxira nusxasidan ma’lumotlarni tiklay olmadik. Qayta urinib ko‘ring. Muammo davom etsa, boshqa zaxira nusxasini tanlang yoki qo‘llab-quvvatlash xizmatiga murojaat qiling.',
+    backupUnlockFailed: 'Ushbu zaxira nusxasini qulfdan chiqara olmadik. Parolingizni tekshiring va qayta urinib ko‘ring.',
     backupPassphraseTooShort: 'Zaxira nusxa paroli kamida 6 ta belgidan iborat bo‘lishi kerak',
-    backupSizeLimit: 'Zaxira nusxa hajmi ruxsat etilgan chegaradan oshgan',
-    backupPhotoUnavailable: 'Profil surati yo‘q yoki uning hajmi 8 MB dan katta',
-    backupPhotoFormat:
-      'Profil suratlari 4096 pikselgacha bo‘lgan JPEG yoki PNG tasvirlar bo‘lishi kerak',
-    backupPhotoSizeLimit: 'Zaxira nusxadagi suratlar hajmi ruxsat etilgan chegaradan oshgan',
     backupRecoveryRequired:
       'Tiklash to‘xtatildi: qayta tiklashga urinib ko‘ring yoki oldingi ma’lumotlarni saqlab qoling',
   },

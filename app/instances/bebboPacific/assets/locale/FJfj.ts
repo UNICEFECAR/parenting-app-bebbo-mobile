@@ -547,27 +547,29 @@ const FJfj = {
     newAppAlertEditBtn: 'Lesu',
     newAppAlertContinueBtn: 'Tomana',
     newAppAlertDownloadBtn: 'Lavetaka na app',
+    backupProtectWithPassphrase: 'Taqomaka ena vosanicuru (e vakaturi)',
+    backupWithoutPassphrase: 'Tomana ka sega na vosanicuru',
+    backupUnprotectedWarning: 'Ena sega ni taqomaki ena vosanicuru na ilavelave oqo. O koya ga e rawa ni raica na faile e rawa ni wilika na itukutuku ka raica na kena itaba. E sega ni rawa ni dolava na ilavelave oqo na ivakadewa makawa ni app.',
     backupPassphraseHelp:
       'Vakayagataka e 6 se sivia na matanivola se ivakatakilakila. Maroroya na vosanicuru ena dua na vanua taqomaki: e sega ni maroroi ena app ka sega ni rawa ni vakalesui. O na gadreva ena dua tale na misini. Na mataqali app makawa e sega ni rawa ni dolava na ilavelave vou.',
+    backupUnlockPassphraseHelp: 'Vakacuruma na vosanicuru o a vakayagataka ni o cakava na ilavelave oqo. E sega ni rawa ni vakalesuya na app na vosanicuru sa guilecavi.',
+    backupShowPassphrase: "Vakaraitaka na malanivosa ni veivakadeitaki",
+    backupHidePassphrase: "Vunitaka na malanivosa ni veivakadeitaki",
+    backupPassphraseMismatch: 'E sega ni tautauvata na vosanicuru.',
     backupPassphrase: 'Vosanicuru ni ilavelave',
     backupRepeatPassphrase: 'Vola tale na vosanicuru',
-    backupRecoveryHelp:
-      'E se bera ni oti na vakalesui ni itukutuku. Sereka eso na vanua ni maroroi kevaka e gadrevi, qai tovolea tale. O rawa tale ga ni maroroya na itukutuku a tiko ena misini oqo ni bera na vakalesui. Ena tiko ga na app ena tabana oqo me yacova ni oti na vakalesui.',
+    backupRecoveryTitle: 'E se bera ni oti na vakalesui ni itukutuku',
+    backupRecoveryDescription:
+      'O rawa tale ga ni maroroya na itukutuku a tiko ena misini oqo ni bera na vakalesui. Ena tiko ga na app ena tabana oqo me yacova ni oti na vakalesui.',
     backupKeepPrevious: 'Maroroya na itukutuku e liu',
     backupRestoreReplaceWarningV3:
       'Na vakalesui ena sosomitaka na itukutuku kece ni gone kei na bukete kei na kedra ivolatukutuku ena misini oqo. Ena vakalesui tale ga na itaba, na itukutuku ni dauveiqaravi kei na veivakarautaki ni veivakananumi e tiko ena ilavelave. Cakava mada e dua na ilavelave ni itukutuku e tiko oqo. Vakalesuya wale ga na faile o vakabauta. Ena sega ni cokovata na ivolatukutuku. Tomana?',
     backupPreviewExpired: 'Sa cava na gauna ni raici taumada ni ilavelave. Digitaka tale na ilavelave',
-    backupLegacyUnlockFailed:
-      'E sega ni rawa ni dolava na app na ilavelave makawa. Raica ni tiko ena mataqali app oqo na kena ivakarau taumada ni encryption ni ilavelave ka ni taucoko na faile.',
-    backupDamaged: 'Ilavelave e sega ni tokoni se sa vakacacani',
-    backupUnlockFailed: 'Vosanicuru cala se ilavelave sa vakacacani',
+    backupExportFailed: 'Keitou sega ni rawa ni cakava na nomu ilavelave ni itukutuku. Yalovinaka, tovolea tale. Kevaka e se tiko ga na leqa, veitaratara kei na tabana ni veivuke.',
+    backupImportFailed: 'Keitou sega ni rawa ni vakalesuya na itukutuku mai na ilavelave oqo. Yalovinaka, tovolea tale. Kevaka e se tiko ga na leqa, digitaka e dua tale na ilavelave se veitaratara kei na tabana ni veivuke.',
+    backupUnlockFailed: 'Keitou sega ni rawa ni dolava na ilavelave oqo. Raica na nomu vosanicuru ka tovolea tale.',
     backupPassphraseTooShort:
       'E dodonu me tiko ena vosanicuru ni ilavelave e 6 se sivia na matanivola se ivakatakilakila',
-    backupSizeLimit: 'Sa sivia na levu e vakatarai me baleta na ilavelave',
-    backupPhotoUnavailable: 'E yali e dua na itaba ni itukutuku se sa sivia na 8 MB',
-    backupPhotoFormat:
-      'Na itaba ni itukutuku e dodonu me JPEG se PNG ka me kakua ni sivia na 4096 na pixel',
-    backupPhotoSizeLimit: 'Sa sivia na levu e vakatarai me baleta na itaba ena ilavelave',
     backupRecoveryRequired: 'Sa muduki na vakalesui: tovolea tale se maroroya na itukutuku e liu',
   },
 };

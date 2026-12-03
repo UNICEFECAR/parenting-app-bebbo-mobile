@@ -1,6 +1,6 @@
 import {BACKUP_EXPORT_COMPLETED, BACKUP_RESTORE_COMPLETED} from '../assets/data/firebaseEvents';
 import {requestBackupPassword, setBackupOperationBusy} from './backupPassword';
-import {encryptProtectedBackup, decryptProtectedBackup, isProtectedBackup} from './protectedBackupCipher';
+import {encryptProtectedBackup, decryptProtectedBackup, backupProtection, createUnprotectedBackup, readUnprotectedBackup} from './protectedBackupCipher';
 import {backupRuntime} from './backupRuntime';
 import {createSnapshot, validateSnapshot, stagePhotos, PortableSnapshot} from './backupSnapshot';
 import {commitPortableRestore, readPortableSettings, cleanupUnjournaledBackupPhotos} from './backupRecovery';
@@ -54,28 +54,33 @@ class Backup {
   public decryptData = (text: string, key: string): Promise<string> =>
     decryptBackup(text, key, backupIV);
 
-  private async encryptedUserData(): Promise<string | null> {
-    const password = await requestBackupPassword('create');
-    if (password == null) return null;
+  private async serializedUserData(): Promise<string | null> {
+    const choice = await requestBackupPassword('create');
+    if (choice.protection === 'cancel') return null;
     if (!(await userRealmCommon.openRealm())) throw new Error('Cannot open user data');
     const data = await dataRealmCommon.openRealm();
     if (!data) throw new Error('Cannot open preferences');
     const snapshot = await createSnapshot(await userRealmCommon.exportUserRealmDataToJson(), readPortableSettings(data), backupRuntime().flags(), backupRuntime().context());
-    return encryptProtectedBackup(JSON.stringify(snapshot), password);
+    return choice.protection === 'none'
+      ? createUnprotectedBackup(JSON.stringify(snapshot))
+      : encryptProtectedBackup(JSON.stringify(snapshot), choice.passphrase);
   }
 
   private async decodeJson(text: string): Promise<any> {
-    if (isProtectedBackup(text)) {
-      const password = await requestBackupPassword('unlock');
-      if (password == null) throw new Error('loginCanceled');
-      return validateSnapshot(JSON.parse(await decryptProtectedBackup(text, password)));
+    const protection = backupProtection(text);
+    if (protection === 'none') return validateSnapshot(JSON.parse(readUnprotectedBackup(text)));
+    if (protection === 'passphrase') {
+      const choice = await requestBackupPassword('unlock');
+      if (choice.protection === 'cancel') throw new Error('loginCanceled');
+      if (choice.protection !== 'passphrase') throw new Error('Unsupported or damaged backup');
+      return validateSnapshot(JSON.parse(await decryptProtectedBackup(text, choice.passphrase)));
     }
     return readLegacyBackup(text, encryptionsKey, backupIV, legacyBackupReadKeys);
   }
 
   public async exportToFile(): Promise<boolean> {
     return this.exclusive(async () => {
-      const cipher = await this.encryptedUserData();
+      const cipher = await this.serializedUserData();
       if (cipher == null) return false;
       const saved = await saveBackupDocument(cipher);
       if (saved) void logAnalyticsEvent(BACKUP_EXPORT_COMPLETED, {source: 'local_file'});
@@ -87,7 +92,7 @@ class Backup {
     if (this.operationRunning) return false;
     return this.exclusive(async () => {
       if (!(await googleAuth.ensureSignedIn())) return false;
-      const cipher = await this.encryptedUserData();
+      const cipher = await this.serializedUserData();
       if (cipher == null) return false;
       const previousFiles = await googleDrive.findBackupFiles();
       if (previousFiles instanceof Error) throw previousFiles;

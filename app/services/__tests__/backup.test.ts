@@ -1,4 +1,4 @@
-jest.mock('../backupPassword',()=>({requestBackupPassword:jest.fn().mockResolvedValue('a long backup passphrase'),setBackupOperationBusy:jest.fn()}));
+jest.mock('../backupPassword',()=>({requestBackupPassword:jest.fn().mockResolvedValue({protection:'passphrase',passphrase:'a long backup passphrase'}),setBackupOperationBusy:jest.fn()}));
 jest.mock('../backupRuntime',()=>({backupRuntime:()=>({context:()=>({flavour:'bebbo',country:'1',language:'en'}),flags:()=>({growthEnabled:true,developmentEnabled:true,vchcEnabled:true})})}));
 jest.mock('../firebaseAnalytics', () => ({logAnalyticsEvent: jest.fn().mockResolvedValue(undefined)}));
 import {Platform} from 'react-native';
@@ -213,7 +213,7 @@ test('exports the same complete child payload to encrypted JSON', async () => {
   expect(snapshot.context).toEqual({flavour:'bebbo',country:'1',language:'en'});
   expect(snapshot.photos.child).toEqual(expect.any(String));
   expect(crypto.encrypt.mock.calls[0][3]).toBe('aes-256-cbc');
-  expect(drive.createFileMultipart).toHaveBeenCalledWith(expect.objectContaining({ name: 'mybackup.json', content: expect.stringContaining('\"version\":3'), parentFolderId: 'folder' }));
+  expect(drive.createFileMultipart).toHaveBeenCalledWith(expect.objectContaining({ name: 'mybackup.json', content: expect.stringContaining('\"version\":4'), parentFolderId: 'folder' }));
 });
 
 test('retains expected children and nested data when reading an onboarding backup', async () => {
@@ -442,7 +442,7 @@ test('iOS exports the authenticated envelope and awaits the share operation befo
   const result = backup.exportToFile();
   for (let index = 0; index < 30 && !finish; index++) await Promise.resolve();
   expect(finish).toBeDefined();
-  expect(RNFS.writeFile).toHaveBeenCalledWith(expect.any(String), expect.stringContaining('\"version\":3'), 'utf8');
+  expect(RNFS.writeFile).toHaveBeenCalledWith(expect.any(String), expect.stringContaining('\"version\":4'), 'utf8');
   expect(RNFS.unlink).not.toHaveBeenCalled();
   finish({success: true});
   await expect(result).resolves.toBe(true);
@@ -506,4 +506,95 @@ test('a large multilingual multi-profile import retains all nested records and i
     expect(saved[43].checkedMilestones).toEqual(data[43].checkedMilestones);
     expect(saved[43].favoriteadvices).toEqual(data[43].favoriteadvices);
   }
+});
+
+const modernSnapshot = {
+  format: 'bebbo-snapshot', version: 1,
+  context: {flavour: 'bebbo', country: '1', language: 'en'},
+  children: [{...child, photoUri: ''}], settings: {},
+  preferences: {growthEnabled: true, developmentEnabled: true, vchcEnabled: true}, photos: {},
+};
+const protectedFile = (version: 3 | 4) => JSON.stringify({
+  format: 'bebbo-backup', version, ...(version === 4 ? {protection: 'passphrase'} : {}),
+  kdf: 'pbkdf2-sha256', iterations: 600000, salt: '1'.repeat(64), iv: '1'.repeat(32),
+  cipher: 'AAAA', mac: '2'.repeat(64),
+});
+function selectJsonFile(text: string) {
+  jest.mocked(pick).mockResolvedValueOnce([{uri:'content://backup',name:'mybackup.json'}] as any);
+  jest.mocked(keepLocalCopy).mockResolvedValueOnce([{status:'success',sourceUri:'content://backup',localUri:'file:///cache/selected'}]);
+  jest.mocked(RNFS.readFile).mockResolvedValueOnce(text);
+}
+
+test('explicitly unprotected Drive export includes the snapshot and no cipher or passphrase',async()=>{
+  jest.mocked(requestBackupPassword).mockResolvedValueOnce({protection:'none'});
+  await expect(backup.export()).resolves.toBe(true);
+  const file=JSON.parse(drive.createFileMultipart.mock.calls[0][0].content);
+  expect(file).toMatchObject({format:'bebbo-backup',version:4,protection:'none'});
+  expect(file.payload.children).toEqual([child]);
+  expect(file).not.toHaveProperty('cipher');
+  expect(file).not.toHaveProperty('passphrase');
+  expect(crypto.encrypt).not.toHaveBeenCalled();
+});
+
+test('cancelling the protection choice creates no local file and permits another attempt',async()=>{
+  jest.mocked(requestBackupPassword).mockResolvedValueOnce({protection:'cancel'});
+  await expect(backup.exportToFile()).resolves.toBe(false);
+  expect(userData.openRealm).not.toHaveBeenCalled();
+  expect(RNFS.writeFile).not.toHaveBeenCalled();
+  expect(saveDocuments).not.toHaveBeenCalled();
+  jest.mocked(requestBackupPassword).mockResolvedValueOnce({protection:'none'});
+  jest.mocked(saveDocuments).mockResolvedValueOnce([{uri:'content://saved',name:'mybackup.json',error:null}]);
+  await expect(backup.exportToFile()).resolves.toBe(true);
+  const text=jest.mocked(RNFS.writeFile).mock.calls[0][1] as string;
+  const file=JSON.parse(Platform.OS==='android' ? JSON.parse(text) : text);
+  expect(file).toMatchObject({version:4,protection:'none'});
+});
+
+test.each([false,true])('unprotected local backups import without a prompt (Android quoting: %s)',async quoted=>{
+  const text=JSON.stringify({format:'bebbo-backup',version:4,protection:'none',payload:modernSnapshot});
+  selectJsonFile(quoted ? JSON.stringify(text) : text);
+  await expect(backup.readLocalBackup()).resolves.toEqual(modernSnapshot);
+  expect(requestBackupPassword).not.toHaveBeenCalled();
+  expect(crypto.decrypt).not.toHaveBeenCalled();
+  expect(realm.write).not.toHaveBeenCalled();
+});
+
+test('unprotected Drive preview imports without a passphrase prompt',async()=>{
+  jest.mocked(RNFS.readFile).mockResolvedValueOnce(JSON.stringify({format:'bebbo-backup',version:4,protection:'none',payload:modernSnapshot}));
+  await expect(backup.import1(navigation,'en',jest.fn(),[],[])).resolves.toEqual(modernSnapshot);
+  expect(requestBackupPassword).not.toHaveBeenCalled();
+  expect(crypto.decrypt).not.toHaveBeenCalled();
+  expect(realm.write).not.toHaveBeenCalled();
+});
+
+test.each([3,4] as const)('protected version %s requests a passphrase and validates the decrypted snapshot',async version=>{
+  selectJsonFile(protectedFile(version));
+  crypto.decrypt.mockResolvedValueOnce(JSON.stringify(modernSnapshot));
+  await expect(backup.readLocalBackup()).resolves.toEqual(modernSnapshot);
+  expect(requestBackupPassword).toHaveBeenCalledWith('unlock');
+  expect(crypto.decrypt).toHaveBeenCalledTimes(1);
+  expect(realm.write).not.toHaveBeenCalled();
+});
+
+test('cancelling unlock leaves the selected protected file and device profiles unchanged',async()=>{
+  selectJsonFile(protectedFile(4));
+  jest.mocked(requestBackupPassword).mockResolvedValueOnce({protection:'cancel'});
+  await expect(backup.readLocalBackup()).resolves.toBeNull();
+  expect(crypto.decrypt).not.toHaveBeenCalled();
+  expect(realm.write).not.toHaveBeenCalled();
+});
+
+test('an unprotected choice cannot bypass unlocking a protected backup',async()=>{
+  selectJsonFile(protectedFile(4));
+  jest.mocked(requestBackupPassword).mockResolvedValueOnce({protection:'none'});
+  await expect(backup.readLocalBackup()).rejects.toThrow('Unsupported');
+  expect(crypto.decrypt).not.toHaveBeenCalled();
+  expect(realm.write).not.toHaveBeenCalled();
+});
+
+test('unprotected imports still validate the contents before any profile replacement',async()=>{
+  selectJsonFile(JSON.stringify({format:'bebbo-backup',version:4,protection:'none',payload:{...modernSnapshot,children:[{uuid:'invalid'}]}}));
+  await expect(backup.readLocalBackup()).rejects.toThrow('invalid child data');
+  expect(requestBackupPassword).not.toHaveBeenCalled();
+  expect(realm.write).not.toHaveBeenCalled();
 });

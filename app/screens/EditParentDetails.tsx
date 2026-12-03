@@ -35,6 +35,7 @@ import React, { useRef, useContext, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { BackHandler, Pressable, StyleSheet, Text, View } from "react-native";
 import ActionSheet, {type AppActionSheetRef} from "@components/shared/AppActionSheet";
+import { KeyboardAwareScrollView } from "react-native-keyboard-controller";
 import { ThemeContext } from "styled-components/native";
 import { useAppDispatch, useAppSelector } from "../../App";
 import { dataRealmCommon } from "../database/dbquery/dataRealmCommon";
@@ -59,6 +60,7 @@ type Props = {
 };
 const styles = StyleSheet.create({
   flex1: { flex: 1 },
+  scrollContent: { paddingBottom: 24 },
   headerRowView: {
     maxHeight: 50,
   },
@@ -226,158 +228,164 @@ const EditParentDetails = ({ route, navigation }: Props): any => {
             </Heading2w>
           </HeaderTitleView>
         </HeaderRowView>
-        <MainManageProfileContainer>
-          <FormInputGroup
-            onPress={(): any => {
-              actionSheetRef.current?.show();
-            }}
-          >
-            <LabelText>{t("childSetuprelationSelectTitle")}</LabelText>
-
-            <FormInputBox>
-              <FormDateText>
-                <Text>{relationshipName ? relationshipName : "Select"}</Text>
-              </FormDateText>
-              <FormDateAction>
-                <Icon name="ic_angle_down" size={10} color="#000" />
-              </FormDateAction>
-            </FormInputBox>
-          </FormInputGroup>
-          <View>
-            {userRelationToParent != null &&
-            userRelationToParent != undefined &&
-            userRelationToParent != taxonomyIds?.relationShipMotherId &&
-            userRelationToParent != taxonomyIds?.relationShipFatherId ? (
-              <FormContainer1>
-                <LabelText>{t("parentGender")}</LabelText>
-                <ToggleRadios
-                  options={relationshipData}
-                  defaultValue={defaultGenderValue}
-                  tickbgColor={headerColor}
-                  tickColor={"#FFF"}
-                  getCheckedItem={getCheckedParentItem}
-                />
-              </FormContainer1>
-            ) : null}
-          </View>
-          <ActionSheet ref={actionSheetRef}>
-            <View style={{ marginBottom: 40 }}>
-              {relationshipToParentGlobal.map((item: any, index: any) => {
-                return (
-                  <ChildRelationList key={index}>
-                    <Pressable
-                      onPress={(): any => {
-                        setUserRelationToParent(item.unique_name);
-
-                        if (
-                          item.unique_name == taxonomyIds?.relationShipMotherId
-                        ) {
-                          setRelationshipUniqueName(taxonomyIds?.femaleData?.unique_name);
-                          if (
-                            typeof taxonomyIds?.femaleData.unique_name ===
-                              "string" ||
-                            taxonomyIds?.femaleData.unique_name instanceof
-                              String
-                          ) {
-                            setRelationship(
-                              taxonomyIds?.femaleData.unique_name
-                            );
-                          } else {
-                            setRelationship(
-                              String(taxonomyIds?.femaleData.unique_name)
-                            );
-                          }
-                        } else if (
-                          item.unique_name == taxonomyIds?.relationShipFatherId
-                        ) {
-                          setRelationshipUniqueName(taxonomyIds?.maleData?.unique_name);
-                          if (
-                            typeof taxonomyIds?.maleData.unique_name ===
-                              "string" ||
-                            taxonomyIds?.maleData.unique_name instanceof String
-                          ) {
-                            setRelationship(taxonomyIds?.maleData.unique_name);
-                          } else {
-                            setRelationship(
-                              String(taxonomyIds?.maleData.unique_name)
-                            );
-                          }
-                        } else {
-                          console.log(
-                            "22",
-                            userRelationToParent,
-                            item.unique_name
-                          );
-                          if (
-                            item.id == taxonomyIds?.relationShipMotherId ||
-                            item.id == taxonomyIds?.relationShipFatherId
-                          ) {
-                            setRelationship("");
-                          }
-                        }
-                        setRelationshipName(item.name);
-                        actionSheetRef.current?.hide();
-                      }}
-                    >
-                      <Heading3>{item.name}</Heading3>
-                    </Pressable>
-                  </ChildRelationList>
-                );
-              })}
-            </View>
-          </ActionSheet>
-          <FormContainer>
-            <LabelText>{t("parentNameTxt")}</LabelText>
-            <FormInputBox>
-              <TextInputML
-                autoCapitalize="none"
-                style={styles.textInputML}
-                autoCorrect={false}
-                maxLength={30}
-                onChangeText={(value: any): any => {
-                  if (value.replace(/\s/g, "") == "") {
-                    setParentName(value.replace(/\s/g, ""));
-                  } else {
-                    setParentName(
-                      value.replace(appConfig.regexpEmojiPresentation, "")
-                    );
-                  }
-                }}
-                value={parentName}
-                //placeholder={t('parentPlaceNameTxt')}
-                //placeholderTextColor={"#77777779"}
-                allowFontScaling={false}
-              />
-            </FormInputBox>
-          </FormContainer>
-        </MainManageProfileContainer>
-        <ShiftFromTop10>
-          <ButtonMangeProfileContainer>
-            <ButtonPrimary
-              disabled={
-                relationship == "" ||
-                relationship == null ||
-                relationship == undefined ||
-                parentName == null ||
-                parentName == undefined ||
-                parentName == ""
-                  ? true
-                  : false
-              }
+        <KeyboardAwareScrollView
+          style={styles.flex1}
+          contentContainerStyle={styles.scrollContent}
+          bottomOffset={20}
+          keyboardShouldPersistTaps="handled">
+          <MainManageProfileContainer>
+            <FormInputGroup
               onPress={(): any => {
-                saveParentData(
-                  relationshipUniqueName,
-                  parentName,
-                  userRelationToParent
-                );
+                actionSheetRef.current?.show();
               }}
             >
-              <ButtonUpperCaseText numberOfLines={2}>
-                {t("childSetupListsaveBtnText")}
-              </ButtonUpperCaseText>
-            </ButtonPrimary>
-          </ButtonMangeProfileContainer>
-        </ShiftFromTop10>
+              <LabelText>{t("childSetuprelationSelectTitle")}</LabelText>
+
+              <FormInputBox>
+                <FormDateText>
+                  <Text>{relationshipName ? relationshipName : "Select"}</Text>
+                </FormDateText>
+                <FormDateAction>
+                  <Icon name="ic_angle_down" size={10} color="#000" />
+                </FormDateAction>
+              </FormInputBox>
+            </FormInputGroup>
+            <View>
+              {userRelationToParent != null &&
+              userRelationToParent != undefined &&
+              userRelationToParent != taxonomyIds?.relationShipMotherId &&
+              userRelationToParent != taxonomyIds?.relationShipFatherId ? (
+                <FormContainer1>
+                  <LabelText>{t("parentGender")}</LabelText>
+                  <ToggleRadios
+                    options={relationshipData}
+                    defaultValue={defaultGenderValue}
+                    tickbgColor={headerColor}
+                    tickColor={"#FFF"}
+                    getCheckedItem={getCheckedParentItem}
+                  />
+                </FormContainer1>
+              ) : null}
+            </View>
+            <ActionSheet ref={actionSheetRef}>
+              <View style={{ marginBottom: 40 }}>
+                {relationshipToParentGlobal.map((item: any, index: any) => {
+                  return (
+                    <ChildRelationList key={index}>
+                      <Pressable
+                        onPress={(): any => {
+                          setUserRelationToParent(item.unique_name);
+
+                          if (
+                            item.unique_name == taxonomyIds?.relationShipMotherId
+                          ) {
+                            setRelationshipUniqueName(taxonomyIds?.femaleData?.unique_name);
+                            if (
+                              typeof taxonomyIds?.femaleData.unique_name ===
+                                "string" ||
+                              taxonomyIds?.femaleData.unique_name instanceof
+                                String
+                            ) {
+                              setRelationship(
+                                taxonomyIds?.femaleData.unique_name
+                              );
+                            } else {
+                              setRelationship(
+                                String(taxonomyIds?.femaleData.unique_name)
+                              );
+                            }
+                          } else if (
+                            item.unique_name == taxonomyIds?.relationShipFatherId
+                          ) {
+                            setRelationshipUniqueName(taxonomyIds?.maleData?.unique_name);
+                            if (
+                              typeof taxonomyIds?.maleData.unique_name ===
+                                "string" ||
+                              taxonomyIds?.maleData.unique_name instanceof String
+                            ) {
+                              setRelationship(taxonomyIds?.maleData.unique_name);
+                            } else {
+                              setRelationship(
+                                String(taxonomyIds?.maleData.unique_name)
+                              );
+                            }
+                          } else {
+                            console.log(
+                              "22",
+                              userRelationToParent,
+                              item.unique_name
+                            );
+                            if (
+                              item.id == taxonomyIds?.relationShipMotherId ||
+                              item.id == taxonomyIds?.relationShipFatherId
+                            ) {
+                              setRelationship("");
+                            }
+                          }
+                          setRelationshipName(item.name);
+                          actionSheetRef.current?.hide();
+                        }}
+                      >
+                        <Heading3>{item.name}</Heading3>
+                      </Pressable>
+                    </ChildRelationList>
+                  );
+                })}
+              </View>
+            </ActionSheet>
+            <FormContainer>
+              <LabelText>{t("parentNameTxt")}</LabelText>
+              <FormInputBox>
+                <TextInputML
+                  autoCapitalize="none"
+                  style={styles.textInputML}
+                  autoCorrect={false}
+                  maxLength={30}
+                  onChangeText={(value: any): any => {
+                    if (value.replace(/\s/g, "") == "") {
+                      setParentName(value.replace(/\s/g, ""));
+                    } else {
+                      setParentName(
+                        value.replace(appConfig.regexpEmojiPresentation, "")
+                      );
+                    }
+                  }}
+                  value={parentName}
+                  //placeholder={t('parentPlaceNameTxt')}
+                  //placeholderTextColor={"#77777779"}
+                  allowFontScaling={false}
+                />
+              </FormInputBox>
+            </FormContainer>
+          </MainManageProfileContainer>
+          <ShiftFromTop10>
+            <ButtonMangeProfileContainer>
+              <ButtonPrimary
+                disabled={
+                  relationship == "" ||
+                  relationship == null ||
+                  relationship == undefined ||
+                  parentName == null ||
+                  parentName == undefined ||
+                  parentName == ""
+                    ? true
+                    : false
+                }
+                onPress={(): any => {
+                  saveParentData(
+                    relationshipUniqueName,
+                    parentName,
+                    userRelationToParent
+                  );
+                }}
+              >
+                <ButtonUpperCaseText numberOfLines={2}>
+                  {t("childSetupListsaveBtnText")}
+                </ButtonUpperCaseText>
+              </ButtonPrimary>
+            </ButtonMangeProfileContainer>
+          </ShiftFromTop10>
+        </KeyboardAwareScrollView>
       </View>
     </>
   );

@@ -557,25 +557,28 @@ const MEcnr = {
     newAppAlertEditBtn: 'Nazad',
     newAppAlertContinueBtn: 'Nastavi',
     newAppAlertDownloadBtn: 'Preuzmi aplikaciju',
+    backupProtectWithPassphrase: 'Zaštiti lozinkom (preporučeno)',
+    backupWithoutPassphrase: 'Nastavi bez lozinke',
+    backupUnprotectedWarning: 'Ova rezervna kopija neće biti zaštićena lozinkom. Svako ko ima pristup datoteci može da pročita podatke i vidi fotografije koje sadrži. Starije verzije aplikacije ne mogu da otvore ovu rezervnu kopiju.',
     backupPassphraseHelp:
       'Koristite najmanje 6 znakova. Čuvajte lozinku na sigurnom mjestu: ne čuva se u aplikaciji i ne može se povratiti. Biće vam potrebna na drugom uređaju. Starije verzije aplikacije ne mogu da otvore nove rezervne kopije.',
+    backupUnlockPassphraseHelp: 'Unesite lozinku koju ste koristili pri pravljenju ove rezervne kopije. Aplikacija ne može da povrati zaboravljenu lozinku.',
+    backupShowPassphrase: "Prikaži pristupnu frazu",
+    backupHidePassphrase: "Sakrij pristupnu frazu",
+    backupPassphraseMismatch: 'Lozinke se ne podudaraju.',
     backupPassphrase: 'Lozinka rezervne kopije',
     backupRepeatPassphrase: 'Ponovite lozinku',
-    backupRecoveryHelp:
-      'Vraćanje podataka nije završeno. Po potrebi oslobodite prostor za skladištenje, pa pokušajte ponovo. Možete zadržati i podatke koji su bili na ovom uređaju prije vraćanja. Aplikacija će ostati na ovom ekranu dok se oporavak ne završi.',
+    backupRecoveryTitle: 'Vraćanje podataka nije završeno',
+    backupRecoveryDescription:
+      'Možete zadržati i podatke koji su bili na ovom uređaju prije vraćanja. Aplikacija će ostati na ovom ekranu dok se oporavak ne završi.',
     backupKeepPrevious: 'Zadrži prethodne podatke',
     backupRestoreReplaceWarningV3:
       'Vraćanjem se zamjenjuju svi profili djece i trudnoće i njihovi zapisi na ovom uređaju. Vraćaju se i fotografije, podaci o staratelju i podešavanja podsjetnika uključeni u rezervnu kopiju. Prvo napravite rezervnu kopiju trenutnih podataka. Vraćajte samo datoteke kojima vjerujete. Zapisi se ne spajaju. Nastaviti?',
     backupPreviewExpired: 'Pregled rezervne kopije je istekao. Ponovo izaberite rezervnu kopiju',
-    backupLegacyUnlockFailed:
-      'Aplikacija nije mogla da otključa stariju rezervnu kopiju. Provjerite da li verzija aplikacije sadrži izvorna podešavanja šifrovanja rezervne kopije i da li je datoteka potpuna.',
-    backupDamaged: 'Nepodržana ili oštećena rezervna kopija',
-    backupUnlockFailed: 'Netačna lozinka ili oštećena rezervna kopija',
+    backupExportFailed: 'Nismo uspeli da napravimo rezervnu kopiju. Pokušajte ponovo. Ako se problem nastavi, obratite se podršci.',
+    backupImportFailed: 'Nismo uspeli da vratimo podatke iz ove rezervne kopije. Pokušajte ponovo. Ako se problem nastavi, izaberite drugu rezervnu kopiju ili se obratite podršci.',
+    backupUnlockFailed: 'Nismo uspeli da otključamo ovu rezervnu kopiju. Proverite lozinku i pokušajte ponovo.',
     backupPassphraseTooShort: 'Lozinka rezervne kopije mora da sadrži najmanje 6 znakova',
-    backupSizeLimit: 'Rezervna kopija premašuje podržanu veličinu',
-    backupPhotoUnavailable: 'Fotografija profila nedostaje ili je veća od 8 MB',
-    backupPhotoFormat: 'Fotografije profila moraju biti JPEG ili PNG slike do 4096 piksela',
-    backupPhotoSizeLimit: 'Fotografije u rezervnoj kopiji premašuju podržanu veličinu',
     backupRecoveryRequired: 'Vraćanje je prekinuto: ponovite oporavak ili zadržite prethodne podatke',
   },
 };

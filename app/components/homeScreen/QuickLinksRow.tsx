@@ -65,7 +65,7 @@ const QuickLinksRow = () => {
       if (success) Alert.alert("", t("settingExportSuccess"));
     } catch (error) {
       console.error("Drive backup failed", diagnosticError(error instanceof Error ? error : "Backup operation failed"));
-      Alert.alert("", backupErrorMessage(error, t));
+      Alert.alert("", backupErrorMessage(error, t, 'export'));
     } finally {
       driveExportRunning.current = false;
       setIsExportRunning(false);
@@ -81,7 +81,7 @@ const QuickLinksRow = () => {
       if (await backup.exportToFile()) Alert.alert("", t("settingExportSuccess"));
     } catch (error) {
       console.error("Backup export failed", diagnosticError(error instanceof Error ? error : "Backup operation failed"));
-      Alert.alert("", backupErrorMessage(error, t));
+      Alert.alert("", backupErrorMessage(error, t, 'export'));
     } finally {
       driveExportRunning.current = false;
       setIsExportRunning(false);
