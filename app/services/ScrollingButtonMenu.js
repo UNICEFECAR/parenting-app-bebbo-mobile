@@ -187,7 +187,7 @@ class ScrollingButtonMenu extends React.Component {
                 styles.scrollArea,
                 containerStyle,
             ]}>
-            <TouchableOpacity style={styles.touchableFlex} onPress={() => this.leftArrow(items)}>
+            <TouchableOpacity testID="age-bracket-previous" style={styles.touchableFlex} onPress={() => this.leftArrow(items)}>
             <IconML name="ic_angle_left" size={16} color="#000" />
             </TouchableOpacity>
                 <ScrollView
@@ -203,7 +203,7 @@ class ScrollingButtonMenu extends React.Component {
                 >
                     {
                       (items?.length > 0) &&  items?.map((route, i) => (
-                            <TouchableOpacity
+                            <TouchableOpacity testID={`age-bracket-${route.id}`}
                                 style={[
                                     styles.tabItem,
                                     (index === route?.id ? styles.tabItemFocused : {}),
@@ -238,7 +238,7 @@ class ScrollingButtonMenu extends React.Component {
                         ))
                     }
                 </ScrollView>
-            <TouchableOpacity style={styles.touchableFlex} onPress={() => this.rightArrow(items)}>
+            <TouchableOpacity testID="age-bracket-next" style={styles.touchableFlex} onPress={() => this.rightArrow(items)}>
                 <IconML name="ic_angle_right" size={16} color="#000" />
             </TouchableOpacity>
             </View>

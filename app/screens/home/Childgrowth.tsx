@@ -189,7 +189,7 @@ const Childgrowth = ({ navigation }: any): any => {
         <PopupOverlay>
           <ModalPopupContainer>
             <PopupCloseContainer>
-              <PopupClose
+              <PopupClose testID="growth-help-close"
                 onPress={(): any => {
                   setIsModalOpened("IsGrowthModalOpened");
                 }}
@@ -201,7 +201,7 @@ const Childgrowth = ({ navigation }: any): any => {
               <Heading4Centerr>{t("growthModalText")}</Heading4Centerr>
             </ModalPopupContent>
             <FDirRow>
-              <ButtonModal
+              <ButtonModal testID="growth-help-continue"
                 onPress={(): any => {
                   setIsModalOpened("IsGrowthModalOpened");
                 }}
@@ -294,7 +294,7 @@ const Childgrowth = ({ navigation }: any): any => {
                         <TabBarContainerBrd style={styles.maxHeight}>
                           {data.map((item, itemindex) => {
                             return (
-                              <Pressable
+                              <Pressable testID={`growth-tab-${itemindex === 0 ? "weight-for-height" : "height-for-age"}`}
                                 key={itemindex}
                                 style={[
                                   styles.flex1,
@@ -354,7 +354,7 @@ const Childgrowth = ({ navigation }: any): any => {
           </ScrollView>
           <ButtonContainer style={{ backgroundColor: backgroundColor }}>
             <ShiftFromTop10>
-              <ButtonPrimary
+              <ButtonPrimary testID="growth-add-measurement"
                 disabled={isFutureDate(activeChild?.birthDate)}
                 style={{ backgroundColor: headerColor }}
                 onPress={(): any => {

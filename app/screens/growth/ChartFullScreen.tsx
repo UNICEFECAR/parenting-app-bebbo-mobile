@@ -54,7 +54,7 @@ export const ChartFullScreen = ({ route, navigation }: Props): any => {
             <MainContainer style={styles.mainContainer}>
               <FlexFDirRowSpace>
                 <Heading2>{chartHeading.title}</Heading2>
-                <Pressable
+                <Pressable testID="growth-chart-fullscreen-close"
                   style={styles.padding12}
                   onPress={(): any => closeFullScreen()}
                 >

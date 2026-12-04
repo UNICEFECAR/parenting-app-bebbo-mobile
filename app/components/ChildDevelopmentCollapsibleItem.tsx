@@ -186,7 +186,7 @@ const ChildDevelopmentCollapsibleItem = React.memo((props: any) => {
         <DevelopmentBox>
           <View style={styles.innerView}>
             <View style={styles.outerView}>
-              <Pressable
+              <Pressable testID={`milestone-${item.id}-complete`}
                 disabled={isFutureDate(activeChild?.birthDate)}
                 onPress={(): any => {
                   milestoneCheckUncheck();
@@ -205,7 +205,7 @@ const ChildDevelopmentCollapsibleItem = React.memo((props: any) => {
                 </CheckboxItem>
               </Pressable>
             </View>
-            <Pressable
+            <Pressable testID={`milestone-${item.id}-expand`}
               style={styles.pressableView}
               onPress={(): any => {
                 setIsOPen(!isOPen);
@@ -234,7 +234,7 @@ const ChildDevelopmentCollapsibleItem = React.memo((props: any) => {
                     selVideoArticleData?.cover_video &&
                     selVideoArticleData?.cover_video?.url != "" ? (
                     <>
-                      <Pressable
+                      <Pressable testID={`milestone-${item.id}-video`}
                         style={styles.innerPressable}
                         onPress={(): any => openVideo()}
                       >
@@ -278,7 +278,7 @@ const ChildDevelopmentCollapsibleItem = React.memo((props: any) => {
                     {item &&
                       item.related_articles &&
                       item.related_articles.length > 0 ? (
-                      <Pressable
+                      <Pressable testID={`milestone-${item.id}-article`}
                         onPress={(): any => gotoArticle(item.related_articles)}
                       >
                         <ButtonTextSmLineL numberOfLines={2}>
@@ -317,7 +317,7 @@ const ChildDevelopmentCollapsibleItem = React.memo((props: any) => {
                           </Heading4Regular>
                         </ShiftFromBottom5>
                         {selActivitiesData ? (
-                          <Pressable
+                          <Pressable testID={`milestone-${item.id}-activity`}
                             onPress={(): any => gotoActivity(selActivitiesData)}
                           >
                             <ButtonTextMdLineL numberOfLines={2}>
@@ -350,7 +350,7 @@ const ChildDevelopmentCollapsibleItem = React.memo((props: any) => {
               selectedPinnedArticleData={selVideoArticleData}
             ></VideoPlayer>
             <PopupCloseContainerCD style={{ marginTop: insets.top + 15 }}>
-              <PopupCloseVideoCD
+              <PopupCloseVideoCD testID={`milestone-${item.id}-video-close`}
                 onPress={() => setModalVisible(!modalVisible)}
               >
                 <Icon name="ic_close" size={20} color="#fff" />

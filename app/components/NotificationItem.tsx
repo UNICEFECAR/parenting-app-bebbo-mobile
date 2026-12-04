@@ -56,6 +56,9 @@ const NotificationItem = (props: any): any => {
     isDeleteEnabled,
     activeChild,
   } = props;
+  const notificationId = item.type === "hcr" || item.type === "vcr"
+    ? `${item.type}-${item.uuid}-${item.subtype}-${item.subtypeid}`
+    : `${item.type}-${item.days_from}-${item.days_to}`;
   const themeContext = useContext(ThemeContext);
   const hcheaderColor = themeContext?.colors.HEALTHCHECKUP_COLOR;
   const navigation = useNavigation<any>();
@@ -257,7 +260,7 @@ const NotificationItem = (props: any): any => {
                     </Heading6>
                   </ShiftFromTop5>
                   <ShiftFromTop10>
-                    <Pressable onPress={(): any => gotoPage(item)}>
+                    <Pressable testID={`notification-${notificationId}-open`} onPress={(): any => gotoPage(item)}>
                       <ButtonTextSmLineL as={UnderlinedText} numberOfLines={2}>
                         {getButtonname(item.type)}
                       </ButtonTextSmLineL>
@@ -267,7 +270,7 @@ const NotificationItem = (props: any): any => {
 
                 <NotifAction>
                   {isDeleteEnabled === true ? (
-                    <FormOuterCheckbox
+                    <FormOuterCheckbox testID={`notification-${notificationId}-select`}
                       onPress={(): any => {
                         setToggleCheckBox(!toggleCheckBox);
                         props.onItemChecked(item, !toggleCheckBox);
@@ -291,7 +294,7 @@ const NotificationItem = (props: any): any => {
                         renderer={renderers.ContextMenu}
                         style={styles.menuView}
                       >
-                        <MenuTrigger>
+                        <MenuTrigger testID={`notification-${notificationId}-menu`}>
                           <Icon name={"ic_kebabmenu"} size={25} color="#000" />
                         </MenuTrigger>
                         <MenuOptions
@@ -307,14 +310,14 @@ const NotificationItem = (props: any): any => {
                             },
                           }}
                         >
-                          <MenuOption
+                          <MenuOption testID={`notification-${notificationId}-delete`}
                             value={1}
                             onSelect={(): any => markAsDelete(item)}
                           >
                             <Heading5Bold>{t("notiOption1")}</Heading5Bold>
                           </MenuOption>
                           <DividerN></DividerN>
-                          <MenuOption
+                          <MenuOption testID={`notification-${notificationId}-mark-read`}
                             value={2}
                             onSelect={(): any => markAsRead(item)}
                           >
@@ -387,7 +390,7 @@ const NotificationItem = (props: any): any => {
                   {/* <Heading6>{item.days_from},{item.days_to},{String(item.growth_period)}</Heading6> */}
                 </ShiftFromTop5>
                 <ShiftFromTop10>
-                  <Pressable onPress={(): any => gotoPage(item)}>
+                  <Pressable testID={`notification-${notificationId}-open`} onPress={(): any => gotoPage(item)}>
                     <ButtonTextSmLineL as={UnderlinedText} numberOfLines={2}>
                       {getButtonname(item.type)}
                     </ButtonTextSmLineL>
@@ -397,7 +400,7 @@ const NotificationItem = (props: any): any => {
 
               <NotifAction>
                 {isDeleteEnabled === true ? (
-                  <FormOuterCheckbox
+                  <FormOuterCheckbox testID={`notification-${notificationId}-select`}
                     onPress={(): any => {
                       setToggleCheckBox(!toggleCheckBox);
                       props.onItemChecked(item, !toggleCheckBox);
@@ -421,7 +424,7 @@ const NotificationItem = (props: any): any => {
                       renderer={renderers.ContextMenu}
                       style={styles.menuView}
                     >
-                      <MenuTrigger>
+                      <MenuTrigger testID={`notification-${notificationId}-menu`}>
                         <Icon name={"ic_kebabmenu"} size={25} color="#000" />
                       </MenuTrigger>
                       <MenuOptions
@@ -438,14 +441,14 @@ const NotificationItem = (props: any): any => {
                           },
                         }}
                       >
-                        <MenuOption
+                        <MenuOption testID={`notification-${notificationId}-delete`}
                           value={1}
                           onSelect={(): any => markAsDelete(item)}
                         >
                           <Heading5Bold>{t("notiOption1")}</Heading5Bold>
                         </MenuOption>
                         <DividerN></DividerN>
-                        <MenuOption
+                        <MenuOption testID={`notification-${notificationId}-mark-read`}
                           value={2}
                           onSelect={(): any => markAsRead(item)}
                         >
@@ -520,7 +523,7 @@ const NotificationItem = (props: any): any => {
                   </Heading6>
                 </ShiftFromTop5>
                 <ShiftFromTop10>
-                  <Pressable onPress={(): any => gotoPage(item)}>
+                  <Pressable testID={`notification-${notificationId}-open`} onPress={(): any => gotoPage(item)}>
                     <ButtonTextSmLineL as={UnderlinedText} numberOfLines={2}>
                       {getButtonname(item.type)}
                     </ButtonTextSmLineL>
@@ -530,7 +533,7 @@ const NotificationItem = (props: any): any => {
 
               <NotifAction>
                 {isDeleteEnabled === true ? (
-                  <FormOuterCheckbox
+                  <FormOuterCheckbox testID={`notification-${notificationId}-select`}
                     onPress={(): any => {
                       setToggleCheckBox(!toggleCheckBox);
                       props.onItemChecked(item, !toggleCheckBox);
@@ -554,7 +557,7 @@ const NotificationItem = (props: any): any => {
                       renderer={renderers.ContextMenu}
                       style={styles.menuView}
                     >
-                      <MenuTrigger>
+                      <MenuTrigger testID={`notification-${notificationId}-menu`}>
                         <Icon name={"ic_kebabmenu"} size={25} color="#000" />
                       </MenuTrigger>
                       <MenuOptions
@@ -570,14 +573,14 @@ const NotificationItem = (props: any): any => {
                           },
                         }}
                       >
-                        <MenuOption
+                        <MenuOption testID={`notification-${notificationId}-delete`}
                           value={1}
                           onSelect={(): any => markAsDelete(item)}
                         >
                           <Heading5Bold>{t("notiOption1")}</Heading5Bold>
                         </MenuOption>
                         <DividerN></DividerN>
-                        <MenuOption
+                        <MenuOption testID={`notification-${notificationId}-mark-read`}
                           value={2}
                           onSelect={(): any => markAsRead(item)}
                         >
@@ -650,7 +653,7 @@ const NotificationItem = (props: any): any => {
                     </Heading6>
                   </ShiftFromTop5>
                   <ShiftFromTop10>
-                    <Pressable onPress={(): any => gotoPage(item)}>
+                    <Pressable testID={`notification-${notificationId}-open`} onPress={(): any => gotoPage(item)}>
                       <ButtonTextSmLineL as={UnderlinedText} numberOfLines={2}>
                         {getButtonname(item.type)}
                       </ButtonTextSmLineL>
@@ -660,7 +663,7 @@ const NotificationItem = (props: any): any => {
 
                 <NotifAction>
                   {isDeleteEnabled === true ? (
-                    <FormOuterCheckbox
+                    <FormOuterCheckbox testID={`notification-${notificationId}-select`}
                       onPress={(): any => {
                         setToggleCheckBox(!toggleCheckBox);
                         props.onItemChecked(item, !toggleCheckBox);
@@ -684,7 +687,7 @@ const NotificationItem = (props: any): any => {
                         renderer={renderers.ContextMenu}
                         style={styles.menuView}
                       >
-                        <MenuTrigger>
+                        <MenuTrigger testID={`notification-${notificationId}-menu`}>
                           <Icon name={"ic_kebabmenu"} size={25} color="#000" />
                         </MenuTrigger>
                         <MenuOptions
@@ -699,14 +702,14 @@ const NotificationItem = (props: any): any => {
                             },
                           }}
                         >
-                          <MenuOption
+                          <MenuOption testID={`notification-${notificationId}-delete`}
                             value={1}
                             onSelect={(): any => markAsDelete(item)}
                           >
                             <Heading5Bold>{t("notiOption1")}</Heading5Bold>
                           </MenuOption>
                           <DividerN></DividerN>
-                          <MenuOption
+                          <MenuOption testID={`notification-${notificationId}-mark-read`}
                             value={2}
                             onSelect={(): any => markAsRead(item)}
                           >
@@ -776,7 +779,7 @@ const NotificationItem = (props: any): any => {
                     </Heading6>
                   </ShiftFromTop5>
                   <ShiftFromTop10>
-                    <Pressable onPress={(): any => gotoPage(item)}>
+                    <Pressable testID={`notification-${notificationId}-open`} onPress={(): any => gotoPage(item)}>
                       <ButtonTextSmLineL as={UnderlinedText} numberOfLines={2}>
                         {getButtonname(item.type)}
                       </ButtonTextSmLineL>
@@ -786,7 +789,7 @@ const NotificationItem = (props: any): any => {
 
                 <NotifAction>
                   {isDeleteEnabled === true ? (
-                    <FormOuterCheckbox
+                    <FormOuterCheckbox testID={`notification-${notificationId}-select`}
                       onPress={(): any => {
                         setToggleCheckBox(!toggleCheckBox);
                         props.onItemChecked(item, !toggleCheckBox);
@@ -810,7 +813,7 @@ const NotificationItem = (props: any): any => {
                         renderer={renderers.ContextMenu}
                         style={styles.menuView}
                       >
-                        <MenuTrigger>
+                        <MenuTrigger testID={`notification-${notificationId}-menu`}>
                           <Icon name={"ic_kebabmenu"} size={25} color="#000" />
                         </MenuTrigger>
                         <MenuOptions
@@ -826,14 +829,14 @@ const NotificationItem = (props: any): any => {
                             },
                           }}
                         >
-                          <MenuOption
+                          <MenuOption testID={`notification-${notificationId}-delete`}
                             value={1}
                             onSelect={(): any => markAsDelete(item)}
                           >
                             <Heading5Bold>{t("notiOption1")}</Heading5Bold>
                           </MenuOption>
                           <DividerN></DividerN>
-                          <MenuOption
+                          <MenuOption testID={`notification-${notificationId}-mark-read`}
                             value={2}
                             onSelect={(): any => markAsRead(item)}
                           >
@@ -902,7 +905,7 @@ const NotificationItem = (props: any): any => {
                   </Heading6>
                 </ShiftFromTop5>
                 <ShiftFromTop10>
-                  <Pressable onPress={(): any => gotoPage(item)}>
+                  <Pressable testID={`notification-${notificationId}-open`} onPress={(): any => gotoPage(item)}>
                     <ButtonTextSmLineL as={UnderlinedText} numberOfLines={2}>
                       {getButtonname(item.type)}
                     </ButtonTextSmLineL>
@@ -912,7 +915,7 @@ const NotificationItem = (props: any): any => {
 
               <NotifAction>
                 {isDeleteEnabled === true ? (
-                  <FormOuterCheckbox
+                  <FormOuterCheckbox testID={`notification-${notificationId}-select`}
                     onPress={(): any => {
                       setToggleCheckBox(!toggleCheckBox);
                       props.onItemChecked(item, !toggleCheckBox);
@@ -936,7 +939,7 @@ const NotificationItem = (props: any): any => {
                       renderer={renderers.ContextMenu}
                       style={styles.menuView}
                     >
-                      <MenuTrigger>
+                      <MenuTrigger testID={`notification-${notificationId}-menu`}>
                         <Icon name={"ic_kebabmenu"} size={25} color="#000" />
                       </MenuTrigger>
                       <MenuOptions
@@ -951,14 +954,14 @@ const NotificationItem = (props: any): any => {
                           },
                         }}
                       >
-                        <MenuOption
+                        <MenuOption testID={`notification-${notificationId}-delete`}
                           value={1}
                           onSelect={(): any => markAsDelete(item)}
                         >
                           <Heading5Bold>{t("notiOption1")}</Heading5Bold>
                         </MenuOption>
                         <DividerN></DividerN>
-                        <MenuOption
+                        <MenuOption testID={`notification-${notificationId}-mark-read`}
                           value={2}
                           onSelect={(): any => markAsRead(item)}
                         >

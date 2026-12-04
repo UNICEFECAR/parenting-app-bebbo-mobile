@@ -809,7 +809,7 @@ const SettingScreen = (props: any): any => {
             </SettingHeading>
             <ShiftFromBottom10>
               <FDirRowStart>
-                <Switch
+                <Switch testID="settings-notifications"
                   trackColor={{ false: trackFalseColor, true: trackTrueColor }}
                   thumbColor={isEnabled ? thumbTrueColor : thumbFalseColor}
                   ios_backgroundColor="#3e3e3e"
@@ -827,7 +827,7 @@ const SettingScreen = (props: any): any => {
             <ShiftFromBottom10>
               <SideSpacing10>
                 <FDirRowStart>
-                  <FormOuterCheckbox
+                  <FormOuterCheckbox testID="settings-notifications-growth"
                     onPress={(): any => {
                       const obj = {
                         key: "growthEnabled",
@@ -881,7 +881,7 @@ const SettingScreen = (props: any): any => {
             <ShiftFromBottom10>
               <SideSpacing10>
                 <FDirRowStart>
-                  <FormOuterCheckbox
+                  <FormOuterCheckbox testID="settings-notifications-development"
                     onPress={(): any => {
                       const obj = {
                         key: "developmentEnabled",
@@ -935,7 +935,7 @@ const SettingScreen = (props: any): any => {
             <ShiftFromBottom10>
               <SideSpacing10>
                 <FDirRowStart>
-                  <FormOuterCheckbox
+                  <FormOuterCheckbox testID="settings-notifications-health-vaccination"
                     onPress={(): any => {
                       const obj = {
                         key: "vchcEnabled",
@@ -998,7 +998,7 @@ const SettingScreen = (props: any): any => {
 
             <ShiftFromBottom10>
               <FDirRowStart>
-                <Switch
+                <Switch testID="settings-data-saver"
                   trackColor={{ false: trackFalseColor, true: trackTrueColor }}
                   thumbColor={
                     toggleSwitchVal ? thumbTrueColor : thumbFalseColor
@@ -1028,7 +1028,7 @@ const SettingScreen = (props: any): any => {
             </Heading6>
             <ShiftFromTop10>
               {/* <ButtonPrimary onPress={() => { downloadUpdatedData() }}> */}
-              <ButtonPrimary
+              <ButtonPrimary testID="settings-download-updates"
                 onPress={(): any => {
                   if (netInfo && netInfo.isConnected == true) {
                     downloadUpdatedData();
@@ -1047,7 +1047,7 @@ const SettingScreen = (props: any): any => {
               <Heading6>{t("settingScreendownldSubHeader3Text")}</Heading6>
             </ShiftFromTop10>
             <ShiftFromTop10>
-              <ButtonPrimary
+              <ButtonPrimary testID="settings-download-all"
                 onPress={(): any => {
                   if (netInfo && netInfo.isConnected == true) {
                     downloadAllData();
@@ -1069,7 +1069,7 @@ const SettingScreen = (props: any): any => {
                 <Heading1>{t("settingScreenlocalizationHeader")}</Heading1>
                 {(allCountries?.length > 1 ||
                   (allCountries?.length === 1 && allCountries[0]?.languages?.length > 1)) && (
-                    <IconAreaPress
+                    <IconAreaPress testID="settings-language-open"
                       onPress={(): any => {
                         setModalVisible(true);
                       }}
@@ -1106,7 +1106,7 @@ const SettingScreen = (props: any): any => {
               <Heading1>{t("settingScreenieHeader")}</Heading1>
             </SettingHeading>
             <ShiftFromTopBottom10>
-              <ButtonPrimary
+              <ButtonPrimary testID="settings-backup-export"
                 disabled={isExportRunning || isImportRunning}
                 onPress={(): any => {
                   exportAllData();
@@ -1118,7 +1118,7 @@ const SettingScreen = (props: any): any => {
               </ButtonPrimary>
             </ShiftFromTopBottom10>
             <ShiftFromTopBottom10>
-              <ButtonPrimary
+              <ButtonPrimary testID="settings-backup-import"
                 disabled={isExportRunning || isImportRunning}
                 onPress={(): any => {
                   actionSheetRefImport.current?.show();
@@ -1142,7 +1142,7 @@ const SettingScreen = (props: any): any => {
               <SettingShareData>
                 <FDirRow>
                   <SettingOptions>
-                    <Pressable
+                    <Pressable testID="settings-backup-export-file"
                       onPress={async (): Promise<void> => {
                         if (!(await actionSheetRef.current?.hideAndWait())) return;
                         try {
@@ -1161,7 +1161,7 @@ const SettingScreen = (props: any): any => {
                     </Pressable>
                   </SettingOptions>
                   <SettingOptions>
-                    <Pressable
+                    <Pressable testID="settings-backup-export-drive"
                       onPress={async (): Promise<void> => {
                         if (!(await actionSheetRef.current?.hideAndWait())) return;
                         if (netInfo && netInfo.isConnected === true) {
@@ -1191,7 +1191,7 @@ const SettingScreen = (props: any): any => {
               <SettingShareData>
                 <FDirRow>
                   <SettingOptions>
-                    <Pressable
+                    <Pressable testID="settings-backup-import-file"
                       onPress={async (): Promise<void> => {
                         if (!(await actionSheetRefImport.current?.hideAndWait())) return;
                         await importFromSettingsFile();
@@ -1204,7 +1204,7 @@ const SettingScreen = (props: any): any => {
                     </Pressable>
                   </SettingOptions>
                   <SettingOptions>
-                    <Pressable
+                    <Pressable testID="settings-backup-import-drive"
                       onPress={async (): Promise<void> => {
                         if (!(await actionSheetRefImport.current?.hideAndWait())) return;
                         if (netInfo && netInfo.isConnected === true) {
@@ -1241,7 +1241,7 @@ const SettingScreen = (props: any): any => {
           <PopupOverlay>
             <ModalPopupContainer>
               <PopupCloseContainer>
-                <PopupClose
+                <PopupClose testID="settings-language-close"
                   onPress={(): any => {
                     setModalVisible(false);
                   }}
@@ -1255,7 +1255,7 @@ const SettingScreen = (props: any): any => {
                 </Heading4Centerr>
               </ModalPopupContent>
               <FDirRow>
-                <ButtonModal
+                <ButtonModal testID="settings-language-confirm"
                   onPress={(): any => {
                     setModalVisible(false);
                     props.navigation.navigate("Localization", {

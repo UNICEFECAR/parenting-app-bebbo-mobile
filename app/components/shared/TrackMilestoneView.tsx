@@ -48,7 +48,7 @@ const TrackMilestoneView = (props: any): any => {
                   <Heading3>{t("trackMilestoneViewHeader")}</Heading3>
                 </ShiftFromBottom15>
                 <Pressable style={styles.milestonePressable}>
-                  <ButtonDevelopmentMd
+                  <ButtonDevelopmentMd testID="track-milestones-open"
                     onPress={(): any =>
                       navigation.navigate("Home", {
                         screen: "ChildDevelopment",

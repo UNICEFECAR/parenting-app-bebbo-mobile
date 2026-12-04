@@ -484,7 +484,7 @@ const Notifications = (): any => {
             <OuterIconRow>
               <OuterIconSpace>
                 <HeaderNotiIcon color="#000" isVisibleIcon={false} />
-                <Pressable
+                <Pressable testID="notifications-settings"
                   onPress={(): any => navigation.navigate("SettingsScreen")}
                 >
                   <Icon
@@ -497,7 +497,7 @@ const Notifications = (): any => {
               {isFutureDate(activeChild?.birthDate) ||
               notifications.length == 0 ? null : (
                 <OuterIconSpace>
-                  <Pressable
+                  <Pressable testID="notifications-select-mode"
                     onPress={(): any => {
                       setIsDeleteEnabled(!isDeleteEnabled);
                       setCheckedNotifications([]);
@@ -588,7 +588,7 @@ const Notifications = (): any => {
             <>
               <ButtonContainerTwo style={styles.buttonContainerTwo}>
                 <ButtonColTwo>
-                  <ButtonSecondaryTint
+                  <ButtonSecondaryTint testID="notifications-selection-cancel"
                     onPress={(): any => {
                       setIsDeleteEnabled(!isDeleteEnabled);
                       setCheckedNotifications([]);
@@ -601,7 +601,7 @@ const Notifications = (): any => {
                 </ButtonColTwo>
 
                 <ButtonColTwo>
-                  <ButtonSecondary
+                  <ButtonSecondary testID="notifications-selection-delete"
                     onPress={(): any => {
                       deleteSelectedNotifications();
                     }}

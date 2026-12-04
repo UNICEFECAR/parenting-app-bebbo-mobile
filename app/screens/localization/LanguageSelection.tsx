@@ -313,7 +313,7 @@ const LanguageSelection = ({ route, navigation }: Props): any => {
       <>
         <FocusAwareStatusBar animated={true} backgroundColor={headerColor} />
         <OnboardingContainer>
-          <Pressable
+          <Pressable testID="language-back"
             onPress={(_e: any): any => {
               console.log("Back icon click");
               if (route?.params?.isSetting) {
@@ -343,7 +343,7 @@ const LanguageSelection = ({ route, navigation }: Props): any => {
           </SelectionViewLang>
 
           <Flex5>
-            <ButtonPrimary onPress={(): any => goToConfirmationScreen()}>
+            <ButtonPrimary testID="language-continue" onPress={(): any => goToConfirmationScreen()}>
               <ButtonUpperCaseText numberOfLines={2}>
                 {t("continueCountryLang")}
               </ButtonUpperCaseText>

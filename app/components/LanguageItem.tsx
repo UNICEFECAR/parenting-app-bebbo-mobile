@@ -19,7 +19,7 @@ const LanguageItem = ({ item, currentItem, setLanguage }: any): any => {
   }, [currentItem, item, isActive]);
   return (
     <>
-      <Pressable
+      <Pressable testID={`language-${item.languageCode}`}
         onPress={(): any => {
           setLanguage(item);
         }}>

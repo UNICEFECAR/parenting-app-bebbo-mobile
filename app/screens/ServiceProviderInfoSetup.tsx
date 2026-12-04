@@ -193,7 +193,7 @@ const ServiceProviderInfoSetup = ({ navigation }: Props): any => {
               <Icon name="ic_baby_girl" size={90} color="#000" />
             </View>
             <View onLayout={onLayout} style={{ flexDirection: "column" }}>
-              <ButtonPrimary
+              <ButtonPrimary testID="service-provider-setup-complete"
                 onPress={(e: any): any => {
                   e.stopPropagation();
                   setLoading(true);

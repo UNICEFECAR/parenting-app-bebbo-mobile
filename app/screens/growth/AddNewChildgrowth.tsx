@@ -659,7 +659,7 @@ const AddNewChildgrowth = ({ route, navigation }: any): any => {
             ]}
           >
             <HeaderIconView>
-              <HeaderIconPress
+              <HeaderIconPress testID="growth-edit-back"
                 onPress={(): any => {
                   navigation.goBack();
                 }}
@@ -676,7 +676,7 @@ const AddNewChildgrowth = ({ route, navigation }: any): any => {
             </HeaderTitleViewTools>
             {showDelete ? (
               <HeaderActionViewTools style={styles.padding0}>
-                <Pressable
+                <Pressable testID="growth-edit-delete-open"
                   style={styles.pressableView}
                   onPress={(): any => setModalVisible(true)}
                 >
@@ -692,7 +692,7 @@ const AddNewChildgrowth = ({ route, navigation }: any): any => {
               keyboardShouldPersistTaps={"always"}
             >
               <MainContainer>
-                <FormInputGroup
+                <FormInputGroup testID="growth-edit-date"
                   onPress={(): any => {
                     setmeasureDateShow(true);
                     if (Platform.OS == "ios") {
@@ -773,7 +773,7 @@ const AddNewChildgrowth = ({ route, navigation }: any): any => {
                     <Heading3>{t("growthScreenwhereMeasured")}</Heading3>
                   </FormInputText>
 
-                  <ToggleRadiosBgColor
+                  <ToggleRadiosBgColor testID="growth-edit-place"
                     options={measurePlaces}
                     defaultValue={defaultMeasurePlace}
                     tickbgColor={headerColor}
@@ -789,7 +789,7 @@ const AddNewChildgrowth = ({ route, navigation }: any): any => {
                   <RadioBoxContainer>
                     <FDirRow>
                       <RadioOuter>
-                        <RadioInnerBox
+                        <RadioInnerBox testID="growth-edit-weight"
                           onPress={(): any => {
                             navigation.navigate("AddNewChildWeight", {
                               prevRoute: "AddNewChildgrowth",
@@ -812,7 +812,7 @@ const AddNewChildgrowth = ({ route, navigation }: any): any => {
                         </RadioInnerBox>
                       </RadioOuter>
                       <RadioOuter>
-                        <RadioInnerBox
+                        <RadioInnerBox testID="growth-edit-height"
                           onPress={(): any => {
                             navigation.navigate("AddNewChildHeight", {
                               prevRoute: "AddNewChildgrowth",
@@ -844,7 +844,7 @@ const AddNewChildgrowth = ({ route, navigation }: any): any => {
                   </FormInputText>
 
                   <TextAreaBox>
-                    <TextInputML
+                    <TextInputML testID="growth-edit-remarks"
                       style={styles.textInputMl}
                       autoCapitalize="none"
                       autoCorrect={false}
@@ -869,7 +869,7 @@ const AddNewChildgrowth = ({ route, navigation }: any): any => {
                 </ShiftFromTopBottom10>
               </MainContainer>
               <ButtonContainer>
-                <ButtonTertiary
+                <ButtonTertiary testID="growth-edit-save"
                   disabled={disableSave()}
                   onPress={(e: any): any => {
                     e.stopPropagation();
@@ -903,7 +903,7 @@ const AddNewChildgrowth = ({ route, navigation }: any): any => {
             <PopupOverlay>
               <ModalPopupContainer>
                 <PopupCloseContainer>
-                  <PopupClose
+                  <PopupClose testID="growth-delete-close"
                     onPress={(): any => {
                       setModalVisible(false);
                     }}
@@ -918,7 +918,7 @@ const AddNewChildgrowth = ({ route, navigation }: any): any => {
                 </ShiftFromTopBottom10>
                 <ButtonContainerTwo>
                   <ButtonColTwo>
-                    <ButtonSecondaryTint
+                    <ButtonSecondaryTint testID="growth-delete-cancel"
                       onPress={(): any => {
                         setModalVisible(false);
                       }}
@@ -930,7 +930,7 @@ const AddNewChildgrowth = ({ route, navigation }: any): any => {
                   </ButtonColTwo>
 
                   <ButtonColTwo>
-                    <ButtonPrimary
+                    <ButtonPrimary testID="growth-delete-confirm"
                       onPress={(): any => {
                         deleteGrowth();
                       }}

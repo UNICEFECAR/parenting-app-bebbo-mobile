@@ -123,7 +123,7 @@ const AddNewChildWeight = ({ navigation, route }: Props): any => {
         <PopupOverlay>
           <ModalPopupContainer>
             <PopupCloseContainer>
-              <PopupClose
+              <PopupClose testID="weight-help-close"
                 onPress={(): any => {
                   setIsModalOpened("IsWeightModalOpened");
                 }}
@@ -136,7 +136,7 @@ const AddNewChildWeight = ({ navigation, route }: Props): any => {
               <Heading4Centerr>{t("weightModalText")}</Heading4Centerr>
             </ModalPopupContent>
             <FDirRow>
-              <ButtonModal
+              <ButtonModal testID="weight-help-continue"
                 onPress={(): any => {
                   setIsModalOpened("IsWeightModalOpened");
                 }}
@@ -160,7 +160,7 @@ const AddNewChildWeight = ({ navigation, route }: Props): any => {
           ]}
         >
           <HeaderIconView>
-            <HeaderIconPress
+            <HeaderIconPress testID="weight-back"
               onPress={(): any => {
                 navigation.goBack();
               }}
@@ -181,7 +181,7 @@ const AddNewChildWeight = ({ navigation, route }: Props): any => {
                     {convertDigits(getWeightValue())} {t("growthScreenkgText")}
                   </Heading1Center>
                 </ShiftFromTopBottom20>
-                <Ruler
+                <Ruler testID="weight-ruler-whole"
                   style={styles.elevation3}
                   width={width - screenPadding * 2}
                   height={100}
@@ -205,7 +205,7 @@ const AddNewChildWeight = ({ navigation, route }: Props): any => {
                   locale={locale}
                   backgroundColor={"#FFF"}
                 />
-                <Ruler
+                <Ruler testID="weight-ruler-fraction"
                   style={styles.elevation3}
                   width={width - screenPadding - screenPadding}
                   height={100}
@@ -233,7 +233,7 @@ const AddNewChildWeight = ({ navigation, route }: Props): any => {
             </View>
           </MainContainer>
           <ButtonContainer>
-            <ButtonTertiary
+            <ButtonTertiary testID="weight-save"
               disabled={getWeightValue() <= 0 ? true : false}
               onPress={(): any => {
                 navigation.navigate({

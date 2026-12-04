@@ -253,8 +253,8 @@ const GrowthChart = ({
     return prepareGrowthChartData(
       converted.map((item: any) =>
         weightForHeight
-          ? {x: item.height, y: item.weight}
-          : {x: item.measurementDate / 30, y: item.height},
+          ? {x: item.height, y: item.weight, id: item.id}
+          : {x: item.measurementDate / 30, y: item.height, id: item.id},
       ),
       bgObj,
     );
@@ -429,7 +429,7 @@ const GrowthChart = ({
                 accessibilityRole="button"
                 accessibilityLabel={describe(point)}
                 accessibilityState={{selected: selected.includes(index)}}
-                testID={`growth-measurement-${index}`}
+                testID={`growth-measurement-${weightForHeight ? "weight-for-height" : "height-for-age"}-${point.id}`}
                 onPress={() =>
                   setSelected(previous =>
                     previous.includes(index)

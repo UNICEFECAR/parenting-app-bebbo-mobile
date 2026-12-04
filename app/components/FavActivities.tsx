@@ -104,7 +104,7 @@ const FavActivities = (): any => {
   const SuggestedActivities = React.memo(({ item, index }: any) => {
     return (
       <ArticleListBox>
-        <Pressable
+        <Pressable testID={`favourite-activity-${item.id}`}
           onPress={(): any => {
             goToActivityDetail(item);
           }}
@@ -128,7 +128,7 @@ const FavActivities = (): any => {
             </ShiftFromTopBottom5>
             <Heading3>{item.title}</Heading3>
           </ArticleListContent>
-          <ShareFavButtons
+          <ShareFavButtons testID="favourite-activity"
             backgroundColor={"#FFF"}
             item={item}
             fromScreen={"Favourites"}

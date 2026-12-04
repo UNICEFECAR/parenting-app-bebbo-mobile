@@ -34,7 +34,7 @@ const QuickLinksRow = () => {
 
   const Card = ({ item }: any) => {
     return (
-      <Pressable
+      <Pressable testID={`home-quick-link-${item.id}`}
         disabled={isExportRunning}
         style={({ pressed }) => [
           styles.card,
@@ -112,7 +112,7 @@ const QuickLinksRow = () => {
           <SettingShareData>
             <FDirRow>
               <SettingOptions>
-                <Pressable
+                <Pressable testID="home-backup-export-file"
                   onPress={async (): Promise<void> => {
                     if (!(await actionSheetRef.current?.hideAndWait())) return;
                     try {
@@ -131,7 +131,7 @@ const QuickLinksRow = () => {
                 </Pressable>
               </SettingOptions>
               <SettingOptions>
-                <Pressable
+                <Pressable testID="home-backup-export-drive"
                   onPress={async (): Promise<void> => {
                     if (!(await actionSheetRef.current?.hideAndWait())) return;
                     if (netInfo && netInfo.isConnected === true) {

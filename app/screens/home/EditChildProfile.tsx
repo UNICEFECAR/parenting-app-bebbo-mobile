@@ -451,7 +451,7 @@ const EditChildProfile = ({ route, navigation }: Props): any => {
           ]}
         >
           <HeaderIconView>
-            <HeaderIconPress
+            <HeaderIconPress testID="child-edit-back"
               onPress={(): any => {
                 navigation.goBack();
               }}
@@ -472,7 +472,7 @@ const EditChildProfile = ({ route, navigation }: Props): any => {
           </HeaderTitleView>
           {childList?.length > 1 && childData && childData?.uuid != "" ? (
             <HeaderActionView style={styles.padding0}>
-              <Pressable
+              <Pressable testID="child-edit-delete"
                 style={styles.pressableView}
                 onPress={(): any => {
                   console.log("ChildData position", childData);
@@ -510,7 +510,7 @@ const EditChildProfile = ({ route, navigation }: Props): any => {
                   source={capturedPhoto != "" ? { uri: capturedPhoto } : undefined}
                   style={styles.image}
                 >
-                  <ProfileEditView
+                  <ProfileEditView testID="child-edit-photo-icon"
                     onPress={(): any => {
                       actionSheetRef.current?.show();
                     }}
@@ -520,7 +520,7 @@ const EditChildProfile = ({ route, navigation }: Props): any => {
                 </ImageBackground>
               </View>
             ) : (
-              <Pressable
+              <Pressable testID="child-edit-photo"
                 style={[
                   styles.innerPressableView,
                   {
@@ -542,7 +542,7 @@ const EditChildProfile = ({ route, navigation }: Props): any => {
                 <ShiftFromTop10>
                   <LabelText>{t("childNameTxt")}</LabelText>
                   <FormInputBox>
-                    <TextInputML
+                    <TextInputML testID="child-edit-name"
                       style={styles.width100}
                       autoCapitalize="none"
                       autoCorrect={false}
@@ -582,7 +582,7 @@ const EditChildProfile = ({ route, navigation }: Props): any => {
               {isExpected && isExpected == "true" ? null :
                 <FormContainerFlex>
                   <LabelText>{t("genderLabel")}</LabelText>
-                  <ToggleRadios
+                  <ToggleRadios testID="child-edit-gender"
                     options={genders}
                     defaultValue={defaultGenderValue}
                     tickbgColor={headerColor}
@@ -609,7 +609,7 @@ const EditChildProfile = ({ route, navigation }: Props): any => {
           </FlexCol>
           <ShiftFromTop10>
             <ButtonMangeProfileContainer>
-              <ButtonPrimary
+              <ButtonPrimary testID="child-edit-save"
                 disabled={
                   loading ||
                   !validateForm(
@@ -678,7 +678,7 @@ const EditChildProfile = ({ route, navigation }: Props): any => {
                   } else {
                     return (
                       <View key={index} style={styles.innerImageView}>
-                        <Pressable
+                        <Pressable testID={`child-edit-photo-option-${item.id}`}
                           style={styles.alignItemsCenter}
                           onPress={async (): Promise<void> => {
                             if (!(await actionSheetRef.current?.hideAndWait())) return;

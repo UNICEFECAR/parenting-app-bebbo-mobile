@@ -45,6 +45,7 @@ const ShareFavButtons = React.memo((props: any) => {
   const { t } = useTranslation();
   const dispatch = useAppDispatch();
   const { backgroundColor, item, isAdvice, isFavourite, fromScreen } = props;
+  const testID = `${props.testID ?? "content"}-${isAdvice ? "article" : "activity"}-${item.id}`;
 
   const onShare = async (): Promise<any> => {
     const suburl = isAdvice ? "/article/" : "/activity/";
@@ -102,7 +103,7 @@ const ShareFavButtons = React.memo((props: any) => {
   return (
     <>
       <ShareFavBox style={{ backgroundColor: backgroundColor }}>
-        <ShareFavPress onPress={(): any => onShare()}>
+        <ShareFavPress testID={`${testID}-share`} onPress={(): any => onShare()}>
           <FDirRow>
             <OuterIconRow>
               <OuterIconLeft1>
@@ -117,7 +118,7 @@ const ShareFavButtons = React.memo((props: any) => {
 
         {isFavourite ? (
           fromScreen && fromScreen == "Favourites" ? (
-            <ShareFavPress
+            <ShareFavPress testID={`${testID}-unbookmark`}
               onPress={(): any => unFavHandler()}
               style={styles.alignItemsFlexEnd}
             >
@@ -133,7 +134,7 @@ const ShareFavButtons = React.memo((props: any) => {
               </FDirRow>
             </ShareFavPress>
           ) : (
-            <ShareFavPress
+            <ShareFavPress testID={`${testID}-unbookmark`}
               onPress={(): any => unFavHandler()}
               style={styles.alignItemsFlexEnd}
             >
@@ -156,7 +157,7 @@ const ShareFavButtons = React.memo((props: any) => {
             </ShareFavPress>
           )
         ) : fromScreen && fromScreen == "Favourites" ? null : (
-          <ShareFavPress
+          <ShareFavPress testID={`${testID}-bookmark`}
             onPress={(): any => onFavClick()}
             style={styles.alignItemsFlexEnd}
           >

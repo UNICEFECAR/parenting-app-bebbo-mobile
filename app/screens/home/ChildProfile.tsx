@@ -298,7 +298,7 @@ const ChildProfile = ({ navigation }: Props): any => {
                     </TickView7>
                   </OuterIconRight>
                   <OuterIconRight>
-                    <Pressable
+                    <Pressable testID={`profile-edit-expected-${data.uuid}`}
                       onPress={(): any => {
                         data.index = index;
                         navigationCustom.navigate("EditChildProfile", {
@@ -385,7 +385,7 @@ const ChildProfile = ({ navigation }: Props): any => {
               <FlexColEnd>
                 <FDirRow>
                   <OuterIconRow>
-                    <Pressable
+                    <Pressable testID={`profile-select-${data.uuid}`}
                       onPress={(): any => {
                         setProfileLoading(true);
                         setTimeout(async () => {
@@ -413,7 +413,7 @@ const ChildProfile = ({ navigation }: Props): any => {
                       </OuterIconRight>
                     </Pressable>
                     <OuterIconRight>
-                      <Pressable
+                      <Pressable testID={`profile-edit-${data.uuid}`}
                         onPress={(): any => {
                           navigationCustom.navigate("EditChildProfile", {
                             childData: data,
@@ -460,7 +460,7 @@ const ChildProfile = ({ navigation }: Props): any => {
           ]}
         >
           <HeaderIconView>
-            <HeaderIconPress
+            <HeaderIconPress testID="profile-back"
               onPress={(e): any => {
                 e.stopPropagation();
                 navigation.goBack();
@@ -525,7 +525,7 @@ const ChildProfile = ({ navigation }: Props): any => {
                       <Heading3>{t("parentDetailsTxt")}</Heading3>
                     </ProfileTextView>
                     <ProfileActionView>
-                      <ButtonLinkPress
+                      <ButtonLinkPress testID="profile-edit-parent"
                         style={styles.buttonLinkPress}
                         onPress={(): any => {
                           navigation.navigate("EditParentDetails", {
@@ -594,7 +594,7 @@ const ChildProfile = ({ navigation }: Props): any => {
                 </ParentListView>
 
                 <ShiftFromTop30>
-                  <ButtonWithBorder
+                  <ButtonWithBorder testID="profile-add-child"
                     onPress={(): any => {
                       navigation.navigate("EditChildProfile", {
                         childData: null,
@@ -607,7 +607,7 @@ const ChildProfile = ({ navigation }: Props): any => {
                     />
                   </ButtonWithBorder>
 
-                  <ButtonWithBorder
+                  <ButtonWithBorder testID="profile-add-expected-child"
                     onPress={(): any => {
                       navigation.navigate("AddExpectingChildProfile", {
                         childData: null,

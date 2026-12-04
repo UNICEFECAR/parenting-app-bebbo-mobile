@@ -185,7 +185,7 @@ const RelatedVideoArticles = (props: RelatedVideoArticlesProps): any => {
   };
   const RenderRelatedArticleItem = ({ item, index }: any): any => {
     return (
-      <Pressable
+      <Pressable testID={`related-video-${item.id}`}
         onPress={(): any => {
           goToArticleDetail(item);
         }}
@@ -210,7 +210,7 @@ const RelatedVideoArticles = (props: RelatedVideoArticlesProps): any => {
                 <Heading3 numberOfLines={2}>{item.title}</Heading3>
               </ArticleListContent>
             </View>
-            <ShareFavButtons
+            <ShareFavButtons testID="related-video"
               backgroundColor={"#FFF"}
               item={item}
               isFavourite={

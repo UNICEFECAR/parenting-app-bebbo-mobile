@@ -69,7 +69,7 @@ const RenderDailyReadItem = React.memo(({ item,
   toggleSwitchVal }: any) => {
   return (
     <View>
-      <Pressable
+      <Pressable testID={`daily-read-${isAdvice ? "article" : "activity"}-${item.id}`}
         onPress={(): any => {
           goToArticleDetail(item);
         }}
@@ -108,7 +108,7 @@ const RenderDailyReadItem = React.memo(({ item,
             </DailyTagText>
           </DailyTag>
           {/*Parent Share , View Details*/}
-          <ShareFavButtons
+          <ShareFavButtons testID="daily-read"
               backgroundColor={"#FFF"}
               item={item}
               isFavourite={isFavourite}

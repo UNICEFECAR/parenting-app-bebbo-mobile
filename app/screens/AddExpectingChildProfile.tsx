@@ -278,7 +278,7 @@ const AddExpectingChildProfile = ({ route, navigation }: Props): any => {
           ]}
         >
           <HeaderIconView>
-            <HeaderIconPress
+            <HeaderIconPress testID="expected-child-back"
               onPress={(): any => {
                 navigation.goBack();
               }}
@@ -299,7 +299,7 @@ const AddExpectingChildProfile = ({ route, navigation }: Props): any => {
           </HeaderTitleView>
           {childList?.length > 1 && childData && childData?.uuid != "" ? (
             <HeaderActionView style={styles.padding0}>
-              <Pressable
+              <Pressable testID="expected-child-delete"
                 style={styles.pressableView}
                 onPress={(): any => {
                   console.log("ChildData position", childData);
@@ -334,7 +334,7 @@ const AddExpectingChildProfile = ({ route, navigation }: Props): any => {
           keyboardShouldPersistTaps="handled">
           <MainManageProfileContainer>
             <FormDateContainer>
-              <FormInputGroup onPress={showdobDatepicker}>
+              <FormInputGroup testID="expected-child-due-date" onPress={showdobDatepicker}>
                 <LabelText> {t("expectChildDueDateTxt")}</LabelText>
                 <FormInputBox>
                   <FormDateText>
@@ -391,7 +391,7 @@ const AddExpectingChildProfile = ({ route, navigation }: Props): any => {
             <FormContainer>
               <LabelText>{t("expectPreferNametxt")}</LabelText>
               <FormInputBox>
-                <TextInputML
+                <TextInputML testID="expected-child-name"
                   style={styles.textInputML}
                   autoCapitalize="none"
                   autoCorrect={false}
@@ -415,7 +415,7 @@ const AddExpectingChildProfile = ({ route, navigation }: Props): any => {
           </MainManageProfileContainer>
           <ShiftFromTop10>
             <ButtonMangeProfileContainer>
-              <ButtonPrimary
+              <ButtonPrimary testID="expected-child-save"
                 disabled={
                   plannedTermDate == null ||
                   plannedTermDate == undefined ||

@@ -691,6 +691,52 @@ Also verify that the package name/bundle identifier matches the Firebase applica
 
 ---
 
+## Application tests
+
+Jest tests are grouped by feature under [`app/__tests__/`](app/__tests__/README.md),
+including backup, profiles, content, navigation, notifications, and shared UI.
+Run them with `npm test -- --runInBand`, or pass a group path to run only that
+feature, for example `npm test -- --runInBand app/__tests__/backup`.
+
+## UI automation test IDs
+
+App-owned buttons, inputs, switches, menus, tabs, radio options, and measurement
+rulers expose `testID` on their native controls. React Native exposes these as
+Android accessibility `resource-id` values. Rebuild and install the intended
+flavor's APK before recording tests; an older installed APK will not contain new
+IDs. Confirm selectors in the running app's UI hierarchy before cloud testing.
+
+Use semantic IDs independent of translated text, for example:
+
+| Control | ID |
+| --- | --- |
+| Confirm country/language | `localization-confirm` |
+| Country / language option | `country-<CountryID>` / `language-<languageCode>` |
+| Main tabs | `tab-home`, `tab-activities`, `tab-tools`, `tab-articles`, `tab-development` |
+| Create child | `child-setup-name`, `child-setup-save` |
+| Article search | `articles-search-input`, `articles-search-submit` |
+| Save measurement | `growth-edit-save` |
+| Reminder fields | `reminder-date`, `reminder-time`, `reminder-followup-date`, `reminder-followup-time` |
+| Backup | `settings-backup-export`, `settings-backup-import` |
+
+Repeated records use their data ID/UUID, not their translated title or list
+position. Shared controls accept a `testID` scope: for example, radio group
+`health-edit-measured` produces `health-edit-measured-yes` and
+`health-edit-measured-no`. Share/bookmark controls combine their list scope,
+content type, and content ID. Chart measurement selectors include the chart type
+and measurement UUID (or timestamp for legacy records). Fixed chatbot choices
+use a step ID, its conversation occurrence, and the choice position; search history uses
+the URI-encoded query. Treat IDs as a test interface and keep them when changing
+labels or layouts.
+
+The Jest test `app/__tests__/shared-ui/testIdCoverage.test.ts` checks for missing IDs at app-owned
+interaction sites and missing scopes on shared controls during `npm test`.
+This source check does not prove runtime
+visibility or uniqueness; component tests cover representative forwarding and
+reordering cases. Native Android/iOS dialogs, permission prompts, photo/file
+pickers, video-player controls, and links inside HTML/WebViews need the selectors
+provided by those systems. They do not receive IDs from this source check.
+
 # Maintainers
 The Bebbo Mobile App is actively maintained by UNICEF (United Nations Children's Fund) in collaboration with various partners. It is part of the larger Bebbo project, a digital parenting platform aimed at providing parents and caregivers with essential early childhood development resources.
 

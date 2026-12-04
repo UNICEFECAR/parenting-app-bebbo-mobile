@@ -140,7 +140,7 @@ const ActiveChildMeasureTimeline = (props: any): any => {
               </FlexFDirRowSpace>
             </Flex2>
             <Flex1>
-              <Pressable
+              <Pressable testID={`growth-history-edit-${rowData.uuid || rowData.dateToMilis}`}
                 onPress={(): any => {
                   navigation.navigate("AddNewChildgrowth", {
                     headerTitle: t("growthScreeneditNewBtntxt"),

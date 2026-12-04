@@ -67,6 +67,7 @@ export const convertMeasuresData = (
 
     if (measurementDateInDays >= 0 && measurementDateInDays < 1855) {
       measuresData.push({
+        id: item.uuid || String(item.measurementDate),
         weight: item.weight ? parseFloat(item.weight) : 0,
         height: item.height ? parseFloat(item.height) : 0,
         measurementDate: measurementDateInDays ? measurementDateInDays : 0,

@@ -30,7 +30,7 @@ const ToggleRadiosBgColor = (props: any): any => {
           {options.map((item: (typeof options)[0], index: number) => {
             return (
               <RadioOuter key={index}>
-                <RadioInnerBox
+                <RadioInnerBox testID={`${props.testID ?? "radio-option"}-${item.id}`}
                   onPress={(): any => {
                     setCheckedItem(item);
                     props.getCheckedItem(item);

@@ -57,7 +57,7 @@ const ArticleCategories = (props: ArticleCategoriesProps): any => {
               <View key={i} style={styles.innerView}>
                 {articleCategoryInner.map((item) => {
                   return (
-                    <Pressable
+                    <Pressable testID={`article-category-${item.id}`}
                       style={styles.pressableView}
                       key={item.id}
                       onPress={(): any => {

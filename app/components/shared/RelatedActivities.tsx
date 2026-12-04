@@ -110,7 +110,7 @@ const RelatedActivities = (props: RelatedActivityProps): any => {
   };
   const RenderActivityItem = ({ item, index }: any) => {
     return (
-      <Pressable
+      <Pressable testID={`related-activity-${item.id}`}
         onPress={(): any => {
           goToArticleDetail(item);
         }}
@@ -138,7 +138,7 @@ const RelatedActivities = (props: RelatedActivityProps): any => {
               <Heading3>{item.title}</Heading3>
             </ArticleListContent>
           </View>
-          <ShareFavButtons
+          <ShareFavButtons testID="related-activity"
             backgroundColor={"#FFF"}
             item={item}
             isFavourite={

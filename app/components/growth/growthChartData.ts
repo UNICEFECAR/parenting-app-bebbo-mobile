@@ -1,6 +1,6 @@
 import type {ChartAreaDataFormat} from '../../services/growthService';
 
-export type MeasurementPoint = {x: number; y: number};
+export type MeasurementPoint = {x: number; y: number; id?: string};
 
 // A single outer fill avoids antialiasing seams where adjacent bands meet.
 // Pair by row, not by X-key: reference data can contain duplicate X values.

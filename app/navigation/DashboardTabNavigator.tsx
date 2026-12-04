@@ -80,20 +80,20 @@ export default (): any => {
           setModalVisible(false);
         }}
       >
-        <Pressable
+        <Pressable testID="tools-menu-dismiss"
           style={styles.centeredView}
           onPress={(): any => {
             setModalVisible(false);
           }}
         >
-          <TouchableOpacity
+          <TouchableOpacity testID="tools-menu-content"
             onPress={(): any => {
               console.log("pressed");
             }}
             activeOpacity={1}
           >
             <BottomBarBg style={{ paddingBottom: Math.max(insets.bottom, 16) }}>
-              <Pressable
+              <Pressable testID="tools-menu-vaccination"
                 onPress={(): any => {
                   setModalVisible(false);
                   navigation.navigate("Tools", { screen: "VaccinationTab" });
@@ -110,7 +110,7 @@ export default (): any => {
                   </FDirRow>
                 </BottomBarList>
               </Pressable>
-              <Pressable
+              <Pressable testID="tools-menu-health"
                 onPress={(): any => {
                   setModalVisible(false);
                   navigation.navigate("Tools", { screen: "HealthCheckupsTab" });
@@ -128,7 +128,7 @@ export default (): any => {
                   </FDirRow>
                 </BottomBarList>
               </Pressable>
-              <Pressable
+              <Pressable testID="tools-menu-growth"
                 onPress={(): any => {
                   setModalVisible(false);
                   navigation.navigate("Tools", { screen: "ChildgrowthTab" });
@@ -167,6 +167,7 @@ export default (): any => {
           name="Home"
           component={Home}
           options={{
+            tabBarButtonTestID: "tab-home",
             tabBarLabel: t("tabbarLabel1"),
             tabBarIcon: ({ color, size }: any): any => (
               <Icon name="ic_sb_home" color={color} size={size} />
@@ -183,6 +184,7 @@ export default (): any => {
             backClicked: "no",
           }}
           options={{
+            tabBarButtonTestID: "tab-activities",
             tabBarLabel: t("tabbarLabel2"),
             tabBarIcon: ({ color, size }: any): any => (
               <Icon name="ic_activities" color={color} size={size} />
@@ -194,6 +196,7 @@ export default (): any => {
           component={SecondaryRoot}
           name="Tools"
           options={{
+            tabBarButtonTestID: "tab-tools",
             tabBarLabel: t("tabbarLabel3"),
             tabBarIcon: ({ color, size }: any): any => (
               <Icon
@@ -221,6 +224,7 @@ export default (): any => {
             backClicked: "no",
           }}
           options={{
+            tabBarButtonTestID: "tab-articles",
             tabBarLabel: t("tabbarLabel4"),
             // The book glyph is wider than the default square icon container.
             tabBarIconStyle: { width: 36 },
@@ -235,6 +239,7 @@ export default (): any => {
           component={ChildDevelopment}
           initialParams={{ currentSelectedChildId: 0 }}
           options={{
+            tabBarButtonTestID: "tab-development",
             tabBarLabel: t("tabbarLabel5"),
             tabBarIcon: ({ color, size }: any): any => (
               <Icon name="ic_milestone" color={color} size={size} />

@@ -8,7 +8,7 @@ const CountryItem = ({ item, currentItem, setCountry }: any): any => {
   const isActive = item && currentItem && item.CountryID === currentItem.CountryID;
   return (
     <>
-      <Pressable
+      <Pressable testID={`country-${item.CountryID}`}
         onPress={(): any => {
           setCountry(item);
         }}>

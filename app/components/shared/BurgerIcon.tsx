@@ -22,7 +22,7 @@ const BurgerIcon = (props: any): any => {
   }, []);
   return (
     <HeaderIconView>
-      <HeaderBurgerPress
+      <HeaderBurgerPress testID="header-drawer-open"
         onPress={(): any => {
           if (keyboardStatus == true) {
             Keyboard.dismiss();

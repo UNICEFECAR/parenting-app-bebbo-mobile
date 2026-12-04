@@ -137,7 +137,7 @@ const LastChildMeasure = (): any => {
           <Flex2>
             <FlexColEnd>
               {activeChild.isPremature === "true" ? (
-                <Pressable onPress={(): any => setModalVisible(true)}>
+                <Pressable testID="growth-latest-details" onPress={(): any => setModalVisible(true)}>
                   <PrematureTagGrowth>
                     <Heading5Bold>
                       {t("growthScreenprematureText")}
@@ -145,7 +145,7 @@ const LastChildMeasure = (): any => {
                   </PrematureTagGrowth>
                 </Pressable>
               ) : null}
-              <Pressable
+              <Pressable testID="growth-history"
                 onPress={(e): any => {
                   e.stopPropagation();
                   navigation.navigate("AllChildgrowthMeasures");
@@ -181,7 +181,7 @@ const LastChildMeasure = (): any => {
             </Flex2>
             <Flex_5>
               <FlexDirRowEnd>
-                <ButtonEditPress
+                <ButtonEditPress testID="growth-latest-edit"
                   onPress={(): any => {
                     const lastmeasure = childmeasures[childmeasures.length - 1];
                     navigation.navigate("AddNewChildgrowth", {
@@ -247,7 +247,7 @@ const LastChildMeasure = (): any => {
         <PopupOverlay>
           <ModalPopupContainer>
             <PopupCloseContainer>
-              <PopupClose
+              <PopupClose testID="growth-latest-close"
                 onPress={(): any => {
                   setModalVisible(false);
                 }}

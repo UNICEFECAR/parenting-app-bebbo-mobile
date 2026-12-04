@@ -464,7 +464,7 @@ const ChildDevelopment = ({ route, navigation }: any): any => {
                 <Heading3>{selectedChildDevData?.name} </Heading3>
 
                 {activeChild.isPremature === "true" ? (
-                  <Pressable onPress={(): any => setModalVisible1(true)}>
+                  <Pressable testID="development-filter-open" onPress={(): any => setModalVisible1(true)}>
                     <PrematureTagDevelopment>
                       <Heading5Bold>
                         {t("developScreenprematureText")}
@@ -476,14 +476,14 @@ const ChildDevelopment = ({ route, navigation }: any): any => {
               <ShiftFromTop5>
                 <FlexDirRowSpaceStart>
                   <Flex1>
-                    <Pressable onPress={onPressInfo}>
+                    <Pressable testID="development-info" onPress={onPressInfo}>
                       <Heading2 as={UnderlinedText} key={selectedChildDevData?.title} style={styles.titleUnderline}>
                         {selectedChildDevData?.title}
                       </Heading2>
                     </Pressable>
                   </Flex1>
                   {selectedPinnedArticleData ? (
-                    <IconAreaPress onPress={onPressInfo}>
+                    <IconAreaPress testID="development-info-icon" onPress={onPressInfo}>
                       <ShiftFromTop5>
                         <Icon name="ic_info" size={15} color="#000" />
                       </ShiftFromTop5>
@@ -579,7 +579,7 @@ const ChildDevelopment = ({ route, navigation }: any): any => {
           <PopupOverlay>
             <ModalPopupContainer>
               <PopupCloseContainer>
-                <PopupClose
+                <PopupClose testID="development-filter-close"
                   onPress={(): any => {
                     setModalVisible1(false);
                   }}

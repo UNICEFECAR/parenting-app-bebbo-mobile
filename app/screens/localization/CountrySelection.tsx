@@ -258,7 +258,7 @@ const handleContinueCountry = async () => {
   const renderHeader = () => {
     return (
       <ButtonLinkRow>
-        <ButtonPrimary
+        <ButtonPrimary testID="country-continue"
           onPress={handleContinueCountry}
         >
           <ButtonUpperCaseText numberOfLines={2}>
@@ -277,7 +277,7 @@ const handleContinueCountry = async () => {
         <FocusAwareStatusBar animated={true} backgroundColor={headerColor} />
 
         <OnboardingContainer>
-          <Pressable
+          <Pressable testID="country-back"
             onPress={(_e: any): any => {
               console.log("Back icon click");
               navigation.goBack();

@@ -39,7 +39,7 @@ const styles = StyleSheet.create({
 });
 const ButtonItem = (props: any): any => {
   return (
-    <Pressable
+    <Pressable testID={`notification-category-${props.data.type}`}
       onPress={(): any => {
         props.setbutton();
       }}

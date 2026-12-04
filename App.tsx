@@ -105,7 +105,7 @@ const CustomFallback = (props: { error: Error; resetError: Function }) => {
   return (
     <View style={styles.container}>
       <Text style={styles.title}>{i18n.t("generalError")}</Text>
-      <TouchableOpacity
+      <TouchableOpacity testID="app-error-restart"
         style={styles.button}
         onPress={() => {
           props.resetError();

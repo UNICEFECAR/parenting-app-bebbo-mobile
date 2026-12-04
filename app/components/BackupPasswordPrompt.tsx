@@ -151,7 +151,7 @@ export default function BackupPasswordPrompt() {
                   onPress={submit}>
                   <Text allowFontScaling style={styles.buttonText}>{label(mode === 'create' && protection === 'none' ? 'backupWithoutPassphrase' : 'continueInModal')}</Text>
                 </Pressable>
-                <Pressable accessibilityRole="button" style={({pressed}) => [styles.button, styles.secondaryButton, pressed && styles.dimmed]}
+                <Pressable testID="backup-passphrase-cancel" accessibilityRole="button" style={({pressed}) => [styles.button, styles.secondaryButton, pressed && styles.dimmed]}
                   onPress={() => finish(cancelled)}>
                   <Text allowFontScaling style={[styles.buttonText, styles.secondaryText]}>{label('retryCancelPopUpBtn')}</Text>
                 </Pressable>

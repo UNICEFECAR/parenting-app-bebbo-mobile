@@ -8,6 +8,7 @@ import { FormDateAction, FormDateText, FormInputBoxWithoutLine, FormInputGroup }
 import { formatStringTime } from "../../services/Utils";
 
 type Props = {
+    testID: string;
     value: DateTime | number | null;
     placeholder: string;
     locale: string;
@@ -24,6 +25,7 @@ type Props = {
 };
 
 const TimePickerField = ({
+    testID,
     value,
     placeholder,
     locale,
@@ -43,7 +45,7 @@ const TimePickerField = ({
             ? value.toJSDate()
             : new Date(value ?? Date.now());
     return (
-        <FormInputGroup onPress={onPress}>
+        <FormInputGroup testID={testID} onPress={onPress}>
             <FormInputBoxWithoutLine>
                 <FormDateText>
                     <Text>

@@ -122,7 +122,7 @@ const UpcomingVaccines = (props: any): any => {
                 {v.isMeasured ? formatStringDate(v.measurementDate) : null}
               </Heading4Regular>
               {v?.pinned_article ? (
-                <Pressable onPress={(): any => gotoArticle(v.pinned_article)}>
+                <Pressable testID={`vaccine-upcoming-${item.periodID}-${v.uuid}-article`} onPress={(): any => gotoArticle(v.pinned_article)}>
                   <ButtonTextSmLineL numberOfLines={2}>
                     {t("vcArticleLink")}
                   </ButtonTextSmLineL>
@@ -132,7 +132,7 @@ const UpcomingVaccines = (props: any): any => {
           </View>
           <View style={styles.toolsIconOuterView}>
             {v.isMeasured ? (
-              <Pressable
+              <Pressable testID={`vaccine-upcoming-${item.periodID}-${v.uuid}-edit`}
                 onPress={(): any =>
                   navigation.navigate("AddChildVaccination", {
                     headerTitle: t("editVcTitle"),
@@ -161,7 +161,7 @@ const UpcomingVaccines = (props: any): any => {
             }}
           >
             <ToolsIconView>
-              <ToolsHeadPress
+              <ToolsHeadPress testID={`vaccine-upcoming-${item.periodID}-expand`}
                 onPress={(): any => {
                   setIsOpen(!isOpen);
                 }}
@@ -177,7 +177,7 @@ const UpcomingVaccines = (props: any): any => {
                 )}
               </ToolsHeadPress>
             </ToolsIconView>
-            <ToolsHeadPress
+            <ToolsHeadPress testID={`vaccine-upcoming-${item.periodID}-expand`}
               onPress={(): any => {
                 setIsOpen(!isOpen);
               }}
@@ -245,7 +245,7 @@ const UpcomingVaccines = (props: any): any => {
                         </ToolsHeadingView>
                       </View>
                       <View style={styles.toolsIconOuterView}>
-                        <Pressable
+                        <Pressable testID={`vaccine-upcoming-${item.periodID}-edit-reminder`}
                           onPress={(): any => {
                             navigation.navigate("AddReminder", {
                               reminderType: "vaccine", // from remiderType
@@ -266,7 +266,7 @@ const UpcomingVaccines = (props: any): any => {
                       </View>
                     </FDirRowStart>
                   ) : (
-                    <Pressable
+                    <Pressable testID={`vaccine-upcoming-${item.periodID}-add-reminder`}
                       disabled={isFutureDate(activeChild?.birthDate)}
                       onPress={(): any => {
                         navigation.navigate("AddReminder", {
@@ -293,7 +293,7 @@ const UpcomingVaccines = (props: any): any => {
                 return el.isMeasured == false;
               }) ? (
                 <ButtonContainerAuto>
-                  <ButtonVaccination
+                  <ButtonVaccination testID={`vaccine-upcoming-${item.periodID}-add`}
                     disabled={isFutureDate(activeChild?.birthDate)}
                     onPress={(): any =>
                       navigation.navigate("AddChildVaccination", {

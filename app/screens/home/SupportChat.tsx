@@ -741,7 +741,7 @@ const SupportChat = ({ navigation }: Props): any => {
         <PopupOverlay>
           <ModalPopupContainer>
             <PopupCloseContainer>
-              <PopupClose
+              <PopupClose testID="support-feedback-close"
                 onPress={(): any => {
                   setModalVisible(false);
                 }}
@@ -763,7 +763,7 @@ const SupportChat = ({ navigation }: Props): any => {
                   ) : null}
                 </ModalPopupContent>
                 <FDirRow>
-                  <ButtonModal
+                  <ButtonModal testID="support-feedback-submit"
                     onPress={async (): Promise<void> => {
                       setModalVisible(false);
                       if (!(await openMeasuredLink(feedbackItem?.survey_feedback_link, FEEDBACK_SUBMIT, netInfo.isConnected))) Alert.alert("", t("generalError"));

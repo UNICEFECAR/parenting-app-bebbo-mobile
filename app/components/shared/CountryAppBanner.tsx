@@ -145,7 +145,7 @@ const CountryAppBanner = ({
             </Text>
           </View>
 
-          <TouchableOpacity
+          <TouchableOpacity testID="country-app-info"
             onPress={() => setInfoVisible(true)}
             style={styles.infoButton}
             accessibilityRole="button"
@@ -157,7 +157,7 @@ const CountryAppBanner = ({
         </View>
 
         {storeUrl ? (
-          <TouchableOpacity
+          <TouchableOpacity testID="country-app-open"
             onPress={handleUseApp}
             disabled={netInfo.isConnected !== true}
             activeOpacity={0.8}
@@ -194,7 +194,7 @@ const CountryAppBanner = ({
                 {t("newAppInfoTitle")}
               </Text>
 
-              <TouchableOpacity
+              <TouchableOpacity testID="country-app-info-close"
                 onPress={() => setInfoVisible(false)}
                 accessibilityRole="button"
                 accessibilityLabel={t("close")}
@@ -215,7 +215,7 @@ const CountryAppBanner = ({
               </Text>
             </ScrollView>
 
-            <TouchableOpacity
+            <TouchableOpacity testID="country-app-info-done"
               onPress={() => setInfoVisible(false)}
               style={styles.doneButton}
               activeOpacity={0.8}

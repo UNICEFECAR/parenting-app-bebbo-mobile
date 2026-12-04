@@ -29,7 +29,7 @@ const AdviceAndArticles = (): any => {
             <MainContainer>
               <FeatureBox>
                 <FlexDirRow>
-                  <Pressable
+                  <Pressable testID="home-articles-heading"
                     onPress={(): any => navigation.navigate("Articles")}
                   >
                     <FeatureImageBox>
@@ -42,7 +42,7 @@ const AdviceAndArticles = (): any => {
                     <ShiftFromBottom15>
                       <Heading2>{t("homeScreenexpHeader")}</Heading2>
                     </ShiftFromBottom15>
-                    <ButtonArticles
+                    <ButtonArticles testID="home-articles-open"
                       onPress={(): any => navigation.navigate("Articles")}
                     >
                       <ButtonText numberOfLines={2}>

@@ -196,7 +196,7 @@ const Vaccination = ({ navigation, route }: Props): any => {
         <PopupOverlay>
           <ModalPopupContainer>
             <PopupCloseContainer>
-              <PopupClose
+              <PopupClose testID="vaccination-help-close"
                 onPress={(): any => {
                   setIsModalOpened("IsVaccineModalOpened");
                 }}
@@ -208,7 +208,7 @@ const Vaccination = ({ navigation, route }: Props): any => {
               <Heading4Centerr>{t("vaccineModalText")}</Heading4Centerr>
             </ModalPopupContent>
             <FDirRow>
-              <ButtonModal
+              <ButtonModal testID="vaccination-help-continue"
                 onPress={(): any => {
                   setIsModalOpened("IsVaccineModalOpened");
                 }}
@@ -236,7 +236,7 @@ const Vaccination = ({ navigation, route }: Props): any => {
                 <Heading3>{t("vcSummaryHeader")}</Heading3>
               </ShiftFromTopBottom5>
               <View style={stylesLocal.vacSummaryMainView}>
-                <VacSummaryPress onPress={(): any => setSelectedIndex(0)}>
+                <VacSummaryPress testID="vaccination-summary-upcoming" onPress={(): any => setSelectedIndex(0)}>
                   <VacSummaryBox>
                     <Heading2>
                       {totalUpcomingVaccines
@@ -247,7 +247,7 @@ const Vaccination = ({ navigation, route }: Props): any => {
                     <Heading4Centerr>{t("vcStatus1")}</Heading4Centerr>
                   </VacSummaryBox>
                 </VacSummaryPress>
-                <VacSummaryPress onPress={(): any => setSelectedIndex(1)}>
+                <VacSummaryPress testID="vaccination-summary-completed" onPress={(): any => setSelectedIndex(1)}>
                   <VacSummaryBox>
                     <Heading2>
                       {overDuePreviousVCcount
@@ -257,7 +257,7 @@ const Vaccination = ({ navigation, route }: Props): any => {
                     <Heading4Centerr>{t("vcStatus2")}</Heading4Centerr>
                   </VacSummaryBox>
                 </VacSummaryPress>
-                <VacSummaryPress onPress={(): any => setSelectedIndex(1)}>
+                <VacSummaryPress testID="vaccination-summary-missed" onPress={(): any => setSelectedIndex(1)}>
                   <VacSummaryBox>
                     <Heading2>
                       {doneVCcount
@@ -272,7 +272,7 @@ const Vaccination = ({ navigation, route }: Props): any => {
             <TabBarContainer style={stylesLocal.maxHeight50}>
               {data.map((item, itemindex) => {
                 return (
-                  <Pressable
+                  <Pressable testID={`vaccination-tab-${itemindex === 0 ? "upcoming" : "previous"}`}
                     key={itemindex}
                     style={[
                       stylesLocal.flex1,

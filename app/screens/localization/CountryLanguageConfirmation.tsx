@@ -527,7 +527,7 @@ const CountryLanguageConfirmation = ({ route }: Props): any => {
             <CountryAppBanner countryId={countryData?.CountryID ?? countryData?.countryId} />
             <LocalizationContainer style={needsScroll ? styles.naturalBlock : undefined}>
               <LocalizationRow style={needsScroll ? [styles.naturalBlock, styles.countryRow] : undefined}>
-                <LocalizationCol
+                <LocalizationCol testID="localization-country-edit"
                   style={needsScroll ? [styles.naturalBlock, styles.countryCell] : styles.balancedCountryCell}
                   disabled={allCountries.length === 0}
                   onPress={(): any =>
@@ -545,7 +545,7 @@ const CountryLanguageConfirmation = ({ route }: Props): any => {
                   </LocalizationContentResult>
                 </LocalizationCol>
 
-                <LocalizationWithoutBorderCol
+                <LocalizationWithoutBorderCol testID="localization-language-edit"
                   style={needsScroll ? [styles.naturalBlock, styles.countryCell] : styles.balancedCountryCell}
                   disabled={allCountries.length === 0}
                   onPress={() =>
@@ -573,7 +573,7 @@ const CountryLanguageConfirmation = ({ route }: Props): any => {
 
               </LocalizationRow>
               <ShiftFromTop25>
-                <ButtonWithBorder
+                <ButtonWithBorder testID="localization-edit"
                   disabled={allCountries.length === 0}
                   onPress={onEditLang}
                 >
@@ -587,7 +587,7 @@ const CountryLanguageConfirmation = ({ route }: Props): any => {
               </ShiftFromTop25>
 
               <Flex1 style={needsScroll ? styles.naturalBlock : undefined}>
-                <ButtonPrimary
+                <ButtonPrimary testID="localization-confirm"
                   disabled={allCountries.length === 0}
                   onPress={(): any => saveSelection()}
                 >

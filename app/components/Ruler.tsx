@@ -14,6 +14,7 @@ import {convertDigits} from '../services/Utils';
 const {width} = Dimensions.get('screen');
 const {height} = Dimensions.get('screen');
 type Props = {
+  testID?: string;
   /**
    * Container style
    */
@@ -333,6 +334,7 @@ class Ruler extends React.Component<Props, State> {
           </View>
         </View>
         <Animated.ScrollView
+          testID={this.props.testID}
           ref={this.scrollViewRef}
           horizontal
           style={I18nManager.isRTL ? {transform: [{scaleX: -1}]} : undefined}

@@ -281,7 +281,7 @@ const HeaderBabyMenu = (props: any): any => {
             <ProfileActionView>
               <FlexColEnd>
                 <FDirRow>
-                  <Pressable
+                  <Pressable testID={`child-menu-select-${data.uuid}`}
                     style={styles.pressableProfile}
                     onPress={(): any => {
                       setModalVisible(false);
@@ -344,7 +344,7 @@ const HeaderBabyMenu = (props: any): any => {
           ) : null}
 
           <ButtonContainer>
-            <ButtonPrimary
+            <ButtonPrimary testID="child-menu-manage"
               disabled={false}
               onPress={(): any => {
                 setModalVisible(false);
@@ -361,7 +361,7 @@ const HeaderBabyMenu = (props: any): any => {
         </View>
         <View style={styles.centeredView}>
           <View style={styles.innerCenteredView}>
-            <Pressable
+            <Pressable testID="child-menu-dismiss"
               style={styles.centeredPressable}
               onPress={(): any => {
                 setModalVisible(!modalVisible);
@@ -374,7 +374,7 @@ const HeaderBabyMenu = (props: any): any => {
           </View>
         </View>
         <View style={styles.hbMenuView}>
-          <Pressable
+          <Pressable testID="child-menu-close"
             style={styles.hbPressable}
             onPress={(): any => {
               setModalVisible(false);
@@ -384,7 +384,7 @@ const HeaderBabyMenu = (props: any): any => {
       </Modal>
 
       <HeaderActionView>
-        <HeaderActionBox
+        <HeaderActionBox testID="header-child-menu"
           onPress={() => {
             setModalVisible(!modalVisible);
             if (modalVisible) {

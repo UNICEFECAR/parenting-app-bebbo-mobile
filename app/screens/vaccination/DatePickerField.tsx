@@ -7,6 +7,7 @@ import { FormDateAction, FormDateText, FormInputBoxWithoutLine, FormInputGroup }
 import { formatStringDate } from "../../services/Utils";
 import Icon from "@components/shared/Icon";
 type Props = {
+    testID: string;
     value: DateTime | number | null;
     placeholder: string;
     locale: string;
@@ -22,6 +23,7 @@ type Props = {
 };
 
 const DatePickerField = ({
+    testID,
     value,
     placeholder,
     locale,
@@ -49,7 +51,7 @@ const DatePickerField = ({
             console.log("Now ISO", new Date().toISOString());
             console.log("pickerDate", pickerDate);
     return (
-        <FormInputGroup onPress={onPress}>
+        <FormInputGroup testID={testID} onPress={onPress}>
             <FormInputBoxWithoutLine>
                 <FormDateText>
                     <Text>

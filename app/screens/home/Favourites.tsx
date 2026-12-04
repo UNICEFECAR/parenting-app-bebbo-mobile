@@ -92,7 +92,7 @@ const Favourites = ({ navigation, route }: Props): any => {
         <TabBarContainer style={{ backgroundColor: headerColor }}>
           {data.map((item, itemindex) => {
             return (
-              <Pressable
+              <Pressable testID={`favourites-tab-${itemindex === 0 ? "articles" : "activities"}`}
                 key={itemindex}
                 style={styles.flex1}
                 onPress={(): any => {

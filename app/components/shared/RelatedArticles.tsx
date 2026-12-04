@@ -183,7 +183,7 @@ const RelatedArticles = (props: RelatedArticlesProps): any => {
   };
   const RenderRelatedArticleItem = ({ item, index: _index }: any): any => {
     return (
-      <Pressable
+      <Pressable testID={`related-article-${item.id}`}
         onPress={(): any => {
           goToArticleDetail(item);
         }}
@@ -210,7 +210,7 @@ const RelatedArticles = (props: RelatedArticlesProps): any => {
                 <Heading3 numberOfLines={2}>{item.title}</Heading3>
               </ArticleListContent>
             </View>
-            <ShareFavButtons
+            <ShareFavButtons testID="related-article"
               backgroundColor={"#FFF"}
               item={item}
               isFavourite={

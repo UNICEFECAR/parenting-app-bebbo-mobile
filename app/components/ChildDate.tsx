@@ -186,11 +186,11 @@ const ChildDate = (props: any): any => {
                   ? t("addAnotherChildSetupDobLabel")
                   : t("childSetupdobLabel")}
               </LabelChildText>
-              <FormInfoPressPremature onPress={(): any => setDobModalVisible(true)}>
+              <FormInfoPressPremature testID="child-birth-date-info" onPress={(): any => setDobModalVisible(true)}>
                 <Icon name="ic_info" size={15} color="#070707" />
               </FormInfoPressPremature>
             </FormPrematureContainer>
-            <Pressable onPress={showdobDatepicker}>
+            <Pressable testID="child-birth-date" onPress={showdobDatepicker}>
               <FormInputBox>
                 <FlexFDirRowSpace>
                   {doborExpectedDate ? (
@@ -232,11 +232,11 @@ const ChildDate = (props: any): any => {
                   ? t("addAnotherChildSetupDobLabel")
                   : t("childSetupdobLabel")}
               </LabelChildText>
-              <FormInfoPressPremature onPress={(): any => setDobModalVisible(true)}>
+              <FormInfoPressPremature testID="child-birth-date-info" onPress={(): any => setDobModalVisible(true)}>
                 <Icon name="ic_info" size={15} color="#070707" />
               </FormInfoPressPremature>
             </FormPrematureContainer>
-            <Pressable onPress={showdobDatepicker}>
+            <Pressable testID="child-birth-date" onPress={showdobDatepicker}>
               <View style={{ marginTop: -10 }}>
                 <FormInputBox>
                   <FlexFDirRowSpace>
@@ -276,7 +276,7 @@ const ChildDate = (props: any): any => {
         )}
       {disablePrematureCheck ? null : 
         <FormPrematureContainer>
-          <Pressable
+          <Pressable testID="child-premature-toggle"
             style={{ flex: 1, flexDirection: "row", alignItems: "center" }}
             onPress={prematureHandlePress}>
             <CheckboxItem>
@@ -298,7 +298,7 @@ const ChildDate = (props: any): any => {
               <LabelChildText numberOfLines={0}>
                 {t("childSetupprematureLabel")}
               </LabelChildText>
-              <FormInfoPressPremature
+              <FormInfoPressPremature testID="child-premature-info"
                 onPress={(event): void => {
                   event.stopPropagation();
                   setModalVisible(true);
@@ -314,7 +314,7 @@ const ChildDate = (props: any): any => {
           <>
             <ShiftFromTop15>
               {Platform.OS != "ios" ? (
-                <FormInputGroup onPress={showdueDatepicker}>
+                <FormInputGroup testID="child-due-date" onPress={showdueDatepicker}>
                   <LabelText>{t("childSetupdueLabel")}</LabelText>
                   <ShiftFromTop10>
                     <FormInputBox>
@@ -352,7 +352,7 @@ const ChildDate = (props: any): any => {
                   </ShiftFromTop10>
                 </FormInputGroup>
               ) : (
-                <FormInputGroup onPress={showdueDatepicker}>
+                <FormInputGroup testID="child-due-date" onPress={showdueDatepicker}>
                   <LabelText>{t("childSetupdueLabel")}</LabelText>
                   <FormInputBox>
                     <FormDateText style={styles.formDateText}>
@@ -410,7 +410,7 @@ const ChildDate = (props: any): any => {
         <PopupOverlay>
           <ModalPopupContainer>
             <PopupCloseContainer>
-              <PopupClose
+              <PopupClose testID="child-premature-info-close"
                 onPress={(): any => {
                   setModalVisible(false);
                 }}
@@ -440,7 +440,7 @@ const ChildDate = (props: any): any => {
         <PopupOverlay>
           <ModalPopupContainer>
             <PopupCloseContainer>
-              <PopupClose
+              <PopupClose testID="child-birth-date-info-close"
                 onPress={(): any => {
                   setDobModalVisible(false);
                 }}

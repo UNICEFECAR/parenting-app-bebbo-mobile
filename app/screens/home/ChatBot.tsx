@@ -168,7 +168,7 @@ const BotBubble = (props: any): any => {
             </View>
             {showReadMore ? (
               <SideSpacing15>
-                <ButtonLinkPressLeft
+                <ButtonLinkPressLeft testID={`chat-${steps.id}-${stepindex}-read-more`}
                   onPress={(): any => {
                     //show answer 2
                     setanswer2visible(true);
@@ -200,7 +200,7 @@ const BotBubble = (props: any): any => {
             ) : null}
             {showRelatedArticleLink ? (
               <SideSpacing15>
-                <ButtonLinkPressLeft
+                <ButtonLinkPressLeft testID={`chat-${steps.id}-${stepindex}-article`}
                   onPress={(): any => {
                     //show article related steps.textToShow.related_article
                     navigation.navigate("DetailsScreen", {
@@ -238,7 +238,7 @@ const OptionBubble = (props: any): any => {
   return (
     <>
       <OptionBubbleContainer>
-        <OptionBubblePressable
+        <OptionBubblePressable testID={`chat-${steps[stepindex].id}-${stepindex}-option-${optionindex}`}
           onPress={(): any => {
             optionval?.nextStepFunc(stepindex, optionindex, steps);
           }}
@@ -256,7 +256,7 @@ const ActionBubble = (props: any): any => {
       <ActionBubbleContainer
         style={actionindex == 0 ? styles.marginTop40 : styles.marginTop0}
       >
-        <ActionBubblePressable
+        <ActionBubblePressable testID={`chat-${steps[stepindex].id}-${stepindex}-action-${actionindex}`}
           onPress={(): any => {
             actionval?.nextStepFunc(
               stepindex,

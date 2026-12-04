@@ -679,7 +679,7 @@ const AddReminder = ({ route, navigation }: Props): any => {
         ]}
       >
         <HeaderIconView>
-          <HeaderIconPress onPress={navigation.goBack}>
+          <HeaderIconPress testID="reminder-back" onPress={navigation.goBack}>
             <IconML
               name="ic_back"
               color="#000"
@@ -698,7 +698,7 @@ const AddReminder = ({ route, navigation }: Props): any => {
           <HeaderActionView
             style={styles.headerActionStyle}
           >
-            <Pressable
+            <Pressable testID="reminder-delete-open"
               style={styles.pressableStyle}
               onPress={() => setModalVisible(true)}
             >
@@ -719,7 +719,7 @@ const AddReminder = ({ route, navigation }: Props): any => {
           <Heading4Regular>{titleTxt}</Heading4Regular>
         </ShiftFromBottom10>
 
-        <DatePickerField
+        <DatePickerField testID="reminder-date"
           value={measureDate}
           placeholder={t("vcReminderDate")}
           locale={locale}
@@ -736,7 +736,7 @@ const AddReminder = ({ route, navigation }: Props): any => {
         />
 
         <ShiftFromTop20>
-          <TimePickerField
+          <TimePickerField testID="reminder-time"
             value={measureTime}
             placeholder={t("vcReminderTime")}
             locale={locale}
@@ -762,7 +762,7 @@ const AddReminder = ({ route, navigation }: Props): any => {
           </Heading4Regular>
         </ShiftFromBottom10>
 
-        <DatePickerField
+        <DatePickerField testID="reminder-followup-date"
           value={measureDateDefined}
           placeholder={t("vcReminderDate")}
           locale={locale}
@@ -789,7 +789,7 @@ const AddReminder = ({ route, navigation }: Props): any => {
         />
 
         <ShiftFromTop20>
-          <TimePickerField
+          <TimePickerField testID="reminder-followup-time"
             value={measureTimeDefined}
             placeholder={t("vcReminderTime")}
             locale={locale}
@@ -833,7 +833,7 @@ const AddReminder = ({ route, navigation }: Props): any => {
         </ShiftFromTop20>
 
         <ShiftFromTop30>
-          <ButtonTertiary
+          <ButtonTertiary testID="reminder-save"
             disabled={isFormDisabled()}
             onPress={saveReminder}
           >
@@ -857,7 +857,7 @@ const AddReminder = ({ route, navigation }: Props): any => {
           <PopupOverlay>
             <ModalPopupContainer>
               <PopupCloseContainer>
-                <PopupClose
+                <PopupClose testID="reminder-delete-close"
                   onPress={() =>
                     setModalVisible(false)
                   }
@@ -880,7 +880,7 @@ const AddReminder = ({ route, navigation }: Props): any => {
 
               <ButtonContainerTwo>
                 <ButtonColTwo>
-                  <ButtonSecondaryTint
+                  <ButtonSecondaryTint testID="reminder-delete-cancel"
                     onPress={() =>
                       setModalVisible(false)
                     }
@@ -892,7 +892,7 @@ const AddReminder = ({ route, navigation }: Props): any => {
                 </ButtonColTwo>
 
                 <ButtonColTwo>
-                  <ButtonSecondary
+                  <ButtonSecondary testID="reminder-delete-confirm"
                     onPress={async () => {
                       await deleteReminder();
                       setModalVisible(false);

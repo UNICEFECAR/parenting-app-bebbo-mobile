@@ -189,7 +189,7 @@ const AddSiblingData = ({ route, navigation }: Props): any => {
               <OnboardingHeading>
                 <ChildAddTop style={styles.siblingHeader}>
                   <Heading1Centerw style={styles.siblingTitle}>{headerTitle}</Heading1Centerw>
-                  <Pressable
+                  <Pressable testID="sibling-back"
                     style={styles.closeButton}
                     accessibilityRole="button"
                     onPress={(): any => {
@@ -209,7 +209,7 @@ const AddSiblingData = ({ route, navigation }: Props): any => {
               <ShiftFromTop20>
                 <LabelText>{t("childNameTxt")}</LabelText>
                 <FormInputBox>
-                  <TextInputML
+                  <TextInputML testID="sibling-name"
                     style={styles.textInputStyle}
                     autoCapitalize="none"
                     autoCorrect={false}
@@ -235,7 +235,7 @@ const AddSiblingData = ({ route, navigation }: Props): any => {
               !isFutureDate(birthDate) ? (
                 <FormContainer1>
                   <LabelText>{t("genderLabel")}</LabelText>
-                  <ToggleRadios
+                  <ToggleRadios testID="sibling-gender"
                     options={genders}
                     defaultValue={defaultGenderValue}
                     tickbgColor={headerColor}
@@ -246,7 +246,7 @@ const AddSiblingData = ({ route, navigation }: Props): any => {
               ) : null}
             </View>
             <ButtonRow>
-              <ButtonPrimary
+              <ButtonPrimary testID="sibling-save"
                 disabled={
                   birthDate != null &&
                   birthDate != undefined &&

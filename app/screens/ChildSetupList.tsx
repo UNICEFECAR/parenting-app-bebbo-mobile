@@ -254,7 +254,7 @@ const ChildSetupList = ({ navigation }: Props): any => {
         </ChildColArea1>
         <ChildColArea2>
           {childList.length > 1 ? (
-            <TouchableHighlight
+            <TouchableHighlight testID={`child-setup-delete-${data.uuid}`}
               style={styles.touchableRight}
               underlayColor="transparent"
               onPress={(): any => {
@@ -266,7 +266,7 @@ const ChildSetupList = ({ navigation }: Props): any => {
               </ChildListAction>
             </TouchableHighlight>
           ) : null}
-          <TouchableHighlight
+          <TouchableHighlight testID={`child-setup-edit-${data.uuid}`}
             style={styles.touchableLeft}
             underlayColor="transparent"
             onPress={(): any => editRecord(data)}
@@ -367,7 +367,7 @@ const ChildSetupList = ({ navigation }: Props): any => {
               </ChildListingArea>
             </ChildContentArea>
             <View onLayout={onLayout} style={{ flexDirection: "column" }}>
-              <ButtonWithBorder
+              <ButtonWithBorder testID="child-setup-add-sibling"
                 onPress={(): any =>
                   navigation.navigate("AddSiblingDataScreen", {
                     headerTitle: t("addChildProfileHeader"),
@@ -380,7 +380,7 @@ const ChildSetupList = ({ navigation }: Props): any => {
                   style={styles.plusBtnColor}
                 />
               </ButtonWithBorder>
-              <ButtonPrimary
+              <ButtonPrimary testID="child-setup-complete"
                 onPress={(e: any): any => {
                   e.stopPropagation();
                   setLoading(true);

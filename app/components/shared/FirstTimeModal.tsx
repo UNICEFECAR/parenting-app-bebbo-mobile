@@ -38,7 +38,7 @@ const FirstTimeModal = (props: any): any => {
         <PopupOverlay>
           <ModalPopupContainer>
             <PopupCloseContainer>
-              <PopupClose
+              <PopupClose testID={`${modalScreenKey}-close`}
                 onPress={(): any => {
                   setIsModalOpened(modalScreenKey);
                 }}
@@ -51,7 +51,7 @@ const FirstTimeModal = (props: any): any => {
             </ModalPopupContent>
 
             <FDirRow>
-              <ButtonModal
+              <ButtonModal testID={`${modalScreenKey}-continue`}
                 onPress={(): any => {
                   setIsModalOpened(modalScreenKey);
                 }}

@@ -26,7 +26,7 @@ const ChildMilestones = (): any => {
           <MainContainer>
             <FeatureBox>
               <FlexDirRow>
-                <Pressable
+                <Pressable testID="home-development-heading"
                   onPress={(): any => navigation.navigate("ChildDevelopment")}
                 >
                   <FeatureImageBox>
@@ -39,7 +39,7 @@ const ChildMilestones = (): any => {
                   <ShiftFromBottom15>
                     <Heading2>{t("homeScreencdHeader")}</Heading2>
                   </ShiftFromBottom15>
-                  <ButtonDevelopment
+                  <ButtonDevelopment testID="home-development-open"
                     onPress={(): any => navigation.navigate("ChildDevelopment")}
                   >
                     <ButtonText numberOfLines={2}>

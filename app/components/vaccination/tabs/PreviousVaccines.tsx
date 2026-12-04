@@ -111,7 +111,7 @@ const PreviousVaccines = (props: any): any => {
               </Heading4Regular>
 
               {v?.pinned_article ? (
-                <Pressable onPress={(): any => gotoArticle(v.pinned_article)}>
+                <Pressable testID={`vaccine-previous-${item.periodID}-${v.uuid}-article`} onPress={(): any => gotoArticle(v.pinned_article)}>
                   <ButtonTextSmLineL numberOfLines={2}>
                     {t("vcArticleLink")}
                   </ButtonTextSmLineL>
@@ -122,7 +122,7 @@ const PreviousVaccines = (props: any): any => {
           <View style={styles.toolsIconOuterView}>
             <ToolsIconView1>
               {v.isMeasured ? (
-                <Pressable
+                <Pressable testID={`vaccine-previous-${item.periodID}-${v.uuid}-edit`}
                   onPress={(): any =>
                     navigation1.navigate("AddChildVaccination", {
                       headerTitle: t("editVcTitle"),
@@ -175,7 +175,7 @@ const PreviousVaccines = (props: any): any => {
                 </IconViewAlert>
               )}
             </ToolsIconView>
-            <ToolsHeadPress
+            <ToolsHeadPress testID={`vaccine-previous-${item.periodID}-expand`}
               onPress={(): any => {
                 setIsOpen(!isOpen);
               }}
@@ -223,7 +223,7 @@ const PreviousVaccines = (props: any): any => {
                 return el.isMeasured == false;
               }) ? (
                 <ButtonContainerAuto>
-                  <ButtonVaccination
+                  <ButtonVaccination testID={`vaccine-previous-${item.periodID}-add`}
                     disabled={isFutureDate(activeChild?.birthDate)}
                     onPress={(): any =>
                       navigation2.navigate("AddChildVaccination", {

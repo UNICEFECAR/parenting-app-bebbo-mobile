@@ -294,7 +294,7 @@ const Terms = ({ navigation }: Props): any => {
           <View style={{width: "100%"}}>
             <SideSpacing5>
               <ButtonTermsRow>
-                <FormOuterTermsCheckbox
+                <FormOuterTermsCheckbox testID="terms-consent"
                   onPress={(): any => {
                     setToggleCheckBox(!toggleCheckBox);
                   }}
@@ -313,14 +313,14 @@ const Terms = ({ navigation }: Props): any => {
                   <View style={{flex: 1}}>
                     <LabelTextTerms>
                       {t("tNccheckbox2")}{" "}
-                      <LabelTextTerms
+                      <LabelTextTerms testID="terms-privacy-link"
                         onPress={goToPrivacyPolicy}
                         style={styles.privacyText}
                       >
                         {t("tNcprivacyPolicyTitle")}{" "}
                       </LabelTextTerms>
                       {t("childInfoAndText")}{" "}
-                      <LabelTextTerms
+                      <LabelTextTerms testID="terms-terms-link"
                         onPress={goToTerms}
                         style={styles.privacyText}
                       >
@@ -330,7 +330,7 @@ const Terms = ({ navigation }: Props): any => {
                     </LabelTextTerms>
                   </View>
                 </FormOuterTermsCheckbox>
-                <ButtonPrimary
+                <ButtonPrimary testID="terms-accept"
                   disabled={isButtonDisabled}
                   onPress={() => {
                     acceptTerms();

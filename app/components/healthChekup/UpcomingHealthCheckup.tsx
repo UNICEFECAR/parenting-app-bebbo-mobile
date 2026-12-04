@@ -127,7 +127,7 @@ const UpcomingHealthCheckup = (props: any): any => {
               <Icon name="ic_plus" size={20} color="#000" />
             )}
           </ToolsIconView>
-          <ToolsHeadPress
+          <ToolsHeadPress testID={`health-upcoming-${item.id}-expand`}
             onPress={(): any => {
               setIsOpen(!isOpen);
             }}
@@ -238,7 +238,7 @@ const UpcomingHealthCheckup = (props: any): any => {
               ) : null}
               {item?.pinned_article ? (
                 <ShiftFromTop15>
-                  <Pressable
+                  <Pressable testID={`health-upcoming-${item.id}-article`}
                     onPress={(): any => gotoArticle(item?.pinned_article)}
                   >
                     <ButtonTextSmLineL as={UnderlinedText} numberOfLines={2}>
@@ -269,7 +269,7 @@ const UpcomingHealthCheckup = (props: any): any => {
                       </ToolsHeadingView>
                     </View>
                     <View style={styles.pressableOuterView}>
-                      <Pressable
+                      <Pressable testID={`health-upcoming-${item.id}-edit-reminder`}
                         disabled={isFutureDate(activeChild?.birthDate)}
                         onPress={(): any => {
                           navigation.navigate("AddReminder", {
@@ -291,7 +291,7 @@ const UpcomingHealthCheckup = (props: any): any => {
                     </View>
                   </FDirRowStart>
                 ) : isFutureDate(activeChild?.birthDate) ? null : (
-                  <Pressable
+                  <Pressable testID={`health-upcoming-${item.id}-add-reminder`}
                     disabled={isFutureDate(activeChild?.birthDate)}
                     onPress={(): any => {
                       navigation.navigate("AddReminder", {
@@ -317,7 +317,7 @@ const UpcomingHealthCheckup = (props: any): any => {
             item?.vaccination_ends > childAgeIndays ? (
               item?.growthMeasures?.uuid ? (
                 <ShiftFromTopBottom10>
-                  <Pressable
+                  <Pressable testID={`health-upcoming-${item.id}-edit`}
                     onPress={(): any => {
                       console.log("pressable called");
                       navigation.navigate("AddChildHealthCheckup", {
@@ -334,7 +334,7 @@ const UpcomingHealthCheckup = (props: any): any => {
                 </ShiftFromTopBottom10>
               ) : (
                 <ButtonContainerAuto>
-                  <ButtonHealth
+                  <ButtonHealth testID={`health-upcoming-${item.id}-add`}
                     disabled={isFutureDate(activeChild?.birthDate)}
                     onPress={(): any =>
                       navigation.navigate("AddChildHealthCheckup", {

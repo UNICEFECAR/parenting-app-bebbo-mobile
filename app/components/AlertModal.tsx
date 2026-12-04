@@ -33,7 +33,7 @@ const AlertModal = (props: any): any => {
       <PopupOverlay>
         <ModalPopupContainer>
           <PopupCloseContainer>
-            <PopupClose onPress={onCancel} accessibilityRole="button" accessibilityLabel={t("close")}>
+            <PopupClose testID="alert-close" onPress={onCancel} accessibilityRole="button" accessibilityLabel={t("close")}>
               <Icon name="ic_close" size={16} color="#000" />
             </PopupClose>
           </PopupCloseContainer>
@@ -47,7 +47,7 @@ const AlertModal = (props: any): any => {
           </ModalPopupContent>
           <FDirRow>
             {Platform.OS === 'android' ? (
-              <Pressable
+              <Pressable testID="alert-confirm"
                 accessibilityRole="button"
                 disabled={isDisabled}
                 accessibilityState={{disabled: !!isDisabled}}
@@ -62,7 +62,7 @@ const AlertModal = (props: any): any => {
                 <VectorImage source={require('@images/ic_gdrive.svg')} style={{ width: 24, height: 24, marginEnd: 12 }} />
                 <Text style={{ color: '#1f1f1f', fontSize: 16, flexShrink: 1 }}>{t('settingScreengdriveBtntxt')}</Text>
               </Pressable>
-            ) : <GoogleSigninButton
+            ) : <GoogleSigninButton testID="alert-google-signin"
               size={GoogleSigninButton.Size.Wide}
               color={GoogleSigninButton.Color.Light}
               onPress={onConfirm}

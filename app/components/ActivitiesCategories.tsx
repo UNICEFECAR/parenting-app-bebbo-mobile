@@ -84,7 +84,7 @@ const ActivitiesCategories = (props: ActivityCategoriesProps): any => {
                 <View key={i} style={styles.innerView}>
                   {activityCategoryInner.map((item) => {
                     return (
-                      <Pressable
+                      <Pressable testID={`activity-category-${item.id}`}
                         style={styles.pressableView}
                         key={item.id}
                         onPress={async (): Promise<any> => {

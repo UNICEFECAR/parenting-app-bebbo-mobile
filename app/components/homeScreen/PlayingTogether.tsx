@@ -29,7 +29,7 @@ const PlayingTogether = (): any => {
             <MainContainer>
               <FeatureBox>
                 <FlexDirRow>
-                  <Pressable
+                  <Pressable testID="home-activities-heading"
                     onPress={(): any => navigation.navigate("Activities")}
                   >
                     <FeatureImageBox>
@@ -42,7 +42,7 @@ const PlayingTogether = (): any => {
                     <ShiftFromBottom15>
                       <Heading2>{t("homeScreenptHeader")}</Heading2>
                     </ShiftFromBottom15>
-                    <ButtonActivity
+                    <ButtonActivity testID="home-activities-open"
                       onPress={(): any => navigation.navigate("Activities")}
                     >
                       <ButtonText numberOfLines={2}>

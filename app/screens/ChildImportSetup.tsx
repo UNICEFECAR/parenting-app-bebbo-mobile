@@ -261,7 +261,7 @@ const ChildImportSetup = (props: any): any => {
                   <ShiftFromTop20>
                     <LabelText>{t("parentNameText")}</LabelText>
                     <FormInputBox>
-                      <TextInputML
+                      <TextInputML testID="import-parent-name"
                         style={styles.textInputStyle}
                         autoCapitalize="none"
                         autoCorrect={false}
@@ -286,7 +286,7 @@ const ChildImportSetup = (props: any): any => {
                     </FormInputBox>
                   </ShiftFromTop20>
                   <ShiftFromTop20>
-                    <FormInputGroup
+                    <FormInputGroup testID="import-parent-relationship-open"
                       onPress={(): any => {
                         actionSheetRef.current?.show();
                       }}
@@ -316,7 +316,7 @@ const ChildImportSetup = (props: any): any => {
                         taxonomyIds?.relationShipFatherId ? (
                         <FormContainer1>
                           <LabelText>{t("parentGender")}</LabelText>
-                          <ToggleRadios
+                          <ToggleRadios testID="import-parent-role"
                             options={relationshipData}
                             tickbgColor={headerColor}
                             tickColor={"#FFF"}
@@ -337,7 +337,7 @@ const ChildImportSetup = (props: any): any => {
             {relationshipToParent.map((item: any, index: any) => {
               return (
                 <ChildRelationList key={index}>
-                  <Pressable
+                  <Pressable testID={`import-parent-relationship-${item.unique_name}`}
                     onPress={(): any => {
                       setUserRelationToParent(item.unique_name);
                       if (
@@ -395,10 +395,10 @@ const ChildImportSetup = (props: any): any => {
         </ActionSheet>
         <SideSpacing25>
           <ButtonRow>
-            <ButtonWithBorder disabled={restoring} onPress={returnToBackupSelection}>
+            <ButtonWithBorder testID="import-back" disabled={restoring} onPress={returnToBackupSelection}>
               <ButtonTextLg>{t("retryCancelPopUpBtn")}</ButtonTextLg>
             </ButtonWithBorder>
-            <ButtonPrimary
+            <ButtonPrimary testID="import-complete"
               disabled={
                 restoring || relationship == null ||
                 relationship == "" ||

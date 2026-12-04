@@ -865,7 +865,7 @@ const renderHtmlImage = ({ tnode }: any): any => {
             ]}
           >
             <HeaderIconView>
-              <HeaderIconPress onPress={onHeaderBack}>
+              <HeaderIconPress testID="content-back" onPress={onHeaderBack}>
                 <IconML name={"ic_back"} color="#000" size={15} />
               </HeaderIconPress>
             </HeaderIconView>
@@ -896,7 +896,7 @@ const renderHtmlImage = ({ tnode }: any): any => {
               )}
             </View>
             {adviceval == true ? (
-              <ShareFavButtons
+              <ShareFavButtons testID="content-detail"
                 backgroundColor={newHeaderColor}
                 item={detailDataToUse}
                 isFavourite={
@@ -909,7 +909,7 @@ const renderHtmlImage = ({ tnode }: any): any => {
                 isAdvice={adviceval}
               />
             ) : (
-              <ShareFavButtons
+              <ShareFavButtons testID="content-detail"
                 backgroundColor={newHeaderColor}
                 item={detailDataToUse}
                 isFavourite={

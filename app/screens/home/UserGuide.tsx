@@ -12,7 +12,7 @@ import TabScreenHeader from "@components/TabScreenHeader";
 
 import React, { useContext, useState } from "react";
 import { useTranslation } from "react-i18next";
-import { StyleSheet, View } from "react-native";
+import { I18nManager, Platform, SafeAreaView, StyleSheet, TouchableOpacity, View } from "react-native";
 import AppIntroSlider from "react-native-app-intro-slider";
 import LinearGradient from "react-native-linear-gradient";
 import VectorImage from "react-native-vector-image";
@@ -78,6 +78,7 @@ const UserGuide = (): any => {
   const { t } = useTranslation();
   const data = [
     {
+      id: "development",
       title: t("walkthroughTextstitle1"),
       image: require("@images/ic_activity_color.svg"),
       colors: ["#0FD87E", "#CFF7E5"],
@@ -85,6 +86,7 @@ const UserGuide = (): any => {
       subtitle: t("walkthroughTextssubtitle1"),
     },
     {
+      id: "activities",
       title: t("walkthroughTextstitle2"),
       image: require("@images/ic_tools_color.svg"),
       colors: [secondaryColor, "#50C7F3", "#97DEF8", childListBgColor],
@@ -92,6 +94,7 @@ const UserGuide = (): any => {
       subtitle: t("walkthroughTextssubtitle2"),
     },
     {
+      id: "articles",
       title: t("walkthroughTextstitle3"),
       image: require("@images/ic_article_color.svg"),
       colors: ["#FF8D6B", "#FFD2C4"],
@@ -104,7 +107,9 @@ const UserGuide = (): any => {
   const headerTextColor = themeContext?.colors.PRIMARY_BLUE_TEXTCOLOR;
   const [profileLoading, setProfileLoading] = React.useState(false);
   type Item = (typeof data)[0];
-  const keyExtractor = (item: Item): any => item.title;
+  const keyExtractor = (item: Item): string => item.id;
+  const slider = React.useRef<AppIntroSlider<Item>>(null);
+  const isAndroidRTL = I18nManager.isRTL && Platform.OS === "android";
   const [isDotsRequired, _setIsDotsRequired] = useState(true);
   const getDotStyle = (colorString: string): any => {
     return isDotsRequired
@@ -178,6 +183,24 @@ const UserGuide = (): any => {
 
         <FlexCol>
           <AppIntroSlider
+            ref={slider}
+            testID="user-guide-slides"
+            renderPagination={(activeIndex) => (
+              <View style={styles.paginationContainer}>
+                <SafeAreaView>
+                  <View style={[styles.paginationDots, {flexDirection: isAndroidRTL ? "row-reverse" : "row"}]}>
+                    {data.map((item, index) => (
+                      <TouchableOpacity
+                        key={item.id}
+                        testID={`user-guide-page-${item.id}`}
+                        style={[styles.dot, getDotStyle((isAndroidRTL ? data.length - 1 - index : index) === activeIndex ? "black" : "white")]}
+                        onPress={() => slider.current?.goToSlide(index, true)}
+                      />
+                    ))}
+                  </View>
+                </SafeAreaView>
+              </View>
+            )}
             keyExtractor={keyExtractor}
             // renderItem={renderItem}
             renderItem={({ item, index }: any): any => renderItem(item, index)}

@@ -308,7 +308,7 @@ const ChildSetup = ({ navigation }: Props): any => {
               <ShiftFromTop50>
                 <LabelText>{t("parentNameText")}</LabelText>
                 <FormInputBox>
-                  <TextInputML
+                  <TextInputML testID="parent-setup-name"
                     style={styles.textInputStyle}
                     autoCapitalize="none"
                     autoCorrect={false}
@@ -334,7 +334,7 @@ const ChildSetup = ({ navigation }: Props): any => {
               birthDate != null && birthDate != undefined && !isFutureDate(birthDate) ?
                 <FormContainer1>
                   <LabelText>{t('genderLabel')}</LabelText>
-                  <ToggleRadios
+                  <ToggleRadios testID="parent-setup-gender"
                     options={genders}
                     tickbgColor={headerColor}
                     tickColor={'#FFF'}
@@ -345,7 +345,7 @@ const ChildSetup = ({ navigation }: Props): any => {
             } */}
 
               <ShiftFromTop20>
-                <FormInputGroup
+                <FormInputGroup testID="parent-setup-relationship-open"
                   onPress={(): any => {
                     console.log(
                       "actionsheet visiblity",
@@ -374,7 +374,7 @@ const ChildSetup = ({ navigation }: Props): any => {
                   userRelationToParent != relationShipFatherId ? (
                   <FormContainer1>
                     <LabelText>{t("parentGender")}</LabelText>
-                    <ToggleRadios
+                    <ToggleRadios testID="parent-setup-role"
                       options={relationshipData}
                       tickbgColor={headerColor}
                       tickColor={"#FFF"}
@@ -385,7 +385,7 @@ const ChildSetup = ({ navigation }: Props): any => {
               </View>
             </FlexCol>
             <ShiftFromTop25>
-              <ButtonPrimary
+              <ButtonPrimary testID="parent-setup-continue"
                 disabled={!validateParentsForm(0, relationship, name)}
                 onPress={(e: any): any => {
                   e.stopPropagation();
@@ -451,7 +451,7 @@ const ChildSetup = ({ navigation }: Props): any => {
                   </Heading3BoldCenterrw>
                 </ShiftFromTop20>
               </FlexCol>
-              <Pressable
+              <Pressable testID="parent-setup-import-open"
                 onPress={(e: any): any => {
                   e.stopPropagation();
                   actionSheetRefImport.current?.show();
@@ -474,7 +474,7 @@ const ChildSetup = ({ navigation }: Props): any => {
             {relationshipToParent?.map((item: any, index: any) => {
               return (
                 <ChildRelationList key={index}>
-                  <Pressable
+                  <Pressable testID={`parent-setup-relationship-${item.unique_name}`}
                     onPress={(): any => {
                       setUserRelationToParent(item.unique_name);
                       if (
@@ -539,7 +539,7 @@ const ChildSetup = ({ navigation }: Props): any => {
             <SettingShareData>
               <FDirRow>
                 <SettingOptions>
-                  <Pressable
+                  <Pressable testID="parent-setup-import-file"
                     onPress={async (): Promise<void> => {
                       if (!(await actionSheetRefImport.current?.hideAndWait())) return;
                       await importFromFile();
@@ -552,7 +552,7 @@ const ChildSetup = ({ navigation }: Props): any => {
                   </Pressable>
                 </SettingOptions>
                 <SettingOptions>
-                  <Pressable
+                  <Pressable testID="parent-setup-import-drive"
                     onPress={async (): Promise<void> => {
                       if (!(await actionSheetRefImport.current?.hideAndWait())) return;
                       if (netInfo && netInfo.isConnected === true) {

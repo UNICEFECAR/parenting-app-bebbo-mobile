@@ -214,7 +214,7 @@ const EditParentDetails = ({ route, navigation }: Props): any => {
           style={[styles.headerRowView, { backgroundColor: headerColor }]}
         >
           <HeaderIconView>
-            <HeaderIconPress
+            <HeaderIconPress testID="parent-edit-back"
               onPress={(): any => {
                 navigation.goBack();
               }}
@@ -234,7 +234,7 @@ const EditParentDetails = ({ route, navigation }: Props): any => {
           bottomOffset={20}
           keyboardShouldPersistTaps="handled">
           <MainManageProfileContainer>
-            <FormInputGroup
+            <FormInputGroup testID="parent-edit-relationship-open"
               onPress={(): any => {
                 actionSheetRef.current?.show();
               }}
@@ -257,7 +257,7 @@ const EditParentDetails = ({ route, navigation }: Props): any => {
               userRelationToParent != taxonomyIds?.relationShipFatherId ? (
                 <FormContainer1>
                   <LabelText>{t("parentGender")}</LabelText>
-                  <ToggleRadios
+                  <ToggleRadios testID="parent-edit-role"
                     options={relationshipData}
                     defaultValue={defaultGenderValue}
                     tickbgColor={headerColor}
@@ -272,7 +272,7 @@ const EditParentDetails = ({ route, navigation }: Props): any => {
                 {relationshipToParentGlobal.map((item: any, index: any) => {
                   return (
                     <ChildRelationList key={index}>
-                      <Pressable
+                      <Pressable testID={`parent-edit-relationship-${item.unique_name}`}
                         onPress={(): any => {
                           setUserRelationToParent(item.unique_name);
 
@@ -336,7 +336,7 @@ const EditParentDetails = ({ route, navigation }: Props): any => {
             <FormContainer>
               <LabelText>{t("parentNameTxt")}</LabelText>
               <FormInputBox>
-                <TextInputML
+                <TextInputML testID="parent-edit-name"
                   autoCapitalize="none"
                   style={styles.textInputML}
                   autoCorrect={false}
@@ -360,7 +360,7 @@ const EditParentDetails = ({ route, navigation }: Props): any => {
           </MainManageProfileContainer>
           <ShiftFromTop10>
             <ButtonMangeProfileContainer>
-              <ButtonPrimary
+              <ButtonPrimary testID="parent-edit-save"
                 disabled={
                   relationship == "" ||
                   relationship == null ||

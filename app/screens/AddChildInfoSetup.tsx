@@ -289,7 +289,7 @@ const AddChildInfoSetup = ({ route, navigation }: Props): any => {
           <OnboardingContainer>
             <FlexRow>
               <ShiftFromTop25>
-                <Pressable
+                <Pressable testID="child-info-back"
                   onPress={(_e: any): any => {
                     navigation.navigate("ChildSetup");
                   }}
@@ -323,7 +323,7 @@ const AddChildInfoSetup = ({ route, navigation }: Props): any => {
               <ShiftFromTop20>
                 <LabelText>{t("childNameTxt")}</LabelText>
                 <FormInputBox>
-                  <TextInputML
+                  <TextInputML testID="child-info-name"
                     style={styles.textInputStyle}
                     autoCapitalize="none"
                     autoCorrect={false}
@@ -350,7 +350,7 @@ const AddChildInfoSetup = ({ route, navigation }: Props): any => {
                   !isFutureDate(birthDate) ? (
                   <FormContainer1>
                     <LabelText>{t("genderLabel")}</LabelText>
-                    <ToggleRadios
+                    <ToggleRadios testID="child-info-gender"
                       options={genders}
                       tickbgColor={headerColor}
                       tickColor={"#FFF"}
@@ -361,7 +361,7 @@ const AddChildInfoSetup = ({ route, navigation }: Props): any => {
               </View>
 
               <ButtonRow>
-                <ButtonPrimary
+                <ButtonPrimary testID="child-info-save"
                   disabled={
                     birthDate != null &&
                       birthDate != undefined &&
@@ -442,7 +442,7 @@ const AddChildInfoSetup = ({ route, navigation }: Props): any => {
                 </ShiftFromTop20>
 
                 <ShiftFromTop20>
-                  <Pressable
+                  <Pressable testID="child-info-skip"
                     onPress={(e: any): any => {
                       e.stopPropagation();
                       setTimeout(() => {

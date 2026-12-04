@@ -52,7 +52,7 @@ const AllChildgrowthMeasures = ({ navigation }: any): any => {
           ]}
         >
           <HeaderIconView>
-            <HeaderIconPress
+            <HeaderIconPress testID="growth-history-back"
               onPress={(): any => {
                 navigation.goBack();
               }}
@@ -77,7 +77,7 @@ const AllChildgrowthMeasures = ({ navigation }: any): any => {
           </View>
           <ButtonContainer style={{ backgroundColor: backgroundColor }}>
             <ShiftFromTop10>
-              <ButtonPrimary
+              <ButtonPrimary testID="growth-history-add"
                 disabled={isFutureDate(activeChild?.birthDate)}
                 style={{ backgroundColor: headerColor }}
                 onPress={(): any => {

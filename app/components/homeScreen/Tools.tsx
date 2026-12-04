@@ -27,7 +27,7 @@ const Tools = (): any => {
               <Heading2>{t("walkthroughTextstitle2")}</Heading2>
             </ShiftFromTop10>
             <ToolBox>
-              <ToolPress
+              <ToolPress testID="home-tool-vaccination"
                 onPress={(): any =>
                   navigation.navigate("Tools", { screen: "VaccinationTab" })
                 }
@@ -39,7 +39,7 @@ const Tools = (): any => {
                   <Heading3Center>{t("homeScreenvc")}</Heading3Center>
                 </ToolBoxText>
               </ToolPress>
-              <ToolPress
+              <ToolPress testID="home-tool-health"
                 onPress={(): any =>
                   navigation.navigate("Tools", { screen: "HealthCheckupsTab" })
                 }
@@ -51,7 +51,7 @@ const Tools = (): any => {
                   <Heading3Center>{t("homeScreenhc")}</Heading3Center>
                 </ToolBoxText>
               </ToolPress>
-              <ToolPress
+              <ToolPress testID="home-tool-growth"
                 onPress={(): any =>
                   navigation.navigate("Tools", { screen: "ChildgrowthTab" })
                 }

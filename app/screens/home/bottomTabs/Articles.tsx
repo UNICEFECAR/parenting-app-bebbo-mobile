@@ -331,7 +331,7 @@ const Articles = ({ route, navigation }: any): any => {
   const RenderArticleItem = ({ item, index }: any): any => {
     return (
       <ArticleListBox>
-        <Pressable
+        <Pressable testID={`article-${item.id}`}
           onPress={(): any => {
             goToArticleDetail(item, queryText);
           }}
@@ -376,7 +376,7 @@ const Articles = ({ route, navigation }: any): any => {
             </ShiftFromTopBottom5>
             <Heading3>{item.title}</Heading3>
           </ArticleListContent>
-          <ShareFavButtons
+          <ShareFavButtons testID="article"
             backgroundColor={"#FFF"}
             item={item}
             isFavourite={
@@ -855,7 +855,7 @@ const Articles = ({ route, navigation }: any): any => {
   };
 
   const renderSearchHistoryItem = ({ item }: { item: string }): any => (
-    <Pressable
+    <Pressable testID={`articles-history-${encodeURIComponent(item)}`}
       onPress={async (): Promise<any> => {
         Keyboard.dismiss();
         searchQueryText(item);
@@ -911,7 +911,7 @@ const Articles = ({ route, navigation }: any): any => {
               <View style={[styles.ageBracketView]}>
                 <SearchBox>
                   <OuterIconRow>
-                    <Pressable
+                    <Pressable testID="articles-search-submit"
                       style={styles.pressablePadding}
                       disabled={!searchReady}
                       onPress={async (e): Promise<any> => {
@@ -924,7 +924,7 @@ const Articles = ({ route, navigation }: any): any => {
                       <Icon name="ic_search" size={20} color="#000" />
                     </Pressable>
                   </OuterIconRow>
-                  <SearchInput
+                  <SearchInput testID="articles-search-input"
                     editable={searchReady}
                     autoCapitalize="none"
                     autoCorrect={false}
@@ -958,7 +958,7 @@ const Articles = ({ route, navigation }: any): any => {
                     queryText.replace(/\s/g, "") != "" && (
                       <SideSpacing10>
                         <OuterIconRow>
-                          <IconClearPress
+                          <IconClearPress testID="articles-search-clear"
                             onPress={async (): Promise<any> => {
                               Keyboard.dismiss();
                               searchQueryText("");

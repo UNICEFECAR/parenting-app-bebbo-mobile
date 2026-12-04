@@ -545,7 +545,7 @@ const HeaderNotiIcon = (props: any): any => {
   return (
     <>
       {props.isVisibleIcon ? (
-        <Pressable
+        <Pressable testID="header-notifications"
           onPress={(): any => navigation.navigate("NotificationsScreen")}
           style={styles.outerPressable}
         >

@@ -103,7 +103,7 @@ const ChildInfo = (props: any): any => {
               selectedPinnedArticleData={selectedPinnedArticleData}
             ></VideoPlayer>
           </ShiftFromBottom10>
-          <Pressable onPress={goToVideoArticleDetails}>
+          <Pressable testID="home-child-info-video" onPress={goToVideoArticleDetails}>
             <Heading3Center style={styles.flexShrink1} numberOfLines={2}>
               {selectedPinnedArticleData?.title}
             </Heading3Center>
@@ -116,7 +116,7 @@ const ChildInfo = (props: any): any => {
               </Heading4Centerr>
             ) : null}
           </ShiftFromTopBottom10>
-          <ButtonPrimary onPress={goToVideoArticleDetails}>
+          <ButtonPrimary testID="home-child-info-video-open" onPress={goToVideoArticleDetails}>
             <ButtonUpperCaseText numberOfLines={2}>
               {t("homeScreenchildBtnText")}
             </ButtonUpperCaseText>

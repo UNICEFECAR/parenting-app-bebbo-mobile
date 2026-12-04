@@ -316,7 +316,7 @@ const CustomDrawerContent = ({ navigation }: any): any => {
       <View style={styles.containerView}>
         <ScrollView style={styles.scrollViewStyle}>
           <Flex1>
-            <Pressable
+            <Pressable testID="drawer-profile"
               onPress={(): any => {
                 navigation.navigate("ChildProfileScreen");
                 navigation.closeDrawer();
@@ -388,7 +388,7 @@ const CustomDrawerContent = ({ navigation }: any): any => {
             </Pressable>
           </Flex1>
 
-          <DrawerLinkView
+          <DrawerLinkView testID="drawer-home"
             onPress={(): any => {
               navigation.navigate("Home", { screen: "Home" });
               navigation.closeDrawer();
@@ -405,7 +405,7 @@ const CustomDrawerContent = ({ navigation }: any): any => {
             </Heading4>
           </DrawerLinkView>
 
-          <DrawerLinkView
+          <DrawerLinkView testID="drawer-notifications"
             onPress={(): any => {
               navigation.navigate("NotificationsScreen");
               navigation.closeDrawer();
@@ -429,7 +429,7 @@ const CustomDrawerContent = ({ navigation }: any): any => {
             ) : null}
           </DrawerLinkView>
 
-          <DrawerLinkView
+          <DrawerLinkView testID="drawer-tools-expand"
             style={{
               backgroundColor: accordvalue ? lightShadeColor : bgcolorWhite2,
             }}
@@ -453,7 +453,7 @@ const CustomDrawerContent = ({ navigation }: any): any => {
 
           {accordvalue ? (
             <>
-              <SubDrawerLinkView
+              <SubDrawerLinkView testID="drawer-development"
                 onPress={(): any => {
                   navigation.navigate("Home", { screen: "ChildDevelopment" });
                   navigation.closeDrawer();
@@ -474,7 +474,7 @@ const CustomDrawerContent = ({ navigation }: any): any => {
                   </SubDrawerHead>
                 </FDirRow>
               </SubDrawerLinkView>
-              <SubDrawerLinkView
+              <SubDrawerLinkView testID="drawer-vaccination"
                 onPress={(): any => {
                   navigation.navigate("Home", {
                     screen: "Tools",
@@ -500,7 +500,7 @@ const CustomDrawerContent = ({ navigation }: any): any => {
                   </SubDrawerHead>
                 </FDirRow>
               </SubDrawerLinkView>
-              <SubDrawerLinkView
+              <SubDrawerLinkView testID="drawer-health"
                 onPress={(): any => {
                   navigation.navigate("Home", {
                     screen: "Tools",
@@ -526,7 +526,7 @@ const CustomDrawerContent = ({ navigation }: any): any => {
                   </SubDrawerHead>
                 </FDirRow>
               </SubDrawerLinkView>
-              <SubDrawerLinkView
+              <SubDrawerLinkView testID="drawer-growth"
                 onPress={(): any => {
                   navigation.navigate("Home", {
                     screen: "Tools",
@@ -554,7 +554,7 @@ const CustomDrawerContent = ({ navigation }: any): any => {
               </SubDrawerLinkView>
             </>
           ) : null}
-          <DrawerLinkView
+          <DrawerLinkView testID="drawer-support"
             onPress={(): any => {
               navigation.navigate("SupportChat", {
                 tabIndex: 0,
@@ -573,7 +573,7 @@ const CustomDrawerContent = ({ navigation }: any): any => {
               {t("drawerMenuchatTxt")}
             </Heading4>
           </DrawerLinkView>
-          <DrawerLinkView
+          <DrawerLinkView testID="drawer-favourites"
             onPress={(): any => {
               navigation.navigate("Favourites", {
                 tabIndex: 0,
@@ -599,7 +599,7 @@ const CustomDrawerContent = ({ navigation }: any): any => {
               </BubbleContainer>
             ) : null}
           </DrawerLinkView>
-          <DrawerLinkView
+          <DrawerLinkView testID="drawer-settings"
             onPress={(): any => {
               navigation.navigate("SettingsScreen");
               navigation.closeDrawer();
@@ -615,7 +615,7 @@ const CustomDrawerContent = ({ navigation }: any): any => {
             </Heading4>
           </DrawerLinkView>
 
-          <DrawerLinkView onPress={(): any => onShare()}>
+          <DrawerLinkView testID="drawer-share" onPress={(): any => onShare()}>
             <OuterIconRow>
               <OuterIconLeft15>
                 <Icon name="ic_sb_shareapp" size={25} color="#000" />
@@ -630,7 +630,7 @@ const CustomDrawerContent = ({ navigation }: any): any => {
             userGuideItem?.survey_feedback_link &&
             userGuideItem?.survey_feedback_link != "" &&
             userGuideItem?.survey_feedback_link != null ? (
-            <DrawerLinkView
+            <DrawerLinkView testID="drawer-user-guide"
               onPress={async (): Promise<void> => {
                 if (!(await openExternalLink(userGuideItem?.survey_feedback_link))) Alert.alert("", t("generalError"));
                 // navigation.navigate('UserGuide')
@@ -648,7 +648,7 @@ const CustomDrawerContent = ({ navigation }: any): any => {
             </DrawerLinkView>
           ) : null}
           {/* <DrawerLinkView onPress={():any => navigation.navigate('AboutusScreen')}> */}
-          <DrawerLinkView
+          <DrawerLinkView testID="drawer-about-expand"
             style={{
               backgroundColor: aboutAccordValue
                 ? lightShadeColor
@@ -677,7 +677,7 @@ const CustomDrawerContent = ({ navigation }: any): any => {
           </DrawerLinkView>
           {aboutAccordValue ? (
             <>
-              <DrawerLinkView
+              <DrawerLinkView testID="drawer-about"
                 onPress={(): any => {
                   navigation.navigate("AboutusScreen");
                   navigation.closeDrawer();
@@ -692,7 +692,7 @@ const CustomDrawerContent = ({ navigation }: any): any => {
                   {t("drawerMenuabtTxt")}
                 </Heading4>
               </DrawerLinkView>
-              <DrawerLinkView
+              <DrawerLinkView testID="drawer-email"
                 onPress={async (): Promise<void> => {
                   if (!(await openMeasuredLink(`mailto:${countryEmail}`, EMAIL_SENT, netInfo.isConnected))) Alert.alert("", t("generalError"));
                 }}
@@ -706,7 +706,7 @@ const CustomDrawerContent = ({ navigation }: any): any => {
                   {t("contactUs")}
                 </Heading4>
               </DrawerLinkView>
-              <DrawerLinkView onPress={(): any => setModalVisible(true)}>
+              <DrawerLinkView testID="drawer-feedback" onPress={(): any => setModalVisible(true)}>
                 <OuterIconRow>
                   <OuterIconLeft15>
                     <Icon name="ic_sb_feedback" size={25} color="#000" />
@@ -716,7 +716,7 @@ const CustomDrawerContent = ({ navigation }: any): any => {
                   {t("drawerMenufeedbackTxt")}
                 </Heading4>
               </DrawerLinkView>
-              <DrawerLinkView
+              <DrawerLinkView testID="drawer-rate"
                 onPress={async (): Promise<void> => {
                   if (!(await openExternalLink(appConfig.reviewURL, {allowAppStore: true}))) Alert.alert("", t("generalError"));
                 }}
@@ -730,7 +730,7 @@ const CustomDrawerContent = ({ navigation }: any): any => {
                   {t("drawerMenurateTxt")}
                 </Heading4>
               </DrawerLinkView>
-              <DrawerLinkView
+              <DrawerLinkView testID="drawer-privacy"
                 onPress={(): any => {
                   navigation.navigate("PrivacyPolicy");
                   navigation.closeDrawer();
@@ -745,7 +745,7 @@ const CustomDrawerContent = ({ navigation }: any): any => {
                   {t("drawerMenuPrivacyTxt")}
                 </Heading4>
               </DrawerLinkView>
-              <DrawerLinkView
+              <DrawerLinkView testID="drawer-terms"
                 onPress={(): any => {
                   navigation.navigate("TermsPage");
                   navigation.closeDrawer();
@@ -768,7 +768,7 @@ const CustomDrawerContent = ({ navigation }: any): any => {
             donateItem?.survey_feedback_link &&
             donateItem?.survey_feedback_link != "" &&
             donateItem?.survey_feedback_link != null ? (
-            <DrawerLinkView
+            <DrawerLinkView testID="drawer-donate"
               onPress={async (): Promise<any> => {
                 if (!(await openMeasuredLink(donateItem?.survey_feedback_link, DONATE_OPENED))) Alert.alert("", t("generalError"));
               }}
@@ -804,7 +804,7 @@ const CustomDrawerContent = ({ navigation }: any): any => {
           <PopupOverlay>
             <ModalPopupContainer>
               <PopupCloseContainer>
-                <PopupClose
+                <PopupClose testID="drawer-feedback-close"
                   onPress={(): any => {
                     setModalVisible(false);
                   }}
@@ -826,7 +826,7 @@ const CustomDrawerContent = ({ navigation }: any): any => {
                     ) : null}
                   </ModalPopupContent>
                   <FDirRow>
-                    <ButtonModal
+                    <ButtonModal testID="drawer-feedback-submit"
                       onPress={async (): Promise<any> => {
                         setModalVisible(false);
                         if (!(await openMeasuredLink(feedbackItem?.survey_feedback_link, FEEDBACK_SUBMIT))) Alert.alert("", t("generalError"));

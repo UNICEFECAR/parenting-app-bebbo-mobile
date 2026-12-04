@@ -46,7 +46,7 @@ const VaccineItem = (props: any): any => {
       <VacItemContainer>
         <ToolsHeadView>
           <FlexDirRow>
-            <FormOuterCheckbox
+            <FormOuterCheckbox testID={`vaccine-${uuid}-select`}
               onPress={(): any => {
                 setToggleCheckBox(!toggleCheckBox);
                 onToggleVaccine(uuid, !toggleCheckBox);
@@ -73,7 +73,7 @@ const VaccineItem = (props: any): any => {
             </FormOuterCheckbox>
           </FlexDirRow>
           {pinned_article ? (
-            <Pressable
+            <Pressable testID={`vaccine-${uuid}-article`}
               onPress={(): any => {
                 gotoArticle(pinned_article);
               }}

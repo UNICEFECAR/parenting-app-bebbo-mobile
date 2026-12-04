@@ -92,7 +92,7 @@ const PreviousHealthCheckup = (props: any): any => {
                 </IconViewAlert>
               )}
             </ToolsIconView>
-            <ToolsHeadPress
+            <ToolsHeadPress testID={`health-previous-${item.id}-expand`}
               onPress={(): any => {
                 setIsOPen(!isOPen);
               }}
@@ -202,7 +202,7 @@ const PreviousHealthCheckup = (props: any): any => {
                 ) : null}
                 {item?.pinned_article ? (
                   <ShiftFromTop15>
-                    <Pressable
+                    <Pressable testID={`health-previous-${item.id}-article`}
                       onPress={(): any => gotoArticle(item.pinned_article)}
                     >
                       <ButtonTextSmLineL as={UnderlinedText} numberOfLines={2}>
@@ -214,7 +214,7 @@ const PreviousHealthCheckup = (props: any): any => {
               </MainContainer>
               {item?.growthMeasures?.uuid ? (
                 <ShiftFromTopBottom10>
-                  <Pressable
+                  <Pressable testID={`health-previous-${item.id}-edit`}
                     onPress={(): any =>
                       navigation.navigate("AddChildHealthCheckup", {
                         headerTitle: t("hcEditHeaderTitle"),
@@ -230,7 +230,7 @@ const PreviousHealthCheckup = (props: any): any => {
                 </ShiftFromTopBottom10>
               ) : (
                 <ButtonContainerAuto>
-                  <ButtonHealth
+                  <ButtonHealth testID={`health-previous-${item.id}-add`}
                     onPress={(): any =>
                       navigation.navigate("AddChildHealthCheckup", {
                         headerTitle: t("hcNewHeaderTitle"),

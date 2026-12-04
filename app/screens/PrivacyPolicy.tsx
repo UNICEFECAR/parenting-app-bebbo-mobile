@@ -84,7 +84,7 @@ const PrivacyPolicy = ({ navigation }: Props): any => {
                 {t("tNcprivacyPolicyTitle")}
               </Heading1w>
               <ShiftFromTop5>
-                <Pressable
+                <Pressable testID="privacy-back"
                   onPress={(): any => {
                     navigation.goBack();
                   }}

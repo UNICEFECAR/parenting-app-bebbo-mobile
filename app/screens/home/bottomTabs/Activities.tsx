@@ -695,7 +695,7 @@ const Activities = ({ route, navigation }: any): any => {
     }
     return (
       <ArticleListBox>
-        <Pressable
+        <Pressable testID={`activity-${item.id}`}
           onPress={(): any => {
             goToActivityDetail(item);
           }}
@@ -731,7 +731,7 @@ const Activities = ({ route, navigation }: any): any => {
                     </Heading6Padding0>
                   </Flex4>
                   <Flex2>
-                    <Pressable
+                    <Pressable testID="activities-milestones"
                       onPress={(): any => gotoMilestone()}
                       style={styles.pressableMilestone}
                     >
@@ -751,7 +751,7 @@ const Activities = ({ route, navigation }: any): any => {
               </MainActivityBox>
             ) : null}
           </ArticleListContent>
-          <ShareFavButtons
+          <ShareFavButtons testID="activity"
             backgroundColor={"#FFF"}
             item={item}
             isFavourite={
@@ -793,7 +793,7 @@ const Activities = ({ route, navigation }: any): any => {
             {section.title}
           </Heading3>
           {section?.id == 1 && activeChild.isPremature === "true" ? (
-            <Pressable
+            <Pressable testID="activities-filter-open"
               style={styles.pressableHeading}
               onPress={(): any => setModalVisible1(true)}
             >
@@ -952,7 +952,7 @@ const Activities = ({ route, navigation }: any): any => {
     }
   };
   const renderSearchHistoryItem = ({ item }: { item: string }): any => (
-    <Pressable
+    <Pressable testID={`activities-history-${encodeURIComponent(item)}`}
       onPress={async (): Promise<any> => {
         Keyboard.dismiss();
         searchQueryText(item);
@@ -1000,7 +1000,7 @@ const Activities = ({ route, navigation }: any): any => {
               <View style={styles.ageBracketView}>
                 <SearchBox>
                   <OuterIconRow>
-                    <Pressable
+                    <Pressable testID="activities-search-submit"
                       style={styles.pressablePadding}
                       disabled={!searchReady}
                       onPress={async (e): Promise<any> => {
@@ -1013,7 +1013,7 @@ const Activities = ({ route, navigation }: any): any => {
                       <Icon name="ic_search" size={20} color="#000" />
                     </Pressable>
                   </OuterIconRow>
-                  <SearchInput
+                  <SearchInput testID="activities-search-input"
                     editable={searchReady}
                     autoCapitalize="none"
                     autoCorrect={false}
@@ -1049,7 +1049,7 @@ const Activities = ({ route, navigation }: any): any => {
                     queryText.replace(/\s/g, "") != "" && (
                       <SideSpacing10>
                         <OuterIconRow>
-                          <IconClearPress
+                          <IconClearPress testID="activities-search-clear"
                             onPress={async (): Promise<any> => {
                               console.log("cleartext");
                               Keyboard.dismiss();
@@ -1160,7 +1160,7 @@ const Activities = ({ route, navigation }: any): any => {
             <PopupOverlay>
               <ModalPopupContainer>
                 <PopupCloseContainer>
-                  <PopupClose
+                  <PopupClose testID="activities-filter-close"
                     onPress={(): any => {
                       setModalVisible1(false);
                     }}

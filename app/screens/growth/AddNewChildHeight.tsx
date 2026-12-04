@@ -125,7 +125,7 @@ const AddNewChildHeight = ({ navigation, route }: Props): any => {
         <PopupOverlay>
           <ModalPopupContainer>
             <PopupCloseContainer>
-              <PopupClose
+              <PopupClose testID="height-help-close"
                 onPress={(): any => {
                   setIsModalOpened("IsHeightModalOpened");
                 }}
@@ -137,7 +137,7 @@ const AddNewChildHeight = ({ navigation, route }: Props): any => {
               <Heading4Centerr>{t("heightModalText")}</Heading4Centerr>
             </ModalPopupContent>
             <FDirRow>
-              <ButtonModal
+              <ButtonModal testID="height-help-continue"
                 onPress={(): any => {
                   setIsModalOpened("IsHeightModalOpened");
                 }}
@@ -161,7 +161,7 @@ const AddNewChildHeight = ({ navigation, route }: Props): any => {
           ]}
         >
           <HeaderIconView>
-            <HeaderIconPress
+            <HeaderIconPress testID="height-back"
               onPress={(): any => {
                 navigation.goBack();
               }}
@@ -182,7 +182,7 @@ const AddNewChildHeight = ({ navigation, route }: Props): any => {
                     {convertDigits(getHeightValue())} {t("growthScreencmText")}
                   </Heading1Center>
                 </ShiftFromTopBottom20>
-                <Ruler
+                <Ruler testID="height-ruler-whole"
                   style={styles.elevation3}
                   width={width - screenPadding * 2}
                   height={100}
@@ -207,7 +207,7 @@ const AddNewChildHeight = ({ navigation, route }: Props): any => {
                   backgroundColor={"#FFF"}
                 />
                 <View style={styles.marginBottom20}></View>
-                <Ruler
+                <Ruler testID="height-ruler-fraction"
                   style={styles.elevation3}
                   width={width - screenPadding - screenPadding}
                   height={100}
@@ -236,7 +236,7 @@ const AddNewChildHeight = ({ navigation, route }: Props): any => {
           </MainContainer>
 
           <ButtonContainer>
-            <ButtonTertiary
+            <ButtonTertiary testID="height-save"
               disabled={getHeightValue() <= 0 ? true : false}
               onPress={(): any => {
                 navigation.navigate({

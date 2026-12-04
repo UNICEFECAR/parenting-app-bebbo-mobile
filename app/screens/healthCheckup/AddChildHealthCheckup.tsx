@@ -172,8 +172,8 @@ const AddChildHealthCheckup = ({ route, navigation }: any): any => {
   const [defaultMeasured, setDefaultMeasured] = useState<any>();
   const [defaultVaccineMeasured, setDefaultVaccineMeasured] = useState<any>();
   const isMeasuredOptions = [
-    { title: t("vcIsMeasuredOption1") },
-    { title: t("vcIsMeasuredOption2") },
+    { id: "yes", title: t("vcIsMeasuredOption1") },
+    { id: "no", title: t("vcIsMeasuredOption2") },
   ];
   const getCheckedItem = (checkedItem: (typeof isMeasuredOptions)[0]): any => {
     setIsMeasured(checkedItem == isMeasuredOptions[0] ? true : false);
@@ -684,7 +684,7 @@ const AddChildHealthCheckup = ({ route, navigation }: any): any => {
           <FormInputText>
             <Heading3>{t("hcChildVaccineQ")}</Heading3>
           </FormInputText>
-          <ToggleRadiosBgColor
+          <ToggleRadiosBgColor testID="health-edit-vaccinated"
             options={isMeasuredOptions}
             defaultValue={defaultVaccineMeasured}
             tickbgColor={headerColor}
@@ -754,7 +754,7 @@ const AddChildHealthCheckup = ({ route, navigation }: any): any => {
             ]}
           >
             <HeaderIconView>
-              <HeaderIconPress
+              <HeaderIconPress testID="health-edit-back"
                 onPress={(): any => {
                   navigation.goBack();
                 }}
@@ -769,7 +769,7 @@ const AddChildHealthCheckup = ({ route, navigation }: any): any => {
             </HeaderTitleViewTools>
             {showDelete ? (
               <HeaderActionViewTools style={styles.padding0}>
-                <Pressable
+                <Pressable testID="health-edit-delete-open"
                   style={styles.padding10}
                   onPress={(): any => setModalVisible(true)}
                 >
@@ -786,7 +786,7 @@ const AddChildHealthCheckup = ({ route, navigation }: any): any => {
               keyboardShouldPersistTaps={"always"}
             >
               <MainContainer>
-                <FormInputGroup
+                <FormInputGroup testID="health-edit-date"
                   onPress={(): any => {
                     setmeasureDateShow(true);
                     if (Platform.OS == "ios") {
@@ -862,7 +862,7 @@ const AddChildHealthCheckup = ({ route, navigation }: any): any => {
                   <FormInputText>
                     <Heading3>{t("vcChildMeasureQ")}</Heading3>
                   </FormInputText>
-                  <ToggleRadiosBgColor
+                  <ToggleRadiosBgColor testID="health-edit-measured"
                     options={isMeasuredOptions}
                     defaultValue={defaultMeasured}
                     tickbgColor={headerColor}
@@ -882,7 +882,7 @@ const AddChildHealthCheckup = ({ route, navigation }: any): any => {
                         <RadioBoxContainer>
                           <FDirRow>
                             <RadioOuter>
-                              <RadioInnerBox
+                              <RadioInnerBox testID="health-edit-weight"
                                 onPress={(): any => {
                                   navigation.navigate("AddNewChildWeight", {
                                     prevRoute: "AddChildHealthCheckup",
@@ -906,7 +906,7 @@ const AddChildHealthCheckup = ({ route, navigation }: any): any => {
                               </RadioInnerBox>
                             </RadioOuter>
                             <RadioOuter>
-                              <RadioInnerBox
+                              <RadioInnerBox testID="health-edit-height"
                                 onPress={(): any => {
                                   navigation.navigate("AddNewChildHeight", {
                                     prevRoute: "AddChildHealthCheckup",
@@ -951,7 +951,7 @@ const AddChildHealthCheckup = ({ route, navigation }: any): any => {
                   </FormInputText>
 
                   <TextAreaBox>
-                    <TextInputML
+                    <TextInputML testID="health-edit-remarks"
                       style={styles.textInputMl}
                       autoCapitalize="none"
                       autoCorrect={false}
@@ -976,7 +976,7 @@ const AddChildHealthCheckup = ({ route, navigation }: any): any => {
                 </ShiftFromTopBottom10>
               </MainContainer>
               <ButtonContainer>
-                <ButtonTertiary
+                <ButtonTertiary testID="health-edit-save"
                   disabled={disableSave()}
                   onPress={(e: any): any => {
                     e.stopPropagation();
@@ -1006,7 +1006,7 @@ const AddChildHealthCheckup = ({ route, navigation }: any): any => {
             <PopupOverlay>
               <ModalPopupContainer>
                 <PopupCloseContainer>
-                  <PopupClose
+                  <PopupClose testID="health-delete-close"
                     onPress={(): any => {
                       setModalVisible(false);
                     }}
@@ -1022,7 +1022,7 @@ const AddChildHealthCheckup = ({ route, navigation }: any): any => {
                 </ShiftFromTopBottom10>
                 <ButtonContainerTwo>
                   <ButtonColTwo>
-                    <ButtonSecondaryTint
+                    <ButtonSecondaryTint testID="health-delete-cancel"
                       onPress={(): any => {
                         setModalVisible(false);
                       }}
@@ -1034,7 +1034,7 @@ const AddChildHealthCheckup = ({ route, navigation }: any): any => {
                   </ButtonColTwo>
 
                   <ButtonColTwo>
-                    <ButtonPrimary
+                    <ButtonPrimary testID="health-delete-confirm"
                       onPress={(): any => {
                         deleteHealthCheckup();
                       }}

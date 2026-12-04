@@ -194,7 +194,7 @@ const HealthCheckups = ({ navigation, route }: Props): any => {
         <PopupOverlay>
           <ModalPopupContainer>
             <PopupCloseContainer>
-              <PopupClose
+              <PopupClose testID="health-help-close"
                 onPress={(): any => {
                   setIsModalOpened("IsHCUModalOpened");
                 }}
@@ -206,7 +206,7 @@ const HealthCheckups = ({ navigation, route }: Props): any => {
               <Heading4Centerr>{t("hcModalText")}</Heading4Centerr>
             </ModalPopupContent>
             <FDirRow>
-              <ButtonModal
+              <ButtonModal testID="health-help-continue"
                 onPress={(): any => {
                   setIsModalOpened("IsHCUModalOpened");
                 }}
@@ -239,7 +239,7 @@ const HealthCheckups = ({ navigation, route }: Props): any => {
               {isFutureDate(
                 activeChild?.birthDate
               ) ? null : hcReminder ? null : (
-                <Pressable
+                <Pressable testID="health-add-reminder"
                   onPress={(): any => {
                     navigation.navigate("AddReminder", {
                       reminderType: "healthCheckup", // from remiderType
@@ -258,7 +258,7 @@ const HealthCheckups = ({ navigation, route }: Props): any => {
                 </Pressable>
               )}
               <ButtonContainerAuto>
-                <ButtonHealth
+                <ButtonHealth testID="health-add-checkup"
                   disabled={isFutureDate(activeChild?.birthDate)}
                   onPress={(): any =>
                     navigation.navigate("AddChildHealthCheckup", {
@@ -275,7 +275,7 @@ const HealthCheckups = ({ navigation, route }: Props): any => {
             <TabBarContainer>
               {data.map((item, itemindex) => {
                 return (
-                  <Pressable
+                  <Pressable testID={`health-tab-${itemindex === 0 ? "upcoming" : "previous"}`}
                     key={itemindex}
                     style={[
                       styles.flex1,

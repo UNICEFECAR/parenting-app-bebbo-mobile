@@ -141,7 +141,7 @@ const ChartWeightForHeight = (props: any): any => {
     <FlexCol>
       <FlexCol>
         <FlexColEnd>
-          <Pressable
+          <Pressable testID="growth-weight-chart-fullscreen"
             style={styles.fullScreenPressable}
             onPress={(): any =>
               fullScreenChart(chartTypes.WeightForHeight, obj)

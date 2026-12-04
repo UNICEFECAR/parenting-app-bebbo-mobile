@@ -11,7 +11,7 @@ const Tour = ({navigation}: Props):any => {
   return (
     <View>
       <Text>Tour</Text>
-      <Button
+      <Button testID="tour-continue"
         title="Go to Details"
         onPress={():any => navigation.navigate('ChildSetup')}
       />

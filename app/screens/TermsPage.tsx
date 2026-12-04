@@ -82,7 +82,7 @@ const TermsPage = ({ navigation }: Props): any => {
               <Heading1w style={{ color: "#fff", flexShrink: 1 }}>{t("tNcheader")}</Heading1w>
               </View>
               <ShiftFromTop5>
-                <Pressable
+                <Pressable testID="terms-page-back"
                   onPress={(): any => {
                     navigation.goBack();
                   }}

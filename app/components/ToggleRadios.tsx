@@ -33,7 +33,7 @@ const ToggleRadios = (props: any): any => {
           {options.map((item: (typeof options)[0], index: number) => {
             return (
               <RadioOuter key={index}>
-                <Pressable
+                <Pressable testID={`${props.testID ?? "radio-option"}-${item.unique_name ?? item.id}`}
                   style={{ flexDirection: "row" }}
                   onPress={(): any => {
                     setCheckedItem(item);

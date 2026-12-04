@@ -126,7 +126,7 @@ const BabyNotification = (): any => {
                   </View>
                 </FlexDirRow>
               </Flex5>
-              <TouchableHighlight
+              <TouchableHighlight testID="home-child-profile-notice"
                 underlayColor="transparent"
                 onPress={(): any => {
                   // if (isFutureDate(activeChild.birthDate)) {

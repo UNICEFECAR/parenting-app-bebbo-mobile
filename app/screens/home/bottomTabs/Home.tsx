@@ -786,7 +786,7 @@ const Home = ({ route: _route, navigation }: any): any => {
                     </FlexDirRow>
                     <ShiftFromTop20>
                       <SideSpacing25>
-                        <ButtonTertiary
+                        <ButtonTertiary testID="home-survey-open"
                           onPress={(): any => {
                             setModalVisible(true);
                           }}
@@ -817,7 +817,7 @@ const Home = ({ route: _route, navigation }: any): any => {
           <PopupOverlay>
             <ModalPopupContainer>
               <PopupCloseContainer>
-                <PopupClose
+                <PopupClose testID="home-survey-close"
                   onPress={(): any => {
                     setModalVisible(false);
                   }}
@@ -839,7 +839,7 @@ const Home = ({ route: _route, navigation }: any): any => {
                     ) : null}
                   </ModalPopupContent>
                   <FDirRow>
-                    <ButtonModal
+                    <ButtonModal testID="home-survey-submit"
                       onPress={async (): Promise<void> => {
                         setModalVisible(false);
                         if (!(await openMeasuredLink(surveyItem?.survey_feedback_link, SURVEY_SUBMIT, netInfo.isConnected))) Alert.alert("", t("generalError"));
