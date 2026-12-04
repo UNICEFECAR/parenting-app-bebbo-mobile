@@ -552,6 +552,17 @@ The exported iOS build can then be found in the `ios/build/` directory.
 
 > `xcodebuild` is included with Xcode and allows the iOS application to be archived and exported without manually using the Xcode UI.
 
+**Optional Crashlytics symbol upload:** Xcode generates **dSYM files** alongside
+an iOS archive. These map compiled code addresses to function names and source
+locations. Uploading them to Firebase Crashlytics makes crash reports readable
+and easier to investigate. Countries that do not need these uploads can set `BEBBO_SKIP_CRASHLYTICS_UPLOAD = YES` in their iOS app target's
+Xcode **Build Settings** as a user-defined setting for **Release**. Set it to
+`NO`, or leave it unset, to keep the existing upload behaviour. This is not an
+`env/.env` setting and does not disable Firebase or Crashlytics in the app.
+Your archive/export commands stay the same. See the
+[step-by-step target configuration](scripts/README.md#optional-ios-crashlytics-symbol-upload).
+
+
 > The committed `ExportOptions.plist` is configured for the Bebbo project's release-testing build and uses automatic signing. It includes the Bebbo Apple Developer Team ID.
 
 > Developers using their own Apple Developer account or team will need to update `ExportOptions.plist` with their own signing configuration, including their Apple Developer Team ID where required.
@@ -697,6 +708,10 @@ Jest tests are grouped by feature under [`app/__tests__/`](app/__tests__/README.
 including backup, profiles, content, navigation, notifications, and shared UI.
 Run them with `npm test -- --runInBand`, or pass a group path to run only that
 feature, for example `npm test -- --runInBand app/__tests__/backup`.
+
+JavaScript tooling checks also run through Jest. The remaining
+[build helpers](scripts/README.md) generate assets, configure builds, and inspect
+native packages. Device journey automation is maintained separately.
 
 ## UI automation test IDs
 

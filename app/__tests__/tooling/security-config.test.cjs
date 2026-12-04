@@ -1,4 +1,3 @@
-const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 test('Android wrapper cannot regress below the patched Gradle 9.9.1 baseline', () => {

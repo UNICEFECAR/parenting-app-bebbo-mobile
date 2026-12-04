@@ -1,6 +1,11 @@
 #!/usr/bin/env bash
 # Xcode archive post-action; use the archived app's own Firebase configuration.
 set -euo pipefail
+# Set this Xcode user-defined build setting to YES for targets without Crashlytics.
+if [[ "${BEBBO_SKIP_CRASHLYTICS_UPLOAD:-NO}" == "YES" ]]; then
+  echo 'Skipping Firebase symbol upload by target configuration'
+  exit 0
+fi
 if [[ "${CODE_SIGNING_ALLOWED:-YES}" == "NO" ]]; then
   echo 'Skipping Firebase upload for an unsigned verification archive'
   exit 0

@@ -17,6 +17,7 @@ rather than by the location of the implementation.
 | `shared-ui/` | Shared controls, layout, accessibility, rendering, test ID coverage |
 | `data-and-sync/` | Content sync, connectivity, persistence, migrations, diagnostics, taxonomy |
 | `integrations/` | Firebase bridges, authentication, analytics, event delivery, advertising consent |
+| `tooling/` | Build configuration, assets, dependencies, security, real D3 chart paths |
 
 Run the full application suite:
 
@@ -37,9 +38,17 @@ for a separate responsibility. Regression tests belong with the affected
 feature, even when they reproduce a bug spanning several implementation files.
 Do not duplicate a test across groups.
 
-The existing Jest discovery pattern includes all these folders. Tests in
-`scripts/__tests__/` check repository/build tooling and remain separate; run
-those JavaScript checks with `npm run test:tooling`.
+`npm test` runs both the React Native application tests and the Node-based
+tooling tests through Jest. Run just the tooling checks with
+`npm test -- --runInBand --selectProjects tooling`. The Node environment lets
+these checks exercise actual build helpers and chart libraries without native
+component mocks.
+
+Python checks for native packaging, iOS configuration, Maven dependency auditing,
+and Gradle retry behaviour remain in `scripts/__tests__/`. Run them with
+`python3 -m unittest discover -s scripts/__tests__ -p 'test_*.py' -v`.
+These checks validate native build artifacts and helpers; they do not drive
+devices or run app journeys.
 
 The old root `__tests__/App.test.tsx` was an unused starter template outside Jest's
 configured discovery paths. It rendered the native app without assertions and

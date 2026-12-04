@@ -11,9 +11,6 @@ on:
       configuration:
         default: primary
         type: string
-      smoke:
-        default: false
-        type: boolean
   workflow_dispatch:
     inputs:
       platform:
@@ -38,7 +35,6 @@ jobs:
       FLAVOR: ${{ inputs.flavour }}
       NATIVE_CONFIGURATION: ${{ inputs.configuration || 'primary' }}
       CI: 'true'
-      NATIVE_SMOKE: ${{ inputs.smoke || false }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
@@ -48,11 +44,6 @@ jobs:
       - run: npm ci --legacy-peer-deps
       - name: Prepare fake configuration for compile checks
         run: node scripts/ci-fixtures.cjs
-      - name: Enable public staging CMS for the Bebbo Dev device journey
-        if: inputs.platform == 'android' && inputs.flavour == 'bebboDev' && inputs.smoke && github.ref_name == 'RNSDKUpgrade-review-fixesnew'
-        run: |
-          sed -i 's|^apiUrlDevelop=.*|apiUrlDevelop=https://dev.bebbo.app/api|' env/.env.bebboDev
-          echo 'BEBBO_DEV_JOURNEY=true' >> "$GITHUB_ENV"
       - run: BUNDLE_PLATFORM=${{ inputs.platform }} npm run assets:check
       - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
         if: inputs.platform == 'android'
@@ -67,19 +58,19 @@ jobs:
         run: sdkmanager 'platforms;android-37.0' 'build-tools;37.0.0' 'ndk;27.1.12297006'
       - name: Verify unsafe Gradle version catalog values are rejected
         if: inputs.platform == 'android' && inputs.flavour == 'bebbo' && inputs.configuration != 'development'
-        run: python3 scripts/check-gradle-catalog-security.py --report "$RUNNER_TEMP/native-smoke/gradle-catalog-security.json"
+        run: python3 scripts/check-gradle-catalog-security.py --report "$RUNNER_TEMP/native-verification/gradle-catalog-security.json"
       - name: Verify dependency inventory scopes composite builds correctly
         if: inputs.platform == 'android' && inputs.flavour == 'bebbo' && inputs.configuration != 'development'
-        run: python3 scripts/check-gradle-inventory-scope.py --report "$RUNNER_TEMP/native-smoke/inventory-scope.json"
+        run: python3 scripts/check-gradle-inventory-scope.py --report "$RUNNER_TEMP/native-verification/inventory-scope.json"
       - name: Audit resolved runtime dependencies and selected Kotlin compiler
         if: inputs.platform == 'android' && inputs.flavour == 'bebbo' && inputs.configuration != 'development'
         working-directory: android
         run: |
           python3 ../scripts/run-gradle-with-retry.py ./gradlew -I ../scripts/android-dependency-inventory.gradle :app:reviewDependencyInventory \
-            -PreviewDependencyInventoryFile="$RUNNER_TEMP/native-smoke/dependency-inventory.json" \
+            -PreviewDependencyInventoryFile="$RUNNER_TEMP/native-verification/dependency-inventory.json" \
             -PunsignedVerification=true --no-daemon --max-workers=2
-          python3 ../scripts/audit-maven-dependencies.py "$RUNNER_TEMP/native-smoke/dependency-inventory.json" \
-            --report "$RUNNER_TEMP/native-smoke/maven-advisories.json"
+          python3 ../scripts/audit-maven-dependencies.py "$RUNNER_TEMP/native-verification/dependency-inventory.json" \
+            --report "$RUNNER_TEMP/native-verification/maven-advisories.json"
       - name: Verify notification permission requests run on the UI thread
         if: inputs.platform == 'android' && inputs.flavour == 'bebbo' && inputs.configuration != 'development'
         working-directory: android
@@ -110,7 +101,7 @@ jobs:
         shell: bash
         run: |
           bundle=$(python3 -c 'from pathlib import Path; files=list(Path("android/app/build/outputs/bundle").glob("**/*.aab")); assert len(files)==1, files; print(files[0])')
-          report="$RUNNER_TEMP/native-smoke"
+          report="$RUNNER_TEMP/native-verification"
           mkdir -p "$report"
           java -jar "$BUNDLETOOL_JAR" dump manifest --bundle="$bundle" --module=base > "$report/manifest.xml"
           apk=$(find android/app/build/outputs/apk -name '*.apk' -print -quit)
@@ -127,27 +118,13 @@ jobs:
             python3 scripts/check-android-bundle.py "$package" --expected-abis "$abis" --require-app-runtime \
               --manifest "$report/manifest.xml" --report "$report/packaging-$extension.json"
           done
-      - name: Enable emulator acceleration
-        if: inputs.platform == 'android' && inputs.smoke
-        run: sudo chmod 666 /dev/kvm
-      - name: Launch Android release on an emulator
-        if: inputs.platform == 'android' && inputs.smoke
-        uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2.38.0
-        with:
-          api-level: 35
-          target: google_apis
-          arch: x86_64
-          ram-size: 3072M
-          disable-animations: true
-          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -no-snapshot
-          script: bash scripts/android-startup-smoke.sh
-      - name: Preserve Android startup evidence
+      - name: Preserve Android build verification reports
         if: inputs.platform == 'android' && always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: native-smoke-evidence-${{ inputs.flavour }}-${{ inputs.configuration || 'primary' }}
+          name: native-verification-evidence-${{ inputs.flavour }}-${{ inputs.configuration || 'primary' }}
           path: |
-            ${{ runner.temp }}/native-smoke
+            ${{ runner.temp }}/native-verification
             node_modules/react-native-notify-kit/android/build/test-results/testReleaseUnitTest
           if-no-files-found: warn
       - uses: ruby/setup-ruby@b3aaceaef7e0ee231b499e7b5f49c03fc1d32199 # v1

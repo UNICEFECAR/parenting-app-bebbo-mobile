@@ -33,11 +33,9 @@
     "ios:merhabaBebek:archive": "FLAVOR=merhabaBebek xcodebuild -workspace ios/ParentBuddyApp.xcworkspace -scheme MerhabaBebek -configuration Release -sdk iphoneos -archivePath ios/build/MerhabaBebek.xcarchive archive",
     "ios:merhabaBebek:export": "xcodebuild -exportArchive -archivePath ios/build/MerhabaBebek.xcarchive -exportOptionsPlist ExportOptions.plist -exportPath ios/build",
     "debug": "open 'rndebugger://set-debugger-loc?host=localhost&port=8081'",
-    "GenerateBundleFile": "sh scripts/export-ios-bundle.sh",
     "assets:generate": "node scripts/vector-assets.cjs --generate",
     "assets:check": "node scripts/vector-assets.cjs",
-    "typecheck": "tsc --noEmit",
-    "test:tooling": "node --test scripts/__tests__/*.test.cjs"
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "@attarchi/react-native-lottie-splash-screen": "3.0.0",

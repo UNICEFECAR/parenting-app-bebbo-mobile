@@ -3,12 +3,6 @@ on:
   pull_request:
   push:
     branches: [RNSDKUpgrade-review-fixes, RNSDKUpgrade-review-fixesnew]
-    # Installed-device checks run in their own workflows.
-    paths-ignore:
-      - '.github/workflows/android-device-acceptance.yml'
-      - 'scripts/android-device-acceptance.py'
-      - '.github/workflows/ios-device-acceptance.yml'
-      - 'scripts/ios-acceptance.yml'
 permissions:
   contents: read
 concurrency:
@@ -33,7 +27,6 @@ jobs:
         run: bash scripts/scan-new-secrets.sh
       - run: npm ci --legacy-peer-deps
       - run: npm test -- --runInBand
-      - run: npm run test:tooling
       - run: python3 -m unittest discover -s scripts/__tests__ -p 'test_*.py' -v
       - run: npm run typecheck
       - run: npm run lint
@@ -73,7 +66,7 @@ jobs:
           node scripts/check-production-bundle.cjs /tmp/bebbo-bundle/app.bundle
       - name: Verify referenced native vector resources
         run: BUNDLE_PLATFORM=${{ matrix.platform }} npm run assets:check
-  native-smoke:
+  native-builds:
     strategy:
       fail-fast: false
       matrix:
@@ -83,7 +76,6 @@ jobs:
     with:
       flavour: ${{ matrix.flavour }}
       platform: ${{ matrix.platform }}
-      smoke: ${{ matrix.flavour == 'bebbo' || matrix.flavour == 'reraiUmntwana' || (matrix.flavour == 'bebboDev' && matrix.platform == 'android' && github.ref_name == 'RNSDKUpgrade-review-fixesnew') }}
   auxiliary-native:
     strategy:
       fail-fast: false

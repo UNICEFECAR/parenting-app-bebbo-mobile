@@ -46,7 +46,6 @@ Additional corrections:
 nvm use
 npm ci --legacy-peer-deps
 npm test -- --runInBand
-npm run test:tooling
 npm run typecheck
 npm run assets:check
 npm audit --audit-level=high

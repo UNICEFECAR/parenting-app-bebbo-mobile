@@ -85,12 +85,24 @@ class TargetPlistTests(unittest.TestCase):
         phases = dict(re.findall(
             r'^\s*([A-F0-9]{24}) /\* Configure application plist \*/ = \{(.*?)^\s*\};',
             project, re.S | re.M))
-        mappings = re.findall(
-            r'/\* (\w+) \*/ = \{\n\s*isa = PBXNativeTarget;[^}]+?buildPhases = \(\n\s*'
-            r'([A-F0-9]{24}) /\* Configure application plist', project)
-        self.assertEqual(len(mappings), 10)
-        for target, phase in mappings:
+        targets = re.findall(
+            r'^\t\t[A-F0-9]{24} /\* (.*?) \*/ = \{(.*?)^\t\t\};',
+            project, re.S | re.M)
+        applications = [(name, body) for name, body in targets
+                        if 'isa = PBXNativeTarget;' in body
+                        and 'productType = "com.apple.product-type.application";' in body]
+        self.assertEqual(len(applications), 10)
+        for target, body in applications:
             with self.subTest(target=target):
+                # Xcode can reorder object properties and put CocoaPods phases
+                # before the plist phase without changing the target mapping.
+                build_phases = re.search(r'buildPhases = \((.*?)\);', body, re.S)
+                self.assertIsNotNone(build_phases)
+                configured = [identifier for identifier in
+                              re.findall(r'[A-F0-9]{24}', build_phases.group(1))
+                              if identifier in phases]
+                self.assertEqual(len(configured), 1)
+                phase = configured[0]
                 env = {**os.environ, 'TARGET_NAME': target, 'SRCROOT': str(ROOT/'ios'), 'FLAVOR': ''}
                 selected = subprocess.check_output(['bash', '-c', 'source ios/.xcode.env; echo "$FLAVOR"'],
                                                    cwd=ROOT, env=env, text=True).strip()
