@@ -2734,6 +2734,28 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
+  - RNSpeech (1.4.4):
+    - hermes-engine
+    - RCTRequired
+    - RCTTypeSafety
+    - React-bridging
+    - React-Core
+    - React-Core-prebuilt
+    - React-debug
+    - React-Fabric
+    - React-featureflags
+    - React-graphics
+    - React-ImageManager
+    - React-jsi
+    - React-NativeModulesApple
+    - React-RCTFabric
+    - React-renderercss
+    - React-rendererdebug
+    - React-utils
+    - ReactCodegen
+    - ReactCommon/turbomodule/core
+    - ReactNativeDependencies
+    - Yoga
   - RNSVG (15.16.1):
     - hermes-engine
     - RCTRequired
@@ -2991,6 +3013,7 @@ DEPENDENCIES:
   - RNReanimated (from `../node_modules/react-native-reanimated`)
   - RNScreens (from `../node_modules/react-native-screens`)
   - RNShare (from `../node_modules/react-native-share`)
+  - "RNSpeech (from `../node_modules/@mhpdev/react-native-speech`)"
   - RNSVG (from `../node_modules/react-native-svg`)
   - RNWorklets (from `../node_modules/react-native-worklets`)
   - SocketRocket (from `build/rndeps-facades/SocketRocket`)
@@ -3280,6 +3303,8 @@ EXTERNAL SOURCES:
     :path: "../node_modules/react-native-screens"
   RNShare:
     :path: "../node_modules/react-native-share"
+  RNSpeech:
+    :path: "../node_modules/@mhpdev/react-native-speech"
   RNSVG:
     :path: "../node_modules/react-native-svg"
   RNWorklets:
@@ -3290,7 +3315,7 @@ EXTERNAL SOURCES:
     :path: build/rncore-facades/Yoga
 
 SPEC CHECKSUMS:
-  AppAuth: b19b479e4e20f31869ce3fc2302312dc3fce98b8
+  AppAuth: 5dec4b6a833eb0342b26bacbc5f3af694f71274a
   AppCheckCore: be8fce5469f68d7f6a29aa94b25f097409ff7fdc
   AsyncStorage: 53aec912b041c2a6da932333454c438875ec799c
   boost: 8502bfdc46e2804408af2e163049ece181009af4
@@ -3318,9 +3343,9 @@ SPEC CHECKSUMS:
   glog: 3cf7cb46f743c4bc758ae3e6d9c15bd1b4cfd6d4
   GoogleAppMeasurement: f2f676480e4c97936df934aa181bc29caea46975
   GoogleDataTransport: a24e58982ab3ba2f64d79613e027fe7f57e88539
-  GoogleSignIn: 6c0681460b202440022a4029ac0cbd71ef72068f
+  GoogleSignIn: 52f0c3c702ae6ff72fcbcf695a9f26c52f31dc4b
   GoogleUtilities: 7dc09b3fa9ecb5c2298b952313d14628b61b9da3
-  GTMAppAuth: d5a53b9611d30bb40d92293f72f12c3ac3a08321
+  GTMAppAuth: 66e839a30bb63acb109b8986a0c3f642d56d48fd
   GTMSessionFetcher: a6d2b2aa203485893d4511ff64642dc811f7c09f
   hermes-engine: 63c5db7d529c36335fada6582fd293ae2a105d77
   libavif: 84bbb62fb232c3018d6f1bab79beea87e35de7b7
@@ -3443,6 +3468,7 @@ SPEC CHECKSUMS:
   RNReanimated: 61460cb633e8f22b3049882003d193ee86a3897a
   RNScreens: 0d0a41df61832ddf83732e6a3ec8d537d5823758
   RNShare: 762aa7c1ca8060890f11e54aa29f6fd4e6312730
+  RNSpeech: 4e900ef6b6d90b5bb3dc8de4deb3370a84d8ba68
   RNSVG: 1cd168e4ccbfdc03ed7833209dbf212ee2e929ee
   RNWorklets: edcaee9cb9fe8445e208bc8abdff9842b9fc78c4
   SDWebImage: e9fc87c1aab89a8ab1bbd74eba378c6f53be8abf

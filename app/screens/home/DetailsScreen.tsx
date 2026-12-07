@@ -1,6 +1,7 @@
 import {useCommittedRef} from "../../customHooks/useCommittedRef";
 import {htmlTextAlign, appLayoutDirection, htmlListRenderers} from "../../localization/layoutDirection";
 import { returnToScreen } from "../../navigation/returnToScreen";
+import ArticleSpeechPlayer from "@components/ArticleSpeechPlayer";
 import ActivitiesCategories from "@components/ActivitiesCategories";
 import ArticleCategories from "@components/ArticleCategories";
 import FocusAwareStatusBar from "@components/FocusAwareStatusBar";
@@ -142,6 +143,7 @@ const DetailsScreen = ({ route, navigation }: any): any => {
   const favoritegames = useAppSelector(
     (state: any) => state.childData.childDataSet.favoritegames
   );
+  const speechLanguage = useAppSelector((state: any) => state.selectedCountry.luxonLocale || state.selectedCountry.languageCode);
   const { t } = useTranslation();
   const insets = useSafeAreaInsets();
   const [detailDataToUse, setDetailDataToUse] = useState<any>({});
@@ -939,6 +941,17 @@ const renderHtmlImage = ({ tnode }: any): any => {
               {detailDataToUse && detailDataToUse.title
                 ? highlightTitleSummary(addSpaceToHtml(highlightedTitle), true)
                 : null}
+
+              <ArticleSpeechPlayer
+                key={`${detailDataToUse?.id}-${speechLanguage}`}
+                title={detailDataToUse?.title}
+                summary={detailDataToUse?.summary}
+                body={detailDataToUse?.body}
+                language={speechLanguage}
+                active={videoIsFocused}
+                backgroundColor={newBackgroundColor}
+                borderColor={newHeaderColor}
+              />
 
               {detailDataToUse && detailDataToUse.summary
                 ? highlightTitleSummary(
