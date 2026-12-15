@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../../components/shared/accessibilityLabels';
 import UnderlinedText from "@components/shared/UnderlinedText";
 import {useNavigationBackHandler} from "../../customHooks/useNavigationBackHandler";
 import FocusAwareStatusBar from "@components/FocusAwareStatusBar";
@@ -194,7 +195,7 @@ const HealthCheckups = ({ navigation, route }: Props): any => {
         <PopupOverlay>
           <ModalPopupContainer>
             <PopupCloseContainer>
-              <PopupClose testID="health-help-close"
+              <PopupClose accessibilityLabel={accessibilityLabel(t, 'close')} accessibilityRole="button" testID="health-help-close"
                 onPress={(): any => {
                   setIsModalOpened("IsHCUModalOpened");
                 }}

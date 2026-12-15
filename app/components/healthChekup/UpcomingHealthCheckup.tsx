@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../shared/accessibilityLabels';
 import ProfileEditIcon from "@components/shared/ProfileEditIcon";
 import UnderlinedText from "@components/shared/UnderlinedText";
 import { MainContainer } from "@components/shared/Container";
@@ -269,7 +270,7 @@ const UpcomingHealthCheckup = (props: any): any => {
                       </ToolsHeadingView>
                     </View>
                     <View style={styles.pressableOuterView}>
-                      <Pressable testID={`health-upcoming-${item.id}-edit-reminder`}
+                      <Pressable accessibilityLabel={accessibilityLabel(t, 'vcEditReminderHeading')} accessibilityRole="button" accessibilityState={{disabled: isFutureDate(activeChild?.birthDate)}} testID={`health-upcoming-${item.id}-edit-reminder`}
                         disabled={isFutureDate(activeChild?.birthDate)}
                         onPress={(): any => {
                           navigation.navigate("AddReminder", {
@@ -317,7 +318,7 @@ const UpcomingHealthCheckup = (props: any): any => {
             item?.vaccination_ends > childAgeIndays ? (
               item?.growthMeasures?.uuid ? (
                 <ShiftFromTopBottom10>
-                  <Pressable testID={`health-upcoming-${item.id}-edit`}
+                  <Pressable accessibilityLabel={accessibilityLabel(t, 'hcEditHeaderTitle')} accessibilityRole="button" testID={`health-upcoming-${item.id}-edit`}
                     onPress={(): any => {
                       console.log("pressable called");
                       navigation.navigate("AddChildHealthCheckup", {

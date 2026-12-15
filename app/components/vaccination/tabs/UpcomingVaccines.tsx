@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../../shared/accessibilityLabels';
 import ProfileEditIcon from "@components/shared/ProfileEditIcon";
 import { MainContainer } from "@components/shared/Container";
 import { FDirRowStart } from "@components/shared/FlexBoxStyle";
@@ -132,7 +133,7 @@ const UpcomingVaccines = (props: any): any => {
           </View>
           <View style={styles.toolsIconOuterView}>
             {v.isMeasured ? (
-              <Pressable testID={`vaccine-upcoming-${item.periodID}-${v.uuid}-edit`}
+              <Pressable accessibilityLabel={accessibilityLabel(t, 'editVcTitle')} accessibilityRole="button" testID={`vaccine-upcoming-${item.periodID}-${v.uuid}-edit`}
                 onPress={(): any =>
                   navigation.navigate("AddChildVaccination", {
                     headerTitle: t("editVcTitle"),
@@ -161,7 +162,7 @@ const UpcomingVaccines = (props: any): any => {
             }}
           >
             <ToolsIconView>
-              <ToolsHeadPress testID={`vaccine-upcoming-${item.periodID}-expand`}
+              <ToolsHeadPress accessibilityLabel={accessibilityLabel(t, 'a11yVaccinationPeriod', {title: item.periodName || ''})} accessibilityRole="button" accessibilityState={{expanded: isOpen}} testID={`vaccine-upcoming-${item.periodID}-expand`}
                 onPress={(): any => {
                   setIsOpen(!isOpen);
                 }}
@@ -245,7 +246,7 @@ const UpcomingVaccines = (props: any): any => {
                         </ToolsHeadingView>
                       </View>
                       <View style={styles.toolsIconOuterView}>
-                        <Pressable testID={`vaccine-upcoming-${item.periodID}-edit-reminder`}
+                        <Pressable accessibilityLabel={accessibilityLabel(t, 'vcEditReminderHeading')} accessibilityRole="button" testID={`vaccine-upcoming-${item.periodID}-edit-reminder`}
                           onPress={(): any => {
                             navigation.navigate("AddReminder", {
                               reminderType: "vaccine", // from remiderType

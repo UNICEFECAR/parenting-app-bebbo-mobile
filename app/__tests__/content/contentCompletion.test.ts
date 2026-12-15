@@ -1,6 +1,9 @@
 import {store} from '../../../App';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import {onHomeapiSuccess, updateIncrementalSyncDT} from '../../services/commonApiService';
+import {Alert} from 'react-native';
+import LocalNotifications from '../../services/LocalNotifications';
+import {userRealmCommon} from '../../database/dbquery/userRealmCommon';
 
 jest.mock('@assets/translations/appOfflineData/getDataToStore', () => ({__esModule: true, default: jest.fn(), getAllDataOnRetryToStore: jest.fn()}));
 jest.mock('@react-native-async-storage/async-storage', () => ({setItem: jest.fn()}));
@@ -11,13 +14,17 @@ jest.mock('../../instances', () => ({appConfig: {apiConfig: {
   videoArticles: 'video-articles', faqs: 'faqs', archive: 'archive',
 }}}));
 jest.mock('../../database/dbquery/dataRealmCommon', () => ({dataRealmCommon: {}}));
-jest.mock('../../database/dbquery/userRealmCommon', () => ({userRealmCommon: {}}));
+jest.mock('../../database/dbquery/userRealmCommon', () => ({userRealmCommon: {verifyFavorites: jest.fn()}}));
 jest.mock('../../services/axiosService', () => ({}));
 jest.mock('../../services/LocalNotifications', () => ({cancelAllReminderLocalNotification: jest.fn()}));
 jest.mock('../../services/childCRUD', () => ({}));
-jest.mock('../../redux/reducers/articlesSlice', () => ({}));
+jest.mock('../../redux/reducers/articlesSlice', () => ({
+  setDailyArticleGamesCategory: (payload: any) => ({type: 'daily', payload}),
+  setShowedDailyDataCategory: (payload: any) => ({type: 'shown', payload}),
+}));
 jest.mock('../../redux/reducers/childSlice', () => ({
   setDownloadedBufferAgeBracket: (payload: any) => ({type: 'bufferCoverage', payload}),
+  setchatBotData: (payload: any) => ({type: 'chat', payload}),
 }));
 jest.mock('../../redux/reducers/notificationSlice', () => ({
   setAllNotificationData: (payload: any) => ({type: 'notifications', payload}),
@@ -43,6 +50,33 @@ beforeEach(() => {
 function finish(prevPage: string) {
   return onHomeapiSuccess([], dispatch, {reset: jest.fn()}, 'en', prevPage, {}, [], 'new-version', true, true, false);
 }
+
+test.each([true, false])('post-import completion preserves restored manual alarms when CMS refresh succeeds: %s', async complete => {
+  jest.mocked(userRealmCommon.verifyFavorites).mockResolvedValue('success');
+  const alert = jest.spyOn(Alert, 'alert').mockImplementation(() => undefined);
+  try {
+    (store.getState as jest.Mock).mockReturnValue({
+      failedOnloadApiObjReducer: {errorObj: complete ? [] : [failed]},
+      utilsData: {taxonomy: {allTaxonomyData: ''}},
+    });
+    const navigation = {reset: jest.fn()};
+    await onHomeapiSuccess([], dispatch, navigation, 'en', 'ImportScreen', {}, [], undefined, false, false, false);
+    expect(LocalNotifications.cancelAllReminderLocalNotification).not.toHaveBeenCalled();
+    expect(dispatch).toHaveBeenCalledWith({type: 'notificationGeneration', payload: {
+      generateFlag: true, generateType: 'add', childuuid: 'all',
+    }});
+    expect(alert).toHaveBeenCalledWith(expect.anything(), expect.anything(), expect.any(Array), {cancelable: false});
+    const buttons = alert.mock.calls[0][2]!;
+    await buttons[0].onPress!();
+    expect(navigation.reset).toHaveBeenCalledWith({index: 0, routes: [{name: 'HomeDrawerNavigator'}]});
+  } finally {alert.mockRestore();}
+});
+
+test('country/language changes retain their existing reminder cancellation', async () => {
+  jest.mocked(userRealmCommon.verifyFavorites).mockResolvedValue('success');
+  await finish('CountryLangChange');
+  expect(LocalNotifications.cancelAllReminderLocalNotification).toHaveBeenCalledTimes(1);
+});
 
 test.each([undefined, null, ''])('no-change responses without a cursor (%s) preserve saved cursors', async datetime => {
   const responses = ['articles', 'activities', 'video-articles', 'faqs', 'archive'].map(apiEndpoint => ({

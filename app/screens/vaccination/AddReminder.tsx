@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../../components/shared/accessibilityLabels';
 import {useNavigationBackHandler} from "../../customHooks/useNavigationBackHandler";
 import {
   HEALTH_CHECKUP_REMINDER_SET,
@@ -679,7 +680,7 @@ const AddReminder = ({ route, navigation }: Props): any => {
         ]}
       >
         <HeaderIconView>
-          <HeaderIconPress testID="reminder-back" onPress={navigation.goBack}>
+          <HeaderIconPress accessibilityLabel={accessibilityLabel(t, 'a11yBack')} accessibilityRole="button" testID="reminder-back" onPress={navigation.goBack}>
             <IconML
               name="ic_back"
               color="#000"
@@ -698,7 +699,7 @@ const AddReminder = ({ route, navigation }: Props): any => {
           <HeaderActionView
             style={styles.headerActionStyle}
           >
-            <Pressable testID="reminder-delete-open"
+            <Pressable accessibilityLabel={accessibilityLabel(t, 'a11yDeleteReminder')} accessibilityRole="button" testID="reminder-delete-open"
               style={styles.pressableStyle}
               onPress={() => setModalVisible(true)}
             >
@@ -857,7 +858,7 @@ const AddReminder = ({ route, navigation }: Props): any => {
           <PopupOverlay>
             <ModalPopupContainer>
               <PopupCloseContainer>
-                <PopupClose testID="reminder-delete-close"
+                <PopupClose accessibilityLabel={accessibilityLabel(t, 'close')} accessibilityRole="button" testID="reminder-delete-close"
                   onPress={() =>
                     setModalVisible(false)
                   }

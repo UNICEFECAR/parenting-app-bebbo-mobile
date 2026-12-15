@@ -1,3 +1,4 @@
+import {accessibilityLabel} from './shared/accessibilityLabels';
 import UnderlinedText from "@components/shared/UnderlinedText";
 import Icon from "@components/shared/Icon";
 import { useNavigation } from "@react-navigation/native";
@@ -270,7 +271,7 @@ const NotificationItem = (props: any): any => {
 
                 <NotifAction>
                   {isDeleteEnabled === true ? (
-                    <FormOuterCheckbox testID={`notification-${notificationId}-select`}
+                    <FormOuterCheckbox accessibilityLabel={accessibilityLabel(t, 'a11ySelectNotification')} accessibilityRole="checkbox" accessibilityState={{checked: toggleCheckBox}} testID={`notification-${notificationId}-select`}
                       onPress={(): any => {
                         setToggleCheckBox(!toggleCheckBox);
                         props.onItemChecked(item, !toggleCheckBox);
@@ -294,7 +295,7 @@ const NotificationItem = (props: any): any => {
                         renderer={renderers.ContextMenu}
                         style={styles.menuView}
                       >
-                        <MenuTrigger testID={`notification-${notificationId}-menu`}>
+                        <MenuTrigger accessibilityLabel={accessibilityLabel(t, 'a11yNotificationMenu')} accessibilityRole="button" testID={`notification-${notificationId}-menu`}>
                           <Icon name={"ic_kebabmenu"} size={25} color="#000" />
                         </MenuTrigger>
                         <MenuOptions
@@ -400,7 +401,7 @@ const NotificationItem = (props: any): any => {
 
               <NotifAction>
                 {isDeleteEnabled === true ? (
-                  <FormOuterCheckbox testID={`notification-${notificationId}-select`}
+                  <FormOuterCheckbox accessibilityLabel={accessibilityLabel(t, 'a11ySelectNotification')} accessibilityRole="checkbox" accessibilityState={{checked: toggleCheckBox}} testID={`notification-${notificationId}-select`}
                     onPress={(): any => {
                       setToggleCheckBox(!toggleCheckBox);
                       props.onItemChecked(item, !toggleCheckBox);
@@ -424,7 +425,7 @@ const NotificationItem = (props: any): any => {
                       renderer={renderers.ContextMenu}
                       style={styles.menuView}
                     >
-                      <MenuTrigger testID={`notification-${notificationId}-menu`}>
+                      <MenuTrigger accessibilityLabel={accessibilityLabel(t, 'a11yNotificationMenu')} accessibilityRole="button" testID={`notification-${notificationId}-menu`}>
                         <Icon name={"ic_kebabmenu"} size={25} color="#000" />
                       </MenuTrigger>
                       <MenuOptions
@@ -533,7 +534,7 @@ const NotificationItem = (props: any): any => {
 
               <NotifAction>
                 {isDeleteEnabled === true ? (
-                  <FormOuterCheckbox testID={`notification-${notificationId}-select`}
+                  <FormOuterCheckbox accessibilityLabel={accessibilityLabel(t, 'a11ySelectNotification')} accessibilityRole="checkbox" accessibilityState={{checked: toggleCheckBox}} testID={`notification-${notificationId}-select`}
                     onPress={(): any => {
                       setToggleCheckBox(!toggleCheckBox);
                       props.onItemChecked(item, !toggleCheckBox);
@@ -557,7 +558,7 @@ const NotificationItem = (props: any): any => {
                       renderer={renderers.ContextMenu}
                       style={styles.menuView}
                     >
-                      <MenuTrigger testID={`notification-${notificationId}-menu`}>
+                      <MenuTrigger accessibilityLabel={accessibilityLabel(t, 'a11yNotificationMenu')} accessibilityRole="button" testID={`notification-${notificationId}-menu`}>
                         <Icon name={"ic_kebabmenu"} size={25} color="#000" />
                       </MenuTrigger>
                       <MenuOptions
@@ -663,7 +664,7 @@ const NotificationItem = (props: any): any => {
 
                 <NotifAction>
                   {isDeleteEnabled === true ? (
-                    <FormOuterCheckbox testID={`notification-${notificationId}-select`}
+                    <FormOuterCheckbox accessibilityLabel={accessibilityLabel(t, 'a11ySelectNotification')} accessibilityRole="checkbox" accessibilityState={{checked: toggleCheckBox}} testID={`notification-${notificationId}-select`}
                       onPress={(): any => {
                         setToggleCheckBox(!toggleCheckBox);
                         props.onItemChecked(item, !toggleCheckBox);
@@ -687,7 +688,7 @@ const NotificationItem = (props: any): any => {
                         renderer={renderers.ContextMenu}
                         style={styles.menuView}
                       >
-                        <MenuTrigger testID={`notification-${notificationId}-menu`}>
+                        <MenuTrigger accessibilityLabel={accessibilityLabel(t, 'a11yNotificationMenu')} accessibilityRole="button" testID={`notification-${notificationId}-menu`}>
                           <Icon name={"ic_kebabmenu"} size={25} color="#000" />
                         </MenuTrigger>
                         <MenuOptions
@@ -789,7 +790,7 @@ const NotificationItem = (props: any): any => {
 
                 <NotifAction>
                   {isDeleteEnabled === true ? (
-                    <FormOuterCheckbox testID={`notification-${notificationId}-select`}
+                    <FormOuterCheckbox accessibilityLabel={accessibilityLabel(t, 'a11ySelectNotification')} accessibilityRole="checkbox" accessibilityState={{checked: toggleCheckBox}} testID={`notification-${notificationId}-select`}
                       onPress={(): any => {
                         setToggleCheckBox(!toggleCheckBox);
                         props.onItemChecked(item, !toggleCheckBox);
@@ -813,7 +814,7 @@ const NotificationItem = (props: any): any => {
                         renderer={renderers.ContextMenu}
                         style={styles.menuView}
                       >
-                        <MenuTrigger testID={`notification-${notificationId}-menu`}>
+                        <MenuTrigger accessibilityLabel={accessibilityLabel(t, 'a11yNotificationMenu')} accessibilityRole="button" testID={`notification-${notificationId}-menu`}>
                           <Icon name={"ic_kebabmenu"} size={25} color="#000" />
                         </MenuTrigger>
                         <MenuOptions
@@ -915,7 +916,7 @@ const NotificationItem = (props: any): any => {
 
               <NotifAction>
                 {isDeleteEnabled === true ? (
-                  <FormOuterCheckbox testID={`notification-${notificationId}-select`}
+                  <FormOuterCheckbox accessibilityLabel={accessibilityLabel(t, 'a11ySelectNotification')} accessibilityRole="checkbox" accessibilityState={{checked: toggleCheckBox}} testID={`notification-${notificationId}-select`}
                     onPress={(): any => {
                       setToggleCheckBox(!toggleCheckBox);
                       props.onItemChecked(item, !toggleCheckBox);
@@ -939,7 +940,7 @@ const NotificationItem = (props: any): any => {
                       renderer={renderers.ContextMenu}
                       style={styles.menuView}
                     >
-                      <MenuTrigger testID={`notification-${notificationId}-menu`}>
+                      <MenuTrigger accessibilityLabel={accessibilityLabel(t, 'a11yNotificationMenu')} accessibilityRole="button" testID={`notification-${notificationId}-menu`}>
                         <Icon name={"ic_kebabmenu"} size={25} color="#000" />
                       </MenuTrigger>
                       <MenuOptions

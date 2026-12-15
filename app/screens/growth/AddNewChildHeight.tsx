@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../../components/shared/accessibilityLabels';
 import FocusAwareStatusBar from "@components/FocusAwareStatusBar";
 import Ruler from "@components/Ruler";
 import {
@@ -125,7 +126,7 @@ const AddNewChildHeight = ({ navigation, route }: Props): any => {
         <PopupOverlay>
           <ModalPopupContainer>
             <PopupCloseContainer>
-              <PopupClose testID="height-help-close"
+              <PopupClose accessibilityLabel={accessibilityLabel(t, 'close')} accessibilityRole="button" testID="height-help-close"
                 onPress={(): any => {
                   setIsModalOpened("IsHeightModalOpened");
                 }}
@@ -161,7 +162,7 @@ const AddNewChildHeight = ({ navigation, route }: Props): any => {
           ]}
         >
           <HeaderIconView>
-            <HeaderIconPress testID="height-back"
+            <HeaderIconPress accessibilityLabel={accessibilityLabel(t, 'a11yBack')} accessibilityRole="button" testID="height-back"
               onPress={(): any => {
                 navigation.goBack();
               }}

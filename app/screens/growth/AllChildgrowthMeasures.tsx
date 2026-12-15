@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../../components/shared/accessibilityLabels';
 import FocusAwareStatusBar from "@components/FocusAwareStatusBar";
 import ActiveChildMeasureTimeline from "@components/growth/ActiveChildMeasureTimeline";
 import {
@@ -52,7 +53,7 @@ const AllChildgrowthMeasures = ({ navigation }: any): any => {
           ]}
         >
           <HeaderIconView>
-            <HeaderIconPress testID="growth-history-back"
+            <HeaderIconPress accessibilityLabel={accessibilityLabel(t, 'a11yBack')} accessibilityRole="button" testID="growth-history-back"
               onPress={(): any => {
                 navigation.goBack();
               }}

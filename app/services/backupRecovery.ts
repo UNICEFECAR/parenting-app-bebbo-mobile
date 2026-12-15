@@ -4,6 +4,7 @@ import {backupRuntime, BackupPreferences} from './backupRuntime';
 import {cleanupRestorePhotos, photoPath, preferenceKeys, validatePreferences} from './backupSnapshot';
 import {validateBackupChildren} from './backupFormat';
 import * as RNFS from '@dr.pogodin/react-native-fs';
+import LocalNotifications from './LocalNotifications';
 const JOURNAL = '__backup_restore_v1';
 type State = {children: any[]; settings: Record<string,string>; preferences: BackupPreferences};
 type Journal = {version: 1; direction: 'forward' | 'rollback'; before: State; after: State};
@@ -46,7 +47,18 @@ export async function recoverPendingBackup(rollback = false): Promise<void> {
     const data = await dataRealmCommon.openRealm();
     if (!data) throw new Error('Restore storage unavailable');
     const row = data.objects<{key:string;value:string}>('ConfigSettings').filtered('key == $0',JOURNAL)[0];
-    if (!row) {const user=await userRealmCommon.openRealm(); if(user) await cleanupRestorePhotos(JSON.parse(JSON.stringify(user.objects('ChildEntity')))).catch(()=>{}); return;}
+    if (!row) {
+      const user = await userRealmCommon.openRealm();
+      if (user) {
+        const children = JSON.parse(JSON.stringify(user.objects('ChildEntity')));
+        // Also repair profiles restored by an earlier app run/version.
+        if (await LocalNotifications.restoreChildReminderNotifications(children.map((child: any) => child.uuid))) {
+          await backupRuntime().regenerateReminders();
+        }
+        await cleanupRestorePhotos(children).catch(()=>{});
+      }
+      return;
+    }
     const j: Journal = JSON.parse(row.value);
     if (j.version !== 1 || !['forward','rollback'].includes(j.direction)) throw new Error('Restore recovery journal is invalid');
     if (rollback) {j.direction='rollback'; writeJournal(data,j);}
@@ -58,6 +70,13 @@ export async function recoverPendingBackup(rollback = false): Promise<void> {
     user.write(()=>{user.deleteAll(); children.forEach(c=>user.create('ChildEntity',c,'modified'));});
     // Persist Redux before clearing the journal. If this fails, replay on restart.
     await backupRuntime().applyFlags(target.preferences);
+    // Keep the journal until reminder eligibility is persisted too. Rollback
+    // uses its own committed profiles, never the abandoned restore selection.
+    const childIds = children.map(child => child.uuid);
+    const removedIds = [...new Set([...j.before.children, ...j.after.children]
+      .map(child => child.uuid).filter(id => !childIds.includes(id)))];
+    await LocalNotifications.restoreChildReminderNotifications(childIds, removedIds);
+    await backupRuntime().regenerateReminders();
     data.write(()=>{
       for (const key of preferenceKeys) {
         data.delete(data.objects('ConfigSettings').filtered('key == $0',key));

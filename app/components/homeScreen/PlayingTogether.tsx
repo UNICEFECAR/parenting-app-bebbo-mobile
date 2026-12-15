@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../shared/accessibilityLabels';
 import { BgActivityTint } from "@components/shared/BackgroundColors";
 import { ButtonActivity, ButtonText } from "@components/shared/ButtonGlobal";
 import { MainContainer } from "@components/shared/Container";
@@ -29,7 +30,7 @@ const PlayingTogether = (): any => {
             <MainContainer>
               <FeatureBox>
                 <FlexDirRow>
-                  <Pressable testID="home-activities-heading"
+                  <Pressable accessibilityLabel={accessibilityLabel(t, 'homeScreenptHeader')} accessibilityRole="button" testID="home-activities-heading"
                     onPress={(): any => navigation.navigate("Activities")}
                   >
                     <FeatureImageBox>

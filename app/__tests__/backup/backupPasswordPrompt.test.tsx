@@ -1,6 +1,9 @@
+import type {TFunction} from 'i18next';
+import en from '../../instances/bebboDev/assets/locale/en';
+import {confirmBackupReplacement} from '../../services/confirmBackupReplacement';
 import React from 'react';
 import TestRenderer,{act} from 'react-test-renderer';
-import {AppState, TextInput, Modal, ActivityIndicator, Text} from 'react-native';
+import {Alert, AppState, TextInput, Modal, ActivityIndicator, Text} from 'react-native';
 import BackupPasswordPrompt from '../../components/BackupPasswordPrompt';
 import {BackupPasswordResult, requestBackupPassword, setBackupOperationBusy} from '../../services/backupPassword';
 import {getBackupPreview, holdBackupPreview, clearBackupPreviews} from '../../services/backupPreview';
@@ -9,6 +12,8 @@ import OverlayLoadingComponent from '../../components/OverlayLoadingComponent';
 jest.mock('react-i18next',()=>({useTranslation:()=>({t:(_key:string,options:any)=>options?.defaultValue||_key})}));
 jest.mock('react-native-aes-crypto',()=>({}));
 jest.mock('react-native-safe-area-context',()=>({SafeAreaView:require('react-native').View}));
+
+describe('Backup passphrase prompt', () => {
 let view:TestRenderer.ReactTestRenderer,change:(value:string)=>void;
 beforeEach(()=>{jest.spyOn(AppState,'addEventListener').mockImplementation((_type,handler:any)=>{change=handler;return {remove:jest.fn()};});act(()=>{view=TestRenderer.create(<BackupPasswordPrompt/>);});});
 afterEach(()=>{act(()=>view.unmount());setBackupOperationBusy(false);clearBackupPreviews();jest.restoreAllMocks();});
@@ -141,4 +146,35 @@ test('visibility controls preserve values, work independently and reset when reo
  expect(fields()).toHaveLength(1);
  expect(fields()[0].props.secureTextEntry).toBe(true);
  expect(fields()[0].props.value).toBe('');
+});
+});
+
+describe('Backup preview lifecycle', () => {
+afterEach(()=>{clearBackupPreviews();jest.restoreAllMocks();});
+test('navigation handle contains no child data and only the current preview can be read',()=>{
+ const data={children:[{name:'Synthetic private name'}],photos:{one:'private bytes'}};const first=holdBackupPreview(data);expect(first).not.toContain('Synthetic');expect(getBackupPreview(first)).toBe(data);holdBackupPreview([]);expect(()=>getBackupPreview(first)).toThrow('expired');
+});
+test('expired or explicitly cleared previews cannot restore anything',()=>{
+ jest.spyOn(Date,'now').mockReturnValue(0);const id=holdBackupPreview([]);jest.mocked(Date.now).mockReturnValue(31*60*1000);expect(()=>getBackupPreview(id)).toThrow('expired');const fresh=holdBackupPreview([]);clearBackupPreviews();expect(()=>getBackupPreview(fresh)).toThrow('expired');
+});
+test('an obsolete navigation handle cannot discard a newer valid preview',()=>{
+ const stale=holdBackupPreview(['old']),current=holdBackupPreview(['current']);
+ expect(()=>getBackupPreview(stale)).toThrow('expired');
+ clearBackupPreviews(stale);
+ expect(getBackupPreview(current)).toEqual(['current']);
+});
+});
+
+describe('Backup replacement confirmation', () => {
+const t = (key: string) => en.translation[key as keyof typeof en.translation] ?? key;
+afterEach(() => jest.restoreAllMocks());
+test.each(['cancel', 'dismiss', 'confirm'])('replacement requires the explicit confirm action (%s)', async action => {
+  jest.spyOn(Alert, 'alert').mockImplementation((_title, message, buttons, options) => {
+    expect(message).toContain('replaces all child and pregnancy profiles');
+    expect(message).toContain('does not merge');
+    if (action === 'dismiss') options?.onDismiss?.();
+    else buttons?.[action === 'confirm' ? 1 : 0].onPress?.();
+  });
+  await expect(confirmBackupReplacement(t as unknown as TFunction)).resolves.toBe(action === 'confirm');
+});
 });

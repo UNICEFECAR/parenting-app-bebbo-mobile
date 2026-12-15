@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../components/shared/accessibilityLabels';
 import ProfileEditIcon from "@components/shared/ProfileEditIcon";
 import {useCommittedRef} from "../customHooks/useCommittedRef";
 import { ButtonLeadingPlusLabel } from "@components/shared/ButtonGlobal";
@@ -254,7 +255,7 @@ const ChildSetupList = ({ navigation }: Props): any => {
         </ChildColArea1>
         <ChildColArea2>
           {childList.length > 1 ? (
-            <TouchableHighlight testID={`child-setup-delete-${data.uuid}`}
+            <TouchableHighlight accessibilityLabel={accessibilityLabel(t, 'a11yDeleteChild', {name: data.childName || ''})} accessibilityRole="button" testID={`child-setup-delete-${data.uuid}`}
               style={styles.touchableRight}
               underlayColor="transparent"
               onPress={(): any => {
@@ -266,7 +267,7 @@ const ChildSetupList = ({ navigation }: Props): any => {
               </ChildListAction>
             </TouchableHighlight>
           ) : null}
-          <TouchableHighlight testID={`child-setup-edit-${data.uuid}`}
+          <TouchableHighlight accessibilityLabel={accessibilityLabel(t, 'a11yEditChild', {name: data.childName || ''})} accessibilityRole="button" testID={`child-setup-edit-${data.uuid}`}
             style={styles.touchableLeft}
             underlayColor="transparent"
             onPress={(): any => editRecord(data)}

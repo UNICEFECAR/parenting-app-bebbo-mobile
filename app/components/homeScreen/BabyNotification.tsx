@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../shared/accessibilityLabels';
 import ProfileEditIcon from "@components/shared/ProfileEditIcon";
 import { BgSecondary } from "@components/shared/BackgroundColors";
 import { MainContainer } from "@components/shared/Container";
@@ -126,7 +127,7 @@ const BabyNotification = (): any => {
                   </View>
                 </FlexDirRow>
               </Flex5>
-              <TouchableHighlight testID="home-child-profile-notice"
+              <TouchableHighlight accessibilityLabel={accessibilityLabel(t, 'a11yEditChild', {name: activeChild?.childName || ''})} accessibilityRole="button" testID="home-child-profile-notice"
                 underlayColor="transparent"
                 onPress={(): any => {
                   // if (isFutureDate(activeChild.birthDate)) {

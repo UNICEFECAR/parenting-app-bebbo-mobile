@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../../shared/accessibilityLabels';
 import ProfileEditIcon from "@components/shared/ProfileEditIcon";
 import {
   ButtonContainerAuto,
@@ -122,7 +123,7 @@ const PreviousVaccines = (props: any): any => {
           <View style={styles.toolsIconOuterView}>
             <ToolsIconView1>
               {v.isMeasured ? (
-                <Pressable testID={`vaccine-previous-${item.periodID}-${v.uuid}-edit`}
+                <Pressable accessibilityLabel={accessibilityLabel(t, 'editVcTitle')} accessibilityRole="button" testID={`vaccine-previous-${item.periodID}-${v.uuid}-edit`}
                   onPress={(): any =>
                     navigation1.navigate("AddChildVaccination", {
                       headerTitle: t("editVcTitle"),

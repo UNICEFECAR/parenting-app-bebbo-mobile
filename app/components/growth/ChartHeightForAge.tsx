@@ -1,3 +1,5 @@
+import {useTranslation} from 'react-i18next';
+import {accessibilityLabel} from '../shared/accessibilityLabels';
 import { appConfig } from "../../instances";
 import {
   FlexCol,
@@ -38,6 +40,7 @@ const styles = StyleSheet.create({
   },
 });
 const ChartHeightForAge = (props: any): any => {
+  const {t} = useTranslation();
   const themeContext = useContext(ThemeContext);
   const headerColor = themeContext?.colors.CHILDGROWTH_COLOR;
   const backgroundColor = themeContext?.colors.CHILDGROWTH_TINTCOLOR;
@@ -138,7 +141,7 @@ const ChartHeightForAge = (props: any): any => {
     <FlexCol>
       <FlexCol>
         <FlexRowEnd>
-          <Pressable testID="growth-height-chart-fullscreen"
+          <Pressable accessibilityLabel={accessibilityLabel(t, 'a11yFullscreenChart')} accessibilityRole="button" testID="growth-height-chart-fullscreen"
             style={styles.fullScreenPressable}
             onPress={(): any => fullScreenChart(chartTypes.HeightForAge, obj)}
           >

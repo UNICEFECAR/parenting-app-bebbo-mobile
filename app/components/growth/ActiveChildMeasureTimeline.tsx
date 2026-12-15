@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../shared/accessibilityLabels';
 import ProfileEditIcon from "@components/shared/ProfileEditIcon";
 import {
   FDirRow,
@@ -140,7 +141,7 @@ const ActiveChildMeasureTimeline = (props: any): any => {
               </FlexFDirRowSpace>
             </Flex2>
             <Flex1>
-              <Pressable testID={`growth-history-edit-${rowData.uuid || rowData.dateToMilis}`}
+              <Pressable accessibilityLabel={accessibilityLabel(t, 'growthScreeneditNewBtntxt')} accessibilityRole="button" testID={`growth-history-edit-${rowData.uuid || rowData.dateToMilis}`}
                 onPress={(): any => {
                   navigation.navigate("AddNewChildgrowth", {
                     headerTitle: t("growthScreeneditNewBtntxt"),

@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../../components/shared/accessibilityLabels';
 import {useLandscapeChart} from "../../customHooks/useLandscapeChart";
 import FocusAwareStatusBar from "@components/FocusAwareStatusBar";
 import GrowthChart, { chartTypes } from "@components/growth/GrowthChart";
@@ -54,7 +55,7 @@ export const ChartFullScreen = ({ route, navigation }: Props): any => {
             <MainContainer style={styles.mainContainer}>
               <FlexFDirRowSpace>
                 <Heading2>{chartHeading.title}</Heading2>
-                <Pressable testID="growth-chart-fullscreen-close"
+                <Pressable accessibilityLabel={accessibilityLabel(t, 'close')} accessibilityRole="button" testID="growth-chart-fullscreen-close"
                   style={styles.padding12}
                   onPress={(): any => closeFullScreen()}
                 >

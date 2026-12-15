@@ -1,3 +1,6 @@
+import {getCountryAppStoreUrl} from '../../services/countryAppStoreUrl';
+import {accessibilityLabel} from '../../components/shared/accessibilityLabels';
+import CountryAppAlert from "@components/shared/CountryAppAlert";
 import {useCommittedRef} from "../../customHooks/useCommittedRef";
 // import { localization } from '@dynamicImportsClass/dynamicImports';
 import CountryItem from "@components/CountryItem";
@@ -30,6 +33,7 @@ const CountrySelection = (props: any): any => {
   const headerColor = themeContext?.colors.PRIMARY_REDESIGN_COLOR;
   const dispatch = useAppDispatch();
   const [country, setCountry] = useState<any>();
+  const [countryAppUpdate, setCountryAppUpdate] = useState<any>(null);
   const [language, setSelectedLanguage] = useState<any>(null);
   const [luxonLanLocale, setLuxonLanLocale] = useState<any>();
   const [deviceLanCode, setDeviceLangCode] = useState<any>();
@@ -156,17 +160,9 @@ const CountrySelection = (props: any): any => {
     });
   };
   const handleDownloadApp = async (appUpdate: any) => {
-    const storeUrl =
-      Platform.OS === "android"
-        ? appUpdate?.google_play_url
-        : Platform.OS === "ios"
-          ? appUpdate?.app_store_url
-          : null;
-  
-    if (
-      typeof storeUrl !== "string" ||
-      !/^https?:\/\//i.test(storeUrl)
-    ) {
+    const storeUrl = getCountryAppStoreUrl(appUpdate, Platform.OS);
+
+    if (!storeUrl) {
       Alert.alert(
         t("newAppStoreUnavailableTitle"),
         t("newAppStoreUnavailableMessage")
@@ -220,27 +216,7 @@ const handleContinueCountry = async () => {
       );
 
       if (Number(appUpdate.flag) === 1) {
-        Alert.alert(
-          t("newAppAlertTitle"),
-          t("newAppAlertMessage"),
-          [
-            {
-              text: t("newAppAlertEditBtn"),
-              style: "cancel",
-            },
-            {
-              text: t("newAppAlertContinueBtn"),
-              onPress: continueToLanguageSelection,
-            },
-            {
-              text: t("newAppAlertDownloadBtn"),
-              onPress: () => {
-                handleDownloadApp(appUpdate);
-              },
-            },
-          ],
-          { cancelable: false }
-        );
+        setCountryAppUpdate(appUpdate);
 
         return;
       }
@@ -277,7 +253,7 @@ const handleContinueCountry = async () => {
         <FocusAwareStatusBar animated={true} backgroundColor={headerColor} />
 
         <OnboardingContainer>
-          <Pressable testID="country-back"
+          <Pressable accessibilityLabel={accessibilityLabel(t, 'a11yBack')} accessibilityRole="button" testID="country-back"
             onPress={(_e: any): any => {
               console.log("Back icon click");
               navigation.goBack();
@@ -316,6 +292,13 @@ const handleContinueCountry = async () => {
           </SelectionView>
           {allCountries.length > 12 && renderHeader()}
         </OnboardingContainer>
+        <CountryAppAlert
+          visible={countryAppUpdate !== null}
+          onClose={() => setCountryAppUpdate(null)}
+          onContinue={continueToLanguageSelection}
+          onDownload={getCountryAppStoreUrl(countryAppUpdate, Platform.OS)
+            ? () => { handleDownloadApp(countryAppUpdate); } : undefined}
+        />
       </>
     </>
   );

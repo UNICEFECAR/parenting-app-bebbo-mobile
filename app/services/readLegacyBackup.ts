@@ -1,9 +1,10 @@
 import {decryptBackup} from './backupCipher';
-import {parseBackupChildren} from './backupFormat';
+import {validateBackupChildren} from './backupFormat';
+import {validateSnapshot, PortableSnapshot} from './backupSnapshot';
 
 // Legacy files have no key identifier. Try the installed build's settings first,
 // followed by historical key/IV pairs supplied by the release configuration.
-export async function readLegacyBackup(text: string, key: string, iv: string, historical?: string): Promise<any[]> {
+export async function readLegacyBackup(text: string, key: string, iv: string, historical?: string): Promise<any[] | PortableSnapshot> {
   const pairs = [[key, iv]];
   for (const entry of historical?.split(',') ?? []) {
     const match = /^([a-f0-9]{64}):([a-f0-9]{32})$/i.exec(entry.trim());
@@ -18,7 +19,8 @@ export async function readLegacyBackup(text: string, key: string, iv: string, hi
       continue;
     }
     try {
-      return parseBackupChildren(plaintext);
+      const value = JSON.parse(plaintext.replace(/^[\x00-\x20\x7F]+|[\x00-\x20\x7F]+$/g, ''));
+      return Array.isArray(value) ? validateBackupChildren(value) : validateSnapshot(value);
     } catch (error) {
       // A different IV with the same key can produce valid padding but bad JSON.
       parseError ??= error;

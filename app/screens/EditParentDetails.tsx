@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../components/shared/accessibilityLabels';
 import {useCommittedRef} from "../customHooks/useCommittedRef";
 import { returnToScreen } from "../navigation/returnToScreen";
 // import { regexpEmojiPresentation, relationShipFatherId, relationShipMotherId } from '@assets/translations/appOfflineData/apiConstants';
@@ -214,7 +215,7 @@ const EditParentDetails = ({ route, navigation }: Props): any => {
           style={[styles.headerRowView, { backgroundColor: headerColor }]}
         >
           <HeaderIconView>
-            <HeaderIconPress testID="parent-edit-back"
+            <HeaderIconPress accessibilityLabel={accessibilityLabel(t, 'a11yBack')} accessibilityRole="button" testID="parent-edit-back"
               onPress={(): any => {
                 navigation.goBack();
               }}

@@ -199,6 +199,44 @@ class LocalNotifications {
     }, true);
   }
 
+  // A successful restore can bring back a previously deleted UUID. Only allow
+  // committed profiles again; do not revive old alarms or unblock other children.
+  restoreChildReminderNotifications(childIds, removedChildIds = []) {
+    if (!childIds.length && !removedChildIds.length) return Promise.resolve(false);
+    return this.enqueue(async () => {
+      const restored = childIds.some(id => this.deletedChildren.has(String(id)));
+      const deleted = new Set(this.deletedChildren);
+      // Recovery may roll back a replacement. Keep its abandoned profiles
+      // blocked too, even if a previous recovery attempt had allowed them.
+      for (const id of removedChildIds) deleted.add(String(id));
+      for (const id of childIds) deleted.delete(String(id));
+      if (deleted.size !== this.deletedChildren.size || [...deleted].some(id => !this.deletedChildren.has(id))) {
+        // Keep the in-memory guard if persistence fails. Restore recovery retries.
+        await AsyncStorage.setItem(DELETED_CHILDREN_KEY, JSON.stringify([...deleted]));
+        this.deletedChildren = deleted;
+      }
+      if (removedChildIds.length) await this.reconcile();
+      return restored;
+    }, true);
+  }
+
+  replaceSavedChildReminders(reminders) {
+    return this.enqueue(async () => {
+      // Replace manual alarms from the committed dataset while preserving the
+      // automatic reminder queue. Persist first so failed scheduling can retry.
+      this.reminders = Object.fromEntries(Object.entries(this.reminders)
+        .filter(([, item]) => !['vcr', 'hcr'].includes(item.data?.notitype)));
+      for (const item of reminders) {
+        if (item.timestamp > Date.now() && !this.deletedChildren.has(String(item.data?.uuid))) {
+          const id = normalizeId(item.id);
+          this.reminders[id] = {...item, id};
+        }
+      }
+      await this.persist();
+      await this.reconcile();
+    }, true);
+  }
+
   cancelAllReminderLocalNotification() {
     return this.enqueue(async () => {
       this.reminders = {};

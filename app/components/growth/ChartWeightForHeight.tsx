@@ -1,3 +1,5 @@
+import {useTranslation} from 'react-i18next';
+import {accessibilityLabel} from '../shared/accessibilityLabels';
 // import { boyChildGender, girlChildGender, heightGrowthType } from '@assets/translations/appOfflineData/apiConstants';
 import { appConfig } from "../../instances";
 import {
@@ -45,6 +47,7 @@ const styles = StyleSheet.create({
 });
 
 const ChartWeightForHeight = (props: any): any => {
+  const {t} = useTranslation();
   const navigation = useNavigation<any>();
   const themeContext = useContext(ThemeContext);
   const taxonomyIds = useAppSelector(
@@ -141,7 +144,7 @@ const ChartWeightForHeight = (props: any): any => {
     <FlexCol>
       <FlexCol>
         <FlexColEnd>
-          <Pressable testID="growth-weight-chart-fullscreen"
+          <Pressable accessibilityLabel={accessibilityLabel(t, 'a11yFullscreenChart')} accessibilityRole="button" testID="growth-weight-chart-fullscreen"
             style={styles.fullScreenPressable}
             onPress={(): any =>
               fullScreenChart(chartTypes.WeightForHeight, obj)

@@ -1,3 +1,4 @@
+import {accessibilityLabel} from './shared/accessibilityLabels';
 import {activeChildFirst} from '../services/activeChildOrder';
 import { scheduleIdleTask } from "../services/scheduleIdleTask";
 import Icon, {
@@ -281,7 +282,7 @@ const HeaderBabyMenu = (props: any): any => {
             <ProfileActionView>
               <FlexColEnd>
                 <FDirRow>
-                  <Pressable testID={`child-menu-select-${data.uuid}`}
+                  <Pressable accessibilityLabel={accessibilityLabel(t, 'a11ySelectChild', {name: data.childName || ''})} accessibilityRole="radio" accessibilityState={{checked: data.uuid === currentActiveChild}} testID={`child-menu-select-${data.uuid}`}
                     style={styles.pressableProfile}
                     onPress={(): any => {
                       setModalVisible(false);
@@ -374,7 +375,7 @@ const HeaderBabyMenu = (props: any): any => {
           </View>
         </View>
         <View style={styles.hbMenuView}>
-          <Pressable testID="child-menu-close"
+          <Pressable accessibilityLabel={accessibilityLabel(t, 'close')} accessibilityRole="button" testID="child-menu-close"
             style={styles.hbPressable}
             onPress={(): any => {
               setModalVisible(false);
@@ -384,7 +385,7 @@ const HeaderBabyMenu = (props: any): any => {
       </Modal>
 
       <HeaderActionView>
-        <HeaderActionBox testID="header-child-menu"
+        <HeaderActionBox accessibilityLabel={accessibilityLabel(t, 'a11yChildMenu')} accessibilityRole="button" testID="header-child-menu"
           onPress={() => {
             setModalVisible(!modalVisible);
             if (modalVisible) {

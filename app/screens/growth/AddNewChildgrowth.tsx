@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../../components/shared/accessibilityLabels';
 import {useCommittedRef} from "../../customHooks/useCommittedRef";
 import {useNavigationBackHandler} from "../../customHooks/useNavigationBackHandler";
 import { GROWTH_MEASUREMENT_ADDED } from "@assets/data/firebaseEvents";
@@ -659,7 +660,7 @@ const AddNewChildgrowth = ({ route, navigation }: any): any => {
             ]}
           >
             <HeaderIconView>
-              <HeaderIconPress testID="growth-edit-back"
+              <HeaderIconPress accessibilityLabel={accessibilityLabel(t, 'a11yBack')} accessibilityRole="button" testID="growth-edit-back"
                 onPress={(): any => {
                   navigation.goBack();
                 }}
@@ -676,7 +677,7 @@ const AddNewChildgrowth = ({ route, navigation }: any): any => {
             </HeaderTitleViewTools>
             {showDelete ? (
               <HeaderActionViewTools style={styles.padding0}>
-                <Pressable testID="growth-edit-delete-open"
+                <Pressable accessibilityLabel={accessibilityLabel(t, 'a11yDeleteGrowth')} accessibilityRole="button" testID="growth-edit-delete-open"
                   style={styles.pressableView}
                   onPress={(): any => setModalVisible(true)}
                 >
@@ -903,7 +904,7 @@ const AddNewChildgrowth = ({ route, navigation }: any): any => {
             <PopupOverlay>
               <ModalPopupContainer>
                 <PopupCloseContainer>
-                  <PopupClose testID="growth-delete-close"
+                  <PopupClose accessibilityLabel={accessibilityLabel(t, 'close')} accessibilityRole="button" testID="growth-delete-close"
                     onPress={(): any => {
                       setModalVisible(false);
                     }}

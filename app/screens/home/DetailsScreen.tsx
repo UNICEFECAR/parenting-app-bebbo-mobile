@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../../components/shared/accessibilityLabels';
 import {useCommittedRef} from "../../customHooks/useCommittedRef";
 import {htmlTextAlign, appLayoutDirection, htmlListRenderers} from "../../localization/layoutDirection";
 import { returnToScreen } from "../../navigation/returnToScreen";
@@ -867,7 +868,7 @@ const renderHtmlImage = ({ tnode }: any): any => {
             ]}
           >
             <HeaderIconView>
-              <HeaderIconPress testID="content-back" onPress={onHeaderBack}>
+              <HeaderIconPress accessibilityLabel={accessibilityLabel(t, 'a11yBack')} accessibilityRole="button" testID="content-back" onPress={onHeaderBack}>
                 <IconML name={"ic_back"} color="#000" size={15} />
               </HeaderIconPress>
             </HeaderIconView>

@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../components/shared/accessibilityLabels';
 import { appConfig } from "../instances";
 import ChildDate from "@components/ChildDate";
 import FocusAwareStatusBar from "@components/FocusAwareStatusBar";
@@ -304,7 +305,7 @@ const AddChildSetup = ({ route, navigation }: Props): any => {
           <OnboardingContainer>
             <FlexRow>
               <ShiftFromTop25>
-                <Pressable testID="child-setup-back"
+                <Pressable accessibilityLabel={accessibilityLabel(t, 'a11yBack')} accessibilityRole="button" testID="child-setup-back"
                   onPress={(_e: any): any => {
                     navigation.navigate("ChildSetup");
                   }}

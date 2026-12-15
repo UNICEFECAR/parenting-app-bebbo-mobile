@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../../components/shared/accessibilityLabels';
 import {useBackupOperationBusy} from "../../customHooks/useBackupOperationBusy";
 import ProfileEditIcon from "@components/shared/ProfileEditIcon";
 import {useCommittedRef} from "../../customHooks/useCommittedRef";
@@ -827,7 +828,7 @@ const SettingScreen = (props: any): any => {
             <ShiftFromBottom10>
               <SideSpacing10>
                 <FDirRowStart>
-                  <FormOuterCheckbox testID="settings-notifications-growth"
+                  <FormOuterCheckbox accessibilityLabel={accessibilityLabel(t, 'settingScreennotiType2')} accessibilityRole="checkbox" accessibilityState={{checked: growthEnabledFlag}} testID="settings-notifications-growth"
                     onPress={(): any => {
                       const obj = {
                         key: "growthEnabled",
@@ -881,7 +882,7 @@ const SettingScreen = (props: any): any => {
             <ShiftFromBottom10>
               <SideSpacing10>
                 <FDirRowStart>
-                  <FormOuterCheckbox testID="settings-notifications-development"
+                  <FormOuterCheckbox accessibilityLabel={accessibilityLabel(t, 'settingScreennotiType3')} accessibilityRole="checkbox" accessibilityState={{checked: developmentEnabledFlag}} testID="settings-notifications-development"
                     onPress={(): any => {
                       const obj = {
                         key: "developmentEnabled",
@@ -935,7 +936,7 @@ const SettingScreen = (props: any): any => {
             <ShiftFromBottom10>
               <SideSpacing10>
                 <FDirRowStart>
-                  <FormOuterCheckbox testID="settings-notifications-health-vaccination"
+                  <FormOuterCheckbox accessibilityLabel={accessibilityLabel(t, 'settingScreennotiType4')} accessibilityRole="checkbox" accessibilityState={{checked: vchcEnabledFlag}} testID="settings-notifications-health-vaccination"
                     onPress={(): any => {
                       const obj = {
                         key: "vchcEnabled",
@@ -1069,7 +1070,7 @@ const SettingScreen = (props: any): any => {
                 <Heading1>{t("settingScreenlocalizationHeader")}</Heading1>
                 {(allCountries?.length > 1 ||
                   (allCountries?.length === 1 && allCountries[0]?.languages?.length > 1)) && (
-                    <IconAreaPress testID="settings-language-open"
+                    <IconAreaPress accessibilityLabel={accessibilityLabel(t, 'a11yEditLanguage')} accessibilityRole="button" testID="settings-language-open"
                       onPress={(): any => {
                         setModalVisible(true);
                       }}
@@ -1241,7 +1242,7 @@ const SettingScreen = (props: any): any => {
           <PopupOverlay>
             <ModalPopupContainer>
               <PopupCloseContainer>
-                <PopupClose testID="settings-language-close"
+                <PopupClose accessibilityLabel={accessibilityLabel(t, 'close')} accessibilityRole="button" testID="settings-language-close"
                   onPress={(): any => {
                     setModalVisible(false);
                   }}

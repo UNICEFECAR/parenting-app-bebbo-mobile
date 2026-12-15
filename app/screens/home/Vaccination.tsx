@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../../components/shared/accessibilityLabels';
 import {useNavigationBackHandler} from "../../customHooks/useNavigationBackHandler";
 import FocusAwareStatusBar from "@components/FocusAwareStatusBar";
 import { MainContainer } from "@components/shared/Container";
@@ -196,7 +197,7 @@ const Vaccination = ({ navigation, route }: Props): any => {
         <PopupOverlay>
           <ModalPopupContainer>
             <PopupCloseContainer>
-              <PopupClose testID="vaccination-help-close"
+              <PopupClose accessibilityLabel={accessibilityLabel(t, 'close')} accessibilityRole="button" testID="vaccination-help-close"
                 onPress={(): any => {
                   setIsModalOpened("IsVaccineModalOpened");
                 }}

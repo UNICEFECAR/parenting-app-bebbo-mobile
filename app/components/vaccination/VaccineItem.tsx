@@ -1,3 +1,5 @@
+import {useTranslation} from 'react-i18next';
+import {accessibilityLabel} from '../shared/accessibilityLabels';
 import {
   FormOuterCheckbox,
   LabelText,
@@ -21,6 +23,7 @@ const styles = StyleSheet.create({
 });
 
 const VaccineItem = (props: any): any => {
+  const {t} = useTranslation();
   const { item, onToggleVaccine, fromScreen, backgroundActiveColor } = props;
   const themeContext = useContext(ThemeContext);
   const navigation = useNavigation<any>();
@@ -73,7 +76,7 @@ const VaccineItem = (props: any): any => {
             </FormOuterCheckbox>
           </FlexDirRow>
           {pinned_article ? (
-            <Pressable testID={`vaccine-${uuid}-article`}
+            <Pressable accessibilityLabel={accessibilityLabel(t, 'a11yVaccineInfo')} accessibilityRole="button" testID={`vaccine-${uuid}-article`}
               onPress={(): any => {
                 gotoArticle(pinned_article);
               }}

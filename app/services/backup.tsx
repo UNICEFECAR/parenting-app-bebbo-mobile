@@ -1,7 +1,8 @@
 import {BACKUP_EXPORT_COMPLETED, BACKUP_RESTORE_COMPLETED} from '../assets/data/firebaseEvents';
 import {requestBackupPassword, setBackupOperationBusy} from './backupPassword';
-import {encryptProtectedBackup, decryptProtectedBackup, backupProtection, createUnprotectedBackup, readUnprotectedBackup} from './protectedBackupCipher';
+import {encryptProtectedBackup, decryptProtectedBackup, backupProtection, readUnprotectedBackup, backupUtf8Bytes, MAX_BACKUP_TEXT} from './protectedBackupCipher';
 import {backupRuntime} from './backupRuntime';
+import LocalNotifications from './LocalNotifications';
 import {createSnapshot, validateSnapshot, stagePhotos, PortableSnapshot} from './backupSnapshot';
 import {commitPortableRestore, readPortableSettings, cleanupUnjournaledBackupPhotos} from './backupRecovery';
 import {logAnalyticsEvent} from './firebaseAnalytics';
@@ -61,9 +62,11 @@ class Backup {
     const data = await dataRealmCommon.openRealm();
     if (!data) throw new Error('Cannot open preferences');
     const snapshot = await createSnapshot(await userRealmCommon.exportUserRealmDataToJson(), readPortableSettings(data), backupRuntime().flags(), backupRuntime().context());
+    const text = JSON.stringify(snapshot);
+    if (backupUtf8Bytes(text) > MAX_BACKUP_TEXT) throw new Error('Backup exceeds the supported size');
     return choice.protection === 'none'
-      ? createUnprotectedBackup(JSON.stringify(snapshot))
-      : encryptProtectedBackup(JSON.stringify(snapshot), choice.passphrase);
+      ? encryptBackup(text, encryptionsKey)
+      : encryptProtectedBackup(text, choice.passphrase);
   }
 
   private async decodeJson(text: string): Promise<any> {
@@ -118,7 +121,7 @@ class Backup {
     });
   }
 
-  private async readBackupFile(path: string, name: string): Promise<any[]> {
+  private async readBackupFile(path: string, name: string): Promise<any[] | PortableSnapshot> {
     if (name.toLowerCase().endsWith('.json')) {
       return this.decodeJson(await RNFS.readFile(path, 'utf8'));
     }
@@ -147,7 +150,7 @@ class Backup {
     });
   }
 
-  private async readDriveBackup(): Promise<any[]> {
+  private async readDriveBackup(): Promise<any[] | PortableSnapshot> {
     if (!(await googleAuth.ensureSignedIn())) throw new Error('loginCanceled');
     const files = await googleDrive.findBackupFiles();
     if (files instanceof Error) throw files;
@@ -192,10 +195,14 @@ class Backup {
       const settings = snapshot?.settings ?? readPortableSettings(settingsRealm);
       await commitPortableRestore(children, {...settings, ...caregiver}, snapshot?.preferences ?? backupRuntime().flags());
     }
-    else realm.write(() => {
-      realm.deleteAll();
-      children.forEach(child => realm.create(ChildEntitySchema.name, child, 'modified' as UpdateMode));
-    });
+    else {
+      realm.write(() => {
+        realm.deleteAll();
+        children.forEach(child => realm.create(ChildEntitySchema.name, child, 'modified' as UpdateMode));
+      });
+      await LocalNotifications.restoreChildReminderNotifications(children.map(child => child.uuid));
+      await backupRuntime().regenerateReminders();
+    }
     void logAnalyticsEvent(BACKUP_RESTORE_COMPLETED, {restored_count: children.length});
     return children;
     } finally { if (staged) await cleanupUnjournaledBackupPhotos().catch(() => {}); }

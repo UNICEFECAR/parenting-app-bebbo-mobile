@@ -109,7 +109,7 @@ class DataRealmCommon {
             }
         // });
     }
-    public async createArticles<Entity extends {id: number; isarticle_pinned?: string; body?: string | boolean; do_not_feature?: string | number | boolean}>(
+    public async createArticles<Entity extends {id: number; isarticle_pinned?: string; body?: string | boolean; do_not_feature?: string | number | boolean; meta_keywords?: string}>(
         entitySchema: RealmInstance.ObjectSchema, records: Entity[], articleRelation: string
     ): Promise<'success' | 'fail'> {
         try {
@@ -117,7 +117,7 @@ class DataRealmCommon {
             if (!realm || !Array.isArray(records)) return 'fail';
             realm.write(() => {
                 for (const record of records) {
-                    const existing = realm.objectForPrimaryKey<{id: number; isarticle_pinned?: string; body?: string | boolean; do_not_feature?: string | number}>(entitySchema.name, record.id);
+                    const existing = realm.objectForPrimaryKey<{id: number; isarticle_pinned?: string; body?: string | boolean; do_not_feature?: string | number; meta_keywords?: string}>(entitySchema.name, record.id);
                     const pinned = existing?.isarticle_pinned == appConfig.isArticlePinned || articleRelation == appConfig.isArticlePinned;
                     // Refresh content even when the existing record is becoming pinned.
                     realm.create<Entity>(entitySchema.name, {
@@ -125,8 +125,11 @@ class DataRealmCommon {
                         // Drupal sends false for empty formatted bodies and can return checkbox flags
                         // as booleans as well as numeric strings. Realm requires an integer flag.
                         ...(record.body === false ? {body: ''} : {}),
-                        ...((typeof record.do_not_feature === 'boolean' || ['0', '1'].includes(String(record.do_not_feature)))
-                            ? {do_not_feature: Number(record.do_not_feature)} : {}),
+                        ...(record.do_not_feature == null
+                            ? {do_not_feature: existing?.do_not_feature ?? 0}
+                            : (typeof record.do_not_feature === 'boolean' || ['0', '1'].includes(String(record.do_not_feature)))
+                                ? {do_not_feature: Number(record.do_not_feature)} : {}),
+                        meta_keywords: record.meta_keywords ?? existing?.meta_keywords ?? '',
                         isarticle_pinned: pinned ? appConfig.isArticlePinned : articleRelation,
                     }, 'modified' as UpdateMode);
                 }

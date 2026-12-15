@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../shared/accessibilityLabels';
 import { BgArticlesTint } from "@components/shared/BackgroundColors";
 import { ButtonArticles, ButtonText } from "@components/shared/ButtonGlobal";
 import { MainContainer } from "@components/shared/Container";
@@ -29,7 +30,7 @@ const AdviceAndArticles = (): any => {
             <MainContainer>
               <FeatureBox>
                 <FlexDirRow>
-                  <Pressable testID="home-articles-heading"
+                  <Pressable accessibilityLabel={accessibilityLabel(t, 'homeScreenexpHeader')} accessibilityRole="button" testID="home-articles-heading"
                     onPress={(): any => navigation.navigate("Articles")}
                   >
                     <FeatureImageBox>

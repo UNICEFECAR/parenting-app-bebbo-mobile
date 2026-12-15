@@ -1,3 +1,4 @@
+import {accessibilityLabel} from './accessibilityLabels';
 import React from 'react';
 import {Modal, View} from 'react-native';
 import ModalPopupContainer, {
@@ -38,7 +39,7 @@ const FirstTimeModal = (props: any): any => {
         <PopupOverlay>
           <ModalPopupContainer>
             <PopupCloseContainer>
-              <PopupClose testID={`${modalScreenKey}-close`}
+              <PopupClose accessibilityLabel={accessibilityLabel(t, 'close')} accessibilityRole="button" testID={`${modalScreenKey}-close`}
                 onPress={(): any => {
                   setIsModalOpened(modalScreenKey);
                 }}

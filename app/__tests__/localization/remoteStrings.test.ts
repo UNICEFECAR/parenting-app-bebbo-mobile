@@ -1,5 +1,6 @@
 import i18next from 'i18next';
 import {createRemoteStrings, parseRemoteStrings} from '../../localization/remoteStrings';
+import en from '../../instances/bebbo/assets/locale/en';
 
 const bundled = {
   en: {translation: {title: 'Bundled English', greeting: 'Hello {{name}}', untouched: 'English only'}},
@@ -7,6 +8,14 @@ const bundled = {
 };
 const row = (field_unique_name: string, name: string, status = '1') => ({field_unique_name, name, status});
 const response = (langcode = 'al-sq', data = [row('title', 'Titulli nga CMS')]) => ({status: 200, langcode, data});
+
+test('CMS can override bundled accessibility and read-aloud strings, preserving placeholders', () => {
+  const speech = Object.entries(en.translation).filter(([key]) => key.startsWith('articleSpeech') || key.startsWith('a11y'));
+  expect(speech).toHaveLength(37);
+  const rows = speech.map(([key, value]) => row(key, `CMS ${value}`));
+  expect(parseRemoteStrings(response('en', rows), 'en', en.translation))
+    .toEqual(Object.fromEntries(speech.map(([key, value]) => [key, `CMS ${value}`])));
+});
 let cache: Map<string, string>;
 let storage: {getItem: jest.Mock; setItem: jest.Mock};
 beforeEach(() => {

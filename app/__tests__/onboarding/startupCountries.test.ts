@@ -1,3 +1,4 @@
+import {seedStartupCountries} from '../../services/startupCountries';
 import {onCountryApiSuccess} from '../../services/commonApiService';
 import getAllDataToStore from '@assets/translations/appOfflineData/getDataToStore';
 import {setCountriesStore} from '../../redux/reducers/localizationSlice';
@@ -34,4 +35,31 @@ test('a country response is found regardless of response ordering', async () => 
   await onCountryApiSuccess([{apiEndpoint: 'taxonomies', status: 200}, successful], dispatch, null, 'en', '');
   expect(dispatch).toHaveBeenCalledWith(setCountriesStore(countries));
   expect(getAllDataToStore).toHaveBeenCalledWith('en', dispatch, '');
+});
+
+describe('Bundled startup country seeding', () => {
+  test.each(['', '[]', 'null', '{}', '{truncated'])(
+    'first launch or invalid cache (%s) has countries synchronously before any network result', cached => {
+      const seedDispatch = jest.fn();
+      seedStartupCountries(cached, {en: countries}, 'en', seedDispatch);
+      expect(seedDispatch).toHaveBeenCalledTimes(1);
+      expect(seedDispatch).toHaveBeenCalledWith(setCountriesStore(countries));
+    },
+  );
+
+  test('a returning user retains the downloaded catalogue and country/language selection', () => {
+    const seedDispatch = jest.fn();
+    const downloaded = [{CountryID: 70, languages: [{languageCode: 'fr'}]}];
+    seedStartupCountries(JSON.stringify(downloaded), {en: countries}, 'en', seedDispatch);
+    expect(seedDispatch).not.toHaveBeenCalled();
+  });
+
+  test('uses the instance default language, with a fallback when its bundle key differs', () => {
+    const seedDispatch = jest.fn();
+    const translated = [{CountryID: 55, languages: [{languageCode: 'sq'}]}];
+    seedStartupCountries('', {en: countries, sq: translated}, 'sq', seedDispatch);
+    expect(seedDispatch).toHaveBeenLastCalledWith(setCountriesStore(translated));
+    seedStartupCountries('', {sq: translated}, 'en', seedDispatch);
+    expect(seedDispatch).toHaveBeenLastCalledWith(setCountriesStore(translated));
+  });
 });

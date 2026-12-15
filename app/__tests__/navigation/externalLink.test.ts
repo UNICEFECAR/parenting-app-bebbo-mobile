@@ -1,3 +1,4 @@
+import {getCountryAppStoreUrl} from '../../services/countryAppStoreUrl';
 import {Linking} from 'react-native';
 import {openExternalLink} from '../../services/externalLink';
 beforeEach(() => jest.clearAllMocks());
@@ -27,4 +28,21 @@ test('handles both asynchronous OS rejection and synchronous bridge failures', a
   await expect(openExternalLink('https://example.test')).resolves.toBe(false);
   open.mockImplementationOnce(() => {throw new Error('Bridge unavailable');});
   await expect(openExternalLink('https://example.test')).resolves.toBe(false);
+});
+
+describe('country app download availability', () => {
+  const android = 'https://play.google.com/store/apps/details?id=example.app';
+  const ios = 'https://apps.apple.com/app/id123456';
+  test('selects only the current platform link', () => {
+    expect(getCountryAppStoreUrl({google_play_url: android, app_store_url: ios}, 'android')).toBe(android);
+    expect(getCountryAppStoreUrl({google_play_url: android, app_store_url: ios}, 'ios')).toBe(ios);
+    expect(getCountryAppStoreUrl({google_play_url: android}, 'ios')).toBeNull();
+    expect(getCountryAppStoreUrl({app_store_url: ios}, 'android')).toBeNull();
+    expect(getCountryAppStoreUrl({google_play_url: android, app_store_url: ios}, 'web')).toBeNull();
+  });
+  test.each([undefined, null, '', '   ', 123, {}, 'https://', 'https:///missing-host', 'javascript:alert(1)', 'https://example.test:invalid', 'https://example.test\\other', 'https://user:password@example.test'])('missing or malformed link is unavailable: %p', value => {
+    expect(getCountryAppStoreUrl({google_play_url: value, app_store_url: value}, 'android')).toBeNull();
+    expect(getCountryAppStoreUrl({google_play_url: value, app_store_url: value}, 'ios')).toBeNull();
+    expect(getCountryAppStoreUrl(null, 'android')).toBeNull();
+  });
 });

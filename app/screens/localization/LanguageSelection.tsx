@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../../components/shared/accessibilityLabels';
 import {initialLanguage} from "../../services/initialLanguage";
 import {useCommittedRef} from "../../customHooks/useCommittedRef";
 import {CommonActions} from "@react-navigation/native";
@@ -313,7 +314,7 @@ const LanguageSelection = ({ route, navigation }: Props): any => {
       <>
         <FocusAwareStatusBar animated={true} backgroundColor={headerColor} />
         <OnboardingContainer>
-          <Pressable testID="language-back"
+          <Pressable accessibilityLabel={accessibilityLabel(t, 'a11yBack')} accessibilityRole="button" testID="language-back"
             onPress={(_e: any): any => {
               console.log("Back icon click");
               if (route?.params?.isSetting) {

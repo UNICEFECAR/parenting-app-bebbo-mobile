@@ -1,3 +1,4 @@
+import {accessibilityLabel} from './shared/accessibilityLabels';
 import {htmlTextAlign, appLayoutDirection, htmlListRenderers} from "../localization/layoutDirection";
 import { useNavigation } from "@react-navigation/native";
 import {
@@ -186,7 +187,7 @@ const ChildDevelopmentCollapsibleItem = React.memo((props: any) => {
         <DevelopmentBox>
           <View style={styles.innerView}>
             <View style={styles.outerView}>
-              <Pressable testID={`milestone-${item.id}-complete`}
+              <Pressable accessibilityLabel={accessibilityLabel(t, 'a11yMilestoneComplete', {title: item.title || ''})} accessibilityRole="checkbox" accessibilityState={{checked: toggleCheckBox, disabled: isFutureDate(activeChild?.birthDate)}} testID={`milestone-${item.id}-complete`}
                 disabled={isFutureDate(activeChild?.birthDate)}
                 onPress={(): any => {
                   milestoneCheckUncheck();
@@ -234,7 +235,7 @@ const ChildDevelopmentCollapsibleItem = React.memo((props: any) => {
                     selVideoArticleData?.cover_video &&
                     selVideoArticleData?.cover_video?.url != "" ? (
                     <>
-                      <Pressable testID={`milestone-${item.id}-video`}
+                      <Pressable accessibilityLabel={accessibilityLabel(t, 'a11yPlayVideo')} accessibilityRole="button" testID={`milestone-${item.id}-video`}
                         style={styles.innerPressable}
                         onPress={(): any => openVideo()}
                       >
@@ -350,7 +351,7 @@ const ChildDevelopmentCollapsibleItem = React.memo((props: any) => {
               selectedPinnedArticleData={selVideoArticleData}
             ></VideoPlayer>
             <PopupCloseContainerCD style={{ marginTop: insets.top + 15 }}>
-              <PopupCloseVideoCD testID={`milestone-${item.id}-video-close`}
+              <PopupCloseVideoCD accessibilityLabel={accessibilityLabel(t, 'close')} accessibilityRole="button" testID={`milestone-${item.id}-video-close`}
                 onPress={() => setModalVisible(!modalVisible)}
               >
                 <Icon name="ic_close" size={20} color="#fff" />

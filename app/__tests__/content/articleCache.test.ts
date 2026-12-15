@@ -18,7 +18,7 @@ afterEach(() => {dataRealmCommon.realm = undefined;});
 
 test('pinning an existing article also refreshes its downloaded content', async () => {
   await dataRealmCommon.createArticles(ArticleEntitySchema, [{id: 1, title: 'Updated content'}], '1');
-  expect(rows[0]).toEqual({id: 1, title: 'Updated content', isarticle_pinned: '1'});
+  expect(rows[0]).toMatchObject({id: 1, title: 'Updated content', isarticle_pinned: '1'});
 });
 
 test('cache writes return a usable completion result', async () => {
@@ -28,7 +28,7 @@ test('cache writes return a usable completion result', async () => {
 test('refreshing regular content retains an existing pinned flag', async () => {
   rows[0].isarticle_pinned = '1';
   await dataRealmCommon.createArticles(ArticleEntitySchema, [{id: 1, title: 'Fresh regular result'}], '');
-  expect(rows[0]).toEqual({id: 1, title: 'Fresh regular result', isarticle_pinned: '1'});
+  expect(rows[0]).toMatchObject({id: 1, title: 'Fresh regular result', isarticle_pinned: '1'});
 });
 
 test('a failed insert rolls back the whole downloaded article batch', async () => {
@@ -144,4 +144,19 @@ test('Babuni boolean checkbox records do not roll back the rest of a downloaded 
   expect(rows.map(row => row.id)).toEqual([1, 2, 7716, 7721]);
   expect(rows.slice(1).map(row => row.do_not_feature)).toEqual([1, 0, 0]);
   expect(records[1].do_not_feature).toBe(false);
+});
+
+test('bundled articles receive required defaults without changing existing CMS opt-outs on partial refresh', async () => {
+  rows[0] = {...rows[0], do_not_feature: 1, meta_keywords: 'existing keywords'};
+  const create = realm.create;
+  realm.create = (schema: string, record: any) => {
+    if (!Number.isInteger(record.do_not_feature) || typeof record.meta_keywords !== 'string') {
+      throw new Error('Missing required article fields');
+    }
+    return create(schema, record);
+  };
+  await expect(dataRealmCommon.createArticles(ArticleEntitySchema,
+    [{id: 1, title: 'Partial refresh'}, {id: 331, title: 'Bundled article'}], '')).resolves.toBe('success');
+  expect(rows[0]).toMatchObject({do_not_feature: 1, meta_keywords: 'existing keywords'});
+  expect(rows[1]).toMatchObject({do_not_feature: 0, meta_keywords: ''});
 });

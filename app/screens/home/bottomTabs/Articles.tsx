@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../../../components/shared/accessibilityLabels';
 import {useCalendarDay} from "../../../customHooks/useCalendarDay";
 import {currentChildAgeBracket} from "../../../services/calendarDate";
 import {useCommittedRef} from "../../../customHooks/useCommittedRef";
@@ -911,7 +912,7 @@ const Articles = ({ route, navigation }: any): any => {
               <View style={[styles.ageBracketView]}>
                 <SearchBox>
                   <OuterIconRow>
-                    <Pressable testID="articles-search-submit"
+                    <Pressable accessibilityLabel={accessibilityLabel(t, 'a11ySearch')} accessibilityRole="button" accessibilityState={{disabled: !searchReady}} testID="articles-search-submit"
                       style={styles.pressablePadding}
                       disabled={!searchReady}
                       onPress={async (e): Promise<any> => {
@@ -958,7 +959,7 @@ const Articles = ({ route, navigation }: any): any => {
                     queryText.replace(/\s/g, "") != "" && (
                       <SideSpacing10>
                         <OuterIconRow>
-                          <IconClearPress testID="articles-search-clear"
+                          <IconClearPress accessibilityLabel={accessibilityLabel(t, 'a11yClearSearch')} accessibilityRole="button" testID="articles-search-clear"
                             onPress={async (): Promise<any> => {
                               Keyboard.dismiss();
                               searchQueryText("");

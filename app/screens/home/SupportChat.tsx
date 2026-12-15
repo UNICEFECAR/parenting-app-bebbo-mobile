@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../../components/shared/accessibilityLabels';
 import {CommonActions} from "@react-navigation/native";
 import {openMeasuredLink} from "../../services/measuredLink";
 import FocusAwareStatusBar from "@components/FocusAwareStatusBar";
@@ -741,7 +742,7 @@ const SupportChat = ({ navigation }: Props): any => {
         <PopupOverlay>
           <ModalPopupContainer>
             <PopupCloseContainer>
-              <PopupClose testID="support-feedback-close"
+              <PopupClose accessibilityLabel={accessibilityLabel(t, 'close')} accessibilityRole="button" testID="support-feedback-close"
                 onPress={(): any => {
                   setModalVisible(false);
                 }}

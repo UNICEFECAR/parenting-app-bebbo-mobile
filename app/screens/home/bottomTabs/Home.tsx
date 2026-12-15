@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../../../components/shared/accessibilityLabels';
 import {useHomeUpdateCheck} from "../../../customHooks/useHomeUpdateCheck";
 import {useIsFocused} from "@react-navigation/native";
 import {useCommittedRef} from "../../../customHooks/useCommittedRef";
@@ -817,7 +818,7 @@ const Home = ({ route: _route, navigation }: any): any => {
           <PopupOverlay>
             <ModalPopupContainer>
               <PopupCloseContainer>
-                <PopupClose testID="home-survey-close"
+                <PopupClose accessibilityLabel={accessibilityLabel(t, 'close')} accessibilityRole="button" testID="home-survey-close"
                   onPress={(): any => {
                     setModalVisible(false);
                   }}

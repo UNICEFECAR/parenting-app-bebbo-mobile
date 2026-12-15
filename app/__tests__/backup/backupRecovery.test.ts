@@ -1,4 +1,5 @@
 jest.mock('react-native-aes-crypto',()=>({randomKey:jest.fn()}));
+jest.mock('../../services/LocalNotifications',()=>({__esModule:true,default:{restoreChildReminderNotifications:jest.fn()}}));
 jest.mock('../../database/dbquery/userRealmCommon',()=>({userRealmCommon:{openRealm:jest.fn()}}));
 jest.mock('../../database/dbquery/dataRealmCommon',()=>({dataRealmCommon:{openRealm:jest.fn()}}));
 jest.mock('@dr.pogodin/react-native-fs',()=>({DocumentDirectoryPath:'/documents',exists:jest.fn().mockResolvedValue(true),readDir:jest.fn().mockResolvedValue([]),unlink:jest.fn()}));
@@ -6,16 +7,18 @@ import {commitPortableRestore,recoverPendingBackup} from '../../services/backupR
 import {installBackupRuntime} from '../../services/backupRuntime';
 import {userRealmCommon} from '../../database/dbquery/userRealmCommon';
 import {dataRealmCommon} from '../../database/dbquery/dataRealmCommon';
+import LocalNotifications from '../../services/LocalNotifications';
 const profile=(id:string)=>({uuid:id,birthDate:'2024-01-01',createdAt:'2024-01-01',updatedAt:'2024-01-01',photoUri:'',measures:[],reminders:[],favoriteadvices:[],favoritegames:[]});
 const oldFlags={growthEnabled:true,developmentEnabled:false,vchcEnabled:true}, newFlags={growthEnabled:false,developmentEnabled:true,vchcEnabled:false};
 let children:any[],settings:any[],failInsert=false,failSettings=false,failFlags=false,runtime:any,release:()=>void;
 const journal=()=>settings.find(x=>x.key==='__backup_restore_v1');
 beforeEach(()=>{
+ jest.mocked(LocalNotifications.restoreChildReminderNotifications).mockReset().mockResolvedValue(false);
  children=[profile('old')];settings=[{key:'userName',value:'Previous caregiver'},{key:'otherCountrySetting',value:'untouched'}];failInsert=false;failSettings=false;failFlags=false;
  const user={objects:()=>children,deleteAll:()=>{children=[];},create:(_s:string,c:any)=>{if(failInsert&&c.uuid==='two')throw new Error('insert failed');children.push({...c});},write:(work:()=>void)=>{const before=children;children=[...children];try{work();}catch(e){children=before;throw e;}}};
  const data={objects:()=>({filtered:(_q:string,key:string)=>settings.filter(x=>x.key===key)}),delete:(rows:any[])=>{settings=settings.filter(x=>!rows.includes(x));},create:(_s:string,x:any)=>{if(failSettings&&x.key==='userName')throw new Error('settings failed');settings.push({...x});},write:(work:()=>void)=>{const before=settings;settings=[...settings];try{work();}catch(e){settings=before;throw e;}}};
  jest.mocked(userRealmCommon.openRealm).mockResolvedValue(user as any);jest.mocked(dataRealmCommon.openRealm).mockResolvedValue(data as any);
- runtime={context:()=>({flavour:'bebbo',country:'1',language:'en'}),flags:()=>({...oldFlags}),applyFlags:jest.fn(async()=>{if(failFlags)throw new Error('persistence failed');}),recoveryRequired:jest.fn()};release=installBackupRuntime(runtime);
+ runtime={context:()=>({flavour:'bebbo',country:'1',language:'en'}),flags:()=>({...oldFlags}),applyFlags:jest.fn(async()=>{if(failFlags)throw new Error('persistence failed');}),regenerateReminders:jest.fn().mockResolvedValue(undefined),recoveryRequired:jest.fn()};release=installBackupRuntime(runtime);
 });
 afterEach(()=>release());
 test('commits profiles and portable preferences, preserving unrelated country settings',async()=>{
@@ -45,4 +48,55 @@ test('repeated recovery after success never appends duplicate profiles',async()=
 });
 test('corrupt recovery metadata is rejected without altering live data',async()=>{
  settings.push({key:'__backup_restore_v1',value:'{"version":99}'});await expect(recoverPendingBackup()).rejects.toThrow('invalid');expect(children.map(c=>c.uuid)).toEqual(['old']);expect(journal()).toBeDefined();
+});
+
+test('restore only permits reminders after the restored profiles and flags are committed',async()=>{
+ jest.mocked(LocalNotifications.restoreChildReminderNotifications).mockImplementation(async ids=>{
+  expect(children.map(c=>c.uuid)).toEqual(ids);
+  expect(runtime.applyFlags).toHaveBeenCalledWith(newFlags);
+  expect(journal()).toBeDefined();
+  return true;
+ });
+ await commitPortableRestore([profile('one'),profile('two')],{},newFlags);
+ expect(LocalNotifications.restoreChildReminderNotifications).toHaveBeenCalledWith(['one','two'],['old']);
+});
+
+test('failed profile insertion never removes reminder deletion protection',async()=>{
+ failInsert=true;
+ await expect(commitPortableRestore([profile('one'),profile('two')],{},newFlags)).rejects.toThrow('Restore interrupted');
+ expect(LocalNotifications.restoreChildReminderNotifications).not.toHaveBeenCalled();
+});
+
+test('reminder eligibility failure retains the journal for retry and rollback restores only previous profiles',async()=>{
+ jest.mocked(LocalNotifications.restoreChildReminderNotifications).mockRejectedValueOnce(new Error('disk full'));
+ await expect(commitPortableRestore([profile('one')],{},newFlags)).rejects.toThrow('Restore interrupted');
+ expect(journal()).toBeDefined();
+ expect(runtime.recoveryRequired).toHaveBeenCalled();
+ await recoverPendingBackup(true);
+ expect(LocalNotifications.restoreChildReminderNotifications).toHaveBeenLastCalledWith(['old'],['one']);
+ expect(children.map(c=>c.uuid)).toEqual(['old']);
+ expect(journal()).toBeUndefined();
+});
+
+test('startup repairs reminder eligibility for already-restored profiles without a pending journal',async()=>{
+ children=[profile('previously-restored')];
+ jest.mocked(LocalNotifications.restoreChildReminderNotifications).mockResolvedValueOnce(true);
+ await recoverPendingBackup();
+ expect(LocalNotifications.restoreChildReminderNotifications).toHaveBeenCalledWith(['previously-restored']);
+ expect(runtime.regenerateReminders).toHaveBeenCalledTimes(1);
+ expect(children.map(c=>c.uuid)).toEqual(['previously-restored']);
+});
+
+test('normal startup does not reset reminders when no restored child was blocked',async()=>{
+ await recoverPendingBackup();
+ expect(runtime.regenerateReminders).not.toHaveBeenCalled();
+});
+
+test('failed queue regeneration keeps the recovery journal for the next attempt',async()=>{
+ runtime.regenerateReminders.mockRejectedValueOnce(new Error('Redux persistence failed'));
+ await expect(commitPortableRestore([profile('one')],{},newFlags)).rejects.toThrow('Restore interrupted');
+ expect(journal()).toBeDefined();
+ await recoverPendingBackup();
+ expect(runtime.regenerateReminders).toHaveBeenCalledTimes(2);
+ expect(journal()).toBeUndefined();
 });

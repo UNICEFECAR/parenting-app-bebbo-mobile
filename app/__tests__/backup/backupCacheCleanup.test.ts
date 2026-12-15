@@ -30,3 +30,14 @@ test('a directory read failure does not trigger any deletion', async () => {
   await expect(cleanupAbandonedBackupFiles()).rejects.toThrow('unavailable');
   expect(RNFS.unlink).not.toHaveBeenCalled();
 });
+
+test('removes abandoned iOS export folders while preserving unrelated folders and files', async () => {
+  (RNFS.readDir as jest.Mock).mockResolvedValue([
+    file('backup-export-123-1', true), file('backup-export-latest', true),
+    file('backup-export-123-2'), file('mybackup.json'),
+  ]);
+  (RNFS.unlink as jest.Mock).mockResolvedValue(undefined);
+  await expect(cleanupAbandonedBackupFiles()).resolves.toEqual({removed:1,failed:0});
+  expect(RNFS.unlink).toHaveBeenCalledTimes(1);
+  expect(RNFS.unlink).toHaveBeenCalledWith('/private/cache/backup-export-123-1');
+});

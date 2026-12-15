@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../../components/shared/accessibilityLabels';
 import ProfileEditIcon from "@components/shared/ProfileEditIcon";
 import {useCalendarDay} from "../../customHooks/useCalendarDay";
 import {isFutureCalendarDate} from "../../services/calendarDate";
@@ -451,7 +452,7 @@ const EditChildProfile = ({ route, navigation }: Props): any => {
           ]}
         >
           <HeaderIconView>
-            <HeaderIconPress testID="child-edit-back"
+            <HeaderIconPress accessibilityLabel={accessibilityLabel(t, 'a11yBack')} accessibilityRole="button" testID="child-edit-back"
               onPress={(): any => {
                 navigation.goBack();
               }}
@@ -472,7 +473,7 @@ const EditChildProfile = ({ route, navigation }: Props): any => {
           </HeaderTitleView>
           {childList?.length > 1 && childData && childData?.uuid != "" ? (
             <HeaderActionView style={styles.padding0}>
-              <Pressable testID="child-edit-delete"
+              <Pressable accessibilityLabel={accessibilityLabel(t, 'a11yDeleteChild', {name: childData?.childName || ''})} accessibilityRole="button" testID="child-edit-delete"
                 style={styles.pressableView}
                 onPress={(): any => {
                   console.log("ChildData position", childData);
@@ -510,7 +511,7 @@ const EditChildProfile = ({ route, navigation }: Props): any => {
                   source={capturedPhoto != "" ? { uri: capturedPhoto } : undefined}
                   style={styles.image}
                 >
-                  <ProfileEditView testID="child-edit-photo-icon"
+                  <ProfileEditView accessibilityLabel={accessibilityLabel(t, 'a11yEditPhoto')} accessibilityRole="button" testID="child-edit-photo-icon"
                     onPress={(): any => {
                       actionSheetRef.current?.show();
                     }}

@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../../components/shared/accessibilityLabels';
 import {useNavigationBackHandler} from "../../customHooks/useNavigationBackHandler";
 import FocusAwareStatusBar from "@components/FocusAwareStatusBar";
 import HeaderBabyMenu from "@components/HeaderBabyMenu";
@@ -484,7 +485,7 @@ const Notifications = (): any => {
             <OuterIconRow>
               <OuterIconSpace>
                 <HeaderNotiIcon color="#000" isVisibleIcon={false} />
-                <Pressable testID="notifications-settings"
+                <Pressable accessibilityLabel={accessibilityLabel(t, 'a11yNotificationSettings')} accessibilityRole="button" testID="notifications-settings"
                   onPress={(): any => navigation.navigate("SettingsScreen")}
                 >
                   <Icon
@@ -497,7 +498,7 @@ const Notifications = (): any => {
               {isFutureDate(activeChild?.birthDate) ||
               notifications.length == 0 ? null : (
                 <OuterIconSpace>
-                  <Pressable testID="notifications-select-mode"
+                  <Pressable accessibilityLabel={accessibilityLabel(t, 'a11ySelectNotifications')} accessibilityRole="button" testID="notifications-select-mode"
                     onPress={(): any => {
                       setIsDeleteEnabled(!isDeleteEnabled);
                       setCheckedNotifications([]);

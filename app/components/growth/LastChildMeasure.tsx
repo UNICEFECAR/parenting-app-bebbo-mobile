@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../shared/accessibilityLabels';
 import ProfileEditIcon from "@components/shared/ProfileEditIcon";
 import UnderlinedText from "@components/shared/UnderlinedText";
 import {
@@ -181,7 +182,7 @@ const LastChildMeasure = (): any => {
             </Flex2>
             <Flex_5>
               <FlexDirRowEnd>
-                <ButtonEditPress testID="growth-latest-edit"
+                <ButtonEditPress accessibilityLabel={accessibilityLabel(t, 'growthScreeneditNewBtntxt')} accessibilityRole="button" testID="growth-latest-edit"
                   onPress={(): any => {
                     const lastmeasure = childmeasures[childmeasures.length - 1];
                     navigation.navigate("AddNewChildgrowth", {
@@ -247,7 +248,7 @@ const LastChildMeasure = (): any => {
         <PopupOverlay>
           <ModalPopupContainer>
             <PopupCloseContainer>
-              <PopupClose testID="growth-latest-close"
+              <PopupClose accessibilityLabel={accessibilityLabel(t, 'close')} accessibilityRole="button" testID="growth-latest-close"
                 onPress={(): any => {
                   setModalVisible(false);
                 }}

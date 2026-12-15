@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../../../components/shared/accessibilityLabels';
 import {useCommittedRef} from "../../../customHooks/useCommittedRef";
 import { scheduleIdleTask } from "../../../services/scheduleIdleTask";
 import ActivitiesCategories from "@components/ActivitiesCategories";
@@ -1000,7 +1001,7 @@ const Activities = ({ route, navigation }: any): any => {
               <View style={styles.ageBracketView}>
                 <SearchBox>
                   <OuterIconRow>
-                    <Pressable testID="activities-search-submit"
+                    <Pressable accessibilityLabel={accessibilityLabel(t, 'a11ySearch')} accessibilityRole="button" accessibilityState={{disabled: !searchReady}} testID="activities-search-submit"
                       style={styles.pressablePadding}
                       disabled={!searchReady}
                       onPress={async (e): Promise<any> => {
@@ -1049,7 +1050,7 @@ const Activities = ({ route, navigation }: any): any => {
                     queryText.replace(/\s/g, "") != "" && (
                       <SideSpacing10>
                         <OuterIconRow>
-                          <IconClearPress testID="activities-search-clear"
+                          <IconClearPress accessibilityLabel={accessibilityLabel(t, 'a11yClearSearch')} accessibilityRole="button" testID="activities-search-clear"
                             onPress={async (): Promise<any> => {
                               console.log("cleartext");
                               Keyboard.dismiss();
@@ -1160,7 +1161,7 @@ const Activities = ({ route, navigation }: any): any => {
             <PopupOverlay>
               <ModalPopupContainer>
                 <PopupCloseContainer>
-                  <PopupClose testID="activities-filter-close"
+                  <PopupClose accessibilityLabel={accessibilityLabel(t, 'close')} accessibilityRole="button" testID="activities-filter-close"
                     onPress={(): any => {
                       setModalVisible1(false);
                     }}

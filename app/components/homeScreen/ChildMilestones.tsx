@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../shared/accessibilityLabels';
 import { BgDevelopmentTint } from "@components/shared/BackgroundColors";
 import { ButtonDevelopment, ButtonText } from "@components/shared/ButtonGlobal";
 import { MainContainer } from "@components/shared/Container";
@@ -26,7 +27,7 @@ const ChildMilestones = (): any => {
           <MainContainer>
             <FeatureBox>
               <FlexDirRow>
-                <Pressable testID="home-development-heading"
+                <Pressable accessibilityLabel={accessibilityLabel(t, 'drawerMenucdTxt')} accessibilityRole="button" testID="home-development-heading"
                   onPress={(): any => navigation.navigate("ChildDevelopment")}
                 >
                   <FeatureImageBox>

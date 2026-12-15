@@ -520,15 +520,17 @@ export const onHomeapiSuccess = async (
       dispatch(setDownloadedBufferAgeBracket([...new Set([...existing, ...downloaded])]));
     } catch { /* Keep existing coverage if taxonomy data cannot be read. */ }
   }
-  // Use the version checked BEFORE downloading, so a newer CMS publication
-  // during the download is not accidentally acknowledged.
+  // Use the caller's known version or an early parallel check. The saga ignores
+  // late checks so a newer publication is not accidentally acknowledged.
   if (downloadComplete && forceupdatetime != null && prevPage !== "ForceUpdate") {
     await AsyncStorage.setItem("forceUpdateTime", String(forceupdatetime));
   }
 
   if (prevPage == "CountryLangChange" || prevPage == "ImportScreen") {
     await userRealmCommon.verifyFavorites();
-    LocalNotifications.cancelAllReminderLocalNotification();
+    // Import has already restored manual alarms from the committed profiles.
+    // Automatic reminder generation does not recreate those manual alarms.
+    if (prevPage === "CountryLangChange") LocalNotifications.cancelAllReminderLocalNotification();
     dispatch(setDailyArticleGamesCategory({}));
     dispatch(setShowedDailyDataCategory({}));
     dispatch(setAllNotificationData([]));
@@ -669,7 +671,8 @@ export const onHomeapiSuccess = async (
               });
             },
           },
-        ]
+        ],
+        {cancelable: false}
       );
     } else {
         navigation.reset({

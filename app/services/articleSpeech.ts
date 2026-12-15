@@ -1,4 +1,4 @@
-import {Platform} from 'react-native';
+import {AppState, Platform} from 'react-native';
 import Speech, {VoiceProps} from '@mhpdev/react-native-speech';
 
 // Select the package's public CommonJS entry, which Metro supports without
@@ -59,6 +59,32 @@ export function selectArticleVoice(
   );
   const preferred = local.length ? local : matching;
   return preferred.find(v => normalize(v.language) === tag) ?? preferred[0];
+}
+
+let voiceCache: Promise<VoiceProps[]> | undefined;
+let watchingVoiceChanges = false;
+
+export function clearArticleVoiceCache(): void {
+  voiceCache = undefined;
+}
+
+/** Share one device query across articles; settings changes require a fresh query. */
+export function getArticleVoices(): Promise<VoiceProps[]> {
+  if (!watchingVoiceChanges) {
+    // This listener belongs to the app-wide cache, including between article screens.
+    AppState.addEventListener('change', state => {
+      if (state !== 'active') clearArticleVoiceCache();
+    });
+    watchingVoiceChanges = true;
+  }
+  if (!voiceCache) {
+    const request = Speech.getAvailableVoices().catch(error => {
+      if (voiceCache === request) clearArticleVoiceCache();
+      throw error;
+    });
+    voiceCache = request;
+  }
+  return voiceCache;
 }
 
 export type SpeechState = {
@@ -123,7 +149,7 @@ export class ArticleSpeech {
       await Speech.stop();
       if (!this.voice) {
         const voice = selectArticleVoice(
-          await Speech.getAvailableVoices(),
+          await getArticleVoices(),
           this.language,
         );
         if (generation !== this.generation) return;

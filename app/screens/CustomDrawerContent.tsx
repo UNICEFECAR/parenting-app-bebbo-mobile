@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../components/shared/accessibilityLabels';
 import {openExternalLink} from '../services/externalLink';
 import {openMeasuredLink} from "../services/measuredLink";
 import {
@@ -804,7 +805,7 @@ const CustomDrawerContent = ({ navigation }: any): any => {
           <PopupOverlay>
             <ModalPopupContainer>
               <PopupCloseContainer>
-                <PopupClose testID="drawer-feedback-close"
+                <PopupClose accessibilityLabel={accessibilityLabel(t, 'close')} accessibilityRole="button" testID="drawer-feedback-close"
                   onPress={(): any => {
                     setModalVisible(false);
                   }}

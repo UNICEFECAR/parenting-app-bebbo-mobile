@@ -36,13 +36,18 @@ export async function openBackupDocument(): Promise<{ name: string; data: string
 }
 
 export async function saveBackupDocument(encryptedData: string): Promise<boolean> {
-  const path = `${RNFS.CachesDirectoryPath}/${uniqueName()}.json`;
+  // iOS's Files picker uses the source basename, not Share.open's title.
+  const exportDirectory = Platform.OS === 'ios'
+    ? `${RNFS.CachesDirectoryPath}/backup-export-${Date.now()}-${++nextFile}`
+    : undefined;
+  const path = exportDirectory ? `${exportDirectory}/mybackup.json` : `${RNFS.CachesDirectoryPath}/${uniqueName()}.json`;
   try {
+    if (exportDirectory) await RNFS.mkdir(exportDirectory);
     // Retain the original Android backup bytes, including JSON string quoting.
     await RNFS.writeFile(path, Platform.OS === 'android' ? JSON.stringify(encryptedData) : encryptedData, 'utf8');
     if (Platform.OS === 'ios') {
       const result = await Share.open({
-        title: 'Backup File', url: `file://${path}`, saveToFiles: true, failOnCancel: false,
+        url: `file://${path}`, saveToFiles: true, failOnCancel: false,
       });
       return result.success === true;
     }
@@ -57,6 +62,6 @@ export async function saveBackupDocument(encryptedData: string): Promise<boolean
     throw error;
   } finally {
     // saveDocuments resolves after the native copy, not just after choosing a destination.
-    await RNFS.unlink(path).catch(() => {});
+    await RNFS.unlink(exportDirectory ?? path).catch(() => {});
   }
 }

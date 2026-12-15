@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../shared/accessibilityLabels';
 import UnderlinedText from "@components/shared/UnderlinedText";
 import { MainContainer } from "@components/shared/Container";
 import { Bullets, BulletsView } from "@components/shared/Divider";
@@ -214,7 +215,7 @@ const PreviousHealthCheckup = (props: any): any => {
               </MainContainer>
               {item?.growthMeasures?.uuid ? (
                 <ShiftFromTopBottom10>
-                  <Pressable testID={`health-previous-${item.id}-edit`}
+                  <Pressable accessibilityLabel={accessibilityLabel(t, 'hcEditHeaderTitle')} accessibilityRole="button" testID={`health-previous-${item.id}-edit`}
                     onPress={(): any =>
                       navigation.navigate("AddChildHealthCheckup", {
                         headerTitle: t("hcEditHeaderTitle"),

@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../components/shared/accessibilityLabels';
 import {htmlTextAlign, appLayoutDirection, htmlListRenderers} from "../localization/layoutDirection";
 import FocusAwareStatusBar from "@components/FocusAwareStatusBar";
 import { ChildAddTop } from "@components/shared/ChildSetupStyle";
@@ -82,7 +83,7 @@ const TermsPage = ({ navigation }: Props): any => {
               <Heading1w style={{ color: "#fff", flexShrink: 1 }}>{t("tNcheader")}</Heading1w>
               </View>
               <ShiftFromTop5>
-                <Pressable testID="terms-page-back"
+                <Pressable accessibilityLabel={accessibilityLabel(t, 'a11yBack')} accessibilityRole="button" testID="terms-page-back"
                   onPress={(): any => {
                     navigation.goBack();
                   }}

@@ -51,7 +51,7 @@ test('success handlers and delta cursors wait for the actual content transaction
 
 test('failed persistence is retriable and cannot advance a cursor past missing offline content', async () => {
   jest.mocked(addApiDataInRealm).mockResolvedValue('');
-  await start().toPromise();
+  await start({prevPage: 'PeriodicSync'}).toPromise();
   expect(retryAlert).toHaveBeenCalledTimes(1);
   expect(console.error).toHaveBeenCalledWith('Content update cache write failed', {apiEndpoint: 'articles', stage: 'persistence'});
   expect(actions.find(action => action.type === 'success')?.payload).toEqual([]);
@@ -63,14 +63,14 @@ test('failed persistence is retriable and cannot advance a cursor past missing o
 
 test.each([503, 401])('HTTP %s failures do not enter the content cache', async status => {
   jest.mocked(commonApiService).mockResolvedValue({...response, status} as any);
-  await start().toPromise();
+  await start({prevPage: 'PeriodicSync'}).toPromise();
   expect(addApiDataInRealm).not.toHaveBeenCalled();
   expect(retryAlert).toHaveBeenCalledTimes(1);
 });
 
 test('an application-level content error is handled even when HTTP status is 200', async () => {
   jest.mocked(commonApiService).mockResolvedValue({...response, data: {status: 500}} as any);
-  await start().toPromise();
+  await start({prevPage: 'PeriodicSync'}).toPromise();
   expect(addApiDataInRealm).not.toHaveBeenCalled();
   expect(retryAlert).toHaveBeenCalledTimes(1);
 });
@@ -107,7 +107,7 @@ test('overlapping downloads retain separate failure lists', async () => {
   let cancel!: (error: Error) => void;
   jest.mocked(commonApiService).mockResolvedValueOnce({...response, status: 503} as any);
   jest.mocked(retryAlert).mockImplementationOnce(() => new Promise((_resolve, reject) => {cancel = reject;}));
-  const failed = start(); await settle();
+  const failed = start({prevPage: 'PeriodicSync'}); await settle();
   await start().toPromise();
   cancel(new Error('Cancel first request')); await failed.toPromise();
   const failures = actions.filter(action => action.type === 'failure');
@@ -115,9 +115,12 @@ test('overlapping downloads retain separate failure lists', async () => {
 });
 
 
-test('cancelling a failed startup batch completes the navigator readiness signal', async () => {
-  jest.mocked(commonApiService).mockResolvedValue({...response, status: 503} as any);
-  await start({prevPage: ''}).toPromise();
+test.each(['country-groups', 'taxonomies'])('a failed background startup %s request offers retry and preserves failures when cancelled', async apiEndpoint => {
+  const startupRequest = {...request, apiEndpoint};
+  jest.mocked(commonApiService).mockResolvedValue({...response, apiEndpoint, status: 503} as any);
+  await start({prevPage: '', payload: [startupRequest]}).toPromise();
+  expect(retryAlert).toHaveBeenCalledTimes(1);
+  expect(actions.find(action => action.type === 'failure')?.payload.errorArr).toEqual([startupRequest]);
   expect(actions.find(action => action.type === 'success')?.payload).toEqual([]);
   expect(updateIncrementalSyncDT).toHaveBeenCalledWith([], expect.anything(), undefined, undefined, '');
 });
@@ -137,7 +140,7 @@ test('retry keeps accepted responses and reissues only the failed request, inclu
   jest.mocked(commonApiService).mockResolvedValueOnce(response as any)
     .mockResolvedValueOnce({...response,status:503} as any).mockResolvedValueOnce(secondResponse as any);
   jest.mocked(retryAlert).mockResolvedValueOnce('Retry');
-  await start({payload:[request,second]}).toPromise();
+  await start({payload:[request,second], prevPage: 'PeriodicSync'}).toPromise();
   expect(jest.mocked(commonApiService).mock.calls.map(call => call[2])).toEqual([{}, {page:2}, {page:2}]);
   expect(actions.filter(action => action.type === 'success')).toEqual([{type:'success',payload:[response,secondResponse]}]);
   expect(onHomeapiSuccess).toHaveBeenCalledTimes(1);
@@ -207,7 +210,7 @@ test.each(['Survey', 'VideoArticle', 'RelatedVideoArticle'])(
 );
 
 
-test('full download captures the CMS version before content requests and passes it to completion', async () => {
+test('full download starts the CMS version check alongside content and passes an early version to completion', async () => {
   jest.mocked(commonApiService).mockImplementation(async (endpoint: any) => {
     if (endpoint === 'check-update') return {status: 200, data: {status: 200, updated_at: '123'}} as any;
     if (endpoint === 'strings') return {status: 200, data: {status: 200, data: []}} as any;
@@ -216,6 +219,55 @@ test('full download captures the CMS version before content requests and passes 
   await start({prevPage: 'DownloadAllData'}).toPromise();
   expect(jest.mocked(commonApiService).mock.calls[0]).toEqual(['check-update', 'get', {}]);
   expect(jest.mocked(onHomeapiSuccess).mock.calls[0][7]).toBe('123');
+});
+
+test('a hanging version check does not block content requests, database writes or completion', async () => {
+  jest.mocked(commonApiService).mockImplementation((endpoint: any) => {
+    if (endpoint === 'check-update') return new Promise(() => {});
+    return Promise.resolve(endpoint === 'strings'
+      ? {apiEndpoint: 'strings', status: 200, data: {status: 200, data: []}}
+      : response) as any;
+  });
+  const task = start({prevPage: 'DownloadUpdate'});
+  await settle();
+  expect(commonApiService).toHaveBeenCalledWith('articles', 'get', {});
+  expect(addApiDataInRealm).toHaveBeenCalledTimes(1);
+  await task.toPromise();
+  expect(onHomeapiSuccess).toHaveBeenCalledTimes(1);
+  expect(jest.mocked(onHomeapiSuccess).mock.calls[0][7]).toBeUndefined();
+});
+
+test('a version received after content starts arriving is not marked as fully downloaded', async () => {
+  let finishVersion!: (value: any) => void;
+  let finishWrite!: (value: string) => void;
+  jest.mocked(commonApiService).mockImplementation((endpoint: any) => {
+    if (endpoint === 'check-update') return new Promise(resolve => {finishVersion = resolve;});
+    return Promise.resolve(endpoint === 'strings'
+      ? {apiEndpoint: 'strings', status: 200, data: {status: 200, data: []}}
+      : response) as any;
+  });
+  jest.mocked(addApiDataInRealm).mockImplementationOnce(() => new Promise(resolve => {finishWrite = resolve;}));
+  const task = start({prevPage: 'DownloadUpdate'});
+  await settle();
+  expect(addApiDataInRealm).toHaveBeenCalledTimes(1);
+  finishVersion({status: 200, data: {status: 200, updated_at: 'newer-publication'}});
+  await settle();
+  finishWrite('successinsert');
+  await task.toPromise();
+  expect(jest.mocked(onHomeapiSuccess).mock.calls[0][7]).toBeUndefined();
+});
+
+test('a failed parallel version check does not fail or retry successful content downloads', async () => {
+  jest.mocked(commonApiService).mockImplementation(async (endpoint: any) => {
+    if (endpoint === 'check-update') throw new Error('Version check unavailable');
+    return endpoint === 'strings'
+      ? {apiEndpoint: 'strings', status: 200, data: {status: 200, data: []}}
+      : response as any;
+  });
+  await start({prevPage: 'DownloadUpdate'}).toPromise();
+  expect(retryAlert).not.toHaveBeenCalled();
+  expect(actions.find(action => action.type === 'failure').payload.errorArr).toEqual([]);
+  expect(onHomeapiSuccess).toHaveBeenCalledTimes(1);
 });
 
 
@@ -228,4 +280,36 @@ test('force update includes pending full onboarding requests alongside increment
   const completion = actions.find(action => action.type === 'failure').payload;
   expect(completion.errorArr).toEqual([]);
   expect(completion.attempted).toContainEqual(fullGames);
+});
+
+test('a failed post-import refresh continues with cached content and queues the request without a retry dialog', async () => {
+  jest.mocked(addApiDataInRealm).mockResolvedValue('');
+  await start().toPromise();
+  expect(retryAlert).not.toHaveBeenCalled();
+  expect(actions.find(action => action.type === 'failure').payload.errorArr).toEqual([request]);
+  expect(onHomeapiSuccess).toHaveBeenCalledTimes(1);
+  expect(updateIncrementalSyncDT).toHaveBeenCalledWith([], expect.anything(), undefined, undefined, 'ImportScreen');
+});
+
+test('post-import refresh uses the shared HTTP timeout and accepts a response taking longer than one minute', async () => {
+  jest.useFakeTimers();
+  try {
+    let finish!: (value: any) => void;
+    jest.mocked(commonApiService).mockReturnValueOnce(new Promise(resolve => {finish = resolve;}));
+    const task = start();
+    await settle();
+    expect(onHomeapiSuccess).not.toHaveBeenCalled();
+    await jest.advanceTimersByTimeAsync(30000);
+    expect(task.isRunning()).toBe(true);
+    expect(onHomeapiSuccess).not.toHaveBeenCalled();
+    await jest.advanceTimersByTimeAsync(31000);
+    expect(task.isRunning()).toBe(true);
+    expect(onHomeapiSuccess).not.toHaveBeenCalled();
+    finish(response);
+    await task.toPromise();
+    expect(addApiDataInRealm).toHaveBeenCalledTimes(1);
+    expect(onHomeapiSuccess).toHaveBeenCalledTimes(1);
+    expect(actions.find(action => action.type === 'failure').payload.errorArr).toEqual([]);
+    expect(updateIncrementalSyncDT).toHaveBeenCalledWith([response], expect.anything(), undefined, undefined, 'ImportScreen');
+  } finally {jest.useRealTimers();}
 });

@@ -15,6 +15,7 @@ jest.mock('react-native-aes-crypto', () => {
     hmac256: jest.fn(async (text: string, key: string) => crypto.createHmac('sha256', Buffer.from(key, 'hex')).update(text).digest('hex')),
   };
 });
+jest.mock('@dr.pogodin/react-native-fs', () => ({DocumentDirectoryPath: '/documents'}));
 const key = 'ab'.repeat(32), iv = 'cd'.repeat(16);
 const contents = JSON.stringify([{uuid: 'child', childName: 'فاطِمة عائشہ', birthDate: '2024-01-01'}]);
 beforeEach(() => jest.clearAllMocks());
@@ -52,5 +53,24 @@ test('reads a main-format backup with a historical key and IV from another build
   for (const text of [encrypted, JSON.stringify(encrypted)]) {
     await expect(readLegacyBackup(text, otherKey, otherIV)).rejects.toThrow('Cannot unlock');
     await expect(readLegacyBackup(text, otherKey, otherIV, key + ':' + otherIV + ',' + key + ':' + iv)).resolves.toEqual(children);
+  }
+});
+
+test('app-key encrypted snapshots preserve settings, preferences and photos without readable data', async () => {
+  const {readLegacyBackup} = require('../../services/readLegacyBackup');
+  const snapshot = {
+    format: 'bebbo-snapshot', version: 1,
+    context: {flavour:'bebbo', country:'1', language:'en'},
+    children: [{uuid:'child', birthDate:'2024-01-01', photoUri:'attached'}],
+    settings: {userName:'Caregiver'},
+    preferences: {growthEnabled:true, developmentEnabled:true, vchcEnabled:true},
+    photos: {child:'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+a1ioAAAAASUVORK5CYII='},
+  };
+  const encrypted = await encryptBackup(JSON.stringify(snapshot), key);
+  expect(encrypted).not.toContain('Caregiver');
+  expect(JSON.parse(encrypted)).not.toHaveProperty('payload');
+  for (const text of [encrypted, JSON.stringify(encrypted)]) {
+    await expect(readLegacyBackup(text, key, iv)).resolves.toEqual(snapshot);
+    await expect(readLegacyBackup(text, 'ef'.repeat(32), iv)).rejects.toThrow('Cannot unlock');
   }
 });

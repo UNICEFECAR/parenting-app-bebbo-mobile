@@ -1,6 +1,6 @@
 import {withPendingForceUpdateRequests} from '../../services/forceUpdateRequests';
 import { onAddEditChildSuccess, onHomeapiSuccess, onHomeSurveyapiSuccess, onHomeVideoartapiSuccess, onSponsorApiSuccess, updateIncrementalSyncDT } from './../../services/commonApiService';
-import { all, call, put, select, takeEvery } from 'redux-saga/effects';
+import { all, call, cancel, fork, put, select, takeEvery } from 'redux-saga/effects';
 import {appConfig} from '../../instances';
 import {remoteStrings} from '../../localization/stringResources';
 import {withStringSync} from '../../localization/stringSyncPlan';
@@ -9,7 +9,8 @@ import { ApiJsonArray, FETCH_API, insertInDB } from './sagaActions';
 import { InsertInDBSaga } from './sagaInsertInDB';
 import {addApiDataInRealm} from '../../services/Utils';
 import { fetchAPIStart, receiveAPIFailure, receiveAPISuccess } from './sagaSlice';
-function* apiCall(data: ApiJsonArray, dispatch: any, errors: ApiJsonArray[]): any {
+type VersionCheck = {value: any; contentReceived: boolean};
+function* apiCall(data: ApiJsonArray, dispatch: any, errors: ApiJsonArray[], versionCheck?: VersionCheck): any {
   let stage = 'download';
   try {
     const isStrings = data.apiEndpoint === appConfig.apiConfig.strings;
@@ -17,6 +18,7 @@ function* apiCall(data: ApiJsonArray, dispatch: any, errors: ApiJsonArray[]): an
     // never overwrite another locale if the user changes language meanwhile.
     const language = isStrings ? yield select(state => state.selectedCountry) : undefined;
     const response = yield call(commonApiService, data.apiEndpoint, data.method, data.postdata);
+    if (versionCheck) versionCheck.contentReceived = true;
     // Incremental endpoints report 204 when there is nothing new to download.
     // Keep the existing cache and accept the response without attempting a write.
     if (response?.status == 204 || (response?.status == 200 && response?.data?.status == 204)) {
@@ -143,17 +145,22 @@ export function* onFetchAPI(value: any): any {
     const queued: ApiJsonArray[] = yield select(state => state.failedOnloadApiObjReducer?.errorObj || []);
     pending = withPendingForceUpdateRequests(pending, queued);
   }
-  let coveredForceUpdateTime = forceupdatetime;
+  const versionCheck: VersionCheck = {value: forceupdatetime, contentReceived: false};
+  let versionTask;
   const initialRecovery = prevPage === 'Home' && (yield select(state =>
     state.utilsData?.weeklyDownloadDate === 0 && state.utilsData?.monthlyDownloadDate === 0));
   const fullRefresh = ['DownloadAllData', 'DownloadUpdate', 'CountryLangChange'].includes(prevPage) || initialRecovery;
-  if (netInfoIsConnected && fullRefresh && coveredForceUpdateTime == null) {
-    try {
-      const version = yield call(commonApiService, appConfig.apiConfig.checkUpdate, 'get', {});
-      if (version?.status === 200 && version.data?.status === 200 && version.data.updated_at != null) {
-        coveredForceUpdateTime = String(version.data.updated_at);
-      }
-    } catch { /* Content can still download if the version check is unavailable. */ }
+  if (netInfoIsConnected && fullRefresh && versionCheck.value == null) {
+    versionTask = yield fork(function* (): any {
+      try {
+        const version = yield call(commonApiService, appConfig.apiConfig.checkUpdate, 'get', {});
+        // A late version may describe content published after this batch began
+        // receiving data. Leave it unacknowledged for the next update check.
+        if (!versionCheck.contentReceived && version?.status === 200 && version.data?.status === 200 && version.data.updated_at != null) {
+          versionCheck.value = String(version.data.updated_at);
+        }
+      } catch { /* Content can still download if the version check is unavailable. */ }
+    });
   }
   const attempted = pending;
   let failed: ApiJsonArray[] = [];
@@ -162,9 +169,11 @@ export function* onFetchAPI(value: any): any {
     // Offline onboarding continues using bundled data, without network timeouts or dialogs.
     if (netInfoIsConnected === false) { failed = pending; break; }
     failed = [];
-    const batch: any[] = yield all(pending.map(request => call(apiCall, request, dispatch, failed)));
+    const batch: any[] = yield all(pending.map(request => call(apiCall, request, dispatch, failed, versionCheck)));
+    // Neither completion nor a retry dialog waits for an optional version check.
+    if (versionTask) { yield cancel(versionTask); versionTask = undefined; }
     accepted.push(...batch.filter(Boolean));
-    if (!failed.length || !netInfoIsConnected || ['Survey', 'VideoArticle', 'RelatedVideoArticle'].includes(prevPage)) break;
+    if (!failed.length || !netInfoIsConnected || ['ImportScreen', 'Survey', 'VideoArticle', 'RelatedVideoArticle'].includes(prevPage)) break;
     try {
       yield call(retryAlert);
     } catch {
@@ -175,7 +184,7 @@ export function* onFetchAPI(value: any): any {
   } while (pending.length);
 
   yield call(onApiSuccess, accepted, prevPage, dispatch, navigation, languageCode, activeChild,
-    oldErrorObj, netInfoIsConnected, coveredForceUpdateTime, downloadWeeklyData, downloadMonthlyData,
+    oldErrorObj, netInfoIsConnected, versionCheck.value, downloadWeeklyData, downloadMonthlyData,
     enableImageDownload, failed, attempted);
   yield put(receiveAPISuccess(accepted));
 }

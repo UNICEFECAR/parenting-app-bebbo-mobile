@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../../components/shared/accessibilityLabels';
 import FocusAwareStatusBar from "@components/FocusAwareStatusBar";
 import ChartHeightForAge from "@components/growth/ChartHeightForAge";
 import ChartWeightForHeight from "@components/growth/ChartWeightForHeight";
@@ -189,7 +190,7 @@ const Childgrowth = ({ navigation }: any): any => {
         <PopupOverlay>
           <ModalPopupContainer>
             <PopupCloseContainer>
-              <PopupClose testID="growth-help-close"
+              <PopupClose accessibilityLabel={accessibilityLabel(t, 'close')} accessibilityRole="button" testID="growth-help-close"
                 onPress={(): any => {
                   setIsModalOpened("IsGrowthModalOpened");
                 }}

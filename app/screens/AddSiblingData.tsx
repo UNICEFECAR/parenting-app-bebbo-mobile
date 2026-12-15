@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../components/shared/accessibilityLabels';
 import {useCommittedRef} from "../customHooks/useCommittedRef";
 // import { bothChildGender, regexpEmojiPresentation } from '@assets/translations/appOfflineData/apiConstants';
 import { appConfig } from "../instances";
@@ -189,7 +190,7 @@ const AddSiblingData = ({ route, navigation }: Props): any => {
               <OnboardingHeading>
                 <ChildAddTop style={styles.siblingHeader}>
                   <Heading1Centerw style={styles.siblingTitle}>{headerTitle}</Heading1Centerw>
-                  <Pressable testID="sibling-back"
+                  <Pressable accessibilityLabel={accessibilityLabel(t, 'a11yBack')} testID="sibling-back"
                     style={styles.closeButton}
                     accessibilityRole="button"
                     onPress={(): any => {

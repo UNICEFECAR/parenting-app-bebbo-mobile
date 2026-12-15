@@ -43,7 +43,7 @@ import LocalizationNavigation from "./LocalizationNavigation";
 import { RootStackParamList } from "./types";
 import {useBandwidthPrompt} from "../customHooks/useBandwidthPrompt";
 
-import { appConfig, countryData } from "../instances";
+import { appConfig } from "../instances";
 
 import { useDeepLinkURL } from "../services/DeepLinking";
 import { ThemeContext } from "styled-components";
@@ -151,9 +151,6 @@ export default (): any => {
   const { linkedURL, resetURL } = useDeepLinkURL();
   const navigationRef = React.useRef<any>(null);
   const routesLength = navigationRef?.current?.getRootState()?.routes?.length;
-  const apiData = useAppSelector(
-    (state) => state.failedOnloadApiObjReducer.data
-  );
   const surveyData = useAppSelector(selectSurveyData);
   const allCountries = useAppSelector(selectAllCountries);
 
@@ -209,6 +206,7 @@ export default (): any => {
 
   const bootstrapChild = useCommittedRef(activeChild);
   useEffect(() => {
+    if (netInfo.isConnected !== true) return;
     const timeout = setTimeout(() => {
       const apiJsonData = bootstrapRequests();
         dispatch(
@@ -923,24 +921,13 @@ export default (): any => {
       background: 'transparent',
     },
   };
-  const offlineCountryGroups: any[] =
-  Object.values(countryData || {}).find((val) => Array.isArray(val)) || [];
-  const hasSingleCountryLanguageOffline =
-    offlineCountryGroups.length === 1 &&
-    Array.isArray(offlineCountryGroups[0]?.languages) &&
-    offlineCountryGroups[0].languages.length === 1;
-
-  const hasSingleCountryLanguageOnline =
+  // PersistGate seeds bundled countries on first launch. CMS refreshes must not
+  // hold the first screen or an existing caregiver's home screen behind a request.
+  const startupHasSingleCountryLanguage =
     allCountries?.length === 1 &&
     Array.isArray(allCountries[0]?.languages) &&
     allCountries[0].languages.length === 1;
-  const startupHasSingleCountryLanguage = netInfo.isConnected
-    ? hasSingleCountryLanguageOnline
-    : hasSingleCountryLanguageOffline;
-
-  const shouldShowNavigator =
-    (netInfo.isConnected && apiData) ||
-    (!netInfo.isConnected && offlineCountryGroups.length > 0);
+  const shouldShowNavigator = userIsOnboarded || allCountries?.length > 0;
   return (
     <SafeAreaProvider>
       {shouldShowNavigator && (

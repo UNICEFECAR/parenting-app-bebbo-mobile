@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../components/shared/accessibilityLabels';
 import {useCommittedRef} from "../customHooks/useCommittedRef";
 import { returnToScreen } from "../navigation/returnToScreen";
 import FocusAwareStatusBar from "@components/FocusAwareStatusBar";
@@ -278,7 +279,7 @@ const AddExpectingChildProfile = ({ route, navigation }: Props): any => {
           ]}
         >
           <HeaderIconView>
-            <HeaderIconPress testID="expected-child-back"
+            <HeaderIconPress accessibilityLabel={accessibilityLabel(t, 'a11yBack')} accessibilityRole="button" testID="expected-child-back"
               onPress={(): any => {
                 navigation.goBack();
               }}
@@ -299,7 +300,7 @@ const AddExpectingChildProfile = ({ route, navigation }: Props): any => {
           </HeaderTitleView>
           {childList?.length > 1 && childData && childData?.uuid != "" ? (
             <HeaderActionView style={styles.padding0}>
-              <Pressable testID="expected-child-delete"
+              <Pressable accessibilityLabel={accessibilityLabel(t, 'a11yDeleteChild', {name: childData?.childName || ''})} accessibilityRole="button" testID="expected-child-delete"
                 style={styles.pressableView}
                 onPress={(): any => {
                   console.log("ChildData position", childData);

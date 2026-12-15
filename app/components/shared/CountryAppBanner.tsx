@@ -12,12 +12,14 @@ import {
   View,
 } from "react-native";
 import { useTranslation } from "react-i18next";
+import { appTheme } from "@styles/theme";
 import useNetInfoHook from "../../customHooks/useNetInfoHook";
 import { getCachedCountryAppUpdate, saveCachedCountryAppUpdate } from "../../services/countryAppUpdateStorage";
 import commonApiService from "../../services/commonApiService";
 import { appConfig } from "../../instances";
+import {getCountryAppStoreUrl} from '../../services/countryAppStoreUrl';
 
-// Keep these imports pointing to your existing files.
+const {colors, fonts} = appTheme;
 
 type CountryAppBannerProps = {
   countryId?: number | string;
@@ -98,18 +100,10 @@ const CountryAppBanner = ({
     };
   }, [countryId, netInfo.isConnected]);
 
-  const storeUrl =
-    Platform.OS === "android"
-      ? appUpdate?.google_play_url
-      : Platform.OS === "ios"
-        ? appUpdate?.app_store_url
-        : null;
+  const storeUrl = getCountryAppStoreUrl(appUpdate, Platform.OS);
 
   const handleUseApp = async () => {
-    if (
-      typeof storeUrl !== "string" ||
-      !/^https?:\/\//i.test(storeUrl)
-    ) {
+    if (!storeUrl) {
       Alert.alert(
         t("newAppStoreUnavailableTitle"),
         t("newAppStoreUnavailableMessage")
@@ -190,7 +184,7 @@ const CountryAppBanner = ({
         <View style={styles.modalOverlay}>
           <View style={styles.modalCard}>
             <View style={styles.modalHeader}>
-              <Text style={styles.modalTitle}>
+              <Text accessibilityRole="header" style={styles.modalTitle}>
                 {t("newAppInfoTitle")}
               </Text>
 
@@ -249,15 +243,19 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   title: {
+    fontFamily: fonts.ROBOTO_BOLD,
     fontSize: 16,
-    fontWeight: "600",
+    lineHeight: 24,
     color: "#183B63",
+    textAlign: "auto",
     marginBottom: 4,
   },
   message: {
+    fontFamily: fonts.ROBOTO_REGULAR,
     fontSize: 14,
-    lineHeight: 20,
+    lineHeight: 22,
     color: "#183B63",
+    textAlign: "auto",
   },
   infoButton: {
     width: 32,
@@ -270,82 +268,108 @@ const styles = StyleSheet.create({
   },
   infoIcon: {
     color: "#245A91",
+    fontFamily: fonts.ROBOTO_BOLD,
     fontSize: 19,
-    fontWeight: "700",
   },
   button: {
     alignSelf: "flex-start",
+    maxWidth: "100%",
+    minHeight: 48,
     backgroundColor: "#245A91",
-    paddingHorizontal: 18,
-    paddingVertical: 9,
-    borderRadius: 6,
+    borderColor: "#245A91",
+    borderWidth: 2,
+    paddingHorizontal: 16,
+    paddingVertical: 12,
+    borderRadius: 4,
+    alignItems: "center",
+    justifyContent: "center",
   },
   buttonText: {
     color: "#FFFFFF",
-    fontSize: 14,
-    fontWeight: "600",
+    fontFamily: fonts.ROBOTO_BOLD,
+    fontSize: 16,
+    lineHeight: 24,
+    textAlign: "center",
+    flexShrink: 1,
   },
   buttonOffline: {
     backgroundColor: "#D3D3D3",
+    borderColor: "#D3D3D3",
+    opacity: 0.5,
   },
   buttonTextOffline: {
     color: "#777777",
   },
   modalOverlay: {
     flex: 1,
-    backgroundColor: "rgba(0, 0, 0, 0.5)",
+    backgroundColor: "#0009",
     justifyContent: "center",
     alignItems: "center",
-    padding: 20,
+    padding: 24,
   },
   modalCard: {
     width: "100%",
-    maxWidth: 440,
+    maxWidth: 480,
     maxHeight: "85%",
-    backgroundColor: "#FFFFFF",
+    backgroundColor: colors.SECONDARY_TEXTCOLOR,
     borderRadius: 16,
-    padding: 20,
+    padding: 24,
   },
   modalHeader: {
     flexDirection: "row",
-    alignItems: "center",
+    alignItems: "flex-start",
     justifyContent: "space-between",
-    marginBottom: 14,
+    gap: 8,
+    marginBottom: 12,
   },
   modalTitle: {
     flex: 1,
-    fontSize: 19,
-    fontWeight: "700",
-    color: "#183B63",
+    minWidth: 0,
+    fontFamily: fonts.ROBOTO_BOLD,
+    fontSize: 24,
+    lineHeight: 32,
+    color: colors.PRIMARY_COLOR,
+    textAlign: "auto",
   },
   closeButton: {
-    paddingHorizontal: 8,
-    paddingVertical: 2,
+    width: 48,
+    minHeight: 48,
+    alignItems: "center",
+    justifyContent: "center",
   },
   closeText: {
     fontSize: 28,
-    color: "#666666",
+    color: colors.PRIMARY_COLOR,
   },
   modalScroll: {
     flexShrink: 1,
   },
   instructions: {
-    fontSize: 14,
-    lineHeight: 23,
-    color: "#333333",
+    fontFamily: fonts.ROBOTO_REGULAR,
+    fontSize: 16,
+    lineHeight: 24,
+    color: colors.PRIMARY_RE_TEXTCOLOR,
+    textAlign: "auto",
     paddingBottom: 12,
   },
   doneButton: {
-    backgroundColor: "#245A91",
-    borderRadius: 8,
+    backgroundColor: colors.SECONDARY_COLOR,
+    borderColor: colors.SECONDARY_COLOR,
+    borderWidth: 2,
+    borderRadius: 4,
+    minHeight: 52,
     paddingVertical: 12,
+    paddingHorizontal: 16,
     alignItems: "center",
-    marginTop: 8,
+    justifyContent: "center",
+    marginTop: 24,
   },
   doneButtonText: {
-    color: "#FFFFFF",
-    fontSize: 15,
-    fontWeight: "600",
+    color: colors.PRIMARY_TEXTCOLOR,
+    fontFamily: fonts.ROBOTO_BOLD,
+    fontSize: 16,
+    lineHeight: 24,
+    textAlign: "center",
   },
 });
 

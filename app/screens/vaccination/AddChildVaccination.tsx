@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../../components/shared/accessibilityLabels';
 import {useCommittedRef} from "../../customHooks/useCommittedRef";
 import {useNavigationBackHandler} from "../../customHooks/useNavigationBackHandler";
 import {readVaccineIds} from '../../services/healthInput';
@@ -607,7 +608,7 @@ const AddChildVaccination = ({ route, navigation }: any): any => {
         <FocusAwareStatusBar animated={true} backgroundColor={headerColor} />
         <HeaderRowView style={styles.headerRowStyle}>
           <HeaderIconView>
-            <HeaderIconPress testID="vaccination-edit-back"
+            <HeaderIconPress accessibilityLabel={accessibilityLabel(t, 'a11yBack')} accessibilityRole="button" testID="vaccination-edit-back"
               onPress={(): any => {
                 navigation.goBack();
               }}
@@ -622,7 +623,7 @@ const AddChildVaccination = ({ route, navigation }: any): any => {
           </HeaderTitleView>
           {showDelete ? (
             <HeaderActionView style={styles.headerActionStyle}>
-              <Pressable testID="vaccination-edit-delete-open"
+              <Pressable accessibilityLabel={accessibilityLabel(t, 'a11yDeleteVaccination')} accessibilityRole="button" testID="vaccination-edit-delete-open"
                 style={styles.pressableStyle}
                 onPress={(): any => {
                   setModalVisible(true);
@@ -890,7 +891,7 @@ const AddChildVaccination = ({ route, navigation }: any): any => {
           <PopupOverlay>
             <ModalPopupContainer>
               <PopupCloseContainer>
-                <PopupClose testID="vaccination-delete-close"
+                <PopupClose accessibilityLabel={accessibilityLabel(t, 'close')} accessibilityRole="button" testID="vaccination-delete-close"
                   onPress={(): any => {
                     setModalVisible(false);
                   }}

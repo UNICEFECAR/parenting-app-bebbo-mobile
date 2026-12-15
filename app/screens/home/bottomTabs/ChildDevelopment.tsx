@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../../../components/shared/accessibilityLabels';
 import UnderlinedText from "@components/shared/UnderlinedText";
 import {milestoneProgress} from "../../../services/milestoneProgress";
 import {useCommittedRef} from "../../../customHooks/useCommittedRef";
@@ -483,7 +484,7 @@ const ChildDevelopment = ({ route, navigation }: any): any => {
                     </Pressable>
                   </Flex1>
                   {selectedPinnedArticleData ? (
-                    <IconAreaPress testID="development-info-icon" onPress={onPressInfo}>
+                    <IconAreaPress accessibilityLabel={accessibilityLabel(t, 'a11yDevelopmentInfo')} accessibilityRole="button" testID="development-info-icon" onPress={onPressInfo}>
                       <ShiftFromTop5>
                         <Icon name="ic_info" size={15} color="#000" />
                       </ShiftFromTop5>
@@ -579,7 +580,7 @@ const ChildDevelopment = ({ route, navigation }: any): any => {
           <PopupOverlay>
             <ModalPopupContainer>
               <PopupCloseContainer>
-                <PopupClose testID="development-filter-close"
+                <PopupClose accessibilityLabel={accessibilityLabel(t, 'close')} accessibilityRole="button" testID="development-filter-close"
                   onPress={(): any => {
                     setModalVisible1(false);
                   }}

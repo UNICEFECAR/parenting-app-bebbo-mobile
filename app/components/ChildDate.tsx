@@ -1,3 +1,4 @@
+import {accessibilityLabel} from './shared/accessibilityLabels';
 import {calendarDateOffset} from "../services/calendarDate";
 import Icon from "@components/shared/Icon";
 import DateTimePicker from "@react-native-community/datetimepicker";
@@ -186,7 +187,7 @@ const ChildDate = (props: any): any => {
                   ? t("addAnotherChildSetupDobLabel")
                   : t("childSetupdobLabel")}
               </LabelChildText>
-              <FormInfoPressPremature testID="child-birth-date-info" onPress={(): any => setDobModalVisible(true)}>
+              <FormInfoPressPremature accessibilityLabel={accessibilityLabel(t, 'a11yBirthDateInfo')} accessibilityRole="button" testID="child-birth-date-info" onPress={(): any => setDobModalVisible(true)}>
                 <Icon name="ic_info" size={15} color="#070707" />
               </FormInfoPressPremature>
             </FormPrematureContainer>
@@ -232,7 +233,7 @@ const ChildDate = (props: any): any => {
                   ? t("addAnotherChildSetupDobLabel")
                   : t("childSetupdobLabel")}
               </LabelChildText>
-              <FormInfoPressPremature testID="child-birth-date-info" onPress={(): any => setDobModalVisible(true)}>
+              <FormInfoPressPremature accessibilityLabel={accessibilityLabel(t, 'a11yBirthDateInfo')} accessibilityRole="button" testID="child-birth-date-info" onPress={(): any => setDobModalVisible(true)}>
                 <Icon name="ic_info" size={15} color="#070707" />
               </FormInfoPressPremature>
             </FormPrematureContainer>
@@ -298,7 +299,7 @@ const ChildDate = (props: any): any => {
               <LabelChildText numberOfLines={0}>
                 {t("childSetupprematureLabel")}
               </LabelChildText>
-              <FormInfoPressPremature testID="child-premature-info"
+              <FormInfoPressPremature accessibilityLabel={accessibilityLabel(t, 'a11yPrematureInfo')} accessibilityRole="button" testID="child-premature-info"
                 onPress={(event): void => {
                   event.stopPropagation();
                   setModalVisible(true);
@@ -410,7 +411,7 @@ const ChildDate = (props: any): any => {
         <PopupOverlay>
           <ModalPopupContainer>
             <PopupCloseContainer>
-              <PopupClose testID="child-premature-info-close"
+              <PopupClose accessibilityLabel={accessibilityLabel(t, 'close')} accessibilityRole="button" testID="child-premature-info-close"
                 onPress={(): any => {
                   setModalVisible(false);
                 }}
@@ -440,7 +441,7 @@ const ChildDate = (props: any): any => {
         <PopupOverlay>
           <ModalPopupContainer>
             <PopupCloseContainer>
-              <PopupClose testID="child-birth-date-info-close"
+              <PopupClose accessibilityLabel={accessibilityLabel(t, 'close')} accessibilityRole="button" testID="child-birth-date-info-close"
                 onPress={(): any => {
                   setDobModalVisible(false);
                 }}

@@ -29,7 +29,6 @@ import { setDownloadedBufferAgeBracket } from "../redux/reducers/childSlice";
 import { fetchAPI } from "../redux/sagaMiddleware/sagaActions";
 import { receiveAPIFailure } from "../redux/sagaMiddleware/sagaSlice";
 import { apiJsonDataGet, getAge } from "../services/childCRUD";
-import { deleteArticleNotPinned } from "../services/commonApiService";
 import KeepAwake from "@sayem314/react-native-keep-awake";
 import i18next from "i18next";
 import {
@@ -339,8 +338,7 @@ const LoadingScreen = ({ route, navigation: screenNavigation }: Props): any => {
       //   apiJsonDataarticle = apiJsonDataGet("all")
       // }
       const apiJsonDataarticle = apiJsonDataGet("all");
-      //Article delete fun if not pinned have to create with ArticleEntitySchema after cvariable success dispatch
-      await deleteArticleNotPinned();
+      // Keep cached articles available if the post-import refresh fails.
       dispatch(setDownloadedBufferAgeBracket([]));
       dispatch(
         fetchAPI(

@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../../components/shared/accessibilityLabels';
 import {activeChildFirst} from "../../services/activeChildOrder";
 import { ButtonLeadingPlusLabel } from "@components/shared/ButtonGlobal";
 import { scheduleIdleTask } from "../../services/scheduleIdleTask";
@@ -298,7 +299,7 @@ const ChildProfile = ({ navigation }: Props): any => {
                     </TickView7>
                   </OuterIconRight>
                   <OuterIconRight>
-                    <Pressable testID={`profile-edit-expected-${data.uuid}`}
+                    <Pressable accessibilityLabel={accessibilityLabel(t, 'a11yEditChild', {name: data.childName || ''})} accessibilityRole="button" testID={`profile-edit-expected-${data.uuid}`}
                       onPress={(): any => {
                         data.index = index;
                         navigationCustom.navigate("EditChildProfile", {
@@ -385,7 +386,7 @@ const ChildProfile = ({ navigation }: Props): any => {
               <FlexColEnd>
                 <FDirRow>
                   <OuterIconRow>
-                    <Pressable testID={`profile-select-${data.uuid}`}
+                    <Pressable accessibilityLabel={accessibilityLabel(t, 'a11ySelectChild', {name: data.childName || ''})} accessibilityRole="radio" accessibilityState={{checked: data.uuid === activeChild.uuid}} testID={`profile-select-${data.uuid}`}
                       onPress={(): any => {
                         setProfileLoading(true);
                         setTimeout(async () => {
@@ -413,7 +414,7 @@ const ChildProfile = ({ navigation }: Props): any => {
                       </OuterIconRight>
                     </Pressable>
                     <OuterIconRight>
-                      <Pressable testID={`profile-edit-${data.uuid}`}
+                      <Pressable accessibilityLabel={accessibilityLabel(t, 'a11yEditChild', {name: data.childName || ''})} accessibilityRole="button" testID={`profile-edit-${data.uuid}`}
                         onPress={(): any => {
                           navigationCustom.navigate("EditChildProfile", {
                             childData: data,
@@ -460,7 +461,7 @@ const ChildProfile = ({ navigation }: Props): any => {
           ]}
         >
           <HeaderIconView>
-            <HeaderIconPress testID="profile-back"
+            <HeaderIconPress accessibilityLabel={accessibilityLabel(t, 'a11yBack')} accessibilityRole="button" testID="profile-back"
               onPress={(e): any => {
                 e.stopPropagation();
                 navigation.goBack();
@@ -525,7 +526,7 @@ const ChildProfile = ({ navigation }: Props): any => {
                       <Heading3>{t("parentDetailsTxt")}</Heading3>
                     </ProfileTextView>
                     <ProfileActionView>
-                      <ButtonLinkPress testID="profile-edit-parent"
+                      <ButtonLinkPress accessibilityLabel={accessibilityLabel(t, 'a11yEditParent')} accessibilityRole="button" testID="profile-edit-parent"
                         style={styles.buttonLinkPress}
                         onPress={(): any => {
                           navigation.navigate("EditParentDetails", {

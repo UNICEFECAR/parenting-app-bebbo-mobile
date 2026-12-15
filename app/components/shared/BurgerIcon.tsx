@@ -1,9 +1,12 @@
+import {useTranslation} from 'react-i18next';
+import {accessibilityLabel} from './accessibilityLabels';
 import Icon from '@components/shared/Icon';
 import { DrawerActions, useNavigation } from '@react-navigation/native';
 import React, { useEffect, useState } from 'react';
 import { Keyboard } from 'react-native';
 import { HeaderIconView, HeaderBurgerPress } from './HeaderContainerStyle';
 const BurgerIcon = (props: any): any => {
+  const {t} = useTranslation();
   const navigation = useNavigation<any>();
   const [keyboardStatus, setKeyboardStatus] = useState<any>();
 
@@ -22,7 +25,7 @@ const BurgerIcon = (props: any): any => {
   }, []);
   return (
     <HeaderIconView>
-      <HeaderBurgerPress testID="header-drawer-open"
+      <HeaderBurgerPress accessibilityLabel={accessibilityLabel(t, 'a11yOpenMenu')} accessibilityRole="button" testID="header-drawer-open"
         onPress={(): any => {
           if (keyboardStatus == true) {
             Keyboard.dismiss();

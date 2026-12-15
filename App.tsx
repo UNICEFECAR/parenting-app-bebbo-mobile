@@ -3,8 +3,12 @@ import BackupPasswordPrompt from './app/components/BackupPasswordPrompt';
 import BackupRecoveryScreen from './app/components/BackupRecoveryScreen';
 import {installBackupRuntime} from './app/services/backupRuntime';
 import {recoverPendingBackup} from './app/services/backupRecovery';
-import {backupFlavor} from './app/instances';
-import {toggleNotificationFlags} from './app/redux/reducers/notificationSlice';
+import {restoreSavedReminders} from './app/services/restoreSavedReminders';
+import {userRealmCommon} from './app/database/dbquery/userRealmCommon';
+import {formatStringDate, formatStringTime} from './app/services/Utils';
+import {appConfig, backupFlavor, countryData} from './app/instances';
+import {seedStartupCountries} from './app/services/startupCountries';
+import {toggleNotificationFlags, setAllScheduledLocalNotificationData, setAllLocalNotificationGenerateType} from './app/redux/reducers/notificationSlice';
 import {cleanupAbandonedBackupFiles} from './app/services/backupCacheCleanup';
 import {recoverTaxonomySnapshot} from './app/services/taxonomyRecovery';
 /**
@@ -129,6 +133,18 @@ const App = () => {
       context: () => ({flavour: backupFlavor, country: String(store.getState().selectedCountry.countryId), language: store.getState().selectedCountry.languageCode}),
       flags: () => {const n = store.getState().notificationData; return {growthEnabled:n.growthEnabled,developmentEnabled:n.developmentEnabled,vchcEnabled:n.vchcEnabled,lowbandWidth:store.getState().bandWidthData.lowbandWidth};},
       applyFlags: async flags => {for (const [key,value] of Object.entries(flags)) {if(key==='lowbandWidth')store.dispatch(onNetworkStateChange(value));else store.dispatch(toggleNotificationFlags({key,value}));} await p.flush();},
+      regenerateReminders: async () => {
+        const realm = await userRealmCommon.openRealm();
+        if (!realm) throw new Error('Reminder restore storage unavailable');
+        await restoreSavedReminders(
+          JSON.parse(JSON.stringify(realm.objects('ChildEntity'))),
+          store.getState().notificationData.vchcEnabled,
+          (key, values) => i18n.t(key, values), formatStringDate, formatStringTime,
+        );
+        store.dispatch(setAllScheduledLocalNotificationData([]));
+        store.dispatch(setAllLocalNotificationGenerateType({generateFlag:true,generateType:'add',childuuid:'all'}));
+        await p.flush();
+      },
       recoveryRequired: () => setBackupRecoveryRequired(true),
     });
     setPersistor(p);
@@ -142,6 +158,7 @@ const App = () => {
   if (!persistor) return <ActivityIndicator size="large" color="#0000ff" />;
   const onBeforeLift = async () => {
     try {await recoverPendingBackup();} catch {setBackupRecoveryRequired(true); return;}
+    seedStartupCountries(store.getState().selectedCountry.countries, countryData, appConfig.languageCode, store.dispatch);
     try {
       const cleanup = await cleanupAbandonedBackupFiles();
       if (cleanup.failed) void recordError('Temporary backup cleanup incomplete');

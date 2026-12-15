@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../../components/shared/accessibilityLabels';
 import {useCommittedRef} from "../../customHooks/useCommittedRef";
 import {useNavigationBackHandler} from "../../customHooks/useNavigationBackHandler";
 import {readVaccineIds} from '../../services/healthInput';
@@ -754,7 +755,7 @@ const AddChildHealthCheckup = ({ route, navigation }: any): any => {
             ]}
           >
             <HeaderIconView>
-              <HeaderIconPress testID="health-edit-back"
+              <HeaderIconPress accessibilityLabel={accessibilityLabel(t, 'a11yBack')} accessibilityRole="button" testID="health-edit-back"
                 onPress={(): any => {
                   navigation.goBack();
                 }}
@@ -769,7 +770,7 @@ const AddChildHealthCheckup = ({ route, navigation }: any): any => {
             </HeaderTitleViewTools>
             {showDelete ? (
               <HeaderActionViewTools style={styles.padding0}>
-                <Pressable testID="health-edit-delete-open"
+                <Pressable accessibilityLabel={accessibilityLabel(t, 'a11yDeleteHealthCheckup')} accessibilityRole="button" testID="health-edit-delete-open"
                   style={styles.padding10}
                   onPress={(): any => setModalVisible(true)}
                 >
@@ -1006,7 +1007,7 @@ const AddChildHealthCheckup = ({ route, navigation }: any): any => {
             <PopupOverlay>
               <ModalPopupContainer>
                 <PopupCloseContainer>
-                  <PopupClose testID="health-delete-close"
+                  <PopupClose accessibilityLabel={accessibilityLabel(t, 'close')} accessibilityRole="button" testID="health-delete-close"
                     onPress={(): any => {
                       setModalVisible(false);
                     }}

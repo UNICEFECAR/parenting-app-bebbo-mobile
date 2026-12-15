@@ -123,6 +123,50 @@ test('deleted child alarms cannot return after initialization, including old mig
   expect(pending.size).toBe(0);
 });
 
+test.each(['ios', 'android'])('restoring a deleted child permits fresh reminders across restart on %s', async os => {
+  Object.defineProperty(require('react-native').Platform, 'OS', { configurable: true, value: os });
+  await local.schduleNotification(new Date(future()), 'Old alarm', '', '1', 'vcr', 'restored');
+  await local.cancelChildReminderNotifications('restored');
+  await local.cancelChildReminderNotifications('still-deleted');
+  await local.restoreChildReminderNotifications(['restored', 'sibling']);
+  // Eligibility alone must not recreate the alarms from before deletion.
+  expect(pending.size).toBe(0);
+  expect(JSON.parse(storage.get('local-reminders-deleted-children-v2')!)).toEqual(['still-deleted']);
+  // A new service instance reloads persisted eligibility, using the same OS mocks.
+  local = new local.constructor();
+  await local.schduleNotification(new Date(future()), 'Restored vaccine', '', '2', 'vcr', 'restored');
+  await local.schduleNotification(new Date(future()), 'Restored checkup', '', '3', 'hcr', 'restored');
+  await local.schduleNotification(new Date(future()), 'Stale job', '', '4', 'vcr', 'still-deleted');
+  expect([...pending.keys()]).toEqual(['2', '3']);
+});
+
+test('failed restore eligibility persistence keeps deletion protection until a successful retry', async () => {
+  await local.cancelChildReminderNotifications('restored');
+  const asyncStorage = require('@react-native-async-storage/async-storage').default;
+  asyncStorage.setItem.mockRejectedValueOnce(new Error('disk full'));
+  const warn = jest.spyOn(console, 'warn').mockImplementation(() => {});
+  await expect(local.restoreChildReminderNotifications(['restored'])).rejects.toThrow('disk full');
+  await local.schduleNotification(new Date(future()), '', '', '1', 'vcr', 'restored');
+  expect(pending.size).toBe(0);
+  expect(JSON.parse(storage.get('local-reminders-deleted-children-v2')!)).toEqual(['restored']);
+  await local.restoreChildReminderNotifications(['restored']);
+  await local.schduleNotification(new Date(future()), '', '', '2', 'vcr', 'restored');
+  expect([...pending.keys()]).toEqual(['2']);
+  warn.mockRestore();
+});
+
+test('rollback blocks abandoned restore profiles again while allowing the previous profiles', async () => {
+  await local.cancelChildReminderNotifications('restored');
+  await local.restoreChildReminderNotifications(['restored'], ['previous']);
+  await local.schduleNotification(new Date(future()), '', '', '1', 'vcr', 'restored');
+  expect([...pending.keys()]).toEqual(['1']);
+  await local.restoreChildReminderNotifications(['previous'], ['restored']);
+  expect(pending.size).toBe(0);
+  await local.schduleNotification(new Date(future()), '', '', '2', 'vcr', 'restored');
+  await local.schduleNotification(new Date(future()), '', '', '3', 'vcr', 'previous');
+  expect([...pending.keys()]).toEqual(['3']);
+});
+
 test('child deletion removes iOS overflow as well as currently scheduled requests', async () => {
   Object.defineProperty(require('react-native').Platform, 'OS', {configurable: true, value: 'ios'});
   await Promise.all(Array.from({length: 70}, (_, i) =>
@@ -195,4 +239,61 @@ test('a synchronous 55-reminder generation batch reconciles native alarms once',
   expect(pending.size).toBe(55);
   expect(api.getTriggerNotifications).toHaveBeenCalledTimes(1);
   expect(Object.keys(JSON.parse(storage.get('local-reminders-v2')!))).toHaveLength(55);
+});
+
+describe.each(['android', 'ios'])('%s restored manual reminders', os => {
+  const translate = (key: string, values?: any) => values ? `${key}:${values.reminderDateTime}` : key;
+  const format = (value: any) => String(value);
+  const savedChild = (id: string, timestamp: number, type = 'vaccine') => ({
+    uuid: id, reminders: [{uuid: `${id}-appointment`, reminderType: type,
+      reminderDate: timestamp + 3600000, reminderTime: timestamp + 3600000,
+      reminderDateDefined: timestamp, reminderTimeDefined: timestamp}],
+  });
+  beforeEach(() => {
+    Object.defineProperty(require('react-native').Platform, 'OS', {configurable: true, value: os});
+  });
+
+  test.each(['vaccine', 'healthCheckup'])('export, delete and restore re-arms the saved %s alert without editing it', async type => {
+    const timestamp = Math.floor((Date.now() + 240000) / 1000) * 1000;
+    const snapshot = JSON.parse(JSON.stringify([savedChild('restored', timestamp, type)]));
+    await local.schduleNotification(new Date(timestamp), 'Reminder', 'Visit', timestamp, type === 'vaccine' ? 'vcr' : 'hcr', 'restored');
+    await local.schduleNotification(new Date(timestamp + 60000), 'Reminder', 'Other', timestamp + 60000, 'vcr', 'other');
+    await local.schduleNotification(new Date(timestamp + 120000), 'Reminder', 'Growth', 'automatic', 'gw', 'other');
+    await local.cancelChildReminderNotifications('restored');
+    expect([...pending.values()].some(item => item.notification.data.uuid === 'restored')).toBe(false);
+
+    // Import commits child records and clears deletion protection before rearming.
+    await local.restoreChildReminderNotifications(['restored', 'other']);
+    const {restoreSavedReminders} = require('../../services/restoreSavedReminders');
+    const children = [...snapshot, savedChild('other', timestamp + 60000)];
+    await restoreSavedReminders(children, true, translate, format, format);
+    const restored = pending.get(String(timestamp).slice(-9));
+    expect(restored.trigger.timestamp).toBe(timestamp);
+    expect(restored.notification.data).toMatchObject({uuid: 'restored', notitype: type === 'vaccine' ? 'vcr' : 'hcr'});
+    expect(restored.notification.body).toContain(type === 'vaccine' ? 'vcrNoti2' : 'hcrNoti2');
+    expect(pending.has(String(timestamp + 60000).slice(-9))).toBe(true);
+    expect(pending.has('automatic')).toBe(true);
+    expect(snapshot[0].reminders).toHaveLength(1);
+    const calls = api.createTriggerNotification.mock.calls.length;
+    await restoreSavedReminders(children, true, translate, format, format);
+    expect(api.createTriggerNotification).toHaveBeenCalledTimes(calls);
+  });
+
+  test('respects disabled notifications and skips expired alerts', async () => {
+    const {restoreSavedReminders} = require('../../services/restoreSavedReminders');
+    const children = [savedChild('expired', Date.now() - 60000), savedChild('future', future())];
+    await restoreSavedReminders(children, true, translate, format, format);
+    expect(pending.size).toBe(1);
+    await restoreSavedReminders(children, false, translate, format, format);
+    expect(pending.size).toBe(0);
+  });
+
+  test('a native scheduling failure rejects restore and can retry from the saved appointments', async () => {
+    const {restoreSavedReminders} = require('../../services/restoreSavedReminders');
+    const children = [savedChild('restored', future())];
+    api.createTriggerNotification.mockRejectedValueOnce(new Error('native scheduling failed'));
+    await expect(restoreSavedReminders(children, true, translate, format, format)).rejects.toThrow('native scheduling failed');
+    await restoreSavedReminders(children, true, translate, format, format);
+    expect(pending.size).toBe(1);
+  });
 });

@@ -4,7 +4,12 @@ import styled from 'styled-components/native';
 
 const FontelloIcon = createIconSetFromFontello(fontelloConfig);
 // Mirror navigation arrows only. Logos, checks and other pictograms keep their shape.
-const Icon = styled(FontelloIcon)`
+// The containing control supplies its name; never announce font glyph codes.
+const Icon = styled(FontelloIcon).attrs({
+  accessible: false,
+  accessibilityElementsHidden: true,
+  importantForAccessibility: 'no' as const,
+})`
   /* Icon glyphs are not prose. Isolate them from RTL paragraph alignment. */
   direction: ltr;
   writing-direction: ltr;

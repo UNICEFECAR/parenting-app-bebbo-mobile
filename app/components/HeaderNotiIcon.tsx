@@ -1,3 +1,4 @@
+import {accessibilityLabel} from './shared/accessibilityLabels';
 import {usePendingLocalNotifications} from "../customHooks/usePendingLocalNotifications";
 import {useCommittedRef} from "../customHooks/useCommittedRef";
 import { scheduleIdleTask } from "../services/scheduleIdleTask";
@@ -545,7 +546,7 @@ const HeaderNotiIcon = (props: any): any => {
   return (
     <>
       {props.isVisibleIcon ? (
-        <Pressable testID="header-notifications"
+        <Pressable accessibilityLabel={accessibilityLabel(t, 'a11yNotifications')} accessibilityRole="button" testID="header-notifications"
           onPress={(): any => navigation.navigate("NotificationsScreen")}
           style={styles.outerPressable}
         >

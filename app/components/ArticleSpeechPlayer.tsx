@@ -13,6 +13,8 @@ import {ThemeContext} from 'styled-components/native';
 import {
   ArticleSpeech,
   articleSpeechText,
+  getArticleVoices,
+  selectArticleVoice,
   SPEECH_CHARACTERS_PER_SECOND,
   SpeechState,
 } from '../services/articleSpeech';
@@ -76,9 +78,30 @@ export default function ArticleSpeechPlayer({
   );
   const controller = useRef<ArticleSpeech | null>(null);
   const [state, setState] = useState(initialState);
+  const [voice, setVoice] = useState<{language: string; id?: string}>({language});
+  const hasText = Boolean(text);
+  useEffect(() => {
+    if (!active || !hasText) return;
+    let mounted = true;
+    let generation = 0;
+    const checkVoice = async () => {
+      const current = ++generation;
+      let id: string | undefined;
+      try { id = selectArticleVoice(await getArticleVoices(), language)?.identifier; }
+      catch { /* An unavailable speech engine must not block reading the article. */ }
+      if (mounted && current === generation) setVoice({language, id});
+    };
+    void checkVoice();
+    const subscription = AppState.addEventListener('change', value => {
+      if (value === 'active') void checkVoice();
+      else generation++;
+    });
+    return () => {mounted = false; subscription.remove();};
+  }, [language, active, hasText]);
+  const voiceId = voice.language === language ? voice.id : undefined;
   useEffect(() => {
     setState(initialState);
-    if (!active || !text) return;
+    if (!active || !text || !voiceId) return;
     const reader = new ArticleSpeech(text, language, setState);
     controller.current = reader;
     const subscription = AppState.addEventListener('change', value => {
@@ -89,15 +112,15 @@ export default function ArticleSpeechPlayer({
       controller.current = null;
       subscription.remove();
     };
-  }, [text, language, active]);
-  if (!text) return null;
+  }, [text, language, active, voiceId]);
+  if (!text || !voiceId || state.error === 'voice') return null;
 
   const playing = state.status === 'playing';
   const loading = state.status === 'loading';
   const progress = Math.round((state.position / text.length) * 100);
   const playLabel = playing
-    ? t('articleSpeechPause', {defaultValue: 'Pause reading'})
-    : t('articleSpeechPlay', {defaultValue: 'Read article aloud'});
+    ? t('articleSpeechPause')
+    : t('articleSpeechPlay');
   return (
     <View
       style={[
@@ -142,15 +165,13 @@ export default function ArticleSpeechPlayer({
           />
         </Svg>
         <Text style={[styles.label, {color: accent}]}>
-          {t('articleSpeechListen', {defaultValue: 'Listen'})}
+          {t('articleSpeechListen')}
         </Text>
       </View>
       <View
         accessible
         accessibilityRole="progressbar"
-        accessibilityLabel={t('articleSpeechProgress', {
-          defaultValue: 'Reading progress',
-        })}
+        accessibilityLabel={t('articleSpeechProgress')}
         accessibilityValue={{min: 0, max: 100, now: progress}}
         style={styles.track}>
         <View
@@ -165,9 +186,7 @@ export default function ArticleSpeechPlayer({
           style={styles.button}
           disabled={!active || loading}
           accessibilityRole="button"
-          accessibilityLabel={t('articleSpeechBack', {
-            defaultValue: 'Rewind about 15 seconds',
-          })}
+          accessibilityLabel={t('articleSpeechBack')}
           onPress={() => controller.current?.skip(-15)}>
           <SkipIcon color={accent} />
         </Pressable>
@@ -204,15 +223,12 @@ export default function ArticleSpeechPlayer({
           style={styles.button}
           disabled={!active || loading}
           accessibilityRole="button"
-          accessibilityLabel={t('articleSpeechForward', {
-            defaultValue: 'Skip forward about 15 seconds',
-          })}
+          accessibilityLabel={t('articleSpeechForward')}
           onPress={() => controller.current?.skip(15)}>
           <SkipIcon forward color={accent} />
         </Pressable>
         <Text style={styles.time}>
           {t('articleSpeechTime', {
-            defaultValue: '{{elapsed}} / ~{{total}}',
             elapsed: time(state.position),
             total: time(text.length),
           })}
@@ -220,15 +236,7 @@ export default function ArticleSpeechPlayer({
       </View>
       {state.status === 'error' ? (
         <Text accessibilityRole="alert" style={styles.error}>
-          {state.error === 'voice'
-            ? t('articleSpeechVoiceMissing', {
-                defaultValue:
-                  'No device voice is available for this language. Download a voice in your device’s speech settings, then try again.',
-              })
-            : t('articleSpeechUnavailable', {
-                defaultValue:
-                  'Unable to read aloud. Check your device’s text-to-speech settings and try again.',
-              })}
+          {t('articleSpeechUnavailable')}
         </Text>
       ) : null}
     </View>

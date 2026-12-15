@@ -1,6 +1,7 @@
 jest.mock('../../services/backupPassword',()=>({requestBackupPassword:jest.fn().mockResolvedValue({protection:'passphrase',passphrase:'a long backup passphrase'}),setBackupOperationBusy:jest.fn()}));
-jest.mock('../../services/backupRuntime',()=>({backupRuntime:()=>({context:()=>({flavour:'bebbo',country:'1',language:'en'}),flags:()=>({growthEnabled:true,developmentEnabled:true,vchcEnabled:true})})}));
+jest.mock('../../services/backupRuntime',()=>({backupRuntime:()=>({context:()=>({flavour:'bebbo',country:'1',language:'en'}),flags:()=>({growthEnabled:true,developmentEnabled:true,vchcEnabled:true}),regenerateReminders:jest.fn().mockResolvedValue(undefined)})}));
 jest.mock('../../services/firebaseAnalytics', () => ({logAnalyticsEvent: jest.fn().mockResolvedValue(undefined)}));
+jest.mock('../../services/LocalNotifications',()=>({__esModule:true,default:{restoreChildReminderNotifications:jest.fn().mockResolvedValue(undefined)}}));
 import {Platform} from 'react-native';
 import Share from 'react-native-share';
 import {normaliseBackupCiphertext, parseBackupChildren} from '../../services/backupFormat';
@@ -17,6 +18,8 @@ import AesCrypto from 'react-native-aes-crypto';
 import { dataRealmCommon } from '../../database/dbquery/dataRealmCommon';
 import { getAllChildren, setActiveChild } from '../../services/childCRUD';
 import {requestBackupPassword} from '../../services/backupPassword';
+import {encryptionsKey} from 'react-native-dotenv';
+import LocalNotifications from '../../services/LocalNotifications';
 
 jest.mock('react-native-share', () => ({open: jest.fn()}));
 jest.mock('../../services/googleAuth', () => ({ googleAuth: { ensureSignedIn: jest.fn() } }));
@@ -443,10 +446,15 @@ test('iOS exports the authenticated envelope and awaits the share operation befo
   for (let index = 0; index < 30 && !finish; index++) await Promise.resolve();
   expect(finish).toBeDefined();
   expect(RNFS.writeFile).toHaveBeenCalledWith(expect.any(String), expect.stringContaining('\"version\":4'), 'utf8');
+  const exportPath = jest.mocked(RNFS.writeFile).mock.calls[0][0];
+  expect(exportPath).toMatch(/^\/cache\/backup-export-\d+-\d+\/mybackup\.json$/);
+  expect(RNFS.mkdir).toHaveBeenCalledWith(exportPath.slice(0, exportPath.lastIndexOf('/')));
+  expect(Share.open).toHaveBeenCalledWith({url: `file://${exportPath}`, saveToFiles: true, failOnCancel: false});
   expect(RNFS.unlink).not.toHaveBeenCalled();
   finish({success: true});
   await expect(result).resolves.toBe(true);
   expect(RNFS.unlink).toHaveBeenCalledTimes(1);
+  expect(RNFS.unlink).toHaveBeenCalledWith(exportPath.slice(0, exportPath.lastIndexOf('/')));
   expect(saveDocuments).not.toHaveBeenCalled();
 });
 
@@ -472,6 +480,17 @@ test('a failed restore never reports imported records', async () => {
   realm.create.mockImplementationOnce(() => {throw new Error('disk full');});
   await expect(backup.restoreChildren([child], [])).rejects.toThrow('disk full');
   expect(require('../../services/firebaseAnalytics').logAnalyticsEvent).not.toHaveBeenCalled();
+  expect(LocalNotifications.restoreChildReminderNotifications).not.toHaveBeenCalled();
+});
+
+test('legacy restore allows reminders only after the profile replacement commits', async () => {
+  jest.mocked(LocalNotifications.restoreChildReminderNotifications).mockImplementationOnce(async ids => {
+    expect(ids).toEqual(['child']);
+    expect(realm.create).toHaveBeenCalledWith('ChildEntity', expect.objectContaining({uuid:'child'}), 'modified');
+    return true;
+  });
+  await backup.restoreChildren([child], []);
+  expect(LocalNotifications.restoreChildReminderNotifications).toHaveBeenCalledWith(['child']);
 });
 
 
@@ -525,15 +544,15 @@ function selectJsonFile(text: string) {
   jest.mocked(RNFS.readFile).mockResolvedValueOnce(text);
 }
 
-test('explicitly unprotected Drive export includes the snapshot and no cipher or passphrase',async()=>{
+test('Drive export without a passphrase encrypts the full snapshot with the app key',async()=>{
   jest.mocked(requestBackupPassword).mockResolvedValueOnce({protection:'none'});
   await expect(backup.export()).resolves.toBe(true);
   const file=JSON.parse(drive.createFileMultipart.mock.calls[0][0].content);
-  expect(file).toMatchObject({format:'bebbo-backup',version:4,protection:'none'});
-  expect(file.payload.children).toEqual([child]);
-  expect(file).not.toHaveProperty('cipher');
-  expect(file).not.toHaveProperty('passphrase');
-  expect(crypto.encrypt).not.toHaveBeenCalled();
+  expect(file).toMatchObject({format:'bebbo-backup',version:2,cipher:expect.any(String),mac:expect.any(String)});
+  expect(file).not.toHaveProperty('payload');
+  expect(crypto.encrypt).toHaveBeenCalledWith(expect.any(String),encryptionsKey,file.iv,'aes-256-cbc');
+  expect(JSON.parse(crypto.encrypt.mock.calls[0][0])).toMatchObject({format:'bebbo-snapshot',children:[child]});
+  expect(crypto.pbkdf2).not.toHaveBeenCalled();
 });
 
 test('cancelling the protection choice creates no local file and permits another attempt',async()=>{
@@ -547,7 +566,9 @@ test('cancelling the protection choice creates no local file and permits another
   await expect(backup.exportToFile()).resolves.toBe(true);
   const text=jest.mocked(RNFS.writeFile).mock.calls[0][1] as string;
   const file=JSON.parse(Platform.OS==='android' ? JSON.parse(text) : text);
-  expect(file).toMatchObject({version:4,protection:'none'});
+  expect(file).toMatchObject({version:2,cipher:expect.any(String),mac:expect.any(String)});
+  expect(file).not.toHaveProperty('payload');
+  expect(crypto.encrypt).toHaveBeenCalledWith(expect.any(String),encryptionsKey,file.iv,'aes-256-cbc');
 });
 
 test.each([false,true])('unprotected local backups import without a prompt (Android quoting: %s)',async quoted=>{
@@ -597,4 +618,37 @@ test('unprotected imports still validate the contents before any profile replace
   await expect(backup.readLocalBackup()).rejects.toThrow('invalid child data');
   expect(requestBackupPassword).not.toHaveBeenCalled();
   expect(realm.write).not.toHaveBeenCalled();
+});
+
+test.each([false,true])('app-key encrypted local snapshots import without a passphrase (Android quoting: %s)',async quoted=>{
+  const text=JSON.stringify({format:'bebbo-backup',version:2,iv:'1'.repeat(32),cipher:'AAAA',mac:'2'.repeat(64)});
+  selectJsonFile(quoted ? JSON.stringify(text) : text);
+  crypto.decrypt.mockResolvedValueOnce(JSON.stringify(modernSnapshot));
+  await expect(backup.readLocalBackup()).resolves.toEqual(modernSnapshot);
+  expect(requestBackupPassword).not.toHaveBeenCalled();
+  expect(crypto.decrypt).toHaveBeenCalledWith('AAAA',encryptionsKey,'1'.repeat(32),'aes-256-cbc');
+  expect(realm.write).not.toHaveBeenCalled();
+});
+
+test('app-key encrypted Drive snapshots import without a passphrase',async()=>{
+  jest.mocked(RNFS.readFile).mockResolvedValueOnce(JSON.stringify({format:'bebbo-backup',version:2,iv:'1'.repeat(32),cipher:'AAAA',mac:'2'.repeat(64)}));
+  crypto.decrypt.mockResolvedValueOnce(JSON.stringify(modernSnapshot));
+  await expect(backup.import1(navigation,'en',jest.fn(),[],[])).resolves.toEqual(modernSnapshot);
+  expect(requestBackupPassword).not.toHaveBeenCalled();
+  expect(realm.write).not.toHaveBeenCalled();
+});
+
+test('app-key encrypted imports validate the snapshot before any profile replacement',async()=>{
+  selectJsonFile(JSON.stringify({format:'bebbo-backup',version:2,iv:'1'.repeat(32),cipher:'AAAA',mac:'2'.repeat(64)}));
+  crypto.decrypt.mockResolvedValueOnce(JSON.stringify({...modernSnapshot,children:[{uuid:'invalid'}]}));
+  await expect(backup.readLocalBackup()).rejects.toThrow('invalid child data');
+  expect(realm.write).not.toHaveBeenCalled();
+});
+
+test.each(['local','drive'])('encryption failure never saves plaintext for a %s export without a passphrase',async destination=>{
+  jest.mocked(requestBackupPassword).mockResolvedValueOnce({protection:'none'});
+  crypto.encrypt.mockRejectedValueOnce(new Error('Encryption failed'));
+  await expect(destination === 'local' ? backup.exportToFile() : backup.export()).rejects.toThrow('Encryption failed');
+  expect(RNFS.writeFile).not.toHaveBeenCalled();
+  expect(drive.createFileMultipart).not.toHaveBeenCalled();
 });

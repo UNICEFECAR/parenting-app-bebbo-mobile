@@ -1,3 +1,4 @@
+import {accessibilityLabel} from '../components/shared/accessibilityLabels';
 import {htmlTextAlign, appLayoutDirection, htmlListRenderers} from "../localization/layoutDirection";
 import FocusAwareStatusBar from "@components/FocusAwareStatusBar";
 import { ChildAddTop } from "@components/shared/ChildSetupStyle";
@@ -84,7 +85,7 @@ const PrivacyPolicy = ({ navigation }: Props): any => {
                 {t("tNcprivacyPolicyTitle")}
               </Heading1w>
               <ShiftFromTop5>
-                <Pressable testID="privacy-back"
+                <Pressable accessibilityLabel={accessibilityLabel(t, 'a11yBack')} accessibilityRole="button" testID="privacy-back"
                   onPress={(): any => {
                     navigation.goBack();
                   }}
