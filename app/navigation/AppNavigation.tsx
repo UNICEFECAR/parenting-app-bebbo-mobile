@@ -1,3 +1,4 @@
+import {useOnboardingBackHandler} from "../customHooks/useOnboardingBackHandler";
 import {useInitialCountrySetup} from "../customHooks/useInitialCountrySetup";
 import {useCommittedRef} from "../customHooks/useCommittedRef";
 import {useNetworkClassification} from "../customHooks/useNetworkClassification";
@@ -31,7 +32,7 @@ import AddChildVaccination from "@screens/vaccination/AddChildVaccination";
 import AddReminder from "@screens/vaccination/AddReminder";
 import React, { useContext, useEffect, useRef } from "react";
 import { useTranslation } from "react-i18next";
-import {Alert, AppState, BackHandler, Platform} from 'react-native';
+import {Alert, AppState, Platform} from 'react-native';
 import SplashScreen from "@attarchi/react-native-lottie-splash-screen";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 import { useAppDispatch, useAppSelector } from "../../App";
@@ -150,7 +151,6 @@ export default (): any => {
   const backgroundColor = themeContext?.colors.ACTIVITIES_TINTCOLOR;
   const { linkedURL, resetURL } = useDeepLinkURL();
   const navigationRef = React.useRef<any>(null);
-  const routesLength = navigationRef?.current?.getRootState()?.routes?.length;
   const surveyData = useAppSelector(selectSurveyData);
   const allCountries = useAppSelector(selectAllCountries);
 
@@ -226,42 +226,10 @@ export default (): any => {
     return () => clearTimeout(timeout);
   }, [dispatch, languageCode, netInfo.isConnected, bootstrapChild]);
 
-    useEffect(() => {
-      let currentCount = 0;
-      let resetTimer: ReturnType<typeof setTimeout> | undefined;
-      const onBackPress = (): any => {
-        if (navigationRef.current?.getCurrentRoute()?.name === "LoadingScreen") return true;
-    if (routesLength === 1 && userIsOnboarded == false) {
-        if (currentCount === 0) {
-          currentCount++;
-          if (Platform.OS === "android") {
-            ToastAndroidLocal.show(t("backPressText"), 6000);
-            resetTimer = setTimeout(() => {
-              currentCount = 0;
-            }, 2000);
-            return true;
-          } else {
-            Alert.alert(t("backPressText"));
-            resetTimer = setTimeout(() => {
-              currentCount = 0;
-            }, 2000);
-            return true;
-          }
-        } else {
-          // exit the app here using
-            BackHandler.exitApp();
-        }
-      }
-    };
-      const navigation = navigationRef.current;
-      const hardware = BackHandler.addEventListener("hardwareBackPress", onBackPress);
-      const unsubscribe = navigation?.addListener("gestureEnd", onBackPress);
-      return () => {
-        if (resetTimer) clearTimeout(resetTimer);
-        unsubscribe?.();
-        hardware.remove();
-      };
-    }, [routesLength, userIsOnboarded, t]);
+  useOnboardingBackHandler(navigationRef, userIsOnboarded, () => {
+    if (Platform.OS === "android") ToastAndroidLocal.show(t("backPressText"), 6000);
+    else Alert.alert(t("backPressText"));
+  });
 
   useEffect(() => {
     const task = scheduleIdleTask(() => {

@@ -14,6 +14,7 @@ import Icon, {
   OuterIconRow,
 } from "@components/shared/Icon";
 import OnboardingContainer, {
+  LocalizationAction,
   LocalizationCol,
   LocalizationWithoutBorderCol,
   LocalizationContainer,
@@ -26,7 +27,6 @@ import OnboardingContainer, {
 import { RootStackParamList } from "@navigation/types";
 import {
   CommonActions,
-  StackActions,
   useFocusEffect,
   useIsFocused,
   useNavigation,
@@ -40,9 +40,9 @@ import {
   Heading4Centerr,
   ShiftFromTop25,
 } from "@styles/typography";
-import React, { useContext, useEffect, useState } from "react";
+import React, { useContext, useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
-import {BackHandler, Text, StyleSheet, Alert, ScrollView, useWindowDimensions} from 'react-native';
+import {BackHandler, Text, StyleSheet, Alert, Linking, Platform, ScrollView, useWindowDimensions} from 'react-native';
 import { SafeAreaView } from "react-native-safe-area-context";
 import { ThemeContext } from "styled-components/native";
 import { useAppDispatch, useAppSelector } from "../../../App";
@@ -66,7 +66,9 @@ import { OfflineBar } from "@components/shared/HomeScreenStyle";
 import useNetInfoHook from "../../customHooks/useNetInfoHook";
 import { setUserProperties } from "../../services/firebaseAnalytics";
 import { selectAllCountries } from "../../services/selectors";
-import CountryAppBanner from "@components/shared/CountryAppBanner";
+import CountryAppAlert from "@components/shared/CountryAppAlert";
+import {checkCountryAppAvailability} from "../../services/checkCountryAppAvailability";
+import {getCountryAppStoreUrl} from "../../services/countryAppStoreUrl";
  // import for bangla language
  // import for bangla language
 
@@ -80,26 +82,7 @@ type Props = {
 };
 const styles = StyleSheet.create({
   page: { flex: 1 },
-  content: {
-    flexGrow: 1,
-    justifyContent: "center",
-    paddingHorizontal: 25,
-    paddingVertical: 24,
-  },
-  naturalBlock: { flex: 0, flexGrow: 0, flexShrink: 0, flexBasis: "auto" },
-  header: { marginTop: 0 },
-  countryRow: { minHeight: 0 },
-  // styled-components expands the shared flex values into flexGrow/flexBasis.
-  // Override those explicitly so Country and Language each get half the card.
-  balancedCountryCell: {
-    flexGrow: 1,
-    flexShrink: 1,
-    flexBasis: 0,
-    marginTop: 0,
-    paddingTop: 4,
-    paddingBottom: 4,
-  },
-  countryCell: { minHeight: 64, paddingTop: 16, paddingBottom: 16, marginTop: 0 },
+  content: { flexGrow: 1 },
   welcomeText: {
     fontSize: 20,
     fontFamily: "roboto-bold",
@@ -109,12 +92,17 @@ const styles = StyleSheet.create({
 });
 const CountryLanguageConfirmation = ({ route }: Props): any => {
 
-  const language = route?.params?.language ?? null;
   const dispatch = useAppDispatch();
   const netInfo = useNetInfoHook();
+  const [countryAppUpdate, setCountryAppUpdate] = useState<any>(null);
+  const [checkingCountryApp, setCheckingCountryApp] = useState(false);
+  const checkInProgress = useRef(false);
   const {height, fontScale} = useWindowDimensions();
-  const needsScroll = height / fontScale < 660;
-  const Content = needsScroll ? ScrollView : OnboardingContainer;
+  const [viewportHeight, setViewportHeight] = useState(0);
+  // Preserve main's flex proportions on one canvas. Shorter viewports scroll
+  // that same layout instead of changing the spacing or card proportions.
+  const layoutHeight = Math.max(viewportHeight || height, 660 * fontScale);
+  const hasOverflow = viewportHeight > 0 && layoutHeight > viewportHeight + 1;
   const [countryData, setCountryData] = useState<any>();
   const [sponsorsData, setSponsorsData] = useState<any>();
   const [newLanguage, setNewLanguage] = useState<any>();
@@ -253,10 +241,10 @@ const CountryLanguageConfirmation = ({ route }: Props): any => {
     const savedLanguage =
       savedCountry.languages?.find(
         (lang: any) =>
-          lang?.locale === selectedLocale ||
-          lang?.locale === locale ||
-          lang?.languageCode === languageCode
-      ) || savedCountry.languages?.[0];
+          lang?.locale === locale
+      ) || savedCountry.languages?.find((lang: any) => lang?.languageCode === languageCode)
+        || savedCountry.languages?.find((lang: any) => lang?.locale === selectedLocale)
+        || savedCountry.languages?.[0];
 
     if (!savedLanguage) return null;
 
@@ -330,6 +318,7 @@ const CountryLanguageConfirmation = ({ route }: Props): any => {
     React.useCallback(() => {
       const backAction = (): any => {
         i18n.changeLanguage(locale);
+        if (!navigation.canGoBack()) return false;
         navigation.goBack();
         return true;
       };
@@ -337,11 +326,9 @@ const CountryLanguageConfirmation = ({ route }: Props): any => {
         "hardwareBackPress",
         backAction
       );
-      navigation.addListener("gestureEnd", backAction);
 
       return (): any => {
-        // dispatch(onLocalizationSelect(route.params));
-        navigation.removeListener("gestureEnd", backAction);
+        // dispatch(onLocalizationSelect({country: countryData, language: newLanguage}));
         backHandler.remove();
       };
     }, [i18n, locale, navigation])
@@ -371,11 +358,11 @@ const CountryLanguageConfirmation = ({ route }: Props): any => {
         });
       } else {
         if (route?.params && Object.keys(route.params).length !== 0) {
-          dispatch(onLocalizationSelect(route.params));
+          dispatch(onLocalizationSelect({country: countryData, language: newLanguage}));
           dispatch(setInfoModalOpened({ key: "dailyMessageNotification", value: "" }));
           try {
             await setUserProperties({
-              country: route.params?.country?.name,
+              country: countryData?.name,
               language: newLanguage?.displayName,
             });
           } catch (error) {
@@ -473,19 +460,43 @@ const CountryLanguageConfirmation = ({ route }: Props): any => {
       .catch((err) => console.log(err));
   };
 
+  const promptInputs = useCommittedRef({isVisible, countryData, newLanguage});
+  const handleContinue = async () => {
+    if (!countryData || !newLanguage || checkInProgress.current) return;
+    checkInProgress.current = true;
+    setCheckingCountryApp(true);
+    try {
+      const update = await checkCountryAppAvailability(
+        countryData.CountryID ?? countryData.countryId, netInfo.isConnected,
+      );
+      const current = promptInputs.current;
+      if (!current.isVisible || current.countryData !== countryData || current.newLanguage !== newLanguage) return;
+      if (update) setCountryAppUpdate(update);
+      else saveSelection();
+    } finally {
+      checkInProgress.current = false;
+      setCheckingCountryApp(false);
+    }
+  };
+  const handleDownloadApp = async () => {
+    const storeUrl = getCountryAppStoreUrl(countryAppUpdate, Platform.OS);
+    if (!storeUrl) {
+      Alert.alert(t("newAppStoreUnavailableTitle"), t("newAppStoreUnavailableMessage"));
+      return;
+    }
+    try { await Linking.openURL(storeUrl); }
+    catch { Alert.alert(t("newAppStoreErrorTitle"), t("newAppStoreErrorMessage")); }
+  };
+
   const themeContext = useContext(ThemeContext);
   const headerColor = themeContext?.colors.PRIMARY_REDESIGN_COLOR;
-  const popAndPush = (navigation: any, routeName: any, params: any) => {
-    navigation.dispatch(StackActions.pop(1)); // Pop the current screen
-    navigation.dispatch(StackActions.push(routeName, params)); // Push the new screen
-  };
 
   const onEditLang = () => {
     if (
       allCountries?.length == 1 &&
       allCountries?.[0]?.languages?.length === 1
     ) {
-      saveSelection();
+      handleContinue();
     } else if (allCountries?.length == 1) {
       navigation.navigate("LanguageSelection", {
         country: countryData,
@@ -515,90 +526,95 @@ const CountryLanguageConfirmation = ({ route }: Props): any => {
           </OfflineBar>
         ) : null}
         <SafeAreaView style={[styles.page, { backgroundColor: headerColor }]} edges={["top", "bottom"]}>
-          <Content {...(needsScroll ? {style:styles.page, contentContainerStyle:styles.content, bounces:false} : {})}>
-            <OnboardingConfirmationHead style={needsScroll ? [styles.naturalBlock, styles.header] : undefined}>
-              <Text style={styles.welcomeText}>{t("welcomeText")}</Text>
-              <Icon name="ic_country" size={100} color={secondaryColor} />
-              <OnboardingShiftHead>
-                <Heading2Centerw>{t("countryLangSelection")}</Heading2Centerw>
-              </OnboardingShiftHead>
-              <Heading4Centerr>{t("checkonce")}</Heading4Centerr>
-            </OnboardingConfirmationHead>
-            <CountryAppBanner countryId={countryData?.CountryID ?? countryData?.countryId} />
-            <LocalizationContainer style={needsScroll ? styles.naturalBlock : undefined}>
-              <LocalizationRow style={needsScroll ? [styles.naturalBlock, styles.countryRow] : undefined}>
-                <LocalizationCol testID="localization-country-edit"
-                  style={needsScroll ? [styles.naturalBlock, styles.countryCell] : styles.balancedCountryCell}
-                  disabled={allCountries.length === 0}
-                  onPress={(): any =>
-                    navigation.navigate("CountrySelection", {
-                      country: countryData,
-                      language: newLanguage,
-                    })
-                  }
-                >
-                  <LocalizationContentHead>
-                    <Heading3Regular>{t("country")}</Heading3Regular>
-                  </LocalizationContentHead>
-                  <LocalizationContentResult>
-                    <Heading3>{countryData?.name}</Heading3>
-                  </LocalizationContentResult>
-                </LocalizationCol>
+          <ScrollView style={styles.page} contentContainerStyle={[styles.content, {height: layoutHeight}]} bounces={false} overScrollMode="never" contentInsetAdjustmentBehavior="never"
+            onLayout={({nativeEvent}) => setViewportHeight(nativeEvent.layout.height)}
+            scrollEnabled={hasOverflow} showsVerticalScrollIndicator={hasOverflow}>
+            <OnboardingContainer>
+              <OnboardingConfirmationHead>
+                <Text style={styles.welcomeText}>{t("welcomeText")}</Text>
+                <Icon name="ic_country" size={100} color={secondaryColor} />
+                <OnboardingShiftHead>
+                  <Heading2Centerw>{t("countryLangSelection")}</Heading2Centerw>
+                </OnboardingShiftHead>
+                <Heading4Centerr>{t("checkonce")}</Heading4Centerr>
+              </OnboardingConfirmationHead>
+              <LocalizationContainer>
+                <LocalizationRow>
+                  <LocalizationCol testID="localization-country-edit"
+                    disabled={allCountries.length === 0 || checkingCountryApp}
+                    onPress={(): any =>
+                      navigation.navigate("CountrySelection", {
+                        country: countryData,
+                        language: newLanguage,
+                      })
+                    }
+                  >
+                    <LocalizationContentHead>
+                      <Heading3Regular>{t("country")}</Heading3Regular>
+                    </LocalizationContentHead>
+                    <LocalizationContentResult>
+                      <Heading3>{countryData?.name}</Heading3>
+                    </LocalizationContentResult>
+                  </LocalizationCol>
 
-                <LocalizationWithoutBorderCol testID="localization-language-edit"
-                  style={needsScroll ? [styles.naturalBlock, styles.countryCell] : styles.balancedCountryCell}
-                  disabled={allCountries.length === 0}
-                  onPress={() =>
-                    popAndPush(navigation, "LanguageSelection", {
-                      country: countryData,
-                      language: newLanguage,
-                      luxonLocale: luxonLanLocale ?? null,
-                      deviceLanCode: deviceLanCode ?? null,
-                      isFromCountry: true,
-                      isDirect: true,
-                    })
-                  }
-                >
-                  <LocalizationContentHead>
-                    <Heading3Regular>{t("language")}</Heading3Regular>
-                  </LocalizationContentHead>
-                  <LocalizationContentResult>
-                    <Heading3>
-                      {Array.isArray(route?.params?.language)
-                        ? language?.[0]?.displayName
-                        : newLanguage?.displayName}
-                    </Heading3>
-                  </LocalizationContentResult>
-                </LocalizationWithoutBorderCol>
+                  <LocalizationWithoutBorderCol testID="localization-language-edit"
+                    disabled={allCountries.length === 0 || checkingCountryApp}
+                    onPress={() =>
+                      navigation.navigate("LanguageSelection", {
+                        country: countryData,
+                        language: newLanguage,
+                        luxonLocale: luxonLanLocale ?? null,
+                        deviceLanCode: deviceLanCode ?? null,
+                        isFromCountry: true,
+                        isDirect: true,
+                      })
+                    }
+                  >
+                    <LocalizationContentHead>
+                      <Heading3Regular>{t("language")}</Heading3Regular>
+                    </LocalizationContentHead>
+                    <LocalizationContentResult>
+                      <Heading3>
+                        {newLanguage?.displayName}
+                      </Heading3>
+                    </LocalizationContentResult>
+                  </LocalizationWithoutBorderCol>
+                  <LocalizationAction />
+                </LocalizationRow>
+                <ShiftFromTop25>
+                  <ButtonWithBorder testID="localization-edit"
+                    disabled={allCountries.length === 0 || checkingCountryApp}
+                    onPress={onEditLang}
+                  >
+                    <OuterIconRow>
+                      <OuterIconLeft>
+                        <ProfileEditIcon size={16} color={secondaryBtnColor} />
+                      </OuterIconLeft>
+                      <ButtonTextLg>{t("editCountryLang")}</ButtonTextLg>
+                    </OuterIconRow>
+                  </ButtonWithBorder>
+                </ShiftFromTop25>
 
-              </LocalizationRow>
-              <ShiftFromTop25>
-                <ButtonWithBorder testID="localization-edit"
-                  disabled={allCountries.length === 0}
-                  onPress={onEditLang}
-                >
-                  <OuterIconRow>
-                    <OuterIconLeft>
-                      <ProfileEditIcon size={16} color={secondaryBtnColor} />
-                    </OuterIconLeft>
-                    <ButtonTextLg>{t("editCountryLang")}</ButtonTextLg>
-                  </OuterIconRow>
-                </ButtonWithBorder>
-              </ShiftFromTop25>
-
-              <Flex1 style={needsScroll ? styles.naturalBlock : undefined}>
-                <ButtonPrimary testID="localization-confirm"
-                  disabled={allCountries.length === 0}
-                  onPress={(): any => saveSelection()}
-                >
-                  <ButtonUpperCaseText numberOfLines={2}>
-                    {t("continueCountryLang")}
-                  </ButtonUpperCaseText>
-                </ButtonPrimary>
-              </Flex1>
-            </LocalizationContainer>
-          </Content>
+                <Flex1>
+                  <ButtonPrimary testID="localization-confirm"
+                    disabled={allCountries.length === 0 || checkingCountryApp}
+                    onPress={handleContinue}
+                  >
+                    <ButtonUpperCaseText numberOfLines={2}>
+                      {t("continueCountryLang")}
+                    </ButtonUpperCaseText>
+                  </ButtonPrimary>
+                </Flex1>
+              </LocalizationContainer>
+            </OnboardingContainer>
+          </ScrollView>
         </SafeAreaView>
+        <CountryAppAlert
+          visible={countryAppUpdate !== null}
+          onClose={() => setCountryAppUpdate(null)}
+          onContinue={saveSelection}
+          onDownload={getCountryAppStoreUrl(countryAppUpdate, Platform.OS) ? handleDownloadApp : undefined}
+        />
       </>
     </>
   );

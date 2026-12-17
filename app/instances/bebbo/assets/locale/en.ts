@@ -526,13 +526,13 @@ const en = {
       'Bebbo is getting ready to support your journey in providing care!',
     serviceProviderHeaderSubInfoText:
       'Bebbo created a newborn child profile to get you started. You can add more child profiles later.',
-    newAppBannerTitle: 'Bebbo has a new home!',
-    newAppBannerMessage: 'Learn how to transfer your children\'s saved information to the new app.',
-    newAppBannerLinkBtn: 'Download the new app!',
+    newAppBannerTitle: "Bebbo is moving to a new app!",
+    newAppBannerMessage: "Save your child's information before you download it.",
+    newAppBannerLinkBtn: "Download the new app",
     newAppInfoAccessibility: 'Read instructions for transferring your saved information.',
-    newAppInfoTitle: 'Keep your saved information',
+    newAppInfoTitle: "Save your child's information",
     newAppMigrationInstructions:
-      'The app you know and trust is now [New App Name], provided by [Government Body]. To keep your children\'s saved information, follow 3 simple steps:\n\n1. Back up: Go to Settings → Back up your data and save your backup to Google Drive.\n\n2. Download: Get the new app.\n\n3. Restore: Bring your saved information into the new app during onboarding. (You can do this only when online.)',
+      "[New App Name], provided by [Government Body], is replacing this app.\nTo keep your children's measurements, vaccinations, photos and notes, follow these 3 steps in order:\n1. Back up: In this app, go to Settings → Back up your data. Save the backup to Google Drive.\n2. Download: Get [New App Name].\n3. Restore: During setup in the new app, restore your information from Google Drive.\nYou need an internet connection for all steps.",
     newAppStoreUnavailableTitle: 'App store unavailable',
     newAppStoreUnavailableMessage:
       'The store link is currently unavailable. You can continue using this app.',
@@ -541,10 +541,10 @@ const en = {
     close: 'Close',
     newAppAlertTitle: 'New Bebbo app is available for your country.',
     newAppAlertMessage:
-      'A Bebbo app specifically for your selected country is available. Would you like to continue with this app or change your country selection?',
+      "Would you like to download the new Bebbo app, or change your country selection and continue here?",
     newAppAlertEditBtn: 'Back',
     newAppAlertContinueBtn: 'Continue',
-    newAppAlertDownloadBtn: 'Download App',
+    newAppAlertDownloadBtn: "Download the new App",
     backupProtectWithPassphrase: 'Protect with a passphrase (recommended)',
     backupWithoutPassphrase: 'Continue without a passphrase',
     backupUnprotectedWarning: 'This backup will not be password-protected. Anyone with access to the file can read the information and photos it contains. Older app versions cannot open this backup.',
@@ -597,14 +597,13 @@ const en = {
     a11yMilestoneComplete: "Mark milestone as achieved: {{title}}",
     a11yVaccinationPeriod: "Show vaccinations: {{title}}",
     articleSpeechPause: "Pause reading",
-    articleSpeechPlay: "Read aloud",
+    articleSpeechPlay: "Read article aloud",
     articleSpeechListen: "Listen",
     articleSpeechProgress: "Reading progress",
     articleSpeechBack: "Rewind about 15 seconds",
     articleSpeechForward: "Skip forward about 15 seconds",
     articleSpeechTime: "{{elapsed}} / ~{{total}}",
-    articleSpeechVoiceMissing: "No device voice is available for this language. Download a voice in your device’s speech settings, then try again.",
-    articleSpeechUnavailable: "Unable to read aloud. Check your device’s text-to-speech settings and try again.",
+    articleSpeechUnavailable: "Unable to read aloud. Check your device’s TalkBack on Android or Live Text on iOS settings and try again.",
   },
 };
 export default en;

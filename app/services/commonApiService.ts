@@ -1,3 +1,4 @@
+import {CommonActions} from "@react-navigation/native";
 import { returnToScreen } from "../navigation/returnToScreen";
 import getAllDataToStore, {
   getAllDataOnRetryToStore,
@@ -67,7 +68,7 @@ const commonApiService: CommonApiInterface = async (
 ) => {
   const storedata = store.getState();
 
-  const selectedCountry = storedata.selectedCountry?.countrySelectedId || "";
+  const selectedCountry = storedata.selectedCountry?.countrySelectedId || storedata.selectedCountry?.countryId || "";
   const selectedLang = storedata.selectedCountry.languageCode;
   const newurl = appConfig.finalUrl(apiEndpoint, selectedCountry, selectedLang, countryIdOverride);
   const responseData: any = {};
@@ -209,8 +210,19 @@ export const onSponsorApiSuccess = async (
     prevPage
   );
   console.log("allDatatoStore ", prevPage, "--", allDatatoStore);
-  // A completed loader must not remain reachable through Android Back.
-  navigation.replace("Terms");
+  // Finish editing before showing Terms, so every Back path returns to the
+  // confirmation screen instead of reopening drafts with old route params.
+  navigation.dispatch((state: any) => {
+    const localization = state.routes.find((route: any) => route.name === "Localization");
+    const routes = [
+      ...(localization ? [{
+        ...localization,
+        state: {index: 0, routes: [{name: "CountryLanguageConfirmation"}]},
+      }] : []),
+      {name: "Terms"},
+    ];
+    return CommonActions.reset({index: routes.length - 1, routes});
+  });
 };
 export const onCountryApiSuccess = async (
   response: any,

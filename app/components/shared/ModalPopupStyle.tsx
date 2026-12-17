@@ -3,6 +3,9 @@ const ModalPopupContainer = styled.View`
   background-color: ${(props:any):any => props.theme?.colors?.SECONDARY_TEXTCOLOR};
   border-radius:4px;
   padding: 20px 0px;
+  max-height: 85%;
+  max-width: 100%;
+  flex-shrink: 1;
   align-items: center;
 `;
 
@@ -61,8 +64,14 @@ export const PopupCloseVideoCD = styled.Pressable`
   align-items: center;
 `;
 
-export const ModalPopupContent = styled.View`
-  padding:10px 40px;
+// Keep dismissal and action controls outside the shrinking, scrollable copy.
+export const ModalPopupContent = styled.ScrollView.attrs({
+  contentContainerStyle: {paddingVertical: 10, paddingHorizontal: 40},
+  bounces: false,
+})`
+  flex-grow: 0;
+  flex-shrink: 1;
+  align-self: stretch;
   margin-top:-25px;
 `;
 export const ModalPopupContentVideo = styled.View`

@@ -603,7 +603,6 @@ const en = {
     articleSpeechBack: "Rewind about 15 seconds",
     articleSpeechForward: "Skip forward about 15 seconds",
     articleSpeechTime: "{{elapsed}} / ~{{total}}",
-    articleSpeechVoiceMissing: "No device voice is available for this language. Download a voice in your device’s speech settings, then try again.",
     articleSpeechUnavailable: "Unable to read aloud. Check your device’s text-to-speech settings and try again.",
   },
 };

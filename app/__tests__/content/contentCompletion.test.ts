@@ -1,6 +1,8 @@
+import axiosService from '../../services/axiosService';
+import {appConfig} from '../../instances';
 import {store} from '../../../App';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import {onHomeapiSuccess, updateIncrementalSyncDT} from '../../services/commonApiService';
+import commonApiService, {onHomeapiSuccess, updateIncrementalSyncDT} from '../../services/commonApiService';
 import {Alert} from 'react-native';
 import LocalNotifications from '../../services/LocalNotifications';
 import {userRealmCommon} from '../../database/dbquery/userRealmCommon';
@@ -9,13 +11,13 @@ jest.mock('@assets/translations/appOfflineData/getDataToStore', () => ({__esModu
 jest.mock('@react-native-async-storage/async-storage', () => ({setItem: jest.fn()}));
 jest.mock('@d11/react-native-fast-image', () => ({}));
 jest.mock('../../../App', () => ({store: {getState: jest.fn()}}));
-jest.mock('../../instances', () => ({appConfig: {apiConfig: {
+jest.mock('../../instances', () => ({appConfig: {finalUrl: jest.fn(), apiConfig: {
   checkUpdate: 'check-update', articles: 'articles', activities: 'activities',
   videoArticles: 'video-articles', faqs: 'faqs', archive: 'archive',
 }}}));
 jest.mock('../../database/dbquery/dataRealmCommon', () => ({dataRealmCommon: {}}));
 jest.mock('../../database/dbquery/userRealmCommon', () => ({userRealmCommon: {verifyFavorites: jest.fn()}}));
-jest.mock('../../services/axiosService', () => ({}));
+jest.mock('../../services/axiosService', () => ({__esModule: true, default: jest.fn()}));
 jest.mock('../../services/LocalNotifications', () => ({cancelAllReminderLocalNotification: jest.fn()}));
 jest.mock('../../services/childCRUD', () => ({}));
 jest.mock('../../redux/reducers/articlesSlice', () => ({
@@ -169,3 +171,19 @@ test.each(['Home', 'DownloadAllData', 'DownloadUpdate'])(
     expect(AsyncStorage.setItem).toHaveBeenCalledWith('forceUpdateTime', '123');
   },
 );
+
+
+test.each([0, undefined])('update request falls back to the saved country when countrySelectedId is %s', async countrySelectedId => {
+  (store.getState as jest.Mock).mockReturnValue({selectedCountry: {countryId: 126, countrySelectedId, languageCode: 'en'}});
+  jest.mocked(appConfig.finalUrl).mockImplementation((_api: string, country: number | undefined) => `https://dev.bebbo.app/api/check-update/${country}`);
+  jest.mocked(axiosService).mockResolvedValue({status: 200, data: {status: 200}});
+  await commonApiService('check-update', 'get', {});
+  expect(axiosService).toHaveBeenCalledWith(expect.objectContaining({url: 'https://dev.bebbo.app/api/check-update/126'}));
+});
+
+test('update request preserves a committed country selection when it exists', async () => {
+  (store.getState as jest.Mock).mockReturnValue({selectedCountry: {countryId: 126, countrySelectedId: 125, languageCode: 'en'}});
+  jest.mocked(axiosService).mockResolvedValue({status: 200, data: {status: 200}});
+  await commonApiService('check-update', 'get', {});
+  expect(appConfig.finalUrl).toHaveBeenCalledWith('check-update', 125, 'en', undefined);
+});

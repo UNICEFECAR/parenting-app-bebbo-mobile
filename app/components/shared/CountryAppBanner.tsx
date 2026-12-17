@@ -10,7 +10,9 @@ import {
   Text,
   TouchableOpacity,
   View,
+  useWindowDimensions,
 } from "react-native";
+import {SafeAreaView} from "react-native-safe-area-context";
 import { useTranslation } from "react-i18next";
 import { appTheme } from "@styles/theme";
 import useNetInfoHook from "../../customHooks/useNetInfoHook";
@@ -29,6 +31,7 @@ const CountryAppBanner = ({
   countryId,
 }: CountryAppBannerProps) => {
   const netInfo = useNetInfoHook();
+  const {height} = useWindowDimensions();
   const [appUpdate, setAppUpdate] = useState<any>(null);
   const [infoVisible, setInfoVisible] = useState(false);
   const { t } = useTranslation();
@@ -181,7 +184,7 @@ const CountryAppBanner = ({
         animationType="fade"
         onRequestClose={() => setInfoVisible(false)}
       >
-        <View style={styles.modalOverlay}>
+        <SafeAreaView style={styles.modalOverlay}>
           <View style={styles.modalCard}>
             <View style={styles.modalHeader}>
               <Text accessibilityRole="header" style={styles.modalTitle}>
@@ -200,8 +203,9 @@ const CountryAppBanner = ({
             </View>
 
             <ScrollView
-              style={styles.modalScroll}
-              showsVerticalScrollIndicator={false}
+              style={[styles.modalScroll, {maxHeight: height * 0.35}]}
+              bounces={false}
+              showsVerticalScrollIndicator={true}
             >
               {/* All migration instructions come from one string. */}
               <Text style={styles.instructions}>
@@ -219,7 +223,7 @@ const CountryAppBanner = ({
               </Text>
             </TouchableOpacity>
           </View>
-        </View>
+        </SafeAreaView>
       </Modal>
     </>
   );
@@ -274,12 +278,12 @@ const styles = StyleSheet.create({
   button: {
     alignSelf: "flex-start",
     maxWidth: "100%",
-    minHeight: 48,
+    minHeight: 50,
     backgroundColor: "#245A91",
     borderColor: "#245A91",
     borderWidth: 2,
     paddingHorizontal: 16,
-    paddingVertical: 12,
+    paddingVertical: 5,
     borderRadius: 4,
     alignItems: "center",
     justifyContent: "center",
@@ -290,6 +294,10 @@ const styles = StyleSheet.create({
     fontSize: 16,
     lineHeight: 24,
     textAlign: "center",
+    ...(Platform.OS === "android" ? {
+      includeFontPadding: false,
+      textAlignVertical: "center" as const,
+    } : {}),
     flexShrink: 1,
   },
   buttonOffline: {
@@ -310,12 +318,14 @@ const styles = StyleSheet.create({
   modalCard: {
     width: "100%",
     maxWidth: 480,
-    maxHeight: "85%",
+    maxHeight: "80%",
+    flexShrink: 1,
     backgroundColor: colors.SECONDARY_TEXTCOLOR,
     borderRadius: 16,
     padding: 24,
   },
   modalHeader: {
+    flexShrink: 0,
     flexDirection: "row",
     alignItems: "flex-start",
     justifyContent: "space-between",
@@ -342,6 +352,7 @@ const styles = StyleSheet.create({
     color: colors.PRIMARY_COLOR,
   },
   modalScroll: {
+    flexGrow: 0,
     flexShrink: 1,
   },
   instructions: {
@@ -353,6 +364,7 @@ const styles = StyleSheet.create({
     paddingBottom: 12,
   },
   doneButton: {
+    flexShrink: 0,
     backgroundColor: colors.SECONDARY_COLOR,
     borderColor: colors.SECONDARY_COLOR,
     borderWidth: 2,

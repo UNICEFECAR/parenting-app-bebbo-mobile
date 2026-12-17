@@ -23,10 +23,8 @@ import {
   ButtonUpperCaseText,
 } from "@components/shared/ButtonGlobal";
 import { selectAllCountries } from "../../services/selectors";
-import commonApiService from "../../services/commonApiService";
-import { appConfig } from "../../instances";
 import useNetInfoHook from "../../customHooks/useNetInfoHook";
-import { saveCachedCountryAppUpdate } from "../../services/countryAppUpdateStorage";
+import {checkCountryAppAvailability} from "../../services/checkCountryAppAvailability";
 const CountrySelection = (props: any): any => {
   const { t } = useTranslation();
   const themeContext = useContext(ThemeContext);
@@ -182,53 +180,9 @@ const CountrySelection = (props: any): any => {
   
 const handleContinueCountry = async () => {
   if (!country) return;
-
-  // Offline: allow the user to continue.
-  if (netInfo.isConnected !== true) {
-    continueToLanguageSelection();
-    return;
-  }
-
-  try {
-    const response = await commonApiService(
-      appConfig.apiConfig.checkUpdate,
-      "get",
-      {},
-      Number(country.CountryID)
-    );
-
-    const data = response?.data;
-
-    console.log(country, "data2--", data);
-
-    // Only use a successful API response.
-    if (
-      response?.status >= 200 &&
-      response?.status < 300 &&
-      data?.app_update &&
-      data.app_update.flag != null
-    ) {
-      const appUpdate = data.app_update;
-
-      await saveCachedCountryAppUpdate(
-        country.CountryID,
-        appUpdate
-      );
-
-      if (Number(appUpdate.flag) === 1) {
-        setCountryAppUpdate(appUpdate);
-
-        return;
-      }
-    }
-
-    continueToLanguageSelection();
-  } catch (error) {
-    console.log("Unable to check country app update:", error);
-
-    // Allow onboarding to continue if the request fails.
-    continueToLanguageSelection();
-  }
+  const update = await checkCountryAppAvailability(country.CountryID ?? country.countryId, netInfo.isConnected);
+  if (update) setCountryAppUpdate(update);
+  else continueToLanguageSelection();
 };
 
   const renderHeader = () => {

@@ -38,6 +38,13 @@ function Navigator(props: any) {
 }
 const Stack = createNavigatorFactory(Navigator)();
 const Screen = () => null;
+function Localization() {
+  return <Stack.Navigator>
+    <Stack.Screen name="CountryLanguageConfirmation" component={Screen} />
+    <Stack.Screen name="CountrySelection" component={Screen} />
+    <Stack.Screen name="LanguageSelection" component={Screen} />
+  </Stack.Navigator>;
+}
 let completionNavigation: any;
 function Loading({navigation: screenNavigation}: any) {
   completionNavigation = useLoadingNavigation(screenNavigation);
@@ -63,6 +70,7 @@ beforeEach(() => {
     view = create(<BaseNavigationContainer ref={navigation} theme={DefaultTheme}>
       <Stack.Navigator>
         <Stack.Screen name="Terms" component={Screen} />
+        <Stack.Screen name="Localization" component={Localization} />
         <Stack.Screen name="LoadingScreen" component={Loading} />
         <Stack.Screen name="ChildSetup" component={Screen} />
         <Stack.Screen name="ChildSetupList" component={Screen} />
@@ -141,4 +149,30 @@ test('hardware Back keeps processing active; only its completion navigation unlo
   expect(navigation.getCurrentRoute()?.name).toBe('ChildSetup');
   expect(getAllDataToStore).toHaveBeenCalledTimes(1);
   expect(hardwareHandlers).toHaveLength(0);
+});
+
+
+test('Terms Back returns directly to confirmation after country/language editing, including repeated edits', async () => {
+  for (const country of ['Rest of the world', 'Uzbekistan']) {
+    const setupNavigation = navigation.getCurrentRoute()?.name === 'LoadingScreen' ? completionNavigation : navigation;
+    act(() => setupNavigation.reset({index: 1, routes: [
+      {name: 'Localization', state: {index: 2, routes: [
+        {name: 'CountryLanguageConfirmation'},
+        {name: 'CountrySelection', params: {country: 'old country'}},
+        {name: 'LanguageSelection', params: {country}},
+      ]}},
+      {name: 'LoadingScreen'},
+    ]}));
+    jest.mocked(getAllDataToStore).mockResolvedValueOnce('success');
+    await act(async () => {
+      await onSponsorApiSuccess([], jest.fn(), completionNavigation, 'en', 'CountryLanguageSelection');
+    });
+    expect(navigation.getCurrentRoute()?.name).toBe('Terms');
+    expect(navigation.getRootState()!.routes.map(route => route.name)).toEqual(['Localization', 'Terms']);
+    act(() => navigation.goBack());
+    expect(navigation.getCurrentRoute()?.name).toBe('CountryLanguageConfirmation');
+    const localization = navigation.getRootState()!.routes[0].state!;
+    expect(localization.routes.map(route => route.name)).toEqual(['CountryLanguageConfirmation']);
+    expect(navigation.getCurrentRoute()?.params).toBeUndefined();
+  }
 });

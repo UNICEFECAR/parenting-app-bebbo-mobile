@@ -723,13 +723,13 @@ const Home = ({ route: _route, navigation }: any): any => {
           textColor={headerTextColor}
           setProfileLoading={setProfileLoading}
         />
-        <CountryAppBanner countryId={countryId} />
         {netInfo && netInfo.isConnected == false ? (
           <OfflineBar>
             <Heading3Centerr>{t("noInternet")}</Heading3Centerr>
           </OfflineBar>
         ) : null}
         <ScrollView style={styles.scrollView}>
+          <CountryAppBanner countryId={countryId} />
           <FlexCol>
             <BabyNotification />
 

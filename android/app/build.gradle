@@ -264,8 +264,8 @@ android {
     productFlavors {
         prod {
             applicationId 'org.unicef.ecar.bebbo'
-            versionCode 52
-            versionName "2.5.1"
+            versionCode 53
+            versionName "2.6.0"
             signingConfig signingConfigs.release
         }
         prodstaging {
@@ -276,8 +276,8 @@ android {
         }
         xk {
             applicationId 'org.unicef.kosovo.foleja'
-            versionCode 16
-            versionName "2.5.0"
+            versionCode 17
+            versionName "2.6.0"
             signingConfig signingConfigs.xk
         }
         xkstaging {

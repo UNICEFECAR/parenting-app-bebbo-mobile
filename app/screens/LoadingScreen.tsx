@@ -1,3 +1,4 @@
+import {appConfig} from "../instances";
 import {useLoadingNavigation} from "../customHooks/useLoadingNavigation";
 import {useCommittedRef} from "../customHooks/useCommittedRef";
 import {applyLanguageDirection} from "../localization/layoutDirection";
@@ -44,7 +45,6 @@ import {
   selectBufferAgeBracket,
   selectChildAge,
   selectChildList,
-  selectIncrementalSyncDT,
   selectLanguageCode,
   selectLowBandwidth,
   selectSponsors,
@@ -81,7 +81,6 @@ const LoadingScreen = ({ route, navigation: screenNavigation }: Props): any => {
   const activeChild = useAppSelector(selectActiveChild);
   const bufferAgeBracket = useAppSelector(selectBufferAgeBracket);
   const toggleSwitchVal = useAppSelector(selectLowBandwidth);
-  const incrementalSyncDT = useAppSelector(selectIncrementalSyncDT);
   const allDataDownloadFlag = useAppSelector(selectAllDataDownloadFlag);
   const netInfo = useNetInfoHook();
   const [netflag, setnetflag] = useState(false);
@@ -180,44 +179,11 @@ const LoadingScreen = ({ route, navigation: screenNavigation }: Props): any => {
       //when downloading all data replace agebrackets
       await getAgeWithAgeBrackets(prevPage);
 
-      // let apiJsonDataarticleall: any[] = [], apiJsonDataarticledelta: any[] = [];
-      // if (Ages.alldataarr?.length > 0 || Ages.deltadataarr?.length > 0) {
-      //   if (prevPage == "DownloadAllData" && allDataDownloadFlag == true) {
-      //     if (Ages.alldataarr?.length > 0) {
-      //       apiJsonDataarticleall = apiJsonDataGet("all");
-      //     }
-      //     if (Ages.deltadataarr?.length > 0) {
-      //       apiJsonDataarticledelta = apiJsonDataGet(true, incrementalSyncDT);
-      //     }
-      //   }
-      //   else if (prevPage == "DownloadAllData" && allDataDownloadFlag == false) {
-      //     apiJsonDataarticleall = apiJsonDataGet("all")
-      //   } else if (prevPage == "CountryLangChange") {
-      //     apiJsonDataarticleall = apiJsonDataGet("all")
-      //   } else {
-      //     if (Ages.alldataarr?.length > 0) {
-      //       apiJsonDataarticleall = apiJsonDataGet("all");
-      //     }
-      //     if (Ages.deltadataarr?.length > 0) {
-      //       apiJsonDataarticledelta = apiJsonDataGet(true, incrementalSyncDT);
-      //     }
-      //   }
-      // } else {
-      //   apiJsonDataarticleall = apiJsonDataGet("all");
-      // }
-      const apiJsonDataarticleall = apiJsonDataGet("all");
-      if (apiJsonDataarticleall.length > 0) {
-        apiJsonData.push(apiJsonDataarticleall[0]);
-      }
-      // if (apiJsonDataarticledelta.length > 0) {
-      //   apiJsonData.push(apiJsonDataarticledelta[0]);
-      // }
-      console.log(
-        apiJsonData,
-        "--apiJsonDataarticle---",
-        apiJsonDataarticleall,
-        "---apiJsonDataarticleall---"
-      );
+      // Replace the parameterless article entry with one explicit full request.
+      const downloadRequests = [
+        ...apiJsonData.filter((request: any) => request.apiEndpoint !== appConfig.apiConfig.articles),
+        ...apiJsonDataGet("all"),
+      ];
       if (prevRoute && prevRoute.name && prevRoute.name == "DetailsScreen") {
         console.log("do nothing");
       } else {
@@ -253,13 +219,13 @@ const LoadingScreen = ({ route, navigation: screenNavigation }: Props): any => {
       }
       dispatch(
         fetchAPI(
-          apiJsonData,
+          downloadRequests,
           prevPage,
           dispatch,
           navigation,
           languageCode,
           activeChild,
-          apiJsonData,
+          downloadRequests,
           netInfo.isConnected,
           forceupdatetime,
           downloadWeeklyData,
@@ -268,58 +234,19 @@ const LoadingScreen = ({ route, navigation: screenNavigation }: Props): any => {
         )
       );
     } else if (prevPage == "PeriodicSync") {
-      //if flag true for buffer then append those in agebrackets
-      //  let allAgeBrackets: any[] = [], deltaageBracktes: any[] = [];
-      // if (downloadBufferData == true) {
-      //   if (ageBrackets?.length > 0) {
-      //     ageBrackets.map((ages: any) => {
-      //       if (bufferAgeBracket.indexOf(ages) == -1) {
-      //         allAgeBrackets.push(ages);
-      //       } else {
-      //         deltaageBracktes.push(ages);
-      //       }
-      //     })
-      //   }
-      // }
-      // if (downloadWeeklyData == true) {
-      //   await getAgeWithAgeBrackets(prevPage);
-      //   //check download all flag
-      //   if (Ages.alldataarr?.length > 0) {
-      //     allAgeBrackets = [...new Set([...allAgeBrackets, ...Ages.alldataarr])]
-      //   }
-      //   if (Ages.deltadataarr?.length > 0) {
-      //     deltaageBracktes = [...new Set([...deltaageBracktes, ...Ages.deltadataarr])]
-      //   }
-      // }
-      // allAgeBrackets = [...new Set(allAgeBrackets)];
-      // let apiJsonDataarticleall: any[] = [], apiJsonDataarticledelta: any[] = [];
-      // if (allAgeBrackets.length > 0) {
-
-      // }
-      // if (deltaageBracktes.length > 0) {
-
-      // }
-      const apiJsonDataarticleall = apiJsonDataGet("all");
-      const apiJsonDataarticledelta = apiJsonDataGet(
-        "all",
-        true,
-        incrementalSyncDT
-      );
-      if (apiJsonDataarticleall.length > 0) {
-        apiJsonData.push(apiJsonDataarticleall[0]);
-      }
-      if (apiJsonDataarticledelta.length > 0) {
-        apiJsonData.push(apiJsonDataarticledelta[0]);
-      }
+      const downloadRequests = [
+        ...apiJsonData.filter((request: any) => request.apiEndpoint !== appConfig.apiConfig.articles),
+        ...apiJsonDataGet("all"),
+      ];
       dispatch(
         fetchAPI(
-          apiJsonData,
+          downloadRequests,
           prevPage,
           dispatch,
           navigation,
           languageCode,
           activeChild,
-          apiJsonData,
+          downloadRequests,
           netInfo.isConnected,
           forceupdatetime,
           downloadWeeklyData,

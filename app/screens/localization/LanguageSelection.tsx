@@ -321,8 +321,8 @@ const LanguageSelection = ({ route, navigation }: Props): any => {
                 navigation?.goBack();
               } else {
                 route?.params?.isFromCountry
-                  ? navigation.navigate("CountryLanguageConfirmation")
-                  : navigation.navigate("CountrySelection", {
+                  ? navigation.popTo("CountryLanguageConfirmation")
+                  : navigation.popTo("CountrySelection", {
                       country,
                       language,
                     });

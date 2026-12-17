@@ -11,7 +11,7 @@ const response = (langcode = 'al-sq', data = [row('title', 'Titulli nga CMS')]) 
 
 test('CMS can override bundled accessibility and read-aloud strings, preserving placeholders', () => {
   const speech = Object.entries(en.translation).filter(([key]) => key.startsWith('articleSpeech') || key.startsWith('a11y'));
-  expect(speech).toHaveLength(37);
+  expect(speech).toHaveLength(36);
   const rows = speech.map(([key, value]) => row(key, `CMS ${value}`));
   expect(parseRemoteStrings(response('en', rows), 'en', en.translation))
     .toEqual(Object.fromEntries(speech.map(([key, value]) => [key, `CMS ${value}`])));
