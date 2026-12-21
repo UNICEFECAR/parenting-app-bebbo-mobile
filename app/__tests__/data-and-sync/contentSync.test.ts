@@ -2,7 +2,7 @@ import {remoteStrings} from '../../localization/stringResources';
 import {runSaga} from 'redux-saga';
 import {onFetchAPI} from '../../redux/sagaMiddleware/saga';
 import commonApiService, {onHomeapiSuccess, onHomeSurveyapiSuccess, onSponsorApiSuccess, onOnLoadApiSuccess, onChildSetupApiSuccess, retryAlert, updateIncrementalSyncDT} from '../../services/commonApiService';
-import {addApiDataInRealm} from '../../services/Utils';
+import {addApiDataInRealm, replaceApiDataInRealm} from '../../services/Utils';
 
 jest.mock('../../instances', () => ({appConfig: {apiConfig: {strings: 'strings', checkUpdate: 'check-update'}}}));
 jest.mock('../../localization/stringResources', () => ({remoteStrings: {acceptResponse: jest.fn()}}));
@@ -13,7 +13,7 @@ jest.mock('../../services/commonApiService', () => ({
   retryAlert: jest.fn(), cancelRetryAlert: jest.fn(),
   onSponsorApiSuccess: jest.fn(), onOnLoadApiSuccess: jest.fn(), onChildSetupApiSuccess: jest.fn(),
 }));
-jest.mock('../../services/Utils', () => ({addApiDataInRealm: jest.fn()}));
+jest.mock('../../services/Utils', () => ({addApiDataInRealm: jest.fn(), replaceApiDataInRealm: jest.fn()}));
 jest.mock('../../redux/sagaMiddleware/sagaSlice', () => ({
   fetchAPIStart: () => ({type: 'start'}),
   receiveAPIFailure: (payload: any) => ({type: 'failure', payload}),
@@ -33,6 +33,7 @@ beforeEach(() => {
   jest.spyOn(console, 'error').mockImplementation(() => undefined);
   jest.mocked(commonApiService).mockResolvedValue(response as any);
   jest.mocked(addApiDataInRealm).mockResolvedValue('successinsert');
+  jest.mocked(replaceApiDataInRealm).mockResolvedValue('successinsert');
   jest.mocked(retryAlert).mockRejectedValue(new Error('Cancel retry'));
 });
 afterEach(() => jest.restoreAllMocks());
@@ -312,4 +313,72 @@ test('post-import refresh uses the shared HTTP timeout and accepts a response ta
     expect(actions.find(action => action.type === 'failure').payload.errorArr).toEqual([]);
     expect(updateIncrementalSyncDT).toHaveBeenCalledWith([response], expect.anything(), undefined, undefined, 'ImportScreen');
   } finally {jest.useRealTimers();}
+});
+
+
+test('full refresh keeps responses staged until all downloads and the replacement transaction finish', async () => {
+ const games = {...request, apiEndpoint: 'activities'};
+ const gameResponse = {...response, apiEndpoint: 'activities'};
+ let finishGame!: (value: any) => void, finishCommit!: (value: string) => void;
+ jest.mocked(commonApiService).mockImplementation(async endpoint => endpoint === 'activities'
+  ? new Promise(resolve => {finishGame = resolve;}) : response as any);
+ jest.mocked(replaceApiDataInRealm).mockReturnValue(new Promise(resolve => {finishCommit = resolve;}));
+ const task = start({payload: [request, games], replaceContent: true});
+ await settle();
+ expect(addApiDataInRealm).not.toHaveBeenCalled();
+ expect(replaceApiDataInRealm).not.toHaveBeenCalled();
+ expect(actions.find(action => action.type === 'failure').payload.errorArr).toEqual([
+  {...request, replaceContent: true}, {...games, replaceContent: true},
+ ]);
+ expect(updateIncrementalSyncDT).not.toHaveBeenCalled();
+ finishGame(gameResponse); await settle();
+ expect(replaceApiDataInRealm).toHaveBeenCalledWith([response, gameResponse]);
+ expect(onHomeapiSuccess).not.toHaveBeenCalled();
+ finishCommit('successinsert'); await task.toPromise();
+ expect(onHomeapiSuccess).toHaveBeenCalled();
+ expect(actions.filter(action => action.type === 'failure').at(-1).payload.errorArr).toEqual([]);
+});
+
+test('interrupted full refresh requeues all staged content and never advances its cursors', async () => {
+ const games = {...request, apiEndpoint: 'activities'};
+ jest.mocked(commonApiService).mockImplementation(async endpoint => endpoint === 'activities'
+  ? {...response, apiEndpoint: 'activities', status: 503} as any : response as any);
+ await start({payload: [request, games], replaceContent: true}).toPromise();
+ expect(addApiDataInRealm).not.toHaveBeenCalled();
+ expect(replaceApiDataInRealm).not.toHaveBeenCalled();
+ const failed = actions.filter(action => action.type === 'failure').at(-1).payload.errorArr;
+ expect(failed).toEqual(expect.arrayContaining([
+  {...request, replaceContent: true}, {...games, replaceContent: true},
+ ]));
+ expect(actions.find(action => action.type === 'success').payload).toEqual([]);
+ expect(jest.mocked(updateIncrementalSyncDT).mock.calls[0][0]).toEqual([]);
+});
+
+test('a later Home retry preserves the atomic replacement intent', async () => {
+ jest.mocked(commonApiService).mockImplementation(async endpoint => ({...response, apiEndpoint: endpoint}) as any);
+ await start({payload: [{...request, replaceContent: true}], prevPage: 'Home'}).toPromise();
+ expect(addApiDataInRealm).not.toHaveBeenCalled();
+ expect(replaceApiDataInRealm).toHaveBeenCalledWith([response]);
+});
+
+test('invalid replacement data remains pending without acknowledging a successful refresh', async () => {
+ jest.mocked(replaceApiDataInRealm).mockResolvedValue('');
+ await start({replaceContent: true}).toPromise();
+ expect(actions.find(action => action.type === 'success').payload).toEqual([]);
+ expect(actions.filter(action => action.type === 'failure').at(-1).payload.errorArr).toEqual([{...request, replaceContent: true}]);
+ expect(jest.mocked(updateIncrementalSyncDT).mock.calls[0][0]).toEqual([]);
+});
+
+
+test('retrying a failed replacement download commits the complete staged catalogue once', async () => {
+ const games = {...request, apiEndpoint: 'activities'};
+ let gameCalls = 0;
+ jest.mocked(commonApiService).mockImplementation(async endpoint => ({...response, apiEndpoint: endpoint,
+  status: endpoint === 'activities' && gameCalls++ === 0 ? 503 : 200}) as any);
+ jest.mocked(retryAlert).mockResolvedValue(undefined);
+ await start({payload: [request, games], replaceContent: true, prevPage: 'CountryLangChange'}).toPromise();
+ expect(replaceApiDataInRealm).toHaveBeenCalledTimes(1);
+ expect(replaceApiDataInRealm).toHaveBeenCalledWith([response, {...response, apiEndpoint: 'activities'}]);
+ expect(actions.filter(action => action.type === 'failure').at(-1).payload.errorArr).toEqual([]);
+ expect(addApiDataInRealm).not.toHaveBeenCalled();
 });

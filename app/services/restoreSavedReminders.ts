@@ -1,5 +1,6 @@
 import {DateTime} from 'luxon';
 import LocalNotifications from './LocalNotifications';
+import {manualReminderId} from './manualReminderId';
 
 // Manual appointments live in the child backup; automatic reminders do not
 // include them. Rebuild their native alarms before completing a restore.
@@ -18,7 +19,7 @@ export async function restoreSavedReminders(
         if (!alert.isValid || alert.toMillis() <= Date.now()) continue;
         const vaccine = reminder.reminderType === 'vaccine';
         reminders.push({
-          id: alert.toMillis(), timestamp: alert.toMillis(), title: t('remindersAlertTitle'),
+          id: manualReminderId(child.uuid, reminder.uuid), timestamp: alert.toMillis(), title: t('remindersAlertTitle'),
           body: t(vaccine ? 'vcrNoti2' : 'hcrNoti2', {
             reminderDateTime: `${formatDate(reminder.reminderDate)},${formatTime(reminder.reminderTime)}`,
           }),

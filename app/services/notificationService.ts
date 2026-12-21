@@ -2,7 +2,6 @@
 import { appConfig } from "../instances";
 import { DateTime } from "luxon";
 import { getCurrentChildAgeInDays, isFutureDate, isFutureDateTime } from './childCRUD';
-import { v4 as uuid } from 'uuid';
 
 export const getVCPeriods = (allVaccinePeriods: any): any => {
   const groupToGrowthPeriod = allVaccinePeriods.reduce(function (obj: any, item: any) {
@@ -134,13 +133,21 @@ const IsGrowthMeasuresForPeriodExist = (child: any, daysFrom: any, daysTo: any):
     });
   }
 }
+// Child taxonomy selection already determines whether corrected age applies.
+// Keep that rule shared by in-app messages and scheduled development alerts.
+const developmentBirthDate = (child: any): any => {
+  return child?.taxonomyData?.prematureTaxonomyId != null
+    ? child.plannedTermDate ?? child.birthDate
+    : child.birthDate ?? child.plannedTermDate;
+};
+
 export const getCDGWNotisForChild = (childTaxonomyData: any, child: any, prematureTaxonomy: any, childDaysTo: any, childDaysFrom: any, isNewChild: boolean): any => {
   // all notis between item.days_from  and item.days_to of a period
   const noti = [];
   // noti.push(//at the begginning of the period
   //if> 3months then add noti
   //check gap between days_to and days_from
-  const childBirthDatePlanned = child?.taxonomyData?.prematureTaxonomyId ?? child?.birthDate;
+  const childBirthDatePlanned = developmentBirthDate(child);
   const activityTaxonomyId = child?.taxonomyData?.prematureTaxonomyId ?? child?.taxonomyData?.id;
 
   if ((childDaysTo - childDaysFrom) <= appConfig.oneMonthDays) {
@@ -307,7 +314,7 @@ export const getNextChildNotification = (gwperiodid: any, vcperiodid: any, hcper
   const childAgeInDays = getCurrentChildAgeInDays(
     DateTime.fromJSDate(new Date(child.birthDate)).toMillis(),
   );
-  const childBirthDatePlanned = child?.taxonomyData?.prematureTaxonomyId ?? child.birthDate;
+  const childBirthDatePlanned = developmentBirthDate(child);
   const childAgeInDaysForCD = getCurrentChildAgeInDays(
     DateTime.fromJSDate(new Date(childBirthDatePlanned)).toMillis(),
   );
@@ -526,9 +533,7 @@ export const createAllLocalNotificatoins = (child: any, childAge: any, developme
   const allNotis: any[] = [];
 
   const correctedTaxonomyId = child?.taxonomyData?.prematureTaxonomyId;
-  const childBirthDatePlanned = correctedTaxonomyId != null
-    ? child.plannedTermDate ?? child.birthDate
-    : child.birthDate ?? child.plannedTermDate;
+  const childBirthDatePlanned = developmentBirthDate(child);
   const activityTaxonomyId = correctedTaxonomyId ?? child?.taxonomyData?.id;
 
   const childAgeObj = [...(childAge ?? [])].sort(

@@ -47,13 +47,13 @@ export const notiPermissionUtil = async (): Promise<any> => {
     }
   }, 100);
 };
-export const addApiDataInRealm = async (response: any): Promise<any> => {
+function prepareApiData(response: any) {
   // return new Promise(async (resolve, reject) => {
   let EntitySchema: ObjectSchema = { name: "", properties: {} };
   let EntitySchema2: ObjectSchema = { name: "", properties: {} };
   let EntitySchema3: ObjectSchema = { name: "", properties: {} };
   let EntitySchema4: ObjectSchema = { name: "", properties: {} };
-  let insertData = [];
+  let insertData: any = [];
   let pinnedArticle = "";
 
   if (response.payload.apiEndpoint == appConfig.apiConfig.articles) {
@@ -130,6 +130,22 @@ export const addApiDataInRealm = async (response: any): Promise<any> => {
     insertData = response.payload.data.data;
     EntitySchema = FAQsSchema;
   }
+  return {EntitySchema, EntitySchema2, EntitySchema3, EntitySchema4, insertData, pinnedArticle};
+}
+
+export const replaceApiDataInRealm = async (responses: any[]): Promise<string> => {
+  try {
+    const batches = responses.map(payload => prepareApiData({payload}));
+    const result = await dataRealmCommon.replaceContent(batches.map(batch => ({
+      schema: batch.EntitySchema, records: batch.insertData,
+      articleRelation: batch.pinnedArticle,
+    })));
+    return result === 'success' ? 'successinsert' : '';
+  } catch { return ''; }
+};
+
+export const addApiDataInRealm = async (response: any): Promise<any> => {
+  const {EntitySchema, EntitySchema2, EntitySchema3, EntitySchema4, insertData, pinnedArticle} = prepareApiData(response);
   if (EntitySchema == ArticleEntitySchema) {
     try {
       const saved = await dataRealmCommon.createArticles<ArticleEntity>(

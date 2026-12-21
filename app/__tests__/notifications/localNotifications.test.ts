@@ -267,11 +267,11 @@ describe.each(['android', 'ios'])('%s restored manual reminders', os => {
     const {restoreSavedReminders} = require('../../services/restoreSavedReminders');
     const children = [...snapshot, savedChild('other', timestamp + 60000)];
     await restoreSavedReminders(children, true, translate, format, format);
-    const restored = pending.get(String(timestamp).slice(-9));
+    const restored = pending.get('manual:restored:restored-appointment');
     expect(restored.trigger.timestamp).toBe(timestamp);
     expect(restored.notification.data).toMatchObject({uuid: 'restored', notitype: type === 'vaccine' ? 'vcr' : 'hcr'});
     expect(restored.notification.body).toContain(type === 'vaccine' ? 'vcrNoti2' : 'hcrNoti2');
-    expect(pending.has(String(timestamp + 60000).slice(-9))).toBe(true);
+    expect(pending.has('manual:other:other-appointment')).toBe(true);
     expect(pending.has('automatic')).toBe(true);
     expect(snapshot[0].reminders).toHaveLength(1);
     const calls = api.createTriggerNotification.mock.calls.length;
@@ -295,5 +295,65 @@ describe.each(['android', 'ios'])('%s restored manual reminders', os => {
     await expect(restoreSavedReminders(children, true, translate, format, format)).rejects.toThrow('native scheduling failed');
     await restoreSavedReminders(children, true, translate, format, format);
     expect(pending.size).toBe(1);
+  });
+});
+
+
+describe.each(['android', 'ios'])('%s reminder regression safety', os => {
+  beforeEach(() => Object.defineProperty(require('react-native').Platform, 'OS', {configurable: true, value: os}));
+  test('siblings and two appointments for one child at the same instant cancel independently', async () => {
+    const {manualReminderId} = require('../../services/manualReminderId');
+    const timestamp = future();
+    const ids = [manualReminderId('a', 'visit-1'), manualReminderId('b', 'visit-1'), manualReminderId('a', 'visit-2')];
+    await Promise.all(ids.map((id: string, index: number) => local.schduleNotification(new Date(timestamp), '', '', id, 'vcr', index === 1 ? 'b' : 'a')));
+    expect(pending.size).toBe(3);
+    await local.cancelReminderLocalNotification(ids[0]);
+    expect([...pending.keys()].sort()).toEqual(ids.slice(1).sort());
+    await local.schduleNotification(new Date(timestamp + 60000), '', '', ids[1], 'vcr', 'b');
+    expect(pending.size).toBe(2);
+    expect(pending.get(ids[1]).trigger.timestamp).toBe(timestamp + 60000);
+  });
+  test('restoring simultaneous saved appointments keeps every child and reminder', async () => {
+    const {restoreSavedReminders} = require('../../services/restoreSavedReminders');
+    const timestamp = Math.floor(future() / 1000) * 1000;
+    const reminder = (uuid: string) => ({uuid, reminderType: 'vaccine', reminderDate: timestamp + 3600000,
+      reminderTime: timestamp + 3600000, reminderDateDefined: timestamp, reminderTimeDefined: timestamp});
+    await restoreSavedReminders([{uuid: 'a', reminders: [reminder('one'), reminder('two')]},
+      {uuid: 'b', reminders: [reminder('one')]}], true, (key: string) => key, String, String);
+    expect(pending.size).toBe(3);
+    await local.cancelReminderLocalNotification('manual:a:one');
+    expect([...pending.keys()].sort()).toEqual(['manual:a:two', 'manual:b:one']);
+  });
+  test('refresh removes automatic alarms but retains migrated and stable manual alarms after restart', async () => {
+    legacy.getPendingNotifications.mockResolvedValue(JSON.stringify([oldReminder()]));
+    await local.schduleNotification(new Date(future()), '', '', 'manual:a:visit', 'hcr', 'a');
+    await local.schduleNotification(new Date(future()), '', '', 'auto', 'gw', 'a');
+    await local.cancelAutomaticReminderNotifications();
+    expect([...pending.keys()].sort()).toEqual(['123', 'manual:a:visit']);
+    const saved = JSON.parse(storage.get('local-reminders-v2')!);
+    expect(Object.keys(saved).sort()).toEqual(['123', 'manual:a:visit']);
+    local.initializing = null;
+    await local.initialize();
+    expect([...pending.keys()].sort()).toEqual(['123', 'manual:a:visit']);
+  });
+  test('damaged reminder bytes are retained and manual alarms can rebuild from profiles', async () => {
+    storage.set('local-reminders-manual-ids-v3', '1');
+    storage.set('local-reminders-v2', '{');
+    await expect(local.restoreChildReminderNotifications(['a'])).resolves.toBe(true);
+    expect(storage.get('local-reminders-v2-damaged')).toBe('{');
+    // If scheduling fails or the app stops now, the next launch still repairs it.
+    local.initializing = null;
+    await expect(local.restoreChildReminderNotifications(['a'])).resolves.toBe(true);
+    await local.replaceSavedChildReminders([{id: 'manual:a:visit', timestamp: future(), data: {uuid: 'a', notitype: 'vcr'}}]);
+    expect(pending.has('manual:a:visit')).toBe(true);
+    await expect(local.restoreChildReminderNotifications(['a'])).resolves.toBe(false);
+  });
+  test('editing an old timestamp alarm cannot cancel a sibling with the same legacy ID', async () => {
+    const timestamp = future();
+    await local.schduleNotification(new Date(timestamp), '', '', timestamp, 'vcr', 'b');
+    await local.cancelReminderLocalNotification('manual:a:visit', 'a', timestamp);
+    expect(pending.size).toBe(1);
+    await local.cancelReminderLocalNotification('manual:b:visit', 'b', timestamp);
+    expect(pending.size).toBe(0);
   });
 });

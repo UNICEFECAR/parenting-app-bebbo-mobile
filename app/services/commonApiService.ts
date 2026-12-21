@@ -480,7 +480,7 @@ export const onHomeapiSuccess = async (
     dispatch(setSyncDate({ key: "monthlyDownloadDate", value: currentDate }));
     if (prevPage == "ForceUpdate") {
       AsyncStorage.setItem("forceUpdateTime", forceupdatetime);
-      LocalNotifications.cancelAllReminderLocalNotification();
+      LocalNotifications.cancelAutomaticReminderNotifications();
       dispatch(setAllNotificationData([]));
       const notiFlagObj = { key: "generateNotifications", value: true };
       dispatch(setInfoModalOpened(notiFlagObj));
@@ -542,7 +542,7 @@ export const onHomeapiSuccess = async (
     await userRealmCommon.verifyFavorites();
     // Import has already restored manual alarms from the committed profiles.
     // Automatic reminder generation does not recreate those manual alarms.
-    if (prevPage === "CountryLangChange") LocalNotifications.cancelAllReminderLocalNotification();
+    if (prevPage === "CountryLangChange") LocalNotifications.cancelAutomaticReminderNotifications();
     dispatch(setDailyArticleGamesCategory({}));
     dispatch(setShowedDailyDataCategory({}));
     dispatch(setAllNotificationData([]));

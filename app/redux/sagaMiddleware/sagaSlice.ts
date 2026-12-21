@@ -6,7 +6,7 @@ import { createSlice } from "@reduxjs/toolkit";
 const requestKey = (request: any): string => JSON.stringify([
   request.apiEndpoint, request.method,
   Object.entries(request.postdata || {}).sort(([a], [b]) => a.localeCompare(b)),
-  request.saveinDB,
+  request.saveinDB, request.replaceContent === true,
 ]);
 
 const initialState = {

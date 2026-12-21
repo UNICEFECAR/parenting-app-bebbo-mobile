@@ -52,8 +52,14 @@ export async function recoverPendingBackup(rollback = false): Promise<void> {
       if (user) {
         const children = JSON.parse(JSON.stringify(user.objects('ChildEntity')));
         // Also repair profiles restored by an earlier app run/version.
-        if (await LocalNotifications.restoreChildReminderNotifications(children.map((child: any) => child.uuid))) {
-          await backupRuntime().regenerateReminders();
+        try {
+          if (await LocalNotifications.restoreChildReminderNotifications(children.map((child: any) => child.uuid))) {
+            await backupRuntime().regenerateReminders();
+          }
+        } catch {
+          // Without a restore journal the saved profiles are already committed.
+          // Retry reminder repair next launch; it must not lock users in recovery.
+          console.warn('Startup reminder repair deferred');
         }
         await cleanupRestorePhotos(children).catch(()=>{});
       }

@@ -126,16 +126,16 @@ const ChildImportSetup = (props: any): any => {
   const restoreRunning = useRef(false);
   const [restoring, setRestoring] = useState(false);
   const backupBusy = useBackupOperationBusy();
-  const returnToBackupSelection = () => {
+  const returnToBackupSelection = React.useCallback(() => {
     clearBackupPreviews(importPreviewId);
     if (props.navigation.canGoBack()) props.navigation.goBack();
     else props.navigation.replace("ChildSetup");
-  };
-  const reportPreviewExpired = (error: unknown) => {
+  }, [importPreviewId, props.navigation]);
+  const reportPreviewExpired = React.useCallback((error: unknown) => {
     Alert.alert("", backupErrorMessage(error, t, 'import'), [
       {text: String(t("retryRetryBtn")), onPress: returnToBackupSelection},
     ], {cancelable: false});
-  };
+  }, [returnToBackupSelection, t]);
   useFocusEffect(React.useCallback(() => {
     const backAction = (): any => {
       if (!restoreRunning.current) returnToBackupSelection();
@@ -148,7 +148,7 @@ const ChildImportSetup = (props: any): any => {
     return (): any => {
       backHandler.remove();
     };
-  }, [props.navigation, importPreviewId]));
+  }, [returnToBackupSelection]));
 
   useEffect(() => {
     const propsData = props?.route?.params;
@@ -166,7 +166,7 @@ const ChildImportSetup = (props: any): any => {
     setRelationshipName(saved.userRelationToParent ? "" : propsData?.relationshipNameData);
     setUserRelationToParent(saved.userRelationToParent ?? propsData?.userRelationToParentData);
     setName(saved.userName ?? propsData?.parentName ?? "");
-  }, [props?.route?.params]);
+  }, [props?.route?.params, reportPreviewExpired]);
 
   const getCheckedParentItem = (checkedItem: any): any => {
     if (

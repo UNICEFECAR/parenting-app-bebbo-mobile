@@ -11,21 +11,6 @@ import React, {useEffect, useState} from 'react';
 import { useAppDispatch, useAppSelector } from "../../App";
 import LoadingScreenComponent from "../components/LoadingScreenComponent";
 import useNetInfoHook from "../customHooks/useNetInfoHook";
-import { dataRealmCommon } from "../database/dbquery/dataRealmCommon";
-import { ActivitiesEntitySchema } from "../database/schema/ActivitiesSchema";
-import { ArticleEntitySchema } from "../database/schema/ArticleSchema";
-import { BasicPagesSchema } from "../database/schema/BasicPagesSchema";
-import { ChildDevelopmentSchema } from "../database/schema/ChildDevelopmentSchema";
-import { DailyHomeMessagesSchema } from "../database/schema/DailyHomeMessagesSchema";
-import { FAQsSchema } from "../database/schema/FAQsSchema";
-import { HealthCheckUpsSchema } from "../database/schema/HealthCheckUpsSchema";
-import { MilestonesSchema } from "../database/schema/MilestonesSchema";
-import { StandardDevHeightForAgeSchema } from "../database/schema/StandardDevHeightForAgeSchema";
-import { StandardDevWeightForHeightSchema } from "../database/schema/StandardDevWeightForHeightSchema";
-import { SurveysSchema } from "../database/schema/SurveysSchema";
-import { TaxonomySchema } from "../database/schema/TaxonomySchema";
-import { VaccinationSchema } from "../database/schema/VaccinationSchema";
-import { VideoArticleEntitySchema } from "../database/schema/VideoArticleSchema";
 import { setDownloadedBufferAgeBracket } from "../redux/reducers/childSlice";
 import { fetchAPI } from "../redux/sagaMiddleware/sagaActions";
 import { receiveAPIFailure } from "../redux/sagaMiddleware/sagaSlice";
@@ -184,36 +169,11 @@ const LoadingScreen = ({ route, navigation: screenNavigation }: Props): any => {
         ...apiJsonData.filter((request: any) => request.apiEndpoint !== appConfig.apiConfig.articles),
         ...apiJsonDataGet("all"),
       ];
-      if (prevRoute && prevRoute.name && prevRoute.name == "DetailsScreen") {
-        console.log("do nothing");
-      } else {
-        //check download all flag on second downlaodd all click
-        if (
-          prevPage == "CountryLangChange" ||
-          (prevPage == "DownloadAllData" && allDataDownloadFlag == false)
-        ) {
-          const schemaarray = [
-            ArticleEntitySchema,
-            VideoArticleEntitySchema,
-            DailyHomeMessagesSchema,
-            BasicPagesSchema,
-            TaxonomySchema,
-            MilestonesSchema,
-            ChildDevelopmentSchema,
-            VaccinationSchema,
-            HealthCheckUpsSchema,
-            SurveysSchema,
-            ActivitiesEntitySchema,
-            StandardDevHeightForAgeSchema,
-            StandardDevWeightForHeightSchema,
-            FAQsSchema,
-          ];
-          const resolvedPromises = schemaarray.map(async (schema) => {
-            await dataRealmCommon.deleteOneByOne(schema);
-          });
-          await Promise.all(resolvedPromises);
-        }
-      }
+      // Keep the current catalogue until every replacement response is ready.
+      const replaceContent = !(prevRoute?.name === "DetailsScreen") && (
+        prevPage === "CountryLangChange" ||
+        (prevPage === "DownloadAllData" && allDataDownloadFlag === false)
+      );
       if (prevPage === "CountryLangChange") {
         dispatch(receiveAPIFailure({ errorArr: [], fromPage: "OnLoad" }));
       }
@@ -230,7 +190,8 @@ const LoadingScreen = ({ route, navigation: screenNavigation }: Props): any => {
           forceupdatetime,
           downloadWeeklyData,
           downloadMonthlyData,
-          enableImageDownload
+          enableImageDownload,
+          replaceContent
         )
       );
     } else if (prevPage == "PeriodicSync") {

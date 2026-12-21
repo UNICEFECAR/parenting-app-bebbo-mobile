@@ -100,3 +100,29 @@ test('failed queue regeneration keeps the recovery journal for the next attempt'
  expect(runtime.regenerateReminders).toHaveBeenCalledTimes(2);
  expect(journal()).toBeUndefined();
 });
+
+
+test.each([new SyntaxError('damaged reminder JSON'), new Error('notification channel unavailable')])(
+ 'startup without a restore journal permits access when reminder repair fails (%s)', async error => {
+  const warn = jest.spyOn(console, 'warn').mockImplementation(() => {});
+  jest.mocked(LocalNotifications.restoreChildReminderNotifications).mockRejectedValue(error);
+  try {
+   await expect(recoverPendingBackup()).resolves.toBeUndefined();
+   await expect(recoverPendingBackup()).resolves.toBeUndefined();
+   await expect(recoverPendingBackup(true)).resolves.toBeUndefined();
+   expect(children.map(c => c.uuid)).toEqual(['old']);
+   expect(journal()).toBeUndefined();
+   expect(runtime.recoveryRequired).not.toHaveBeenCalled();
+  } finally {warn.mockRestore();}
+ });
+
+test('startup reminder regeneration failure also stays outside backup recovery without a journal', async () => {
+ const warn = jest.spyOn(console, 'warn').mockImplementation(() => {});
+ jest.mocked(LocalNotifications.restoreChildReminderNotifications).mockResolvedValue(true);
+ runtime.regenerateReminders.mockRejectedValue(new Error('native scheduler unavailable'));
+ try {
+  await expect(recoverPendingBackup()).resolves.toBeUndefined();
+  expect(children.map(c => c.uuid)).toEqual(['old']);
+  expect(journal()).toBeUndefined();
+ } finally {warn.mockRestore();}
+});

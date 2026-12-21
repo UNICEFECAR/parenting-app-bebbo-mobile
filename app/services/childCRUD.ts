@@ -1,3 +1,4 @@
+import {manualReminderId} from './manualReminderId';
 import {PROFILE_CREATED, PROFILE_UPDATED} from '../assets/data/firebaseEvents';
 import i18n from 'i18next';
 import { returnToScreen } from "../navigation/returnToScreen";
@@ -487,7 +488,7 @@ export const addChild = async (languageCode: any, editScreen: boolean, param: nu
         const onlyDateDefined = new Date(x.reminderDateDefined);
         previousDTDefined = onlyDateDefined.setHours(new Date(x.reminderTimeDefined).getHours());
         previousDTDefined = new Date(onlyDateDefined.setMinutes(new Date(x.reminderTimeDefined).getMinutes()));
-        LocalNotifications.cancelReminderLocalNotification(DateTime.fromJSDate(new Date(previousDTDefined)).toMillis());
+        LocalNotifications.cancelReminderLocalNotification(manualReminderId(data[0].uuid, x.uuid), data[0].uuid, DateTime.fromJSDate(new Date(previousDTDefined)).toMillis());
       })
 
       await userRealmCommon.deleteNestedReminders<ChildEntity>(

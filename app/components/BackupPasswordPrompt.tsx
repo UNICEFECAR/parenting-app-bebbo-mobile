@@ -1,5 +1,5 @@
 import {clearBackupPreviews} from '../services/backupPreview';
-import React, {useEffect, useRef, useState} from 'react';
+import React, {useCallback, useEffect, useRef, useState} from 'react';
 import {AppState, Modal, View, Text, TextInput, Pressable, ScrollView, KeyboardAvoidingView, Keyboard, Platform, StyleSheet, ActivityIndicator} from 'react-native';
 import type {TextInputInstance} from 'react-native';
 import {SafeAreaView} from 'react-native-safe-area-context';
@@ -23,19 +23,19 @@ export default function BackupPasswordPrompt() {
   const [passwordTouched, setPasswordTouched] = useState(false);
   const [passwordVisible, setPasswordVisible] = useState(false);
   const [repeatVisible, setRepeatVisible] = useState(false);
-  const resetFields = () => {
+  const resetFields = useCallback(() => {
     setPassword(''); setRepeat(''); setFocused(null);
     setPasswordTouched(false); setPasswordVisible(false); setRepeatVisible(false);
-  };
+  }, []);
   const dismissed = useRef<(() => void) | null>(null);
   const resolver = useRef<((value: BackupPasswordResult) => void) | null>(null);
-  const finish = (value: BackupPasswordResult) => {
+  const finish = useCallback((value: BackupPasswordResult) => {
     const resolve = resolver.current; if (!resolve) return; resolver.current = null;
     Keyboard.dismiss();
     resetFields(); setMode(null);
     if (Platform.OS === 'ios') dismissed.current = () => resolve?.(value);
     else resolve?.(value);
-  };
+  }, [resetFields]);
   useEffect(() => {
     const uninstall = installBackupPasswordHandler(next => new Promise(resolve => {
       resolver.current?.(cancelled); resolver.current = resolve;
@@ -48,7 +48,7 @@ export default function BackupPasswordPrompt() {
       if (value === 'background') clearBackupPreviews();
     });
     return () => {uninstall(); state.remove(); resolver.current?.(cancelled); resolver.current = null; dismissed.current?.(); dismissed.current = null;};
-  }, []);
+  }, [finish, resetFields]);
   const label = (key: string) => String(t(key));
   const ready = mode === 'create'
     ? protection === 'none' || (validBackupPassword(password) && password === repeat)

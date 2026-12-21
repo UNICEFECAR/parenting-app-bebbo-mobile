@@ -7,7 +7,7 @@ import {withStringSync} from '../../localization/stringSyncPlan';
 import commonApiService, { cancelRetryAlert, onChildSetupApiSuccess, onOnLoadApiSuccess, onCountryApiSuccess, retryAlert } from '../../services/commonApiService';
 import { ApiJsonArray, FETCH_API, insertInDB } from './sagaActions';
 import { InsertInDBSaga } from './sagaInsertInDB';
-import {addApiDataInRealm} from '../../services/Utils';
+import {addApiDataInRealm, replaceApiDataInRealm} from '../../services/Utils';
 import { fetchAPIStart, receiveAPIFailure, receiveAPISuccess } from './sagaSlice';
 type VersionCheck = {value: any; contentReceived: boolean};
 function* apiCall(data: ApiJsonArray, dispatch: any, errors: ApiJsonArray[], versionCheck?: VersionCheck): any {
@@ -33,7 +33,7 @@ function* apiCall(data: ApiJsonArray, dispatch: any, errors: ApiJsonArray[], ver
     if (isStrings) {
       stage = 'persistence';
       yield call(remoteStrings.acceptResponse, language.locale, language.languageCode, response.data);
-    } else if (data.saveinDB) {
+    } else if (data.saveinDB && !data.replaceContent) {
       stage = 'persistence';
       // A dispatched/forked write does not finish before the success handler.
       // Await persistence before exposing the response or advancing its cursor.
@@ -138,13 +138,17 @@ function* onApiSuccess(response: any[], prevPage: string, dispatch: any, navigat
 
 export function* onFetchAPI(value: any): any {
   const {payload, prevPage, dispatch, navigation, languageCode, activeChild, oldErrorObj,
-    netInfoIsConnected, forceupdatetime, downloadWeeklyData, downloadMonthlyData, enableImageDownload} = value;
+    netInfoIsConnected, forceupdatetime, downloadWeeklyData, downloadMonthlyData, enableImageDownload, replaceContent} = value;
   const accepted: any[] = [];
   let pending: ApiJsonArray[] = withStringSync(payload, appConfig.apiConfig.strings, prevPage, downloadWeeklyData);
   if (prevPage === 'ForceUpdate') {
     const queued: ApiJsonArray[] = yield select(state => state.failedOnloadApiObjReducer?.errorObj || []);
     pending = withPendingForceUpdateRequests(pending, queued);
   }
+  // Persist the replacement intent with failed requests so a later Home retry
+  // cannot accidentally merge part of a new catalogue into the previous one.
+  if (replaceContent) pending = pending.map(request => ({...request, replaceContent: true}));
+  const replacementRequests = pending.filter(request => request.replaceContent && request.saveinDB);
   const versionCheck: VersionCheck = {value: forceupdatetime, contentReceived: false};
   let versionTask;
   const initialRecovery = prevPage === 'Home' && (yield select(state =>
@@ -164,6 +168,11 @@ export function* onFetchAPI(value: any): any {
   }
   const attempted = pending;
   let failed: ApiJsonArray[] = [];
+  if (replacementRequests.length) {
+    // Persist retry intent before downloading, including if the process stops
+    // before the normal completion/failure handler can run.
+    yield put(receiveAPIFailure({errorArr: replacementRequests, attempted: [], fromPage: prevPage}));
+  }
   yield put(fetchAPIStart());
   do {
     // Offline onboarding continues using bundled data, without network timeouts or dialogs.
@@ -173,6 +182,18 @@ export function* onFetchAPI(value: any): any {
     // Neither completion nor a retry dialog waits for an optional version check.
     if (versionTask) { yield cancel(versionTask); versionTask = undefined; }
     accepted.push(...batch.filter(Boolean));
+    if (!failed.length && replacementRequests.length) {
+      const staged = accepted.filter(response => replacementRequests.some(request =>
+        request.apiEndpoint === response.apiEndpoint) && response?.status === 200 && response?.data?.status === 200);
+      const saved = yield call(replaceApiDataInRealm, staged);
+      if (saved !== 'successinsert') {
+        failed = [...replacementRequests];
+        // Discard uncommitted responses before retrying the entire transaction.
+        for (let index = accepted.length - 1; index >= 0; index--) {
+          if (replacementRequests.some(request => request.apiEndpoint === accepted[index].apiEndpoint)) accepted.splice(index, 1);
+        }
+      }
+    }
     if (!failed.length || !netInfoIsConnected || ['ImportScreen', 'Survey', 'VideoArticle', 'RelatedVideoArticle'].includes(prevPage)) break;
     try {
       yield call(retryAlert);
@@ -182,6 +203,15 @@ export function* onFetchAPI(value: any): any {
     }
     pending = failed;
   } while (pending.length);
+
+  if (failed.length && replacementRequests.length) {
+    // Staged successes are not durable. Requeue the whole replacement after
+    // cancellation/offline exit and do not advance its cursors or expose it.
+    failed = [...new Set([...failed, ...replacementRequests])];
+    for (let index = accepted.length - 1; index >= 0; index--) {
+      if (replacementRequests.some(request => request.apiEndpoint === accepted[index].apiEndpoint)) accepted.splice(index, 1);
+    }
+  }
 
   yield call(onApiSuccess, accepted, prevPage, dispatch, navigation, languageCode, activeChild,
     oldErrorObj, netInfoIsConnected, versionCheck.value, downloadWeeklyData, downloadMonthlyData,

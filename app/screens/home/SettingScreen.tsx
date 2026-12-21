@@ -1,3 +1,4 @@
+import {manualReminderId} from '../../services/manualReminderId';
 import {accessibilityLabel} from '../../components/shared/accessibilityLabels';
 import {useBackupOperationBusy} from "../../customHooks/useBackupOperationBusy";
 import ProfileEditIcon from "@components/shared/ProfileEditIcon";
@@ -560,9 +561,7 @@ const SettingScreen = (props: any): any => {
                   new Date(item.notificationDate),
                   t("remindersAlertTitle"),
                   message,
-                  DateTime.fromJSDate(
-                    new Date(item.notificationDate)
-                  ).toMillis(),
+                  manualReminderId(child.uuid, item.uuid),
                   item.type === "vcr" ? "vcr" : "hcr",
                   child.uuid
                 );

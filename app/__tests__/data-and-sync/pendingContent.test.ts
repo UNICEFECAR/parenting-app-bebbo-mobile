@@ -44,3 +44,11 @@ test('successful force updates clear matching requests without clearing unrelate
 test('survey failures stay out of the content recovery queue', () => {
   expect(apply(undefined, [request('surveys')]).errorObj).toEqual([]);
 });
+
+
+test('an ordinary content update cannot clear an unfinished atomic catalogue replacement', () => {
+ const staged = {...request('articles'), replaceContent: true};
+ const state = apply(apply(undefined, [staged]), [], [request('articles')], 'PeriodicSync');
+ expect(state.errorObj).toEqual([staged]);
+ expect(apply(state, [], [staged], 'Home').errorObj).toEqual([]);
+});

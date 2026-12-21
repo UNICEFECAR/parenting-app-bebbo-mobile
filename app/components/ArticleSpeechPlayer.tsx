@@ -183,6 +183,7 @@ export default function ArticleSpeechPlayer({
       </View>
       <View style={styles.controls}>
         <Pressable
+          testID="article-speech-back"
           style={styles.button}
           disabled={!active || loading}
           accessibilityRole="button"
@@ -220,6 +221,7 @@ export default function ArticleSpeechPlayer({
           )}
         </Pressable>
         <Pressable
+          testID="article-speech-forward"
           style={styles.button}
           disabled={!active || loading}
           accessibilityRole="button"

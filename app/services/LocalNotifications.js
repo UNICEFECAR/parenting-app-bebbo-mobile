@@ -8,7 +8,8 @@ const DELETED_CHILDREN_KEY = 'local-reminders-deleted-children-v2';
 const MIGRATION_KEY = 'local-reminders-migrated-v2';
 const PRESS_KEY = 'local-reminder-pending-press-v2';
 const CONSUMED_PRESS_KEY = 'local-reminder-consumed-press-v2';
-const normalizeId = id => String(id).slice(-9);
+const MANUAL_IDS_KEY = 'local-reminders-manual-ids-v3';
+const normalizeId = id => String(id).startsWith('manual:') ? String(id) : String(id).slice(-9);
 
 class LocalNotifications {
   constructor() {
@@ -53,7 +54,20 @@ class LocalNotifications {
       description: 'Reminder for any tasks', importance: AndroidImportance.HIGH,
     });
     const saved = await AsyncStorage.getItem(REMINDERS_KEY);
-    this.reminders = saved ? JSON.parse(saved) : {};
+    this.manualReminderRepairRequired = !(await AsyncStorage.getItem(MANUAL_IDS_KEY));
+    try {
+      this.reminders = saved ? JSON.parse(saved) : {};
+      if (!this.reminders || Array.isArray(this.reminders) || typeof this.reminders !== 'object' ||
+          Object.values(this.reminders).some(item => !item || !Number.isFinite(item.timestamp))) {
+        throw new Error('Invalid reminder cache');
+      }
+    } catch {
+      // Retain damaged bytes before rebuilding manual alarms from child records.
+      await AsyncStorage.setItem(`${REMINDERS_KEY}-damaged`, saved);
+      await AsyncStorage.setItem(MANUAL_IDS_KEY, '');
+      this.reminders = {};
+      this.manualReminderRepairRequired = true;
+    }
     this.deletedChildren = new Set(JSON.parse(await AsyncStorage.getItem(DELETED_CHILDREN_KEY) || '[]'));
     const migrated = await AsyncStorage.getItem(MIGRATION_KEY);
     const legacy = migrated ? [] : JSON.parse(await legacyNotifications.getPendingNotifications());
@@ -167,12 +181,18 @@ class LocalNotifications {
     return group.promise;
   }
 
-  cancelReminderLocalNotification(notiId) {
+  cancelReminderLocalNotification(notiId, childUuid, legacyTimestamp) {
     return this.enqueue(async () => {
       const id = normalizeId(notiId);
-      delete this.reminders[id];
+      const ids = new Set([id]);
+      // Old versions used timestamps. Remove only this child's matching old alarm
+      // while its appointment is edited/deleted during the transition to stable IDs.
+      const oldId = legacyTimestamp == null ? null : normalizeId(legacyTimestamp);
+      const old = oldId && this.reminders[oldId];
+      if (old && String(old.data?.uuid) === String(childUuid) && ['vcr', 'hcr'].includes(old.data?.notitype)) ids.add(oldId);
+      for (const key of ids) delete this.reminders[key];
       await this.persist();
-      await notifications.cancelNotification(id);
+      for (const key of ids) await notifications.cancelNotification(key);
       await this.reconcile();
     });
   }
@@ -205,6 +225,10 @@ class LocalNotifications {
     if (!childIds.length && !removedChildIds.length) return Promise.resolve(false);
     return this.enqueue(async () => {
       const restored = childIds.some(id => this.deletedChildren.has(String(id)));
+      if (restored) {
+        await AsyncStorage.setItem(MANUAL_IDS_KEY, '');
+        this.manualReminderRepairRequired = true;
+      }
       const deleted = new Set(this.deletedChildren);
       // Recovery may roll back a replacement. Keep its abandoned profiles
       // blocked too, even if a previous recovery attempt had allowed them.
@@ -216,7 +240,7 @@ class LocalNotifications {
         this.deletedChildren = deleted;
       }
       if (removedChildIds.length) await this.reconcile();
-      return restored;
+      return restored || this.manualReminderRepairRequired;
     }, true);
   }
 
@@ -234,7 +258,20 @@ class LocalNotifications {
       }
       await this.persist();
       await this.reconcile();
+      await AsyncStorage.setItem(MANUAL_IDS_KEY, '1');
+      this.manualReminderRepairRequired = false;
     }, true);
+  }
+
+  cancelAutomaticReminderNotifications() {
+    return this.enqueue(async () => {
+      const ids = Object.values(this.reminders)
+        .filter(item => !['vcr', 'hcr'].includes(item.data?.notitype)).map(item => item.id);
+      for (const id of ids) delete this.reminders[id];
+      await this.persist();
+      for (const id of ids) await notifications.cancelNotification(id);
+      await this.reconcile();
+    });
   }
 
   cancelAllReminderLocalNotification() {

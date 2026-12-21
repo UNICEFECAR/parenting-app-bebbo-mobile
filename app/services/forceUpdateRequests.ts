@@ -5,7 +5,7 @@ export function withPendingForceUpdateRequests(
   requests: ApiJsonArray[], pending: ApiJsonArray[],
 ): ApiJsonArray[] {
   const key = (request: ApiJsonArray) => JSON.stringify([
-    request.apiEndpoint, request.method, request.saveinDB,
+    request.apiEndpoint, request.method, request.saveinDB, request.replaceContent === true,
     Object.entries(request.postdata || {}).sort(([a], [b]) => a.localeCompare(b)),
   ]);
   const merged = [...requests];

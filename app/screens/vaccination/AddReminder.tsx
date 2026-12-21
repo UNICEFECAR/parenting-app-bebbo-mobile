@@ -1,3 +1,4 @@
+import {manualReminderId} from '../../services/manualReminderId';
 import {accessibilityLabel} from '../../components/shared/accessibilityLabels';
 import {useNavigationBackHandler} from "../../customHooks/useNavigationBackHandler";
 import {
@@ -487,7 +488,7 @@ const AddReminder = ({ route, navigation }: Props): any => {
         );
 
       LocalNotifications.cancelReminderLocalNotification(
-        previousReminder.toMillis()
+        manualReminderId(activeChild.uuid, editReminderItem.uuid), activeChild.uuid, previousReminder.toMillis()
       );
     }
 
@@ -603,7 +604,7 @@ const AddReminder = ({ route, navigation }: Props): any => {
           );
 
         LocalNotifications.cancelReminderLocalNotification(
-          previousReminder.toMillis()
+          manualReminderId(activeChild.uuid, editReminderItem.uuid), activeChild.uuid, previousReminder.toMillis()
         );
       }
 
@@ -612,7 +613,7 @@ const AddReminder = ({ route, navigation }: Props): any => {
           reminderDateTime.toJSDate(),
           t("remindersAlertTitle"),
           message,
-          reminderDateTime.toMillis(),
+          manualReminderId(activeChild.uuid, reminderValues.uuid),
           reminderType === "vaccine" ? "vcr" : "hcr",
           activeChild.uuid
         );

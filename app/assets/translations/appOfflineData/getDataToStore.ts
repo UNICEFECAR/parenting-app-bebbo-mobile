@@ -88,7 +88,7 @@ export const getDataToStore = async (
                 allData: JSON.stringify(offlineData[0].allData),
                 standardDevData: JSON.stringify(offlineData[0].standardDevData.standard_deviation),
             }
-            await dataRealmCommon.create(SchemaToUse, updatedOfflineData);
+            await dataRealmCommon.create(SchemaToUse, [updatedOfflineData]);
         } 
         else {
           await dataRealmCommon.create(SchemaToUse, offlineData);

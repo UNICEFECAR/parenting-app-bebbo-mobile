@@ -18,7 +18,7 @@ jest.mock('../../instances', () => ({appConfig: {finalUrl: jest.fn(), apiConfig:
 jest.mock('../../database/dbquery/dataRealmCommon', () => ({dataRealmCommon: {}}));
 jest.mock('../../database/dbquery/userRealmCommon', () => ({userRealmCommon: {verifyFavorites: jest.fn()}}));
 jest.mock('../../services/axiosService', () => ({__esModule: true, default: jest.fn()}));
-jest.mock('../../services/LocalNotifications', () => ({cancelAllReminderLocalNotification: jest.fn()}));
+jest.mock('../../services/LocalNotifications', () => ({cancelAllReminderLocalNotification: jest.fn(), cancelAutomaticReminderNotifications: jest.fn()}));
 jest.mock('../../services/childCRUD', () => ({}));
 jest.mock('../../redux/reducers/articlesSlice', () => ({
   setDailyArticleGamesCategory: (payload: any) => ({type: 'daily', payload}),
@@ -74,10 +74,11 @@ test.each([true, false])('post-import completion preserves restored manual alarm
   } finally {alert.mockRestore();}
 });
 
-test('country/language changes retain their existing reminder cancellation', async () => {
+test('country/language refresh rebuilds automatic reminders without clearing manual alarms', async () => {
   jest.mocked(userRealmCommon.verifyFavorites).mockResolvedValue('success');
   await finish('CountryLangChange');
-  expect(LocalNotifications.cancelAllReminderLocalNotification).toHaveBeenCalledTimes(1);
+  expect(LocalNotifications.cancelAllReminderLocalNotification).not.toHaveBeenCalled();
+  expect(LocalNotifications.cancelAutomaticReminderNotifications).toHaveBeenCalledTimes(1);
 });
 
 test.each([undefined, null, ''])('no-change responses without a cursor (%s) preserve saved cursors', async datetime => {
@@ -186,4 +187,13 @@ test('update request preserves a committed country selection when it exists', as
   jest.mocked(axiosService).mockResolvedValue({status: 200, data: {status: 200}});
   await commonApiService('check-update', 'get', {});
   expect(appConfig.finalUrl).toHaveBeenCalledWith('check-update', 125, 'en', undefined);
+});
+
+
+test.each([true, false])('force refresh preserves manual alarms (download complete: %s)', async complete => {
+ (store.getState as jest.Mock).mockReturnValue({failedOnloadApiObjReducer: {errorObj: complete ? [] : [failed]},
+  utilsData: {taxonomy: {allTaxonomyData: ''}}});
+ await finish('ForceUpdate');
+ expect(LocalNotifications.cancelAllReminderLocalNotification).not.toHaveBeenCalled();
+ expect(LocalNotifications.cancelAutomaticReminderNotifications).toHaveBeenCalledTimes(complete ? 1 : 0);
 });

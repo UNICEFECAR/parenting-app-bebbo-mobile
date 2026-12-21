@@ -160,3 +160,52 @@ test('bundled articles receive required defaults without changing existing CMS o
   expect(rows[0]).toMatchObject({do_not_feature: 1, meta_keywords: 'existing keywords'});
   expect(rows[1]).toMatchObject({do_not_feature: 0, meta_keywords: ''});
 });
+
+
+describe('atomic full content replacement', () => {
+ let groups: Record<string, any[]>;
+ beforeEach(() => {
+  groups = {ArticleEntity: [{id: 9001, title: 'Downloaded article', do_not_feature: 0}],
+   Activities: [{id: 9002, title: 'Downloaded game'}], ConfigSettings: [{key: 'userName', value: 'Saved caregiver'}]};
+  realm.objects = (name: string) => groups[name] ?? [];
+  realm.delete = (records: any[]) => {for (const name of Object.keys(groups)) if (groups[name] === records) groups[name] = [];};
+  realm.objectForPrimaryKey = (name: string, id: number) => groups[name]?.find(row => row.id === id);
+  realm.create = (name: string, record: any) => {
+   if (record.id === 666) throw new Error('Invalid downloaded record');
+   (groups[name] ??= []).push({...record});
+  };
+  realm.write = (work: () => void) => {
+   const before = JSON.parse(JSON.stringify(groups));
+   try {work();} catch (error) {groups = before; throw error;}
+  };
+ });
+ test('successful replacement removes stale content and preserves caregiver settings', async () => {
+  await expect(dataRealmCommon.replaceContent([
+   {schema: ArticleEntitySchema, records: [{id: 1, title: 'New article', do_not_feature: 0}], articleRelation: ''},
+   {schema: {name: 'Activities', properties: {}}, records: [{id: 2}], articleRelation: ''},
+  ])).resolves.toBe('success');
+  expect(groups.ArticleEntity.map(row => row.id)).toEqual([1]);
+  expect(groups.Activities.map(row => row.id)).toEqual([2]);
+  expect(groups.ConfigSettings).toEqual([{key: 'userName', value: 'Saved caregiver'}]);
+ });
+ test('failure in a later table rolls back all earlier replacements', async () => {
+  const before = JSON.parse(JSON.stringify(groups));
+  const logged = jest.spyOn(console, 'error').mockImplementation(() => {});
+  try {
+   await expect(dataRealmCommon.replaceContent([
+    {schema: ArticleEntitySchema, records: [{id: 1}], articleRelation: ''},
+    {schema: {name: 'Activities', properties: {}}, records: [{id: 666}], articleRelation: ''},
+   ])).resolves.toBe('fail');
+   expect(groups).toEqual(before);
+  } finally {logged.mockRestore();}
+ });
+ test('malformed replacement does not enter a write transaction', async () => {
+  const logged = jest.spyOn(console, 'error').mockImplementation(() => {});
+  const write = jest.spyOn(realm, 'write');
+  try {
+   await expect(dataRealmCommon.replaceContent([{schema: ArticleEntitySchema, records: {}, articleRelation: ''}])).resolves.toBe('fail');
+   expect(write).not.toHaveBeenCalled();
+   expect(groups.ArticleEntity[0].id).toBe(9001);
+  } finally {logged.mockRestore();}
+ });
+});

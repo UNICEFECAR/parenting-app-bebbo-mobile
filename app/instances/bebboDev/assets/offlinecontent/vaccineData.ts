@@ -4,34 +4,40 @@ export const vaccineData: any = {
             "uuid": "396de639-043b-4ad7-a95f-19bb8435cbd5",
             "id": 58816,
             "type": "Vaccinations - Age Periods",
-            "title": "against Haemophilus influenzaeType b - the third dose",
+            "title": "against Haemophilus influenzae type b - the third dose",
             "growth_period": 6501,
             "pinned_article": 58821,
             "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 13:11",
-            "updated_at": "Wed, 10/06/2021 - 13:26"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T13:11:43+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 13:11\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-05-27T13:29:17+02:00\" class=\"datetime\"\u003EMon, 05/27/2024 - 13:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "9cc18d0c-e9a1-4d11-86cd-ccbc01a61bc7",
             "id": 58811,
             "type": "Vaccinations - Age Periods",
-            "title": "against Haemophilus influenzaeType b - the second dose",
+            "title": "against Haemophilus influenzae type b - the second dose",
             "growth_period": 6486,
             "pinned_article": 58821,
             "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 13:10",
-            "updated_at": "Wed, 10/06/2021 - 13:25"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T13:10:52+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 13:10\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-05-27T13:29:03+02:00\" class=\"datetime\"\u003EMon, 05/27/2024 - 13:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "a7cba10b-22c4-498a-a8be-d5a67ccce947",
             "id": 58806,
             "type": "Vaccinations - Age Periods",
-            "title": "against Haemophilus influenzaeType b - the first dose",
+            "title": "against Haemophilus influenzae type b - the first dose",
             "growth_period": 6476,
             "pinned_article": 58821,
             "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 13:09",
-            "updated_at": "Wed, 10/06/2021 - 13:24"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T13:09:06+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 13:09\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-05-27T13:29:36+02:00\" class=\"datetime\"\u003EMon, 05/27/2024 - 13:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "5aa0a493-afc5-4d96-81d2-713b359f527d",
@@ -41,8 +47,10 @@ export const vaccineData: any = {
             "growth_period": 6501,
             "pinned_article": 58786,
             "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 13:06",
-            "updated_at": "Wed, 10/06/2021 - 13:06"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T13:06:31+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 13:06\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "e9474131-e0c5-41ee-860c-dad740539ddd",
@@ -52,8 +60,10 @@ export const vaccineData: any = {
             "growth_period": 6486,
             "pinned_article": 58786,
             "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 13:05",
-            "updated_at": "Wed, 10/06/2021 - 13:05"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T13:05:18+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 13:05\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "877575e1-aa08-4031-ab1e-cf7c865095f3",
@@ -63,41 +73,49 @@ export const vaccineData: any = {
             "growth_period": 6476,
             "pinned_article": 58786,
             "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 13:03",
-            "updated_at": "Wed, 10/06/2021 - 13:04"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T13:03:39+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 13:03\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "f5800e27-68b2-43d4-9689-2f6e69ae9e93",
             "id": 58776,
             "type": "Vaccinations - Age Periods",
-            "title": "Against rotavirus – the third dose",
+            "title": "against rotavirus – the third dose",
             "growth_period": 6501,
             "pinned_article": 58781,
             "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 12:24",
-            "updated_at": "Wed, 10/06/2021 - 12:35"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T12:24:01+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 12:24\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-12-22T10:27:47+01:00\" class=\"datetime\"\u003EWed, 12/22/2021 - 10:27\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "a16b5b86-446e-4823-bdd9-778da8165752",
             "id": 58771,
             "type": "Vaccinations - Age Periods",
-            "title": "Against rotavirus – the second dose",
+            "title": "against rotavirus – the second dose",
             "growth_period": 6486,
             "pinned_article": 58781,
             "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 12:21",
-            "updated_at": "Wed, 10/06/2021 - 12:39"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T12:21:14+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 12:21\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-12-22T10:28:43+01:00\" class=\"datetime\"\u003EWed, 12/22/2021 - 10:28\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "943d883c-5edc-49af-9226-6481bc63c8aa",
             "id": 58766,
             "type": "Vaccinations - Age Periods",
-            "title": "Against rotavirus – the first dose",
+            "title": "against rotavirus – the first dose",
             "growth_period": 6476,
             "pinned_article": 58781,
             "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 12:18",
-            "updated_at": "Wed, 10/06/2021 - 12:40"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T12:18:36+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 12:18\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-04-18T09:56:35+02:00\" class=\"datetime\"\u003EMon, 04/18/2022 - 09:56\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "3ecd65d1-133f-4edd-92a6-a862d27ef838",
@@ -107,8 +125,10 @@ export const vaccineData: any = {
             "growth_period": 59076,
             "pinned_article": 58761,
             "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 11:49",
-            "updated_at": "Wed, 10/06/2021 - 12:11"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T11:49:21+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 11:49\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "339a0f5a-6064-4b31-bd59-18e99a0f77f1",
@@ -118,8 +138,10 @@ export const vaccineData: any = {
             "growth_period": 6553,
             "pinned_article": 58751,
             "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 11:26",
-            "updated_at": "Wed, 10/06/2021 - 11:45"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T11:26:03+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 11:26\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "70d23dd8-26d3-4505-ab47-0a6d0049685b",
@@ -129,8 +151,10 @@ export const vaccineData: any = {
             "growth_period": 59056,
             "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Tue, 07/20/2021 - 12:25",
-            "updated_at": "Mon, 08/16/2021 - 14:13"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-20T12:25:59+02:00\" class=\"datetime\"\u003ETue, 07/20/2021 - 12:25\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "d1c26b60-1e0c-45c7-99de-2526c05ebd17",
@@ -140,8 +164,10 @@ export const vaccineData: any = {
             "growth_period": 6533,
             "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Tue, 07/20/2021 - 12:21",
-            "updated_at": "Mon, 08/16/2021 - 14:13"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-20T12:21:59+02:00\" class=\"datetime\"\u003ETue, 07/20/2021 - 12:21\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "108cfce0-fcce-4bc9-b330-ee0941cac90b",
@@ -151,8 +177,10 @@ export const vaccineData: any = {
             "growth_period": 6496,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Tue, 07/20/2021 - 12:20",
-            "updated_at": "Mon, 08/16/2021 - 14:13"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-20T12:20:05+02:00\" class=\"datetime\"\u003ETue, 07/20/2021 - 12:20\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "c870be0b-119c-419c-bca3-e7b1a1162099",
@@ -162,8 +190,10 @@ export const vaccineData: any = {
             "growth_period": 6496,
             "pinned_article": 58826,
             "pinned_video_article": 0,
-            "created_at": "Tue, 07/20/2021 - 12:15",
-            "updated_at": "Wed, 10/06/2021 - 14:34"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-20T12:15:56+02:00\" class=\"datetime\"\u003ETue, 07/20/2021 - 12:15\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "ff7f28d6-72ef-42ce-8355-2bb4f693514b",
@@ -173,8 +203,10 @@ export const vaccineData: any = {
             "growth_period": 6486,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Tue, 07/20/2021 - 12:14",
-            "updated_at": "Mon, 08/16/2021 - 14:13"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-20T12:14:22+02:00\" class=\"datetime\"\u003ETue, 07/20/2021 - 12:14\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "d439ce3d-1702-4d9f-8ed1-4a0efd0ccf6f",
@@ -184,8 +216,10 @@ export const vaccineData: any = {
             "growth_period": 6486,
             "pinned_article": 58826,
             "pinned_video_article": 0,
-            "created_at": "Tue, 07/20/2021 - 12:13",
-            "updated_at": "Wed, 10/06/2021 - 14:33"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-20T12:13:17+02:00\" class=\"datetime\"\u003ETue, 07/20/2021 - 12:13\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "eb6e781d-a465-4e0f-97e5-f6c82f21d576",
@@ -195,8 +229,10 @@ export const vaccineData: any = {
             "growth_period": 6476,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Tue, 07/20/2021 - 12:12",
-            "updated_at": "Mon, 08/16/2021 - 14:13"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-20T12:12:05+02:00\" class=\"datetime\"\u003ETue, 07/20/2021 - 12:12\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "5d2ba4f6-5304-4227-9b14-b74513cf235c",
@@ -206,8 +242,10 @@ export const vaccineData: any = {
             "growth_period": 6476,
             "pinned_article": 58826,
             "pinned_video_article": 0,
-            "created_at": "Tue, 07/20/2021 - 12:11",
-            "updated_at": "Wed, 10/06/2021 - 14:33"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-20T12:11:02+02:00\" class=\"datetime\"\u003ETue, 07/20/2021 - 12:11\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "9ce5dd04-b8bb-486b-aa36-9f9aa021e88f",
@@ -217,19 +255,23 @@ export const vaccineData: any = {
             "growth_period": 6476,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Tue, 07/20/2021 - 12:10",
-            "updated_at": "Wed, 10/06/2021 - 13:41"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-20T12:10:05+02:00\" class=\"datetime\"\u003ETue, 07/20/2021 - 12:10\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "6b016c1c-64fa-4e47-adbd-93e0a7255e65",
             "id": 56261,
             "type": "Vaccinations - Age Periods",
-            "title": "against tuberculosis ",
+            "title": "against tuberculosis",
             "growth_period": 6466,
             "pinned_article": 4676,
             "pinned_video_article": 0,
-            "created_at": "Tue, 07/20/2021 - 12:07",
-            "updated_at": "Mon, 08/16/2021 - 14:13"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-20T12:07:28+02:00\" class=\"datetime\"\u003ETue, 07/20/2021 - 12:07\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-04-07T16:16:54+02:00\" class=\"datetime\"\u003EThu, 04/07/2022 - 16:16\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "9f436c3d-f853-434f-924b-a82e78a25850",
@@ -239,8 +281,10 @@ export const vaccineData: any = {
             "growth_period": 6466,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Tue, 07/20/2021 - 12:02",
-            "updated_at": "Mon, 08/16/2021 - 14:13"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-20T12:02:56+02:00\" class=\"datetime\"\u003ETue, 07/20/2021 - 12:02\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         }
     ],
     "ru": [
@@ -252,8 +296,10 @@ export const vaccineData: any = {
             "growth_period": 6476,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Tue, 12/21/2021 - 18:54",
-            "updated_at": "Thu, 01/06/2022 - 15:59"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-12-21T14:24:48+01:00\" class=\"datetime\"\u003ETue, 12/21/2021 - 14:24\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-01-06T11:29:52+01:00\" class=\"datetime\"\u003EThu, 01/06/2022 - 11:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "5d2ba4f6-5304-4227-9b14-b74513cf235c",
@@ -263,8 +309,10 @@ export const vaccineData: any = {
             "growth_period": 6476,
             "pinned_article": 58826,
             "pinned_video_article": 0,
-            "created_at": "Tue, 12/21/2021 - 18:54",
-            "updated_at": "Thu, 01/06/2022 - 16:00"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-12-21T14:24:48+01:00\" class=\"datetime\"\u003ETue, 12/21/2021 - 14:24\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-01-06T11:30:19+01:00\" class=\"datetime\"\u003EThu, 01/06/2022 - 11:30\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "eb6e781d-a465-4e0f-97e5-f6c82f21d576",
@@ -274,8 +322,10 @@ export const vaccineData: any = {
             "growth_period": 6476,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Tue, 12/21/2021 - 18:54",
-            "updated_at": "Thu, 01/06/2022 - 16:00"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-12-21T14:24:48+01:00\" class=\"datetime\"\u003ETue, 12/21/2021 - 14:24\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-01-06T11:30:57+01:00\" class=\"datetime\"\u003EThu, 01/06/2022 - 11:30\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "d439ce3d-1702-4d9f-8ed1-4a0efd0ccf6f",
@@ -285,8 +335,10 @@ export const vaccineData: any = {
             "growth_period": 6486,
             "pinned_article": 58826,
             "pinned_video_article": 0,
-            "created_at": "Tue, 12/21/2021 - 18:54",
-            "updated_at": "Thu, 01/06/2022 - 16:02"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-12-21T14:24:48+01:00\" class=\"datetime\"\u003ETue, 12/21/2021 - 14:24\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-01-06T11:32:30+01:00\" class=\"datetime\"\u003EThu, 01/06/2022 - 11:32\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "ff7f28d6-72ef-42ce-8355-2bb4f693514b",
@@ -296,8 +348,10 @@ export const vaccineData: any = {
             "growth_period": 6486,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Tue, 12/21/2021 - 18:54",
-            "updated_at": "Thu, 01/06/2022 - 16:01"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-12-21T14:24:48+01:00\" class=\"datetime\"\u003ETue, 12/21/2021 - 14:24\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-01-06T11:31:43+01:00\" class=\"datetime\"\u003EThu, 01/06/2022 - 11:31\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "c870be0b-119c-419c-bca3-e7b1a1162099",
@@ -307,8 +361,10 @@ export const vaccineData: any = {
             "growth_period": 6496,
             "pinned_article": 58826,
             "pinned_video_article": 0,
-            "created_at": "Tue, 12/21/2021 - 18:54",
-            "updated_at": "Thu, 01/06/2022 - 16:02"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-12-21T14:24:48+01:00\" class=\"datetime\"\u003ETue, 12/21/2021 - 14:24\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-01-06T11:32:41+01:00\" class=\"datetime\"\u003EThu, 01/06/2022 - 11:32\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "108cfce0-fcce-4bc9-b330-ee0941cac90b",
@@ -318,8 +374,10 @@ export const vaccineData: any = {
             "growth_period": 6496,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Tue, 12/21/2021 - 18:54",
-            "updated_at": "Thu, 01/06/2022 - 16:01"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-12-21T14:24:48+01:00\" class=\"datetime\"\u003ETue, 12/21/2021 - 14:24\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-01-06T11:31:57+01:00\" class=\"datetime\"\u003EThu, 01/06/2022 - 11:31\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "d1c26b60-1e0c-45c7-99de-2526c05ebd17",
@@ -329,8 +387,10 @@ export const vaccineData: any = {
             "growth_period": 6533,
             "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Tue, 12/21/2021 - 18:54",
-            "updated_at": "Thu, 01/06/2022 - 16:03"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-12-21T14:24:48+01:00\" class=\"datetime\"\u003ETue, 12/21/2021 - 14:24\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-01-06T11:33:32+01:00\" class=\"datetime\"\u003EThu, 01/06/2022 - 11:33\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "396de639-043b-4ad7-a95f-19bb8435cbd5",
@@ -340,8 +400,10 @@ export const vaccineData: any = {
             "growth_period": 6501,
             "pinned_article": 58821,
             "pinned_video_article": 0,
-            "created_at": "Tue, 12/21/2021 - 18:54",
-            "updated_at": "Thu, 01/06/2022 - 16:09"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-12-21T14:24:47+01:00\" class=\"datetime\"\u003ETue, 12/21/2021 - 14:24\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-01-06T11:39:14+01:00\" class=\"datetime\"\u003EThu, 01/06/2022 - 11:39\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "9f436c3d-f853-434f-924b-a82e78a25850",
@@ -351,8 +413,10 @@ export const vaccineData: any = {
             "growth_period": 6466,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Tue, 12/21/2021 - 18:54",
-            "updated_at": "Thu, 01/06/2022 - 16:03"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-12-21T14:24:47+01:00\" class=\"datetime\"\u003ETue, 12/21/2021 - 14:24\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-01-06T11:33:59+01:00\" class=\"datetime\"\u003EThu, 01/06/2022 - 11:33\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "9cc18d0c-e9a1-4d11-86cd-ccbc01a61bc7",
@@ -362,8 +426,10 @@ export const vaccineData: any = {
             "growth_period": 6486,
             "pinned_article": 58821,
             "pinned_video_article": 0,
-            "created_at": "Tue, 12/21/2021 - 18:54",
-            "updated_at": "Thu, 01/06/2022 - 16:09"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-12-21T14:24:47+01:00\" class=\"datetime\"\u003ETue, 12/21/2021 - 14:24\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-01-06T11:39:22+01:00\" class=\"datetime\"\u003EThu, 01/06/2022 - 11:39\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "a7cba10b-22c4-498a-a8be-d5a67ccce947",
@@ -373,8 +439,10 @@ export const vaccineData: any = {
             "growth_period": 6476,
             "pinned_article": 58821,
             "pinned_video_article": 0,
-            "created_at": "Tue, 12/21/2021 - 18:54",
-            "updated_at": "Thu, 01/06/2022 - 16:09"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-12-21T14:24:47+01:00\" class=\"datetime\"\u003ETue, 12/21/2021 - 14:24\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-01-06T11:39:33+01:00\" class=\"datetime\"\u003EThu, 01/06/2022 - 11:39\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "5aa0a493-afc5-4d96-81d2-713b359f527d",
@@ -384,8 +452,10 @@ export const vaccineData: any = {
             "growth_period": 6501,
             "pinned_article": 58786,
             "pinned_video_article": 0,
-            "created_at": "Tue, 12/21/2021 - 18:54",
-            "updated_at": "Thu, 01/06/2022 - 16:06"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-12-21T14:24:47+01:00\" class=\"datetime\"\u003ETue, 12/21/2021 - 14:24\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-01-06T11:36:36+01:00\" class=\"datetime\"\u003EThu, 01/06/2022 - 11:36\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "e9474131-e0c5-41ee-860c-dad740539ddd",
@@ -395,8 +465,10 @@ export const vaccineData: any = {
             "growth_period": 6486,
             "pinned_article": 58786,
             "pinned_video_article": 0,
-            "created_at": "Tue, 12/21/2021 - 18:54",
-            "updated_at": "Thu, 01/06/2022 - 16:06"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-12-21T14:24:47+01:00\" class=\"datetime\"\u003ETue, 12/21/2021 - 14:24\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-01-06T11:36:27+01:00\" class=\"datetime\"\u003EThu, 01/06/2022 - 11:36\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "877575e1-aa08-4031-ab1e-cf7c865095f3",
@@ -406,8 +478,10 @@ export const vaccineData: any = {
             "growth_period": 6476,
             "pinned_article": 58786,
             "pinned_video_article": 0,
-            "created_at": "Tue, 12/21/2021 - 18:54",
-            "updated_at": "Thu, 01/06/2022 - 16:06"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-12-21T14:24:47+01:00\" class=\"datetime\"\u003ETue, 12/21/2021 - 14:24\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-01-06T11:36:19+01:00\" class=\"datetime\"\u003EThu, 01/06/2022 - 11:36\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "f5800e27-68b2-43d4-9689-2f6e69ae9e93",
@@ -417,8 +491,10 @@ export const vaccineData: any = {
             "growth_period": 6501,
             "pinned_article": 58781,
             "pinned_video_article": 0,
-            "created_at": "Tue, 12/21/2021 - 18:54",
-            "updated_at": "Thu, 01/06/2022 - 16:06"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-12-21T14:24:47+01:00\" class=\"datetime\"\u003ETue, 12/21/2021 - 14:24\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-01-06T11:36:04+01:00\" class=\"datetime\"\u003EThu, 01/06/2022 - 11:36\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "a16b5b86-446e-4823-bdd9-778da8165752",
@@ -428,8 +504,10 @@ export const vaccineData: any = {
             "growth_period": 6486,
             "pinned_article": 58781,
             "pinned_video_article": 0,
-            "created_at": "Tue, 12/21/2021 - 18:54",
-            "updated_at": "Thu, 01/06/2022 - 16:05"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-12-21T14:24:47+01:00\" class=\"datetime\"\u003ETue, 12/21/2021 - 14:24\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-01-06T11:35:51+01:00\" class=\"datetime\"\u003EThu, 01/06/2022 - 11:35\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "943d883c-5edc-49af-9226-6481bc63c8aa",
@@ -439,8 +517,10 @@ export const vaccineData: any = {
             "growth_period": 6476,
             "pinned_article": 58781,
             "pinned_video_article": 0,
-            "created_at": "Tue, 12/21/2021 - 18:54",
-            "updated_at": "Thu, 01/06/2022 - 16:05"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-12-21T14:24:47+01:00\" class=\"datetime\"\u003ETue, 12/21/2021 - 14:24\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-01-06T11:35:44+01:00\" class=\"datetime\"\u003EThu, 01/06/2022 - 11:35\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "3ecd65d1-133f-4edd-92a6-a862d27ef838",
@@ -450,8 +530,10 @@ export const vaccineData: any = {
             "growth_period": 59076,
             "pinned_article": 58761,
             "pinned_video_article": 0,
-            "created_at": "Tue, 12/21/2021 - 18:54",
-            "updated_at": "Thu, 01/06/2022 - 16:04"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-12-21T14:24:47+01:00\" class=\"datetime\"\u003ETue, 12/21/2021 - 14:24\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-01-06T11:34:45+01:00\" class=\"datetime\"\u003EThu, 01/06/2022 - 11:34\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "339a0f5a-6064-4b31-bd59-18e99a0f77f1",
@@ -461,8 +543,10 @@ export const vaccineData: any = {
             "growth_period": 6553,
             "pinned_article": 58751,
             "pinned_video_article": 0,
-            "created_at": "Tue, 12/21/2021 - 18:54",
-            "updated_at": "Thu, 01/06/2022 - 16:11"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-12-21T14:24:47+01:00\" class=\"datetime\"\u003ETue, 12/21/2021 - 14:24\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-01-06T11:41:06+01:00\" class=\"datetime\"\u003EThu, 01/06/2022 - 11:41\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "70d23dd8-26d3-4505-ab47-0a6d0049685b",
@@ -472,397 +556,495 @@ export const vaccineData: any = {
             "growth_period": 59056,
             "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Tue, 12/21/2021 - 18:54",
-            "updated_at": "Thu, 01/06/2022 - 16:03"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-12-21T14:24:47+01:00\" class=\"datetime\"\u003ETue, 12/21/2021 - 14:24\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-01-06T11:33:42+01:00\" class=\"datetime\"\u003EThu, 01/06/2022 - 11:33\u003C/time\u003E\n",
+            "old_calendar": 0
         }
     ],
     "al-sq": [
         {
+            "uuid": "5aa0a493-afc5-4d96-81d2-713b359f527d",
+            "id": 58801,
+            "type": "Vaccinations - Age Periods",
+            "title": "Vaksina e poliomielitit bOPV - doza e tretë ",
+            "growth_period": 6501,
+            "pinned_article": 58786,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-27T01:01:32+02:00\" class=\"datetime\"\u003EFri, 05/27/2022 - 01:01\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-27T01:06:54+02:00\" class=\"datetime\"\u003EFri, 05/27/2022 - 01:06\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "877575e1-aa08-4031-ab1e-cf7c865095f3",
+            "id": 58791,
+            "type": "Vaccinations - Age Periods",
+            "title": "Vaksina e poliomielitit IPV - doza e parë ",
+            "growth_period": 6476,
+            "pinned_article": 58786,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-27T01:01:32+02:00\" class=\"datetime\"\u003EFri, 05/27/2022 - 01:01\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-27T01:04:57+02:00\" class=\"datetime\"\u003EFri, 05/27/2022 - 01:04\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "8ba33d0a-5d13-4d3f-aa12-11879c716692",
+            "id": 24226,
+            "type": "Vaccinations - Age Periods",
+            "title": "Vaksina e poliomielitit IPV - doza e dytë ",
+            "growth_period": 6501,
+            "pinned_article": 59116,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-26T23:04:50+02:00\" class=\"datetime\"\u003EThu, 05/26/2022 - 23:04\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-27T07:31:34+02:00\" class=\"datetime\"\u003EFri, 05/27/2022 - 07:31\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
             "uuid": "66fda5f9-02c9-4bf8-a2d2-3743f78dcdbd",
             "id": 56496,
             "type": "Vaccinations - Age Periods",
-            "title": "Kunder Difterise, Tetanozit, Poliomielitit -doza e rivaksinimit ",
+            "title": "Vaksina kundër Difterisë dhe Tetanozit (DT) - doza e rivaksinimit ",
             "growth_period": 6553,
-            "pinned_article": 4896,
+            "pinned_article": 58751,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 11:23",
-            "updated_at": "Sat, 08/28/2021 - 03:52"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T11:23:01+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 11:23\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-27T00:40:54+02:00\" class=\"datetime\"\u003EFri, 05/27/2022 - 00:40\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "7f15dbf1-d062-439e-9941-92bef01c9344",
             "id": 56491,
             "type": "Vaccinations - Age Periods",
-            "title": "Kunder Fruthit, Rubeoles, Parotitit -doza e rivaksinimit ",
+            "title": "Kundër Fruthit, Rubeolës, Parotitit - doza e rivaksinimit ",
             "growth_period": 6551,
             "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 11:22",
-            "updated_at": "Wed, 10/06/2021 - 04:55"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T11:22:16+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 11:22\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-26T22:52:08+02:00\" class=\"datetime\"\u003EThu, 05/26/2022 - 22:52\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "6e0ca2e5-c253-48ad-a843-6820c3a551ff",
             "id": 56471,
             "type": "Vaccinations - Age Periods",
-            "title": "Kunder Difterise, Tetanozit, Kolles se mire, Poliomielitit  - doza e rivaksinimit",
+            "title": "Kundër Difterisë, Tetanozit, Kollës së mirë - doza e rivaksinimit",
             "growth_period": 6538,
-            "pinned_article": 4896,
+            "pinned_article": 0,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 11:19",
-            "updated_at": "Sat, 08/28/2021 - 03:52"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T11:19:04+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 11:19\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-27T01:17:25+02:00\" class=\"datetime\"\u003EFri, 05/27/2022 - 01:17\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "7b8373c8-3158-44bd-ad6a-feea1101dcfc",
             "id": 56456,
             "type": "Vaccinations - Age Periods",
-            "title": "Kunder semundjeve te shkaktuara nga bakteri Streptococus pneumoniae - doza e trete",
+            "title": "Vaksina kundër sëmundjeve të shkaktuara nga bakteri Streptococus pneumoniae - doza e tretë",
             "growth_period": 6532,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 11:17",
-            "updated_at": "Sat, 08/28/2021 - 03:52"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T11:17:04+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 11:17\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-26T22:39:33+02:00\" class=\"datetime\"\u003EThu, 05/26/2022 - 22:39\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "81038f8a-4244-4195-92ed-e98807abef5b",
             "id": 56451,
             "type": "Vaccinations - Age Periods",
-            "title": "Kunder Fruthit, Rubeoles, Parotitit -doza e pare",
+            "title": "Vaksina kundër Fruthit, Rubeolës, Parotitit - doza e parë",
             "growth_period": 6532,
             "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 11:15",
-            "updated_at": "Sat, 08/28/2021 - 03:52"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T11:15:37+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 11:15\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-26T22:50:29+02:00\" class=\"datetime\"\u003EThu, 05/26/2022 - 22:50\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "36624356-f4a1-4b85-b049-c391e7e6a369",
             "id": 56441,
             "type": "Vaccinations - Age Periods",
-            "title": "Kunder infeksioneve nga rotavirus -RotaTeq-doza e trete",
+            "title": "Vaksina kundër infeksioneve rotavirus -RotaTeq-doza e tretë",
             "growth_period": 6501,
-            "pinned_article": 0,
+            "pinned_article": 58781,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 11:13",
-            "updated_at": "Sat, 08/28/2021 - 03:52"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T11:13:57+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 11:13\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-27T00:11:13+02:00\" class=\"datetime\"\u003EFri, 05/27/2022 - 00:11\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "6037fcb6-6cca-42d4-b1f5-9631f92137d9",
             "id": 56436,
             "type": "Vaccinations - Age Periods",
-            "title": "Kunder Difterise, Tetanozit, Kolles se mire, Poliomielitit , semundjet e shkaktuara nga Haemophilus influenzaeTipi b - doza e trete",
+            "title": "Vaksina kundër Difterisë, Tetanozit, Kollës së mirë, Hepatitit viral B, infeksione të shkaktuara nga Haemophilus influenzaeTipi b - doza e tretë",
             "growth_period": 6501,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 11:13",
-            "updated_at": "Sat, 08/28/2021 - 03:52"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T11:13:16+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 11:13\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-26T22:40:08+02:00\" class=\"datetime\"\u003EThu, 05/26/2022 - 22:40\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "357846ec-4e34-4e50-b7c3-90cd3b257b91",
             "id": 56431,
             "type": "Vaccinations - Age Periods",
-            "title": "Kunder Hepatitit B-doza e katert",
-            "growth_period": 6501,
-            "pinned_article": 4661,
+            "title": "Vaksina e Poliomielitit IPV/bOPV - rivaksinimi i parë",
+            "growth_period": 6538,
+            "pinned_article": 58786,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 11:12",
-            "updated_at": "Sat, 08/28/2021 - 03:52"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T11:12:30+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 11:12\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-27T08:39:39+02:00\" class=\"datetime\"\u003EFri, 05/27/2022 - 08:39\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "69ebf7f2-261a-4617-b94e-f4d409b39605",
             "id": 56426,
             "type": "Vaccinations - Age Periods",
-            "title": "Kunder infeksioneve nga rotavirus -RotaTeq-doza e dyte",
+            "title": "Vaksina kundër infeksioneve rotavirus -RotaTeq - doza e dytë",
             "growth_period": 6491,
-            "pinned_article": 0,
+            "pinned_article": 58781,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 11:10",
-            "updated_at": "Sat, 08/28/2021 - 03:52"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T11:10:04+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 11:10\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-27T00:10:50+02:00\" class=\"datetime\"\u003EFri, 05/27/2022 - 00:10\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "854a55a2-3ba1-4e81-a9f1-338923dce7c7",
             "id": 56421,
             "type": "Vaccinations - Age Periods",
-            "title": "Kunder semundjeve te shkaktuara nga bakteri Streptococus pneumoniae - doza e dyte",
+            "title": "Vaksina kundër sëmundjeve të shkaktuara nga bakteri Streptococus pneumoniae - doza e dytë",
             "growth_period": 6491,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 11:09",
-            "updated_at": "Sat, 08/28/2021 - 03:52"
-        },
-        {
-            "uuid": "c18e2088-7316-4347-a15a-77b09e503150",
-            "id": 56416,
-            "type": "Vaccinations - Age Periods",
-            "title": "Kunder Hepatitit B-doza e trete",
-            "growth_period": 6491,
-            "pinned_article": 4661,
-            "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 11:08",
-            "updated_at": "Sat, 08/28/2021 - 03:52"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T11:09:25+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 11:09\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-26T22:40:41+02:00\" class=\"datetime\"\u003EThu, 05/26/2022 - 22:40\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "d8ad73ef-3337-47c6-b8f7-a9f85af472dd",
             "id": 56406,
             "type": "Vaccinations - Age Periods",
-            "title": "Kunder infeksioneve nga rotavirus -RotaTeq-doza e pare",
+            "title": "Vaksina kundër infeksioneve Rotavirus -RotaTeq-doza e parë",
             "growth_period": 6476,
-            "pinned_article": 0,
+            "pinned_article": 58781,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 11:06",
-            "updated_at": "Sat, 08/28/2021 - 03:52"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T11:06:39+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 11:06\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-27T00:10:17+02:00\" class=\"datetime\"\u003EFri, 05/27/2022 - 00:10\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "07eae0a6-3e42-458d-bc9c-f186701fd6f0",
             "id": 56411,
             "type": "Vaccinations - Age Periods",
-            "title": "Kunder Difterise, Tetanozit, Kolles se mire, Poliomielitit , semundjet e shkaktuara nga Haemophilus influenzaeTipi b - doza e dyte",
+            "title": "Vaksina kundër Difterisë, Tetanozit, Kollës së mirë, Hepatitit viral B, infeksione të shkaktuara nga Haemophilus influenzaeTipi b - doza e dytë",
             "growth_period": 6491,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 11:06",
-            "updated_at": "Sat, 08/28/2021 - 03:52"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T11:06:33+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 11:06\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-26T22:40:29+02:00\" class=\"datetime\"\u003EThu, 05/26/2022 - 22:40\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "6b004872-5358-4d1d-a3fa-f9c94a2bcb4b",
             "id": 56401,
             "type": "Vaccinations - Age Periods",
-            "title": "Kunder semundjeve te shkaktuara nga bakteri Streptococus pneumoniae - doza e pare ",
+            "title": "Vaksina kundër sëmundjeve të shkaktuara nga bakteri Streptococus pneumoniae - doza e parë",
             "growth_period": 6476,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 11:03",
-            "updated_at": "Sat, 08/28/2021 - 03:52"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T11:03:57+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 11:03\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-26T22:36:52+02:00\" class=\"datetime\"\u003EThu, 05/26/2022 - 22:36\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "06447fd2-9b2d-480c-94d3-495c5926c862",
             "id": 56396,
             "type": "Vaccinations - Age Periods",
-            "title": "Kunder Hepatitit B-doza e dyte ",
-            "growth_period": 6476,
-            "pinned_article": 4661,
+            "title": "Vaksina e Poliomielitit IPV/bOPV - rivaksinimi i dytë",
+            "growth_period": 6553,
+            "pinned_article": 58786,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 11:03",
-            "updated_at": "Sat, 08/28/2021 - 03:52"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T11:03:55+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 11:03\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-27T08:39:15+02:00\" class=\"datetime\"\u003EFri, 05/27/2022 - 08:39\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "146f1952-109f-4036-9de8-458ba11ac5d0",
             "id": 56391,
             "type": "Vaccinations - Age Periods",
-            "title": "Kunder Difterise, Tetanozit, Kolles se mire, Poliomielitit , semundjet e shkaktuara nga Haemophilus influenzaeTipi b - doza e pare ",
+            "title": "Vaksina kundër Difterisë, Tetanozit, Kollës së mirë, Hepatitit viral B, infeksione të shkaktuara nga Haemophilus influenzaeTipi b - doza e parë",
             "growth_period": 6476,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 11:03",
-            "updated_at": "Sat, 08/28/2021 - 03:52"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T11:03:16+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 11:03\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-26T22:41:24+02:00\" class=\"datetime\"\u003EThu, 05/26/2022 - 22:41\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "8234bebf-5106-4edd-a975-809f83d0789a",
             "id": 56381,
             "type": "Vaccinations - Age Periods",
-            "title": "Kunder tuberkulozit",
+            "title": "Vaksina kundër tuberkulozit BCG",
             "growth_period": 6466,
             "pinned_article": 4676,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 11:01",
-            "updated_at": "Sat, 08/28/2021 - 03:52"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T11:01:45+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 11:01\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-26T22:20:57+02:00\" class=\"datetime\"\u003EThu, 05/26/2022 - 22:20\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "a808e44c-9a0b-44cb-98c5-f965bac778b0",
             "id": 56376,
             "type": "Vaccinations - Age Periods",
-            "title": "Doza e pare kunder Hepatiti-B",
+            "title": "Vaksina kundër Hepatitit B - doza e parë",
             "growth_period": 6466,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 10:55",
-            "updated_at": "Sat, 08/28/2021 - 03:52"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T10:55:17+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 10:55\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-26T22:45:55+02:00\" class=\"datetime\"\u003EThu, 05/26/2022 - 22:45\u003C/time\u003E\n",
+            "old_calendar": 0
         }
     ],
     "by-be": [
         {
-            "uuid": "204d8838-7888-4387-9c84-340433723805",
-            "id": 58741,
+            "uuid": "6103984b-69a6-4535-acb6-1c00788cf0da",
+            "id": 58716,
             "type": "Vaccinations - Age Periods",
-            "title": "ад адру, эпідэмічнага паратыту, краснухі",
-            "growth_period": 6553,
-            "pinned_article": 5071,
+            "title": "ад поліяміэліту",
+            "growth_period": 6491,
+            "pinned_article": 58306,
             "pinned_video_article": 0,
-            "created_at": "Tue, 10/05/2021 - 18:34",
-            "updated_at": "Mon, 11/22/2021 - 05:29"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-09-02T14:41:55+02:00\" class=\"datetime\"\u003EFri, 09/02/2022 - 14:41\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-09-02T14:42:02+02:00\" class=\"datetime\"\u003EFri, 09/02/2022 - 14:42\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "acb2afd2-341d-4822-9998-2eaaea743972",
-            "id": 58736,
+            "uuid": "c21b5c8f-eac1-4d02-a9cb-9a08f7a67e58",
+            "id": 57011,
             "type": "Vaccinations - Age Periods",
             "title": "ад дыфтэрыі, слупняку",
             "growth_period": 6553,
             "pinned_article": 58701,
             "pinned_video_article": 0,
-            "created_at": "Tue, 10/05/2021 - 18:33",
-            "updated_at": "Mon, 11/22/2021 - 05:29"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T14:07:01+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:07\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T14:07:18+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:07\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "14a9acba-5997-4f3a-87ce-db60a79bcae2",
-            "id": 58731,
-            "type": "Vaccinations - Age Periods",
-            "title": "ад поліяміэліту",
-            "growth_period": 6481,
-            "pinned_article": 58306,
-            "pinned_video_article": 0,
-            "created_at": "Tue, 10/05/2021 - 18:30",
-            "updated_at": "Mon, 11/22/2021 - 05:29"
-        },
-        {
-            "uuid": "6529f8fa-0ef2-4ccc-a04e-2013ea8c2490",
-            "id": 57736,
+            "uuid": "04ebfeac-8712-4a23-8e85-cafb5d694a7a",
+            "id": 58721,
             "type": "Vaccinations - Age Periods",
             "title": "ад грыпу",
             "growth_period": 6560,
             "pinned_article": 58311,
             "pinned_video_article": 0,
-            "created_at": "Fri, 08/13/2021 - 20:10",
-            "updated_at": "Mon, 11/22/2021 - 05:29"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T14:05:47+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:05\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T14:06:21+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:06\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "50e26b6b-9c8a-4137-bead-f8f0ebc8c55e",
-            "id": 57731,
+            "uuid": "4009b4d2-afb8-4036-87ec-d593d5104c0f",
+            "id": 57721,
             "type": "Vaccinations - Age Periods",
             "title": "ад грыпу",
             "growth_period": 6501,
             "pinned_article": 58311,
             "pinned_video_article": 0,
-            "created_at": "Fri, 08/13/2021 - 20:09",
-            "updated_at": "Mon, 11/22/2021 - 05:29"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T14:05:12+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:05\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T14:05:23+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:05\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "7f55975d-8dfb-4a07-b374-adf21e9f2838",
-            "id": 56946,
+            "uuid": "eae979ac-7bfb-4c92-9888-80e8d4be5702",
+            "id": 57016,
             "type": "Vaccinations - Age Periods",
             "title": "ад поліяміэліту",
-            "growth_period": 6476,
+            "growth_period": 6481,
             "pinned_article": 58306,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 16:26",
-            "updated_at": "Mon, 11/22/2021 - 05:29"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T14:04:26+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:04\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T14:04:42+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:04\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "20ca0d0b-5b5a-4ba3-bfbc-c0a04ff1f0cd",
-            "id": 56936,
+            "uuid": "1d60bbf3-366b-49d3-a6ac-b1c3dd9317de",
+            "id": 58726,
+            "type": "Vaccinations - Age Periods",
+            "title": "ад дыфтэрыі, слупняку, адзёру, эпідэмічнага паратыту, краснухі – рэвакцынацыя",
+            "growth_period": 6553,
+            "pinned_article": 5071,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T14:02:47+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:02\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T14:02:57+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:02\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "278f35dd-7851-41a6-8bab-2bab83c393c3",
+            "id": 57006,
             "type": "Vaccinations - Age Periods",
             "title": "ад дыфтэрыі, слупняку, коклюшу",
             "growth_period": 6560,
             "pinned_article": 58696,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 16:23",
-            "updated_at": "Mon, 11/22/2021 - 05:29"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T14:02:18+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:02\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T14:02:29+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:02\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "b096438b-c238-48a2-b22d-51c9139c2700",
-            "id": 56931,
+            "uuid": "7c4b97b1-e043-4277-9964-52ebf6a34897",
+            "id": 57001,
             "type": "Vaccinations - Age Periods",
-            "title": "*ад захворванняў, выкліканых бактэрыямі Streptococcus pneumoniae",
+            "title": "ад захворванняў, выкліканых бактэрыямі Streptococcus pneumoniae",
             "growth_period": 6532,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 16:23",
-            "updated_at": "Mon, 11/22/2021 - 05:29"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T14:01:35+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:01\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T14:02:00+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:02\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "a1360ee2-bb7e-43f0-906c-6d90c019482d",
-            "id": 56926,
+            "uuid": "fd6b953b-b5e4-4fd4-85ae-7db292c90a87",
+            "id": 56996,
             "type": "Vaccinations - Age Periods",
-            "title": "ад адру, паратыту, краснухі",
+            "title": "ад адзёру, паратыту, краснухі",
             "growth_period": 6532,
             "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 16:21",
-            "updated_at": "Mon, 11/22/2021 - 05:29"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T14:01:00+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:01\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T14:01:14+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:01\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "1e4031d9-6e3f-4382-ba0b-fb6520cfae06",
-            "id": 56921,
+            "uuid": "673e5d8e-b0ae-462a-80d7-2dbdcb154bd6",
+            "id": 56991,
             "type": "Vaccinations - Age Periods",
             "title": "ад поліяміэліту",
-            "growth_period": 6491,
+            "growth_period": 6476,
             "pinned_article": 58306,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 16:21",
-            "updated_at": "Mon, 11/22/2021 - 05:29"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T14:00:34+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:00\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T14:00:44+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:00\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "d3479fe6-4c43-4c7c-b17e-fba9daca4008",
-            "id": 56916,
+            "uuid": "40de2001-339f-48a4-949e-adf96eaae3f5",
+            "id": 56986,
             "type": "Vaccinations - Age Periods",
-            "title": "ад гепатыту, слупняку, коклюшу, поліяміэліту, хвароб, выкліканых Haemophilus influenzae тыпу b",
+            "title": "ад гепатыту, стаўбняку, коклюшу, поліяміэліту, хвароб, выкліканых Haemophilus influenzae тыпу b",
             "growth_period": 6491,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 16:20",
-            "updated_at": "Mon, 11/22/2021 - 05:29"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T11:48:03+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 11:48\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T11:48:10+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 11:48\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "eb562570-1077-44a3-ba25-2aec6193dc4d",
-            "id": 56911,
+            "uuid": "4c35d60a-9e4d-4875-8d8d-f6885a9cfecd",
+            "id": 56981,
             "type": "Vaccinations - Age Periods",
-            "title": "ад захворванняў, выкліканых бактэрыямі Streptococus pneumoniae",
+            "title": "ад захворванняў, выкліканых бактэрыямі Streptococcus pneumoniae",
             "growth_period": 6491,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 16:20",
-            "updated_at": "Mon, 11/22/2021 - 05:29"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T11:47:20+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 11:47\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-09-02T14:53:19+02:00\" class=\"datetime\"\u003EFri, 09/02/2022 - 14:53\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "df80ac98-d9fa-4c5e-9676-b6bc67902d5a",
-            "id": 56906,
+            "uuid": "9ef674c5-cb73-4c3c-bdc8-bf3ffc0f93d4",
+            "id": 56976,
             "type": "Vaccinations - Age Periods",
-            "title": "ад гепатыту В, дыфтэрыі, слупняку, коклюшу, хвароб, выкліканых Haemophilus influenzae",
+            "title": "ад гепатыту В, дыфтэрыі, слупняку, коклюшу, поліяміэліту, хвароб, выкліканых Haemophilus influenzae тыпу b – другая доза ",
             "growth_period": 6481,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 16:18",
-            "updated_at": "Tue, 12/28/2021 - 13:34"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T11:46:43+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 11:46\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T11:47:00+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 11:47\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "b2145fb2-4fb6-44d7-9058-d1dccd1b436e",
-            "id": 56901,
+            "uuid": "2b0ac8a9-581d-49ff-9c45-a49f9755dca8",
+            "id": 56971,
             "type": "Vaccinations - Age Periods",
-            "title": "*ад захворванняў, выкліканых бактэрыямі Streptococcus pneumoniae",
+            "title": "ад захворванняў, выкліканых бактэрыямі Streptococcus pneumoniae",
             "growth_period": 6476,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 16:18",
-            "updated_at": "Mon, 11/22/2021 - 05:29"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T11:45:54+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 11:45\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T11:46:22+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 11:46\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "4da240cc-3ab5-4a97-8f2d-dd118728cd89",
-            "id": 56896,
+            "uuid": "ec2ea2f6-1ad4-42e9-9f5a-e5a473a1e9ff",
+            "id": 56966,
             "type": "Vaccinations - Age Periods",
             "title": "ад дыфтэрыі, слупняку, коклюшу, поліяміэліту, хвароб, выкліканых Haemophilus influenzae тыпу b",
             "growth_period": 6476,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 16:16",
-            "updated_at": "Mon, 11/22/2021 - 05:29"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T11:45:22+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 11:45\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T11:45:38+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 11:45\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "5385600a-20c6-45e1-8fde-4675a13a8143",
-            "id": 56881,
-            "type": "Vaccinations - Age Periods",
-            "title": "ад гепатыту В",
-            "growth_period": 6466,
-            "pinned_article": 4661,
-            "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 16:13",
-            "updated_at": "Mon, 11/22/2021 - 05:29"
-        },
-        {
-            "uuid": "d7daea39-3bc6-49cc-8536-4d897eb44fb2",
-            "id": 56886,
+            "uuid": "31756546-5b0c-46f7-a60d-fd237d82e940",
+            "id": 56956,
             "type": "Vaccinations - Age Periods",
             "title": "ад туберкулёзу",
             "growth_period": 6466,
             "pinned_article": 4676,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 16:13",
-            "updated_at": "Mon, 11/22/2021 - 05:29"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T11:44:18+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 11:44\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T11:44:38+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 11:44\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "eae6abdf-7f65-4dd7-9c59-464561b4a350",
+            "id": 56951,
+            "type": "Vaccinations - Age Periods",
+            "title": "ад гепатыту В",
+            "growth_period": 6466,
+            "pinned_article": 4661,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T11:42:32+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 11:42\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T11:43:02+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 11:43\u003C/time\u003E\n",
+            "old_calendar": 0
         }
     ],
     "by-ru": [
@@ -874,8 +1056,10 @@ export const vaccineData: any = {
             "growth_period": 6553,
             "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Tue, 10/05/2021 - 18:19",
-            "updated_at": "Tue, 10/05/2021 - 18:22"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-05T18:19:49+02:00\" class=\"datetime\"\u003ETue, 10/05/2021 - 18:19\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "04ebfeac-8712-4a23-8e85-cafb5d694a7a",
@@ -885,8 +1069,10 @@ export const vaccineData: any = {
             "growth_period": 6560,
             "pinned_article": 58311,
             "pinned_video_article": 0,
-            "created_at": "Tue, 10/05/2021 - 18:17",
-            "updated_at": "Tue, 10/05/2021 - 18:19"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-05T18:17:29+02:00\" class=\"datetime\"\u003ETue, 10/05/2021 - 18:17\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "6103984b-69a6-4535-acb6-1c00788cf0da",
@@ -896,8 +1082,10 @@ export const vaccineData: any = {
             "growth_period": 6491,
             "pinned_article": 58306,
             "pinned_video_article": 0,
-            "created_at": "Tue, 10/05/2021 - 18:15",
-            "updated_at": "Tue, 10/05/2021 - 18:16"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-05T18:15:12+02:00\" class=\"datetime\"\u003ETue, 10/05/2021 - 18:15\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "4009b4d2-afb8-4036-87ec-d593d5104c0f",
@@ -907,8 +1095,10 @@ export const vaccineData: any = {
             "growth_period": 6501,
             "pinned_article": 58311,
             "pinned_video_article": 0,
-            "created_at": "Fri, 08/13/2021 - 20:00",
-            "updated_at": "Thu, 09/30/2021 - 07:22"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-08-13T20:00:42+02:00\" class=\"datetime\"\u003EFri, 08/13/2021 - 20:00\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "eae979ac-7bfb-4c92-9888-80e8d4be5702",
@@ -918,8 +1108,10 @@ export const vaccineData: any = {
             "growth_period": 6481,
             "pinned_article": 58306,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 17:04",
-            "updated_at": "Thu, 09/30/2021 - 19:44"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T17:04:22+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 17:04\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "c21b5c8f-eac1-4d02-a9cb-9a08f7a67e58",
@@ -929,8 +1121,10 @@ export const vaccineData: any = {
             "growth_period": 6553,
             "pinned_article": 58701,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 17:04",
-            "updated_at": "Tue, 10/05/2021 - 13:13"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T17:04:21+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 17:04\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "278f35dd-7851-41a6-8bab-2bab83c393c3",
@@ -940,8 +1134,10 @@ export const vaccineData: any = {
             "growth_period": 6560,
             "pinned_article": 58696,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 17:01",
-            "updated_at": "Tue, 10/05/2021 - 13:13"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T17:01:50+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 17:01\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "7c4b97b1-e043-4277-9964-52ebf6a34897",
@@ -951,8 +1147,10 @@ export const vaccineData: any = {
             "growth_period": 6532,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 17:01",
-            "updated_at": "Fri, 09/24/2021 - 14:06"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T17:01:49+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 17:01\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "fd6b953b-b5e4-4fd4-85ae-7db292c90a87",
@@ -962,8 +1160,10 @@ export const vaccineData: any = {
             "growth_period": 6532,
             "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 16:59",
-            "updated_at": "Sat, 08/28/2021 - 04:03"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T16:59:38+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 16:59\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "673e5d8e-b0ae-462a-80d7-2dbdcb154bd6",
@@ -973,8 +1173,10 @@ export const vaccineData: any = {
             "growth_period": 6476,
             "pinned_article": 58306,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 16:59",
-            "updated_at": "Thu, 09/30/2021 - 17:56"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T16:59:38+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 16:59\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "40de2001-339f-48a4-949e-adf96eaae3f5",
@@ -984,8 +1186,10 @@ export const vaccineData: any = {
             "growth_period": 6491,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 16:56",
-            "updated_at": "Fri, 09/24/2021 - 14:02"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T16:56:49+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 16:56\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "4c35d60a-9e4d-4875-8d8d-f6885a9cfecd",
@@ -995,8 +1199,10 @@ export const vaccineData: any = {
             "growth_period": 6491,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 16:56",
-            "updated_at": "Fri, 09/24/2021 - 14:01"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T16:56:48+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 16:56\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "9ef674c5-cb73-4c3c-bdc8-bf3ffc0f93d4",
@@ -1006,8 +1212,10 @@ export const vaccineData: any = {
             "growth_period": 6481,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 16:54",
-            "updated_at": "Fri, 09/24/2021 - 14:04"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T16:54:52+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 16:54\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "2b0ac8a9-581d-49ff-9c45-a49f9755dca8",
@@ -1017,8 +1225,10 @@ export const vaccineData: any = {
             "growth_period": 6476,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 16:54",
-            "updated_at": "Fri, 09/24/2021 - 14:03"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T16:54:51+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 16:54\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "ec2ea2f6-1ad4-42e9-9f5a-e5a473a1e9ff",
@@ -1028,8 +1238,10 @@ export const vaccineData: any = {
             "growth_period": 6476,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 16:51",
-            "updated_at": "Fri, 09/24/2021 - 14:05"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T16:51:11+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 16:51\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "eae6abdf-7f65-4dd7-9c59-464561b4a350",
@@ -1039,8 +1251,10 @@ export const vaccineData: any = {
             "growth_period": 6466,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 16:44",
-            "updated_at": "Fri, 09/24/2021 - 14:06"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T16:44:34+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 16:44\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "31756546-5b0c-46f7-a60d-fd237d82e940",
@@ -1050,8 +1264,10 @@ export const vaccineData: any = {
             "growth_period": 6466,
             "pinned_article": 4676,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 16:44",
-            "updated_at": "Fri, 09/24/2021 - 14:04"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T16:44:34+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 16:44\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         }
     ],
     "bg-bg": [
@@ -1063,8 +1279,10 @@ export const vaccineData: any = {
             "growth_period": 59051,
             "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 18:38",
-            "updated_at": "Sat, 08/28/2021 - 04:04"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T18:38:05+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 18:38\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "168a9686-0d25-4863-9806-8e6c06ee97c2",
@@ -1074,8 +1292,10 @@ export const vaccineData: any = {
             "growth_period": 6557,
             "pinned_article": 4676,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 14:17",
-            "updated_at": "Wed, 09/22/2021 - 16:10"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T14:17:24+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 14:17\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "49f10fc8-9614-467b-98c1-bce0bb796c80",
@@ -1085,8 +1305,10 @@ export const vaccineData: any = {
             "growth_period": 6553,
             "pinned_article": 6891,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 14:15",
-            "updated_at": "Wed, 09/15/2021 - 09:19"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T14:15:09+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 14:15\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "6b509dc8-0532-4060-9704-609367090157",
@@ -1096,8 +1318,10 @@ export const vaccineData: any = {
             "growth_period": 6535,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 14:15",
-            "updated_at": "Wed, 09/15/2021 - 09:17"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T14:15:08+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 14:15\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "e5a4e2a2-fac6-4f33-95b6-41bb55ab6a82",
@@ -1107,8 +1331,10 @@ export const vaccineData: any = {
             "growth_period": 6532,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 14:11",
-            "updated_at": "Wed, 09/15/2021 - 09:16"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T14:11:57+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 14:11\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "3ceb86d3-17a8-4874-bd24-dc0318e366ef",
@@ -1118,30 +1344,36 @@ export const vaccineData: any = {
             "growth_period": 6511,
             "pinned_article": 4676,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 14:11",
-            "updated_at": "Wed, 09/22/2021 - 16:08"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T14:11:56+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 14:11\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "02e9ac80-1f37-411d-854f-20201427ad3c",
             "id": 56701,
             "type": "Vaccinations - Age Periods",
             "title": "Имунизация против пневмококови инфекции (Стрептококус Пневмоние) - II прием",
-            "growth_period": 6491,
+            "growth_period": 161661,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 14:10",
-            "updated_at": "Wed, 09/15/2021 - 09:15"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T14:10:35+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 14:10\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-05-27T10:17:29+02:00\" class=\"datetime\"\u003EMon, 05/27/2024 - 10:17\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "00fbc747-3471-492a-a70a-5effa51abbac",
             "id": 56696,
             "type": "Vaccinations - Age Periods",
-            "title": "Имунизация против дифтерия, тетанус, коклюш, полиомиелит, хемофилус инфлуенце тип Б - трета доза",
-            "growth_period": 6491,
-            "pinned_article": 4896,
+            "title": "Имунизация против дифтерия, тетанус, коклюш, полиомиелит, хепатит Б, Хемофилус инфлуенце тип Б - III прием",
+            "growth_period": 161661,
+            "pinned_article": 64701,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 14:10",
-            "updated_at": "Wed, 09/15/2021 - 08:57"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T14:10:34+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 14:10\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-05-27T10:19:45+02:00\" class=\"datetime\"\u003EMon, 05/27/2024 - 10:19\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "fd6ad676-2815-4560-86aa-fcce40295c4d",
@@ -1151,19 +1383,23 @@ export const vaccineData: any = {
             "growth_period": 6491,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 14:08",
-            "updated_at": "Wed, 09/29/2021 - 17:46"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T14:08:02+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 14:08\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-04-22T08:53:50+02:00\" class=\"datetime\"\u003EMon, 04/22/2024 - 08:53\u003C/time\u003E\n",
+            "old_calendar": 1
         },
         {
             "uuid": "43ad98a2-2e89-4c2e-948e-9b9121634f11",
             "id": 56686,
             "type": "Vaccinations - Age Periods",
-            "title": "Имунизация против дифтерия, тетанус, коклюш, полиомиелит, хемофилус инфлуенце тип Б - втора доза",
-            "growth_period": 6481,
-            "pinned_article": 4896,
+            "title": "Имунизация против дифтерия, тетанус, коклюш, полиомиелит, хепатит Б, Хемофилус инфлуенце тип Б - II прием",
+            "growth_period": 161656,
+            "pinned_article": 64701,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 14:08",
-            "updated_at": "Wed, 09/15/2021 - 08:56"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T14:08:01+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 14:08\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-05-27T10:20:26+02:00\" class=\"datetime\"\u003EMon, 05/27/2024 - 10:20\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "03fe903e-45e4-4731-b077-3cbea3abe115",
@@ -1173,19 +1409,23 @@ export const vaccineData: any = {
             "growth_period": 6481,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 14:07",
-            "updated_at": "Wed, 09/29/2021 - 17:43"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T14:07:04+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 14:07\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-04-22T08:51:48+02:00\" class=\"datetime\"\u003EMon, 04/22/2024 - 08:51\u003C/time\u003E\n",
+            "old_calendar": 1
         },
         {
             "uuid": "8977491b-e49d-46b1-a454-223bcfbb4460",
             "id": 56676,
             "type": "Vaccinations - Age Periods",
             "title": "Имунизация против пневмококови инфекции (Стрептококус Пневмоние) - I прием",
-            "growth_period": 6476,
+            "growth_period": 159536,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 14:07",
-            "updated_at": "Wed, 09/15/2021 - 09:12"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T14:07:03+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 14:07\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-05-27T10:18:06+02:00\" class=\"datetime\"\u003EMon, 05/27/2024 - 10:18\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "bfd810b1-0d0a-4af0-930f-2bb2ac559066",
@@ -1195,19 +1435,23 @@ export const vaccineData: any = {
             "growth_period": 6476,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 14:05",
-            "updated_at": "Wed, 09/29/2021 - 17:22"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T14:05:36+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 14:05\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-04-22T08:46:57+02:00\" class=\"datetime\"\u003EMon, 04/22/2024 - 08:46\u003C/time\u003E\n",
+            "old_calendar": 1
         },
         {
             "uuid": "7d3691cc-b087-4fc0-b640-552637db6b1e",
             "id": 56671,
             "type": "Vaccinations - Age Periods",
-            "title": "Имунизация против дифтерия, тетанус, коклюш, полиомиелит, хемофилус инфлуенце тип Б - първа доза",
-            "growth_period": 6476,
-            "pinned_article": 4896,
+            "title": "Имунизация против дифтерия, тетанус, коклюш, полиомиелит, хепатит Б, Хемофилус инфлуенце тип Б - I прием",
+            "growth_period": 159536,
+            "pinned_article": 64701,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 14:05",
-            "updated_at": "Wed, 09/15/2021 - 08:55"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T14:05:36+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 14:05\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-05-27T10:21:02+02:00\" class=\"datetime\"\u003EMon, 05/27/2024 - 10:21\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "1d15a24c-6fb2-4fb4-9e74-28adcabff86d",
@@ -1217,8 +1461,10 @@ export const vaccineData: any = {
             "growth_period": 6466,
             "pinned_article": 4676,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 14:04",
-            "updated_at": "Sat, 08/28/2021 - 04:04"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T14:04:57+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 14:04\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "c3b2b2ae-1f27-448f-a3f8-995409f721ce",
@@ -1228,54 +1474,129 @@ export const vaccineData: any = {
             "growth_period": 6466,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 13:44",
-            "updated_at": "Tue, 10/05/2021 - 13:20"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T13:44:43+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 13:44\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         }
     ],
     "gr-el": [
         {
+            "uuid": "f5800e27-68b2-43d4-9689-2f6e69ae9e93",
+            "id": 58776,
+            "type": "Vaccinations - Age Periods",
+            "title": "κατά Ρότα ιού (RV5) - τρίτη δόση",
+            "growth_period": 6501,
+            "pinned_article": 58781,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2023-04-13T15:59:18+02:00\" class=\"datetime\"\u003EThu, 04/13/2023 - 15:59\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2023-04-13T15:59:43+02:00\" class=\"datetime\"\u003EThu, 04/13/2023 - 15:59\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "4a042122-fa42-4ee9-a3c4-f0908463244e",
+            "id": 59271,
+            "type": "Vaccinations - Age Periods",
+            "title": "κατά Ηπατίτιδας Α (HepA) – δύο δόσεις με διαφορά 6 μήνες",
+            "growth_period": 110011,
+            "pinned_article": 58661,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-22T15:47:49+02:00\" class=\"datetime\"\u003EFri, 10/22/2021 - 15:47\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2023-05-02T10:13:59+02:00\" class=\"datetime\"\u003ETue, 05/02/2023 - 10:13\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "2176fd99-2e0e-4f5f-a91e-1044c366b6ed",
+            "id": 59266,
+            "type": "Vaccinations - Age Periods",
+            "title": "κατά Πνευμονιόκοκκου συζευγμένο (PCV) - τρίτη δόση",
+            "growth_period": 6532,
+            "pinned_article": 4796,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-22T15:25:03+02:00\" class=\"datetime\"\u003EFri, 10/22/2021 - 15:25\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2023-04-12T16:57:58+02:00\" class=\"datetime\"\u003EWed, 04/12/2023 - 16:57\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "3af4a22e-cab7-4a42-a378-27d3ef97c4cf",
+            "id": 59261,
+            "type": "Vaccinations - Age Periods",
+            "title": "κατά Ρότα ιού (RV5) - δεύτερη δόση",
+            "growth_period": 6491,
+            "pinned_article": 58781,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-22T15:17:33+02:00\" class=\"datetime\"\u003EFri, 10/22/2021 - 15:17\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2023-04-18T10:24:17+02:00\" class=\"datetime\"\u003ETue, 04/18/2023 - 10:24\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "4c873437-0487-428e-b79f-64a19b1013db",
+            "id": 59256,
+            "type": "Vaccinations - Age Periods",
+            "title": "κατά Ρότα ιού (RV5) - πρώτη δόση",
+            "growth_period": 6476,
+            "pinned_article": 58781,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-22T15:12:50+02:00\" class=\"datetime\"\u003EFri, 10/22/2021 - 15:12\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2023-04-18T10:23:50+02:00\" class=\"datetime\"\u003ETue, 04/18/2023 - 10:23\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
             "uuid": "df463529-e9bf-43c0-b83d-8fc867e61066",
             "id": 59076,
             "type": "Vaccinations - Age Periods",
-            "title": "κατά Ηπατίτιδας Α (HepA)- πρώτη δόση",
-            "growth_period": 6550,
+            "title": "κατά Ηπατίτιδας Α (HepA)- δύο δόσεις με διαφορά 6 μήνες",
+            "growth_period": 110011,
             "pinned_article": 58661,
             "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 18:11",
-            "updated_at": "Wed, 10/06/2021 - 18:34"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T18:11:14+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 18:11\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2023-05-02T10:13:55+02:00\" class=\"datetime\"\u003ETue, 05/02/2023 - 10:13\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "b12a0626-b08b-4758-90e2-fd6e2b4c1ebc",
             "id": 59061,
             "type": "Vaccinations - Age Periods",
             "title": "κατά της Ανεμευλογιάς (VAR) - δεύτερη δόση",
-            "growth_period": 59326,
-            "pinned_article": 5071,
+            "growth_period": 135821,
+            "pinned_article": 58666,
             "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 18:07",
-            "updated_at": "Fri, 10/15/2021 - 13:29"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T18:07:38+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 18:07\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2023-04-12T17:29:49+02:00\" class=\"datetime\"\u003EWed, 04/12/2023 - 17:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "a7e6ad07-35d1-452c-9ed7-ea5bf6c134dd",
             "id": 59056,
             "type": "Vaccinations - Age Periods",
-            "title": "κατά Πνευμονιόκοκκου συζευγμένο (PCV)-τρίτη δόση",
+            "title": "κατά Πνευμονιόκοκκου συζευγμένο (PCV)-4η δόση *δεν χορηγείται με βάση το νέο Εθνικό Πρόγραμμα Εμβολιασμού 2023",
             "growth_period": 6532,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 18:05",
-            "updated_at": "Wed, 10/06/2021 - 18:07"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T18:05:31+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 18:05\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2023-05-09T17:03:13+02:00\" class=\"datetime\"\u003ETue, 05/09/2023 - 17:03\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "c3c9f7e4-3a1f-4d3a-b97e-7569e780de28",
             "id": 59051,
             "type": "Vaccinations - Age Periods",
             "title": "κατά της Ανεμευλογιάς (VAR) - πρώτη δόση",
-            "growth_period": 6533,
+            "growth_period": 6532,
             "pinned_article": 58666,
             "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 18:03",
-            "updated_at": "Fri, 10/15/2021 - 13:29"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T18:03:48+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 18:03\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2023-04-13T11:49:26+02:00\" class=\"datetime\"\u003EThu, 04/13/2023 - 11:49\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "fd094bf7-9223-4fc8-a287-4c6adf8d3d53",
@@ -1285,8 +1606,10 @@ export const vaccineData: any = {
             "growth_period": 6532,
             "pinned_article": 58671,
             "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 18:02",
-            "updated_at": "Wed, 10/06/2021 - 18:03"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T18:02:18+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 18:02\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "e95fa788-c84f-4b9b-8b0a-c61c06053632",
@@ -1296,41 +1619,62 @@ export const vaccineData: any = {
             "growth_period": 6501,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 17:55",
-            "updated_at": "Fri, 10/15/2021 - 01:54"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T17:55:31+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 17:55\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "50195f72-7c5f-4ebd-8d25-f2513fbe56a4",
-            "id": 57696,
+            "uuid": "a258ee4c-896c-46f4-be3c-f1f391416ec8",
+            "id": 57706,
             "type": "Vaccinations - Age Periods",
-            "title": "ΕΜΒΟΛΙΑ ΣΥΣΤΗΝΟΝΤΑΙ ΜΟΝΟ ΣΕ ΠΑΙΔΙΑ ΠΟΥ ΚΑΘΥΣΤΕΡΗΣΑΝ ΝΑ ΕΜΒΟΛΙΑΣΤΟΥΝ",
-            "growth_period": 59326,
-            "pinned_article": 0,
+            "title": "κατά Διφθερίτιδας, Τετάνου, ακυτταρικό Κοκκύτη (DtaP), Πολιομυελίτιδας αδρανοποιημένο (IPV) - πέμπτη δόση ",
+            "growth_period": 110011,
+            "pinned_article": 6891,
             "pinned_video_article": 0,
-            "created_at": "Wed, 08/11/2021 - 10:41",
-            "updated_at": "Wed, 09/22/2021 - 18:19"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-08-11T10:42:11+02:00\" class=\"datetime\"\u003EWed, 08/11/2021 - 10:42\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2023-04-18T10:31:13+02:00\" class=\"datetime\"\u003ETue, 04/18/2023 - 10:31\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "dc893467-7190-4eae-9678-6d46bbed494e",
+            "id": 57701,
+            "type": "Vaccinations - Age Periods",
+            "title": "κατά Ιλαράς, Παρωτίτιδας, Ερυθράς (MMR) – δεύτερη δόση ",
+            "growth_period": 135821,
+            "pinned_article": 5071,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-08-11T10:42:08+02:00\" class=\"datetime\"\u003EWed, 08/11/2021 - 10:42\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2023-04-12T17:28:02+02:00\" class=\"datetime\"\u003EWed, 04/12/2023 - 17:28\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "0acd26a0-2b22-4262-8035-33996f1f378a",
             "id": 56871,
             "type": "Vaccinations - Age Periods",
-            "title": "κατά Ηπατίτιδας Β (HepB), Διφθερίτιδας, Τετάνου, ακυτταρικό Κοκκύτη, (DtaP), Αιμόφιλου ινφλουέντζας τύπου b (Hib)- τέταρτη δόση, Πνευμονιόκοκκου συζευγμένο (PCV)-τρίτη δόση",
-            "growth_period": 59076,
+            "title": "κατα Διφθερίτιδας, Τετάνου, ακυτταρικό Κοκκύτη, (DTaP), Αιμόφιλου ινφλουέντζας τύπου b (Hib) - τέταρτη δόση",
+            "growth_period": 135811,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 16:00",
-            "updated_at": "Fri, 10/15/2021 - 01:55"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T16:00:59+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 16:00\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2023-04-18T10:35:13+02:00\" class=\"datetime\"\u003ETue, 04/18/2023 - 10:35\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "0a08ec47-ab3c-4c05-961e-fdc7c99cca04",
             "id": 56866,
             "type": "Vaccinations - Age Periods",
-            "title": "κατά Μηνιγγιτιδόκοκκου οροομάδας C συζευγμένο (MCC), Ιλαράς, Παρωτίτιδας, Ερυθράς (MMR), Ανεμευλογιάς (VAR)- πρώτη δόση",
-            "growth_period": 59076,
-            "pinned_article": 4796,
+            "title": "κατά Ιλαράς, Παρωτίτιδας, Ερυθράς (MMR) - πρώτη δόση",
+            "growth_period": 6532,
+            "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 15:59",
-            "updated_at": "Fri, 10/15/2021 - 01:56"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T15:59:28+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 15:59\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-01-17T12:11:58+01:00\" class=\"datetime\"\u003EMon, 01/17/2022 - 12:11\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "0fa64cbc-4377-4592-88eb-9582af967bfc",
@@ -1340,8 +1684,10 @@ export const vaccineData: any = {
             "growth_period": 6491,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 15:58",
-            "updated_at": "Fri, 10/15/2021 - 13:26"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T15:58:01+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 15:58\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "c4ef5611-f858-4220-8d8a-1dd8711b3bf4",
@@ -1351,19 +1697,23 @@ export const vaccineData: any = {
             "growth_period": 6491,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:42",
-            "updated_at": "Fri, 10/15/2021 - 13:27"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:42:43+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:42\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "a065f010-fc62-4cf1-8ee4-f36dc990dfa2",
             "id": 24036,
             "type": "Vaccinations - Age Periods",
-            "title": "κατά Ηπατίτιδας Β (HepB)- τρίτη δόση, Διφθερίτιδας, Τετάνου, ακυτταρικό Κοκκύτη, (DtaP), Αιμόφιλου ινφλουέντζας τύπου b (Hib), Πολιομυελίτιδας αδρανοποιημένο (IPV)- τρίτη δόση, ",
-            "growth_period": 6501,
+            "title": "κατά Ηπατίτιδας Β (HepB) – τρίτη δόση",
+            "growth_period": 135811,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:41",
-            "updated_at": "Fri, 10/15/2021 - 13:27"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:41:34+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:41\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2023-04-12T16:51:43+02:00\" class=\"datetime\"\u003EWed, 04/12/2023 - 16:51\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "9120d646-dc5c-40d9-8005-d3280d9c4624",
@@ -1373,8 +1723,10 @@ export const vaccineData: any = {
             "growth_period": 6476,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:40",
-            "updated_at": "Fri, 10/15/2021 - 01:55"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:40:33+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:40\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "38c6f1f8-9c74-40ea-8f94-57c5b33a5511",
@@ -1384,230 +1736,272 @@ export const vaccineData: any = {
             "growth_period": 6476,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:39",
-            "updated_at": "Fri, 10/15/2021 - 13:28"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:39:59+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:39\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "0f07e622-a862-4abe-abd0-c7b01ebc9e1d",
-            "id": 24016,
+            "uuid": "9a696a72-77b9-494b-a6c4-1e38384aaaac",
+            "id": 24021,
             "type": "Vaccinations - Age Periods",
-            "title": "κατά της φυματίωσης (BCG)",
-            "growth_period": 6466,
-            "pinned_article": 4676,
+            "title": "κατά της Ηπατίτιδας Β (HepB) – δεύτερη δόση",
+            "growth_period": 6491,
+            "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:39",
-            "updated_at": "Wed, 10/06/2021 - 17:54"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:39:30+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:39\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2023-04-18T10:36:51+02:00\" class=\"datetime\"\u003ETue, 04/18/2023 - 10:36\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "ba853c6c-cb6f-4c48-8d7e-9df4cb876ec2",
             "id": 24011,
             "type": "Vaccinations - Age Periods",
             "title": "κατά της Ηπατίτιδας Β (HepB) - πρώτη δόση",
-            "growth_period": 6466,
+            "growth_period": 6476,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:34",
-            "updated_at": "Wed, 10/06/2021 - 17:53"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:34:02+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:34\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2023-04-18T10:37:17+02:00\" class=\"datetime\"\u003ETue, 04/18/2023 - 10:37\u003C/time\u003E\n",
+            "old_calendar": 0
         }
     ],
     "kg-ky": [
         {
-            "uuid": "1b1cf2c5-2c82-438d-a313-c9c5b392019e",
-            "id": 24006,
+            "uuid": "497e8154-55dc-4bda-a225-26381ae34398",
+            "id": 24001,
             "type": "Vaccinations - Age Periods",
-            "title": "АКДС  Көк жөтөлгө, дифтерияга, селеймеге каршы",
+            "title": "АКДС Көк жөтөлгө, дифтерияга, селеймеге каршы",
             "growth_period": 6538,
-            "pinned_article": 58231,
+            "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:30",
-            "updated_at": "Wed, 10/06/2021 - 04:39"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T18:40:33+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 18:40\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T18:40:48+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 18:40\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "ac3b6671-3251-4884-a408-19cc72a3f2c4",
-            "id": 23906,
+            "uuid": "63f0e174-9247-45fb-85d6-e685dbbfb8ab",
+            "id": 23996,
             "type": "Vaccinations - Age Periods",
             "title": "КПК Кызылчага, паротитке, кызамыкка каршы",
             "growth_period": 6553,
             "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:00",
-            "updated_at": "Thu, 09/30/2021 - 12:54"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T18:40:05+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 18:40\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T18:40:14+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 18:40\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "0a26a755-4b9c-4e48-a89a-5bb5d87252f0",
-            "id": 23901,
+            "uuid": "5c490fbf-2e6f-4c05-8440-401445c869e7",
+            "id": 23991,
             "type": "Vaccinations - Age Periods",
-            "title": "АДС  Дифтерия, селеймеге каршы",
+            "title": "АДС Дифтерия, селеймеге каршы",
             "growth_period": 6553,
-            "pinned_article": 58231,
+            "pinned_article": 0,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:59",
-            "updated_at": "Thu, 09/30/2021 - 12:54"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T18:39:25+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 18:39\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T18:39:33+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 18:39\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "5e4f26d3-1bd2-4e9c-a024-192e1cb5fffb",
-            "id": 23896,
+            "uuid": "45b02051-0f7a-43fb-a14a-4ad94d0e728f",
+            "id": 23986,
             "type": "Vaccinations - Age Periods",
-            "title": "ПКВ - үчүнчү доза    Пневмококк инфекциясына каршы",
+            "title": "ПКВ - үчүнчү доза Пневмококк инфекциясына каршы",
             "growth_period": 6532,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:58",
-            "updated_at": "Thu, 09/30/2021 - 12:52"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T18:37:49+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 18:37\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T18:37:58+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 18:37\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "590f7f5e-b0d9-4ee2-975a-2d7f97182b5d",
-            "id": 23891,
+            "uuid": "69f08fef-18fb-4dba-8714-66612b20a121",
+            "id": 23981,
             "type": "Vaccinations - Age Periods",
-            "title": "КПК",
+            "title": "КПК - кызамык, паротит, кызамыкка каршы",
             "growth_period": 6532,
             "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:58",
-            "updated_at": "Thu, 09/30/2021 - 12:51"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T16:57:04+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 16:57\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T17:04:01+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 17:04\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "3598ecfe-58e8-43ea-a577-c0e7be539da2",
-            "id": 23886,
+            "uuid": "fce57a41-bccd-49ce-8fb2-d0a3fe4bc544",
+            "id": 23976,
             "type": "Vaccinations - Age Periods",
             "title": "ПБ Ротавирус инфекциясына каршы",
             "growth_period": 6496,
-            "pinned_article": 58266,
+            "pinned_article": 58271,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:57",
-            "updated_at": "Thu, 09/30/2021 - 12:51"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T16:53:44+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 16:53\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T16:53:51+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 16:53\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "cba367d8-8527-4b8f-8d70-2051fcf30889",
-            "id": 23881,
+            "uuid": "41a6caa7-c8e8-4b9d-ba93-6d78ec3d9f15",
+            "id": 23971,
             "type": "Vaccinations - Age Periods",
             "title": "ОПВ жана ИПВ Полиомиелитке каршы",
             "growth_period": 6496,
-            "pinned_article": 58261,
+            "pinned_article": 58241,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:57",
-            "updated_at": "Thu, 09/30/2021 - 12:50"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T16:49:30+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 16:49\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T16:53:30+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 16:53\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "aa9400ec-d25c-4e09-a4b6-7015e546245f",
-            "id": 23876,
+            "uuid": "1a5112e5-30bb-404b-acf8-ba0eff44bd1e",
+            "id": 23966,
             "type": "Vaccinations - Age Periods",
-            "title": "ПКВ - экинчи доза Пневмококк инфекциясына каршы",
+            "title": "КПК Кызылчага, паротитке, кызамыкка каршы",
             "growth_period": 6496,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:56",
-            "updated_at": "Thu, 09/30/2021 - 12:49"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T16:48:53+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 16:48\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T16:49:02+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 16:49\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "0c508738-1da7-444d-9dbc-272d991ed317",
-            "id": 23871,
+            "uuid": "277bda8b-affa-47a6-b8cb-ff961d0195de",
+            "id": 23961,
             "type": "Vaccinations - Age Periods",
-            "title": "АКДС - ВГВ - ХИБ (пентавакцина) - үчүнчү доза  Көк жөтөлгө, дифтерияга, селеймеге, вирустук гепатит В,  В түрүндөгү гемофилдик инфекцияга каршы",
+            "title": "АКДС - ВГВ - ХИБ (пентавакцина) - үчүнчү доза Көк жөтөлгө, дифтерияга, селеймеге, вирустук гепатит В, В түрүндөгү гемофилдик инфекцияга каршы",
             "growth_period": 6496,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:56",
-            "updated_at": "Thu, 09/30/2021 - 12:47"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T16:47:57+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 16:47\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T16:48:35+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 16:48\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "589672a2-4e14-49b0-94d5-36078deacb68",
-            "id": 23866,
+            "uuid": "2db2f77c-752e-4a20-b00d-4323e28261c4",
+            "id": 23956,
             "type": "Vaccinations - Age Periods",
-            "title": "ПБ  Ротавирус инфекциясына каршы",
+            "title": "ПБ Ротавирус инфекциясына каршы",
             "growth_period": 6486,
-            "pinned_article": 58266,
+            "pinned_article": 58271,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:52",
-            "updated_at": "Thu, 09/30/2021 - 12:46"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T16:44:54+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 16:44\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T16:45:02+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 16:45\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "75c0a1d2-5a50-42cd-b48e-679c7b6a3a37",
-            "id": 23861,
+            "uuid": "2342c9a2-85fc-4332-ba92-25df812be809",
+            "id": 23951,
             "type": "Vaccinations - Age Periods",
-            "title": "ОПВ жана ИПВ  Полиомиелитке каршы",
+            "title": "ОПВ жана ИПВ Полиомиелитке каршы",
             "growth_period": 6486,
-            "pinned_article": 58261,
+            "pinned_article": 58241,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:52",
-            "updated_at": "Thu, 09/30/2021 - 12:45"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T16:44:29+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 16:44\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T16:44:37+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 16:44\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "2327486f-9790-49c0-8d09-1dabc72fdfd4",
-            "id": 23856,
+            "uuid": "f20edefd-5d71-4659-885c-7388e68b1577",
+            "id": 23946,
             "type": "Vaccinations - Age Periods",
-            "title": "АКДС - ВГВ - ХИБ (пентавакцина) - экинчи доза  Көк жөтөлгө, дифтерияга, селеймеге, вирустук гепатит В, В түрүндөгү гемофилдик инфекцияга каршы",
+            "title": "АКДС - ВГВ - ХИБ (пентавакцина) - экинчи доза Көк жөтөлгө, дифтерияга, селеймеге, вирустук гепатит В, В түрүндөгү гемофилдик инфекцияга каршы",
             "growth_period": 6486,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:51",
-            "updated_at": "Thu, 09/30/2021 - 12:45"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T16:43:12+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 16:43\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T16:43:20+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 16:43\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "c726bae4-1360-4a1d-a2ed-7cc320c17a40",
-            "id": 23851,
+            "uuid": "9480e55a-cd76-4db6-b3ae-359f695ba6e7",
+            "id": 23936,
             "type": "Vaccinations - Age Periods",
-            "title": "ПБ  Ротавирус инфекциясына каршы",
+            "title": "ПБ Ротавирус инфекциясына каршы",
             "growth_period": 6476,
-            "pinned_article": 58266,
+            "pinned_article": 58271,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:50",
-            "updated_at": "Thu, 09/30/2021 - 12:44"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T16:42:42+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 16:42\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T16:42:50+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 16:42\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "f781b807-86c1-42cc-9063-8bbb082308a5",
-            "id": 23841,
+            "uuid": "635eeec7-1456-4676-b50e-eb70d664ef8e",
+            "id": 23931,
             "type": "Vaccinations - Age Periods",
-            "title": "ОПВ  Полиомиелитке каршы",
+            "title": "ОПВ Полиомиелитке каршы",
             "growth_period": 6476,
-            "pinned_article": 58261,
+            "pinned_article": 58241,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:48",
-            "updated_at": "Thu, 09/30/2021 - 12:44"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T16:42:00+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 16:42\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T16:42:07+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 16:42\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "cd01abe1-62d7-4aa2-92f9-99b79569e361",
-            "id": 23836,
+            "uuid": "fdb341aa-bf09-426c-ad02-44d935aaecc4",
+            "id": 23926,
             "type": "Vaccinations - Age Periods",
-            "title": "ПКВ - биринчи доза  Пневмококк инфекциясына каршы",
+            "title": "ПКВ - биринчи доза Пневмококк инфекциясына каршы",
             "growth_period": 6476,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:48",
-            "updated_at": "Thu, 09/30/2021 - 12:43"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T16:41:31+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 16:41\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T16:41:39+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 16:41\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "8645004a-70f9-468c-a1dc-3e226f575cc4",
-            "id": 23831,
+            "uuid": "1952abd6-4b64-4f66-bfb9-05e727fb55fa",
+            "id": 23921,
             "type": "Vaccinations - Age Periods",
-            "title": "АКДС - ВГВ - ХИБ (пентавакцина) - биринчи доза   Көк жөтөлгө, дифтерияга, селеймеге, вирустук гепатит В, В түрүндөгү гемофилдик инфекцияга каршы",
+            "title": "АКДС - ВГВ - ХИБ (пентавакцина) - биринчи доза Көк жөтөлгө, дифтерияга, селеймеге, вирустук гепатит В, В түрүндөгү гемофилдик инфекцияга каршы",
             "growth_period": 6476,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:46",
-            "updated_at": "Thu, 09/30/2021 - 12:42"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T16:40:54+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 16:40\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T16:41:25+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 16:41\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "ef12390a-1846-4401-aae7-29387b9044c5",
-            "id": 23826,
+            "uuid": "4002da22-a25f-4323-9a9f-0a17a0507daf",
+            "id": 23916,
             "type": "Vaccinations - Age Periods",
-            "title": "БЦЖ  Кургак учукка каршы",
+            "title": "БЦЖ Кургак учукка каршы",
             "growth_period": 6466,
             "pinned_article": 4676,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:46",
-            "updated_at": "Thu, 09/30/2021 - 12:42"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T16:40:28+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 16:40\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T16:40:35+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 16:40\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "a9322d4a-0f4c-470c-af20-3e87e702538c",
-            "id": 23821,
+            "uuid": "fb77347c-b32f-4b55-ad17-56bef1e5e8f6",
+            "id": 23911,
             "type": "Vaccinations - Age Periods",
-            "title": "ВГВ - биринчи доза  вирустук В гепатитине  каршы",
+            "title": "ВГВ - биринчи доза вирустук В гепатитине каршы",
             "growth_period": 6466,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:45",
-            "updated_at": "Thu, 09/30/2021 - 12:41"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T16:40:05+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 16:40\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T16:40:14+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 16:40\u003C/time\u003E\n",
+            "old_calendar": 0
         }
     ],
     "kg-ru": [
@@ -1619,8 +2013,10 @@ export const vaccineData: any = {
             "growth_period": 6538,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:29",
-            "updated_at": "Thu, 10/07/2021 - 16:25"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:29:16+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:29\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "63f0e174-9247-45fb-85d6-e685dbbfb8ab",
@@ -1630,8 +2026,10 @@ export const vaccineData: any = {
             "growth_period": 6553,
             "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:28",
-            "updated_at": "Thu, 10/07/2021 - 16:16"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:28:31+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:28\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "5c490fbf-2e6f-4c05-8440-401445c869e7",
@@ -1641,8 +2039,10 @@ export const vaccineData: any = {
             "growth_period": 6553,
             "pinned_article": 0,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:27",
-            "updated_at": "Thu, 10/07/2021 - 16:16"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:27:47+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:27\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "45b02051-0f7a-43fb-a14a-4ad94d0e728f",
@@ -1652,8 +2052,10 @@ export const vaccineData: any = {
             "growth_period": 6532,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:27",
-            "updated_at": "Thu, 10/07/2021 - 16:16"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:27:10+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:27\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "69f08fef-18fb-4dba-8714-66612b20a121",
@@ -1663,8 +2065,10 @@ export const vaccineData: any = {
             "growth_period": 6532,
             "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:26",
-            "updated_at": "Thu, 10/07/2021 - 16:17"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:26:26+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:26\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "fce57a41-bccd-49ce-8fb2-d0a3fe4bc544",
@@ -1674,8 +2078,10 @@ export const vaccineData: any = {
             "growth_period": 6496,
             "pinned_article": 58271,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:25",
-            "updated_at": "Thu, 10/07/2021 - 16:24"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:25:53+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:25\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "41a6caa7-c8e8-4b9d-ba93-6d78ec3d9f15",
@@ -1685,8 +2091,10 @@ export const vaccineData: any = {
             "growth_period": 6496,
             "pinned_article": 58241,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:25",
-            "updated_at": "Thu, 10/07/2021 - 16:24"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:25:23+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:25\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "1a5112e5-30bb-404b-acf8-ba0eff44bd1e",
@@ -1696,8 +2104,10 @@ export const vaccineData: any = {
             "growth_period": 6496,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:24",
-            "updated_at": "Thu, 10/07/2021 - 16:24"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:24:27+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:24\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "277bda8b-affa-47a6-b8cb-ff961d0195de",
@@ -1707,8 +2117,10 @@ export const vaccineData: any = {
             "growth_period": 6496,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:23",
-            "updated_at": "Thu, 10/07/2021 - 16:21"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:23:07+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:23\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "2db2f77c-752e-4a20-b00d-4323e28261c4",
@@ -1718,8 +2130,10 @@ export const vaccineData: any = {
             "growth_period": 6486,
             "pinned_article": 58271,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:22",
-            "updated_at": "Thu, 10/07/2021 - 16:23"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:22:41+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:22\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "2342c9a2-85fc-4332-ba92-25df812be809",
@@ -1729,8 +2143,10 @@ export const vaccineData: any = {
             "growth_period": 6486,
             "pinned_article": 58241,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:22",
-            "updated_at": "Thu, 10/07/2021 - 16:23"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:22:13+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:22\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "f20edefd-5d71-4659-885c-7388e68b1577",
@@ -1740,8 +2156,10 @@ export const vaccineData: any = {
             "growth_period": 6486,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:21",
-            "updated_at": "Thu, 10/07/2021 - 16:21"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:21:22+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:21\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "9480e55a-cd76-4db6-b3ae-359f695ba6e7",
@@ -1751,8 +2169,10 @@ export const vaccineData: any = {
             "growth_period": 6476,
             "pinned_article": 58271,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:20",
-            "updated_at": "Thu, 10/07/2021 - 16:23"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:20:15+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:20\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "635eeec7-1456-4676-b50e-eb70d664ef8e",
@@ -1762,8 +2182,10 @@ export const vaccineData: any = {
             "growth_period": 6476,
             "pinned_article": 58241,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:19",
-            "updated_at": "Thu, 10/07/2021 - 16:23"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:19:46+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:19\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "fdb341aa-bf09-426c-ad02-44d935aaecc4",
@@ -1773,8 +2195,10 @@ export const vaccineData: any = {
             "growth_period": 6476,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:19",
-            "updated_at": "Thu, 10/07/2021 - 16:21"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:19:16+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:19\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "1952abd6-4b64-4f66-bfb9-05e727fb55fa",
@@ -1784,8 +2208,10 @@ export const vaccineData: any = {
             "growth_period": 6476,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:18",
-            "updated_at": "Thu, 10/07/2021 - 16:22"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:18:25+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:18\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "4002da22-a25f-4323-9a9f-0a17a0507daf",
@@ -1795,8 +2221,10 @@ export const vaccineData: any = {
             "growth_period": 6466,
             "pinned_article": 4676,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:17",
-            "updated_at": "Thu, 10/07/2021 - 16:22"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:17:52+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:17\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "fb77347c-b32f-4b55-ad17-56bef1e5e8f6",
@@ -1806,67 +2234,456 @@ export const vaccineData: any = {
             "growth_period": 6466,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:00",
-            "updated_at": "Thu, 10/07/2021 - 16:22"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:00:50+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:00\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         }
     ],
     "md-ro": [
         {
-            "uuid": "6b016c1c-64fa-4e47-adbd-93e0a7255e65",
-            "id": 56261,
+            "uuid": "c60ceef6-eeea-4407-9998-6b3cab82367a",
+            "id": 62466,
             "type": "Vaccinations - Age Periods",
-            "title": "against tuberculosis",
-            "growth_period": 6466,
-            "pinned_article": 4676,
+            "title": "contra poliomielitei (oral, VPO) - a doua revaccinare",
+            "growth_period": 59056,
+            "pinned_article": 0,
             "pinned_video_article": 0,
-            "created_at": "Wed, 04/27/2022 - 16:40",
-            "updated_at": "Wed, 04/27/2022 - 16:44"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-10T15:04:29+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 15:04\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-10T15:05:07+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 15:05\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "2d21c5a1-8790-4e31-9c7b-8f34f331aaa5",
+            "id": 62461,
+            "type": "Vaccinations - Age Periods",
+            "title": "contra difteriei și tetanosului (DT) - a doua revaccinare",
+            "growth_period": 59056,
+            "pinned_article": 0,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-10T15:03:25+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 15:03\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-10T15:04:10+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 15:04\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "faa8f615-4b1a-4769-a408-745904ddebe3",
+            "id": 62456,
+            "type": "Vaccinations - Age Periods",
+            "title": "contra bolilor provocate de pneumococ (PC) - a treia doză",
+            "growth_period": 6532,
+            "pinned_article": 0,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-10T15:01:37+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 15:01\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-10T15:02:32+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 15:02\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "126f0f4c-abf5-4fbd-bcee-0ab681469a27",
+            "id": 62451,
+            "type": "Vaccinations - Age Periods",
+            "title": "contra poliomielitei (inactivat, VPI) - a doua doză",
+            "growth_period": 135081,
+            "pinned_article": 0,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-10T14:59:33+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 14:59\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-24T14:19:02+02:00\" class=\"datetime\"\u003ETue, 05/24/2022 - 14:19\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "6d379074-03d0-44f5-87b1-9cee7ddc1a79",
+            "id": 62446,
+            "type": "Vaccinations - Age Periods",
+            "title": "contra poliomielitei (oral, VPO) - revaccinare",
+            "growth_period": 135081,
+            "pinned_article": 0,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-10T14:58:27+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 14:58\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-24T14:17:40+02:00\" class=\"datetime\"\u003ETue, 05/24/2022 - 14:17\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "0d681d06-1377-45ee-ba6d-69cb622adf40",
+            "id": 62441,
+            "type": "Vaccinations - Age Periods",
+            "title": "contra difteriei, tetanosului, tusei convulsive (DTP) - revaccinare",
+            "growth_period": 135081,
+            "pinned_article": 0,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-10T14:57:00+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 14:57\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-24T14:18:31+02:00\" class=\"datetime\"\u003ETue, 05/24/2022 - 14:18\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "c9881377-7de3-4319-8381-d867f0025adb",
+            "id": 62436,
+            "type": "Vaccinations - Age Periods",
+            "title": "contra rujeolei, oreionului și rubeolei (ROR) - revaccinare",
+            "growth_period": 59056,
+            "pinned_article": 5071,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-10T14:50:22+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 14:50\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-10T14:51:46+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 14:51\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "3e134daf-9f76-4190-bfc8-b02896c111d4",
+            "id": 23261,
+            "type": "Vaccinations - Age Periods",
+            "title": "contra rujeolei, oreionului și rubeolei (ROR) - prima doză",
+            "growth_period": 6532,
+            "pinned_article": 5071,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-10T14:47:02+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 14:47\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-10T14:47:51+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 14:47\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "d8c0d84b-8a26-4471-8357-16ebfc21496a",
+            "id": 62431,
+            "type": "Vaccinations - Age Periods",
+            "title": "contra poliomielitei (inactivat, VPI) - prima doză",
+            "growth_period": 6501,
+            "pinned_article": 0,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-10T14:44:24+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 14:44\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-10T14:45:21+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 14:45\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "936cefec-2653-4f71-8a65-2b4a3a3c3adc",
+            "id": 62426,
+            "type": "Vaccinations - Age Periods",
+            "title": "contra poliomielitei (oral, VPO) - a treia doză",
+            "growth_period": 6501,
+            "pinned_article": 0,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-10T14:43:23+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 14:43\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-10T14:44:04+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 14:44\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "9608f07a-1293-4d12-b75f-76c430dc3d82",
+            "id": 62421,
+            "type": "Vaccinations - Age Periods",
+            "title": "contra poliomielitic (oral, VPO)",
+            "growth_period": 6491,
+            "pinned_article": 0,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-10T14:39:20+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 14:39\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-10T14:39:48+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 14:39\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "a2497cf8-d485-43bf-9956-ba9aa88837c4",
+            "id": 62416,
+            "type": "Vaccinations - Age Periods",
+            "title": "contra poliomielitei (oral, VPO) - prima doză",
+            "growth_period": 6476,
+            "pinned_article": 0,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-10T14:38:09+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 14:38\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-10T14:38:57+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 14:38\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "f1f1ded9-3afc-4381-b5e4-e33d4a56f6fa",
+            "id": 62411,
+            "type": "Vaccinations - Age Periods",
+            "title": "contra difteriei, tetanosului, tusei convulsive și a bolilor provocate de Haemophilus influenzae tip b (a treia doză) și hepatitei B (a patra doză)",
+            "growth_period": 6501,
+            "pinned_article": 0,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-10T14:37:07+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 14:37\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-10T14:37:22+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 14:37\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "fcd3abfe-f1fa-498d-a9da-29568e400912",
+            "id": 62406,
+            "type": "Vaccinations - Age Periods",
+            "title": "contra difteriei, tetanosului, tusei convulsive și a bolilor provocate de Haemophilus influenzae tip b (a doua doză) și hepatitei B (a treia doză)",
+            "growth_period": 6491,
+            "pinned_article": 0,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-10T14:35:46+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 14:35\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-10T14:36:26+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 14:36\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "12b6bc41-ae47-449d-b281-14e96c799e15",
+            "id": 62401,
+            "type": "Vaccinations - Age Periods",
+            "title": "contra infecției cu rotavirus (RV) - a doua doză",
+            "growth_period": 6491,
+            "pinned_article": 58781,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-10T14:33:35+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 14:33\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-10T14:35:08+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 14:35\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "b3dff742-ad7c-456c-812a-6b8aa327d1f0",
+            "id": 62396,
+            "type": "Vaccinations - Age Periods",
+            "title": "contra bolilor provocate de pneumococ (PC) - a doua doză",
+            "growth_period": 6491,
+            "pinned_article": 4796,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-10T14:29:34+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 14:29\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-10T14:32:48+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 14:32\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "eb6e781d-a465-4e0f-97e5-f6c82f21d576",
+            "id": 56276,
+            "type": "Vaccinations - Age Periods",
+            "title": "contra bolilor provocate de pneumococ (PC) - prima doză",
+            "growth_period": 6476,
+            "pinned_article": 4796,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-10T14:27:33+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 14:27\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-10T15:11:51+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 15:11\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "c3bf893b-7625-40a1-b0d1-9adf3990316d",
+            "id": 62391,
+            "type": "Vaccinations - Age Periods",
+            "title": "contra difteriei, tetanosului, tusei convulsive și a bolilor provocate de Haemophilus influenzae tip b (prima doză) și hepatitei B (a doua doză)",
+            "growth_period": 6476,
+            "pinned_article": 0,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-10T14:19:55+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 14:19\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-10T14:20:30+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 14:20\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "9f436c3d-f853-434f-924b-a82e78a25850",
+            "id": 56256,
+            "type": "Vaccinations - Age Periods",
+            "title": "contra hepatitei B (HepB)",
+            "growth_period": 6466,
+            "pinned_article": 4661,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-10T12:44:26+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 12:44\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-10T14:14:14+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 14:14\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "943d883c-5edc-49af-9226-6481bc63c8aa",
             "id": 58766,
             "type": "Vaccinations - Age Periods",
-            "title": "against rotavirus – the first dose",
+            "title": "contra infecției cu rotavirus (RV) - prima doză",
             "growth_period": 6476,
             "pinned_article": 58781,
             "pinned_video_article": 0,
-            "created_at": "Wed, 04/27/2022 - 16:40",
-            "updated_at": "Wed, 04/27/2022 - 16:44"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-04-27T13:10:09+02:00\" class=\"datetime\"\u003EWed, 04/27/2022 - 13:10\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-10T14:23:43+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 14:23\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "a16b5b86-446e-4823-bdd9-778da8165752",
-            "id": 58771,
+            "uuid": "6b016c1c-64fa-4e47-adbd-93e0a7255e65",
+            "id": 56261,
             "type": "Vaccinations - Age Periods",
-            "title": "against rotavirus – the second dose",
-            "growth_period": 6486,
-            "pinned_article": 58781,
+            "title": "contra tuberculozei (BCG)",
+            "growth_period": 6466,
+            "pinned_article": 4676,
             "pinned_video_article": 0,
-            "created_at": "Wed, 04/27/2022 - 16:40",
-            "updated_at": "Wed, 04/27/2022 - 16:44"
-        },
-        {
-            "uuid": "f5800e27-68b2-43d4-9689-2f6e69ae9e93",
-            "id": 58776,
-            "type": "Vaccinations - Age Periods",
-            "title": "against rotavirus – the third dose",
-            "growth_period": 6501,
-            "pinned_article": 58781,
-            "pinned_video_article": 0,
-            "created_at": "Wed, 04/27/2022 - 16:40",
-            "updated_at": "Wed, 04/27/2022 - 16:44"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-04-27T13:10:09+02:00\" class=\"datetime\"\u003EWed, 04/27/2022 - 13:10\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-10T13:00:30+02:00\" class=\"datetime\"\u003ETue, 05/10/2022 - 13:00\u003C/time\u003E\n",
+            "old_calendar": 0
         }
     ],
     "me-cnr": [
         {
+            "uuid": "6c0a03d1-3024-4c1c-902b-7d5efbf08337",
+            "id": 64691,
+            "type": "Vaccinations - Age Periods",
+            "title": "Vakcina protiv malih boginja, zaušaka i rubele – prva doza",
+            "growth_period": 6532,
+            "pinned_article": 5071,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2024-03-11T11:20:06+01:00\" class=\"datetime\"\u003EMon, 03/11/2024 - 11:20\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-03-11T11:20:50+01:00\" class=\"datetime\"\u003EMon, 03/11/2024 - 11:20\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "1a5f427d-801f-473c-9f80-2d06aba654b3",
+            "id": 64686,
+            "type": "Vaccinations - Age Periods",
+            "title": "Ako je Vaše dijete rođeno 2024. godine i kasnije – vakcina protiv oboljenja koje izaziva streptokok pneumonije (pneumokok) – treća doza",
+            "growth_period": 6532,
+            "pinned_article": 4796,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2024-03-11T11:09:47+01:00\" class=\"datetime\"\u003EMon, 03/11/2024 - 11:09\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-03-11T11:19:54+01:00\" class=\"datetime\"\u003EMon, 03/11/2024 - 11:19\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "c282d84a-ce76-4a1b-9336-1663fdc9a505",
+            "id": 64681,
+            "type": "Vaccinations - Age Periods",
+            "title": "Ako je Vaše dijete rođeno 2024. godine i kasnije – vakcina protiv oboljenja koje izaziva streptokok pneumonije (pneumokok) – druga doza (pročitajte više o ovoj vakcini).",
+            "growth_period": 6496,
+            "pinned_article": 4796,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2024-03-11T11:08:33+01:00\" class=\"datetime\"\u003EMon, 03/11/2024 - 11:08\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-03-11T11:09:02+01:00\" class=\"datetime\"\u003EMon, 03/11/2024 - 11:09\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "dd90226a-f8db-47cd-9d64-d0d727c3b1d2",
+            "id": 64676,
+            "type": "Vaccinations - Age Periods",
+            "title": "Ako je Vaše dijete rođeno 2024. godine i kasnije – vakcina protiv oboljenja koje izaziva streptokok pneumonije (pneumokok) – prva doza (pročitajte više o ovoj vakcini). ",
+            "growth_period": 6481,
+            "pinned_article": 4796,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2024-03-11T11:04:25+01:00\" class=\"datetime\"\u003EMon, 03/11/2024 - 11:04\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-03-11T11:08:09+01:00\" class=\"datetime\"\u003EMon, 03/11/2024 - 11:08\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "f2b819a7-3e17-4b8c-83b0-e1578e12c675",
+            "id": 64546,
+            "type": "Vaccinations - Age Periods",
+            "title": "protiv difterije, tetanusa, velikog kašlja, dječje paralize",
+            "growth_period": 59016,
+            "pinned_article": 64501,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2024-01-12T12:46:59+01:00\" class=\"datetime\"\u003EFri, 01/12/2024 - 12:46\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-01-12T14:19:16+01:00\" class=\"datetime\"\u003EFri, 01/12/2024 - 14:19\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "0d52e51d-0677-4704-8fee-7f68968a5900",
+            "id": 64541,
+            "type": "Vaccinations - Age Periods",
+            "title": "Ako je Vaše dijete rođeno 2023. godine i kasnije, protiv difterije, tetanusa, velikog kašlja, dječje paralize, bolesti izazvanim bakterijom Hemophilus influenzae tip b i Hepatitisa B - treća doza",
+            "growth_period": 6560,
+            "pinned_article": 64486,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2024-01-12T12:43:08+01:00\" class=\"datetime\"\u003EFri, 01/12/2024 - 12:43\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-01-12T12:43:28+01:00\" class=\"datetime\"\u003EFri, 01/12/2024 - 12:43\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "9410a1ba-b5ff-40b3-90e0-a4bf7a5946a8",
+            "id": 64536,
+            "type": "Vaccinations - Age Periods",
+            "title": "Ako je Vaše dijete rođeno 2023. godine i kasnije, nije predviđeno da primi vakcinu u ovom uzrastu (izuzev u slučaju nadoknađivanja propuštenih doza). Vaše dijete će primiti treću dozu vakcine protiv Hepatitisa B u uzrastu od 18 mjeseci",
+            "growth_period": 6516,
+            "pinned_article": 0,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2024-01-12T12:37:08+01:00\" class=\"datetime\"\u003EFri, 01/12/2024 - 12:37\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-01-12T12:39:51+01:00\" class=\"datetime\"\u003EFri, 01/12/2024 - 12:39\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "9d71cda7-2e52-4652-bad6-905365ae4fec",
+            "id": 64531,
+            "type": "Vaccinations - Age Periods",
+            "title": "Ako je Vaše dijete rođeno 2023. godine i kasnije, protiv difterije, tetanusa, velikog kašlja, dječje paralize, bolesti izazvanim bakterijom Hemophilus influenzae tip b i Hepatitisa B - druga doza",
+            "growth_period": 6491,
+            "pinned_article": 64486,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2024-01-12T12:33:00+01:00\" class=\"datetime\"\u003EFri, 01/12/2024 - 12:33\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-01-12T12:33:37+01:00\" class=\"datetime\"\u003EFri, 01/12/2024 - 12:33\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "c12ddd34-1f53-4283-89c6-303ffe1b1e32",
+            "id": 64526,
+            "type": "Vaccinations - Age Periods",
+            "title": "Ako je Vaše dijete rođeno prije 2023. godine, protiv Hepatitisa B - druga doza",
+            "growth_period": 6491,
+            "pinned_article": 4661,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2024-01-12T12:32:06+01:00\" class=\"datetime\"\u003EFri, 01/12/2024 - 12:32\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-01-12T13:13:47+01:00\" class=\"datetime\"\u003EFri, 01/12/2024 - 13:13\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "3a7e4f76-7739-447d-a783-7cbf78ba34eb",
+            "id": 64521,
+            "type": "Vaccinations - Age Periods",
+            "title": "Ako je Vaše dijete rođeno 2023. godine i kasnije, protiv difterije, tetanusa, velikog kašlja, dječje paralize, bolesti izazvanim bakterijom Hemophilus influenzae tip b i Hepatitisa B - prva doza",
+            "growth_period": 6476,
+            "pinned_article": 64486,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2024-01-12T12:27:15+01:00\" class=\"datetime\"\u003EFri, 01/12/2024 - 12:27\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-01-12T12:30:25+01:00\" class=\"datetime\"\u003EFri, 01/12/2024 - 12:30\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "15837abb-3025-4c55-8d8c-7cc417039165",
+            "id": 64516,
+            "type": "Vaccinations - Age Periods",
+            "title": "Ako je Vaše dijete rođeno prije 2023. godine, protiv Hepatitisa B - prva doza",
+            "growth_period": 6476,
+            "pinned_article": 4661,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2024-01-12T12:24:43+01:00\" class=\"datetime\"\u003EFri, 01/12/2024 - 12:24\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-01-12T13:14:55+01:00\" class=\"datetime\"\u003EFri, 01/12/2024 - 13:14\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "56ea0cf6-af34-4284-bf9b-492c5374655f",
+            "id": 64511,
+            "type": "Vaccinations - Age Periods",
+            "title": "Vakcina protiv difterije, tetanusa, pertusisa i poliomijelitisa (dječije paralize)",
+            "growth_period": 59016,
+            "pinned_article": 64501,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2024-01-12T12:07:29+01:00\" class=\"datetime\"\u003EFri, 01/12/2024 - 12:07\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-01-12T21:57:03+01:00\" class=\"datetime\"\u003EFri, 01/12/2024 - 21:57\u003C/time\u003E\n",
+            "old_calendar": 1
+        },
+        {
             "uuid": "7b26917b-4551-4e28-858b-c2abc883c560",
             "id": 57121,
             "type": "Vaccinations - Age Periods",
-            "title": "protiv dječje paralize - oralna polio vakcina (bOPV) druga revakcinacija / prva OPV doza",
+            "title": "Ako je Vaše dijete rođeno prije 2023. godine, protiv dječje paralize - oralna polio vakcina (bOPV) druga revakcinacija / prva OPV doza",
             "growth_period": 59016,
-            "pinned_article": 58616,
+            "pinned_article": 0,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 18:31",
-            "updated_at": "Wed, 10/06/2021 - 10:56"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T18:31:36+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 18:31\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-01-12T14:14:47+01:00\" class=\"datetime\"\u003EFri, 01/12/2024 - 14:14\u003C/time\u003E\n",
+            "old_calendar": 1
         },
         {
             "uuid": "84d007b1-d16d-4122-a06f-6658915a7f42",
@@ -1876,8 +2693,10 @@ export const vaccineData: any = {
             "growth_period": 59016,
             "pinned_article": 58646,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 18:30",
-            "updated_at": "Wed, 10/06/2021 - 10:58"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T18:30:32+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 18:30\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-01-12T14:15:44+01:00\" class=\"datetime\"\u003EFri, 01/12/2024 - 14:15\u003C/time\u003E\n",
+            "old_calendar": 1
         },
         {
             "uuid": "c0282b74-619d-49af-8308-299674024a11",
@@ -1887,41 +2706,49 @@ export const vaccineData: any = {
             "growth_period": 59016,
             "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 18:28",
-            "updated_at": "Sat, 08/28/2021 - 04:10"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T18:28:39+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 18:28\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "648e7f1c-72f6-41b1-9b86-53fd08b2f46a",
             "id": 24096,
             "type": "Vaccinations - Age Periods",
-            "title": "protiv Hepatitisa B - treća doza",
+            "title": "Ako je Vaše dijete rođeno prije 2023. godine, protiv Hepatitisa B - treća doza",
             "growth_period": 6516,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:54",
-            "updated_at": "Sat, 08/28/2021 - 04:10"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:54:40+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:54\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-01-12T12:35:46+01:00\" class=\"datetime\"\u003EFri, 01/12/2024 - 12:35\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "bb955a24-419b-4d7f-97de-efdd39f7d711",
             "id": 24091,
             "type": "Vaccinations - Age Periods",
-            "title": "protiv difterije, tetanusa, velikog kašlja, dječje paralize, bolesti izazvanim bakterijom Hemophilus influenzae tip b - prva revakcinacija",
+            "title": "Ako je Vaše dijete rođeno prije 2023. godine, protiv difterije, tetanusa, velikog kašlja, dječje paralize, bolesti izazvanim bakterijom Hemophilus influenzae tip b - prva revakcinacija",
             "growth_period": 6560,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:54",
-            "updated_at": "Sat, 08/28/2021 - 04:10"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:54:06+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:54\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-01-12T12:43:02+01:00\" class=\"datetime\"\u003EFri, 01/12/2024 - 12:43\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "790b2daa-8c86-4fdc-8923-8f2512979e2b",
             "id": 24086,
             "type": "Vaccinations - Age Periods",
-            "title": "protiv malih boginja, zaušaka i rubeole - prva doza",
+            "title": "protiv malih boginja, zaušaka i rubele - prva doza",
             "growth_period": 6533,
             "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:53",
-            "updated_at": "Sat, 08/28/2021 - 04:10"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:53:38+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:53\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-03-11T11:11:53+01:00\" class=\"datetime\"\u003EMon, 03/11/2024 - 11:11\u003C/time\u003E\n",
+            "old_calendar": 1
         },
         {
             "uuid": "27f5caea-1459-433a-9dc0-51c2f5884778",
@@ -1931,8 +2758,10 @@ export const vaccineData: any = {
             "growth_period": 6501,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:53",
-            "updated_at": "Sat, 08/28/2021 - 04:10"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:53:12+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:53\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "d4d58ab0-0589-4f93-b529-c89acba55bf9",
@@ -1942,19 +2771,23 @@ export const vaccineData: any = {
             "growth_period": 6491,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:52",
-            "updated_at": "Sat, 08/28/2021 - 04:10"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:52:41+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:52\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-01-12T13:15:37+01:00\" class=\"datetime\"\u003EFri, 01/12/2024 - 13:15\u003C/time\u003E\n",
+            "old_calendar": 1
         },
         {
             "uuid": "0ee02208-8d5a-46e2-944f-0654144e8608",
             "id": 24071,
             "type": "Vaccinations - Age Periods",
-            "title": "protiv difterije, tetanusa, velikog kašlja, dječje paralize, bolesti izazvanim bakterijom Hemophilus influenzae tip b - druga doza",
+            "title": "Ako je Vaše dijete rođeno prije 2023. godine, protiv difterije, tetanusa, velikog kašlja, dječje paralize, bolesti izazvanim bakterijom Hemophilus influenzae tip b - druga doza",
             "growth_period": 6491,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:52",
-            "updated_at": "Sat, 08/28/2021 - 04:10"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:52:12+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:52\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-01-12T21:38:50+01:00\" class=\"datetime\"\u003EFri, 01/12/2024 - 21:38\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "ae60532f-e325-40d6-87c8-b74f2272f2d1",
@@ -1964,19 +2797,23 @@ export const vaccineData: any = {
             "growth_period": 6476,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:51",
-            "updated_at": "Sat, 08/28/2021 - 04:10"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:51:44+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:51\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-01-12T13:15:13+01:00\" class=\"datetime\"\u003EFri, 01/12/2024 - 13:15\u003C/time\u003E\n",
+            "old_calendar": 1
         },
         {
             "uuid": "cc623b25-1ddf-4ff6-93a5-8e3f65015146",
             "id": 24061,
             "type": "Vaccinations - Age Periods",
-            "title": "protiv difterije, tetanusa, velikog kašlja, dječje paralize, bolesti izazvanim bakterijom Hemophilus influenzae tip b - prva doza",
+            "title": "Ako je Vaše dijete rođeno prije 2023. godine, protiv difterije, tetanusa, velikog kašlja, dječje paralize, bolesti izazvanim bakterijom Hemophilus influenzae tip b - prva doza",
             "growth_period": 6476,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:51",
-            "updated_at": "Sat, 08/28/2021 - 04:10"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:51:22+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:51\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-01-12T12:24:36+01:00\" class=\"datetime\"\u003EFri, 01/12/2024 - 12:24\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "9e43ca33-133f-44f4-8b13-03279fa16d31",
@@ -1986,8 +2823,10 @@ export const vaccineData: any = {
             "growth_period": 6466,
             "pinned_article": 4676,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 15:50",
-            "updated_at": "Wed, 10/06/2021 - 10:59"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T15:50:56+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 15:50\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         }
     ],
     "mk-mk": [
@@ -1999,8 +2838,10 @@ export const vaccineData: any = {
             "growth_period": 6532,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 19:26",
-            "updated_at": "Wed, 10/06/2021 - 19:27"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T19:26:20+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 19:26\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "bfa52b87-11bc-4a0f-82f2-9e58a7d8fe23",
@@ -2010,8 +2851,10 @@ export const vaccineData: any = {
             "growth_period": 6501,
             "pinned_article": 0,
             "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 19:25",
-            "updated_at": "Wed, 10/06/2021 - 19:25"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T19:25:09+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 19:25\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "4900d995-1294-4e79-9a5c-c46b907d93c1",
@@ -2021,8 +2864,10 @@ export const vaccineData: any = {
             "growth_period": 6491,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 19:20",
-            "updated_at": "Wed, 10/06/2021 - 19:21"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T19:20:23+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 19:20\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "026f802b-3325-43b8-afd6-d183d31eee08",
@@ -2032,8 +2877,10 @@ export const vaccineData: any = {
             "growth_period": 6491,
             "pinned_article": 0,
             "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 19:19",
-            "updated_at": "Wed, 10/06/2021 - 19:19"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T19:19:36+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 19:19\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "c944ed9c-d87d-40aa-9780-86da7c24301a",
@@ -2043,8 +2890,10 @@ export const vaccineData: any = {
             "growth_period": 6476,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 19:17",
-            "updated_at": "Wed, 10/06/2021 - 19:18"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T19:17:17+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 19:17\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "a42ce86a-5d1e-4d02-8489-8dbdf6963039",
@@ -2054,8 +2903,10 @@ export const vaccineData: any = {
             "growth_period": 6476,
             "pinned_article": 0,
             "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 19:15",
-            "updated_at": "Wed, 10/06/2021 - 19:16"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T19:15:41+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 19:15\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "3b6a83fc-a46f-48be-a48f-ab65482c5605",
@@ -2065,8 +2916,10 @@ export const vaccineData: any = {
             "growth_period": 6491,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:23",
-            "updated_at": "Mon, 10/04/2021 - 14:24"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T14:23:55+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 14:23\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "3bac4813-c625-4f03-9176-b0bfbcefd76d",
@@ -2076,8 +2929,10 @@ export const vaccineData: any = {
             "growth_period": 6557,
             "pinned_article": 6891,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:23",
-            "updated_at": "Wed, 09/29/2021 - 18:08"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T14:23:18+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 14:23\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "7006101d-02cc-46fd-be86-9a544324de2b",
@@ -2087,8 +2942,10 @@ export const vaccineData: any = {
             "growth_period": 6553,
             "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:22",
-            "updated_at": "Sat, 08/28/2021 - 04:11"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T14:22:35+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 14:22\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "b1184249-6831-4916-adb2-2fdd2ce2c198",
@@ -2098,8 +2955,10 @@ export const vaccineData: any = {
             "growth_period": 6560,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:21",
-            "updated_at": "Wed, 09/29/2021 - 18:04"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T14:21:40+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 14:21\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "75f93378-2cfd-40e0-9c44-a4df4d91af9f",
@@ -2109,8 +2968,10 @@ export const vaccineData: any = {
             "growth_period": 6532,
             "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:19",
-            "updated_at": "Sat, 08/28/2021 - 04:11"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T14:19:39+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 14:19\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "81657760-b93e-4f34-87fa-7bd0ed26172a",
@@ -2120,8 +2981,10 @@ export const vaccineData: any = {
             "growth_period": 6501,
             "pinned_article": 58826,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:18",
-            "updated_at": "Wed, 10/06/2021 - 19:24"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T14:18:53+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 14:18\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "21b1ceff-74f0-4d2e-b6df-60d04190013c",
@@ -2131,8 +2994,10 @@ export const vaccineData: any = {
             "growth_period": 6476,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:18",
-            "updated_at": "Wed, 10/06/2021 - 19:15"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T14:18:15+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 14:18\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "32e76097-b2dd-44fc-bec3-eef2dad934b8",
@@ -2142,8 +3007,10 @@ export const vaccineData: any = {
             "growth_period": 6466,
             "pinned_article": 4676,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:17",
-            "updated_at": "Sat, 08/28/2021 - 04:11"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T14:17:41+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 14:17\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "da42ce57-1f2a-488f-84b9-0a877dfd8583",
@@ -2153,11 +3020,221 @@ export const vaccineData: any = {
             "growth_period": 6466,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:17",
-            "updated_at": "Wed, 09/29/2021 - 15:48"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T14:17:03+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 14:17\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         }
     ],
     "mk-sq": [
+        {
+            "uuid": "32e76097-b2dd-44fc-bec3-eef2dad934b8",
+            "id": 23686,
+            "type": "Vaccinations - Age Periods",
+            "title": "Кundër tuberkulozit",
+            "growth_period": 6466,
+            "pinned_article": 4676,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-16T10:39:38+02:00\" class=\"datetime\"\u003ETue, 08/16/2022 - 10:39\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-19T11:37:33+02:00\" class=\"datetime\"\u003EFri, 08/19/2022 - 11:37\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "3b6a83fc-a46f-48be-a48f-ab65482c5605",
+            "id": 23761,
+            "type": "Vaccinations - Age Periods",
+            "title": "Vaksina pesëvalente - kundër difterisë, tetanozit, pertusisit (DTwP/DТaP), poliomielitit, sëmundjeve të shkaktuara nga Haemophilus influenza Tipi B - doza e dytë",
+            "growth_period": 6491,
+            "pinned_article": 4896,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-16T10:39:38+02:00\" class=\"datetime\"\u003ETue, 08/16/2022 - 10:39\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2023-12-01T11:24:14+01:00\" class=\"datetime\"\u003EFri, 12/01/2023 - 11:24\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "3bac4813-c625-4f03-9176-b0bfbcefd76d",
+            "id": 23751,
+            "type": "Vaccinations - Age Periods",
+            "title": "Vaksina katërvalente - kundër difterisë, tetanozit, pertusis (DTaP), poliomielitit (IPV / OPV)",
+            "growth_period": 6557,
+            "pinned_article": 6891,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-16T10:39:38+02:00\" class=\"datetime\"\u003ETue, 08/16/2022 - 10:39\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-19T09:21:29+02:00\" class=\"datetime\"\u003EFri, 08/19/2022 - 09:21\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "7006101d-02cc-46fd-be86-9a544324de2b",
+            "id": 23741,
+            "type": "Vaccinations - Age Periods",
+            "title": "Kundër fruthit, shytave, rubeolës - doza e dytë",
+            "growth_period": 6553,
+            "pinned_article": 5071,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-16T10:39:38+02:00\" class=\"datetime\"\u003ETue, 08/16/2022 - 10:39\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-19T11:38:16+02:00\" class=\"datetime\"\u003EFri, 08/19/2022 - 11:38\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "b1184249-6831-4916-adb2-2fdd2ce2c198",
+            "id": 23736,
+            "type": "Vaccinations - Age Periods",
+            "title": "Vaksina petovalente - kundër difterisë, tetanozit, pertusis (DTwP / DTaP), poliomielitit, sëmundjeve të shkaktuara nga Haemophilus influenzae Lloji B - doza e katërt",
+            "growth_period": 6560,
+            "pinned_article": 4896,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-16T10:39:38+02:00\" class=\"datetime\"\u003ETue, 08/16/2022 - 10:39\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-19T11:38:10+02:00\" class=\"datetime\"\u003EFri, 08/19/2022 - 11:38\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "75f93378-2cfd-40e0-9c44-a4df4d91af9f",
+            "id": 23711,
+            "type": "Vaccinations - Age Periods",
+            "title": "Kundër fruthit, shytave, rubeolës - doza e parë",
+            "growth_period": 6532,
+            "pinned_article": 5071,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-16T10:39:38+02:00\" class=\"datetime\"\u003ETue, 08/16/2022 - 10:39\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-19T11:38:03+02:00\" class=\"datetime\"\u003EFri, 08/19/2022 - 11:38\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "81657760-b93e-4f34-87fa-7bd0ed26172a",
+            "id": 23701,
+            "type": "Vaccinations - Age Periods",
+            "title": "Vaksina gjashtëvalente - kundër hepatitit B, difterisë, tetanozit, pertusis (DTwP / DTaP), poliomielitit, sëmundjeve të shkaktuara nga Haemophilus influenzae Type B - doza e tretë",
+            "growth_period": 6501,
+            "pinned_article": 58826,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-16T10:39:38+02:00\" class=\"datetime\"\u003ETue, 08/16/2022 - 10:39\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-19T11:37:57+02:00\" class=\"datetime\"\u003EFri, 08/19/2022 - 11:37\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "21b1ceff-74f0-4d2e-b6df-60d04190013c",
+            "id": 23691,
+            "type": "Vaccinations - Age Periods",
+            "title": "Vaksina gjashtëvalente - kundër hepatitit B (doza e dytë), difterisë, tetanozit, pertusis (DTwP / DTaP), poliomielitit, sëmundjeve të shkaktuara nga Haemophilus influenzae Tipi B (doza e parë)",
+            "growth_period": 6476,
+            "pinned_article": 4661,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-16T10:39:38+02:00\" class=\"datetime\"\u003ETue, 08/16/2022 - 10:39\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-19T11:37:51+02:00\" class=\"datetime\"\u003EFri, 08/19/2022 - 11:37\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "da42ce57-1f2a-488f-84b9-0a877dfd8583",
+            "id": 23681,
+            "type": "Vaccinations - Age Periods",
+            "title": "Кundër Hepatitit B - doza e parë",
+            "growth_period": 6466,
+            "pinned_article": 4661,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-16T10:39:38+02:00\" class=\"datetime\"\u003ETue, 08/16/2022 - 10:39\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-19T11:37:19+02:00\" class=\"datetime\"\u003EFri, 08/19/2022 - 11:37\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "a42ce86a-5d1e-4d02-8489-8dbdf6963039",
+            "id": 59081,
+            "type": "Vaccinations - Age Periods",
+            "title": "Vaksina kundër virusit Rota - doza e parë",
+            "growth_period": 6476,
+            "pinned_article": 0,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-16T10:39:37+02:00\" class=\"datetime\"\u003ETue, 08/16/2022 - 10:39\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-19T11:40:47+02:00\" class=\"datetime\"\u003EFri, 08/19/2022 - 11:40\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "c944ed9c-d87d-40aa-9780-86da7c24301a",
+            "id": 59086,
+            "type": "Vaccinations - Age Periods",
+            "title": "Vaksina pneumokokale (PCV) - kundër sëmundjeve të shkaktuara nga Streptococcus pneumoniae - doza e parë",
+            "growth_period": 6476,
+            "pinned_article": 4796,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-16T10:39:37+02:00\" class=\"datetime\"\u003ETue, 08/16/2022 - 10:39\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-19T13:12:08+02:00\" class=\"datetime\"\u003EFri, 08/19/2022 - 13:12\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "026f802b-3325-43b8-afd6-d183d31eee08",
+            "id": 59091,
+            "type": "Vaccinations - Age Periods",
+            "title": "Vaksina kundër virusit Rota - doza e dytë",
+            "growth_period": 6491,
+            "pinned_article": 0,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-16T10:39:37+02:00\" class=\"datetime\"\u003ETue, 08/16/2022 - 10:39\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-19T13:12:08+02:00\" class=\"datetime\"\u003EFri, 08/19/2022 - 13:12\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "4900d995-1294-4e79-9a5c-c46b907d93c1",
+            "id": 59096,
+            "type": "Vaccinations - Age Periods",
+            "title": "Vaksina pneumokokale (PCV) - kundër sëmundjeve të shkaktuara nga Streptococcus pneumoniae- doza e dytë",
+            "growth_period": 6491,
+            "pinned_article": 4796,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-16T10:39:37+02:00\" class=\"datetime\"\u003ETue, 08/16/2022 - 10:39\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-19T13:12:08+02:00\" class=\"datetime\"\u003EFri, 08/19/2022 - 13:12\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "bfa52b87-11bc-4a0f-82f2-9e58a7d8fe23",
+            "id": 59101,
+            "type": "Vaccinations - Age Periods",
+            "title": "Vaksina kundër virusit Rota - doza e tretë",
+            "growth_period": 6501,
+            "pinned_article": 0,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-16T10:39:37+02:00\" class=\"datetime\"\u003ETue, 08/16/2022 - 10:39\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-19T13:12:08+02:00\" class=\"datetime\"\u003EFri, 08/19/2022 - 13:12\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "9af5b5fa-a01f-4c3d-9d54-0806f9eec85e",
+            "id": 59106,
+            "type": "Vaccinations - Age Periods",
+            "title": "Vaksina pneumokokale (PCV) - kundër sëmundjeve të shkaktuara nga Streptococcus pneumoniae - doza e tretë",
+            "growth_period": 6532,
+            "pinned_article": 4796,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-16T10:39:37+02:00\" class=\"datetime\"\u003ETue, 08/16/2022 - 10:39\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-19T13:12:08+02:00\" class=\"datetime\"\u003EFri, 08/19/2022 - 13:12\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "7f15dbf1-d062-439e-9941-92bef01c9344",
+            "id": 56491,
+            "type": "Vaccinations - Age Periods",
+            "title": "Kunder Fruthit, Rubeoles, Parotitit -doza e rivaksinimit ",
+            "growth_period": 6551,
+            "pinned_article": 5071,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-26T09:50:58+02:00\" class=\"datetime\"\u003ETue, 10/26/2021 - 09:50\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-02-01T14:44:02+01:00\" class=\"datetime\"\u003ETue, 02/01/2022 - 14:44\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
         {
             "uuid": "f2f4c8ca-a982-49ce-a1f9-8dd2f6be74c5",
             "id": 23771,
@@ -2166,54 +3243,155 @@ export const vaccineData: any = {
             "growth_period": 6466,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:25",
-            "updated_at": "Thu, 10/07/2021 - 17:23"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T14:25:30+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 14:25\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         }
     ],
     "ro-ro": [
         {
+            "uuid": "309164e7-7acd-4b61-a8a4-2e50e270f40d",
+            "id": 62666,
+            "type": "Vaccinations - Age Periods",
+            "title": "Vaccin diftero-tetano-pertussis acelular - poliomielitic (DTPa-VPI)****",
+            "growth_period": 59016,
+            "pinned_article": 0,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-18T11:51:15+02:00\" class=\"datetime\"\u003EWed, 05/18/2022 - 11:51\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-18T11:51:28+02:00\" class=\"datetime\"\u003EWed, 05/18/2022 - 11:51\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "254546ea-e855-4831-8302-13f6b4a23c85",
+            "id": 62661,
+            "type": "Vaccinations - Age Periods",
+            "title": "Vaccin rujeolic - rubeolic - oreion (ROR) - a doua doză",
+            "growth_period": 6551,
+            "pinned_article": 5071,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-18T11:49:52+02:00\" class=\"datetime\"\u003EWed, 05/18/2022 - 11:49\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-18T11:50:37+02:00\" class=\"datetime\"\u003EWed, 05/18/2022 - 11:50\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "434ed605-a4ad-415f-b23e-2ed561c0cddc",
+            "id": 62656,
+            "type": "Vaccinations - Age Periods",
+            "title": "Vaccin rujeolic - rubeolic - oreion (ROR) - prima doză",
+            "growth_period": 6532,
+            "pinned_article": 5071,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-18T11:49:29+02:00\" class=\"datetime\"\u003EWed, 05/18/2022 - 11:49\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-18T12:12:19+02:00\" class=\"datetime\"\u003EWed, 05/18/2022 - 12:12\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "8d49ca1e-67b2-403b-9638-3b43bae9d617",
+            "id": 62651,
+            "type": "Vaccinations - Age Periods",
+            "title": "Vaccin pneumococic conjugat - a treia doză",
+            "growth_period": 6531,
+            "pinned_article": 4796,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-18T11:49:07+02:00\" class=\"datetime\"\u003EWed, 05/18/2022 - 11:49\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-18T11:53:07+02:00\" class=\"datetime\"\u003EWed, 05/18/2022 - 11:53\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "ad752585-9e72-45d3-bc31-3eadc01b3888",
+            "id": 62646,
+            "type": "Vaccinations - Age Periods",
+            "title": "Vaccin hexavalent (diftero-tetano-pertussis acelular-poliomielitic-Haemophilus B - hepatitic B, prescurtat DTPa-VPI-Hib_Hep.B) - a treia doză",
+            "growth_period": 6531,
+            "pinned_article": 0,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-18T11:48:43+02:00\" class=\"datetime\"\u003EWed, 05/18/2022 - 11:48\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-18T11:48:54+02:00\" class=\"datetime\"\u003EWed, 05/18/2022 - 11:48\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "fd8572b8-5ad0-46fe-9ce4-d4d401ae1ef3",
+            "id": 62641,
+            "type": "Vaccinations - Age Periods",
+            "title": "vaccin pneumococic conjugat - a doua doză",
+            "growth_period": 6491,
+            "pinned_article": 4796,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-18T11:48:09+02:00\" class=\"datetime\"\u003EWed, 05/18/2022 - 11:48\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-18T11:54:06+02:00\" class=\"datetime\"\u003EWed, 05/18/2022 - 11:54\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "699b992c-6e8a-4e4e-b58a-e29186e23669",
+            "id": 62636,
+            "type": "Vaccinations - Age Periods",
+            "title": "Vaccin hexavalent (diftero-tetano-pertussis acelular-poliomielitic-Haemophilus B - hepatitic B, prescurtat DTPa-VPI-Hib_Hep.B) - a doua doză",
+            "growth_period": 6491,
+            "pinned_article": 0,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-18T11:47:42+02:00\" class=\"datetime\"\u003EWed, 05/18/2022 - 11:47\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-18T11:47:52+02:00\" class=\"datetime\"\u003EWed, 05/18/2022 - 11:47\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "032cea7d-a2a0-4d80-82f0-4273c1a51d0c",
+            "id": 62626,
+            "type": "Vaccinations - Age Periods",
+            "title": "Vaccin pneumococic conjugat - prima doză",
+            "growth_period": 6476,
+            "pinned_article": 4796,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-18T11:46:25+02:00\" class=\"datetime\"\u003EWed, 05/18/2022 - 11:46\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-18T11:54:42+02:00\" class=\"datetime\"\u003EWed, 05/18/2022 - 11:54\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "995032ed-023b-4898-9437-459baabda665",
+            "id": 62621,
+            "type": "Vaccinations - Age Periods",
+            "title": "Vaccin hexavalent (diftero-tetano-pertussis acelular-poliomielitic-Haemophilus B - hepatitic B, prescurtat DTPa-VPI-Hib_Hep.B) - prima doză",
+            "growth_period": 6476,
+            "pinned_article": 0,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-18T11:45:24+02:00\" class=\"datetime\"\u003EWed, 05/18/2022 - 11:45\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-18T11:45:57+02:00\" class=\"datetime\"\u003EWed, 05/18/2022 - 11:45\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "9f436c3d-f853-434f-924b-a82e78a25850",
+            "id": 56256,
+            "type": "Vaccinations - Age Periods",
+            "title": "Vaccin hepatitic B (Hep B) - prima doză",
+            "growth_period": 6466,
+            "pinned_article": 4661,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-05-18T11:38:31+02:00\" class=\"datetime\"\u003EWed, 05/18/2022 - 11:38\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-18T11:38:53+02:00\" class=\"datetime\"\u003EWed, 05/18/2022 - 11:38\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
             "uuid": "6b016c1c-64fa-4e47-adbd-93e0a7255e65",
             "id": 56261,
             "type": "Vaccinations - Age Periods",
-            "title": "against tuberculosis",
+            "title": "Vaccin de tip Calmette Guerrin BCG - prima doză",
             "growth_period": 6466,
             "pinned_article": 4676,
             "pinned_video_article": 0,
-            "created_at": "Wed, 04/27/2022 - 16:36",
-            "updated_at": "Wed, 04/27/2022 - 16:37"
-        },
-        {
-            "uuid": "943d883c-5edc-49af-9226-6481bc63c8aa",
-            "id": 58766,
-            "type": "Vaccinations - Age Periods",
-            "title": "against rotavirus – the first dose",
-            "growth_period": 6476,
-            "pinned_article": 58781,
-            "pinned_video_article": 0,
-            "created_at": "Wed, 04/27/2022 - 16:36",
-            "updated_at": "Wed, 04/27/2022 - 16:37"
-        },
-        {
-            "uuid": "a16b5b86-446e-4823-bdd9-778da8165752",
-            "id": 58771,
-            "type": "Vaccinations - Age Periods",
-            "title": "against rotavirus – the second dose",
-            "growth_period": 6486,
-            "pinned_article": 58781,
-            "pinned_video_article": 0,
-            "created_at": "Wed, 04/27/2022 - 16:36",
-            "updated_at": "Wed, 04/27/2022 - 16:37"
-        },
-        {
-            "uuid": "f5800e27-68b2-43d4-9689-2f6e69ae9e93",
-            "id": 58776,
-            "type": "Vaccinations - Age Periods",
-            "title": "against rotavirus – the third dose",
-            "growth_period": 6501,
-            "pinned_article": 58781,
-            "pinned_video_article": 0,
-            "created_at": "Wed, 04/27/2022 - 16:36",
-            "updated_at": "Wed, 04/27/2022 - 16:37"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-04-27T13:06:44+02:00\" class=\"datetime\"\u003EWed, 04/27/2022 - 13:06\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-05-18T11:35:49+02:00\" class=\"datetime\"\u003EWed, 05/18/2022 - 11:35\u003C/time\u003E\n",
+            "old_calendar": 0
         }
     ],
     "rs-sr": [
@@ -2221,333 +3399,380 @@ export const vaccineData: any = {
             "uuid": "4ceaf41b-0043-435a-9dce-d5767985197a",
             "id": 57021,
             "type": "Vaccinations - Age Periods",
-            "title": "protiv oboljenja koje izaziva Streptokokus pneumonije - prva doza",
+            "title": "Protiv oboljenja koje izaziva Streptokokus pneumonije - prva doza",
             "growth_period": 6476,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 18:11",
-            "updated_at": "Sat, 08/28/2021 - 04:14"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T18:11:25+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 18:11\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-12-17T17:30:25+01:00\" class=\"datetime\"\u003ETue, 12/17/2024 - 17:30\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "85d98c51-bf2c-4eba-af25-8795f9211da4",
             "id": 23656,
             "type": "Vaccinations - Age Periods",
-            "title": "u drugu ruku dete u isto vreme prima vakcinu protiv: malih boginja, zauški i rubeola(crvenke)",
+            "title": "Protiv malih boginja, zauški i rubeola(crvenke) - poslednja doza",
             "growth_period": 59056,
             "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:14",
-            "updated_at": "Wed, 10/06/2021 - 05:01"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T14:14:05+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 14:14\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-12-17T17:35:56+01:00\" class=\"datetime\"\u003ETue, 12/17/2024 - 17:35\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "79ae380e-d42a-4d9c-8ab8-a06485dc8d40",
             "id": 23631,
             "type": "Vaccinations - Age Periods",
-            "title": "druga revakcina protiv: dečje paralize, difterije, tetanusa, velikog kašlja ",
+            "title": "Druga revakcina protiv dečje paralize, difterije, tetanusa, velikog kašlja ",
             "growth_period": 59056,
-            "pinned_article": 4896,
+            "pinned_article": 6891,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:12",
-            "updated_at": "Tue, 10/05/2021 - 14:48"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T14:12:50+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 14:12\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-12-17T17:31:06+01:00\" class=\"datetime\"\u003ETue, 12/17/2024 - 17:31\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "fbe5157e-5221-42fb-9663-48d3257757f0",
             "id": 23621,
             "type": "Vaccinations - Age Periods",
-            "title": "prva revakcina protiv: dečje paralize, difterije, tetanusa,  velikog kašlja i oboljenja koje izaziva bakterija Hemofilus influence tip b",
+            "title": "Prva revakcina protiv dečje paralize, difterije, tetanusa,  velikog kašlja i oboljenja koje izaziva bakterija Hemofilus influence tip b",
             "growth_period": 6560,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:12",
-            "updated_at": "Sat, 08/28/2021 - 04:14"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T14:12:01+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 14:12\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-12-17T17:34:39+01:00\" class=\"datetime\"\u003ETue, 12/17/2024 - 17:34\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "5e0638e8-cc8f-4372-be70-c9b951bcd23e",
             "id": 23616,
             "type": "Vaccinations - Age Periods",
-            "title": "protiv oboljenja koje izaziva Streptokokus pneumonije - revakcina",
-            "growth_period": 6533,
+            "title": "Protiv oboljenja koje izaziva Streptokokus pneumonije - revakcina",
+            "growth_period": 6560,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:11",
-            "updated_at": "Sat, 08/28/2021 - 04:14"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T14:11:33+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 14:11\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2025-11-20T09:14:35+01:00\" class=\"datetime\"\u003EThu, 11/20/2025 - 09:14\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "56714192-64c9-4b51-a837-934bf3947836",
             "id": 23606,
             "type": "Vaccinations - Age Periods",
-            "title": "protiv malih boginja, zauški i crvenke i ",
+            "title": "Protiv malih boginja, zauški i crvenke",
             "growth_period": 6533,
             "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:10",
-            "updated_at": "Sat, 08/28/2021 - 04:14"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T14:10:58+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 14:10\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-12-17T17:32:15+01:00\" class=\"datetime\"\u003ETue, 12/17/2024 - 17:32\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "0870563f-1bd5-4d18-b282-27f76abc6e91",
             "id": 23601,
             "type": "Vaccinations - Age Periods",
-            "title": "vakcine protiv hepatitisa B - treća doza",
+            "title": "Protiv hepatitisa B - treća doza",
             "growth_period": 6501,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:06",
-            "updated_at": "Sat, 08/28/2021 - 04:14"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T14:06:14+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 14:06\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-12-17T17:34:13+01:00\" class=\"datetime\"\u003ETue, 12/17/2024 - 17:34\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "c243996c-b5ab-4392-a7e4-364b6dcdfd5a",
             "id": 23596,
             "type": "Vaccinations - Age Periods",
-            "title": "protiv oboljenja koje izaziva Streptokokus pneumonije - treća doza",
+            "title": "Protiv oboljenja koje izaziva Streptokokus pneumonije - druga doza",
             "growth_period": 6496,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:05",
-            "updated_at": "Sat, 08/28/2021 - 04:14"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T14:05:29+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 14:05\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-12-17T17:29:56+01:00\" class=\"datetime\"\u003ETue, 12/17/2024 - 17:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "2b2d6afc-7244-4aad-a4ea-ff5a63d295cc",
             "id": 23591,
             "type": "Vaccinations - Age Periods",
-            "title": "protiv: dečje paralize, difterije, tetanusa, velikog kašlja, oboljenja koje izaziva bakterija Hemofilus influence tip b - treća doza",
+            "title": "Protiv dečje paralize, difterije, tetanusa, velikog kašlja, oboljenja koje izaziva bakterija Hemofilus influence tip b - treća doza",
             "growth_period": 6496,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:04",
-            "updated_at": "Sat, 08/28/2021 - 04:14"
-        },
-        {
-            "uuid": "7739b3d4-f8d1-4f24-b4ad-0cfe751c6220",
-            "id": 23586,
-            "type": "Vaccinations - Age Periods",
-            "title": "protiv oboljenja koje izaziva Streptokokus pneumonije - druga doza",
-            "growth_period": 6486,
-            "pinned_article": 4796,
-            "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:04",
-            "updated_at": "Sat, 08/28/2021 - 04:14"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T14:04:45+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 14:04\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-12-17T17:33:49+01:00\" class=\"datetime\"\u003ETue, 12/17/2024 - 17:33\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "3a936eb7-99ca-4e05-ab58-1b277b77943d",
             "id": 23581,
             "type": "Vaccinations - Age Periods",
-            "title": "protiv dečje paralize, difterije, tetanusa, velikog kašlja, oboljenja koje izaziva bakterija Hemofilus influence tip b- druga doza",
+            "title": "Protiv dečje paralize, difterije, tetanusa, velikog kašlja, oboljenja koje izaziva bakterija Hemofilus influence tip b- druga doza",
             "growth_period": 6486,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:03",
-            "updated_at": "Sat, 08/28/2021 - 04:14"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T14:03:18+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 14:03\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-12-17T17:31:29+01:00\" class=\"datetime\"\u003ETue, 12/17/2024 - 17:31\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "819755b6-7fea-4483-bcc6-310eaaf774fa",
             "id": 23571,
             "type": "Vaccinations - Age Periods",
-            "title": "protiv: dečje paralize, difterije, tetanusa, velikog kašlja, oboljenja koje izaziva bakterija Hemofilus influence tip b - prva doza",
+            "title": "Protiv dečje paralize, difterije, tetanusa, velikog kašlja, oboljenja koje izaziva bakterija Hemofilus influence tip b - prva doza",
             "growth_period": 6476,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:02",
-            "updated_at": "Sat, 08/28/2021 - 04:14"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T14:02:04+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 14:02\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-12-17T17:33:24+01:00\" class=\"datetime\"\u003ETue, 12/17/2024 - 17:33\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "6bec3d74-20d3-4f6a-aa77-0a87b06cc931",
             "id": 23566,
             "type": "Vaccinations - Age Periods",
-            "title": "protiv Hepatitisa B - druga doza",
+            "title": "Protiv Hepatitisa B - druga doza",
             "growth_period": 6471,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:01",
-            "updated_at": "Sat, 08/28/2021 - 04:14"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T14:01:18+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 14:01\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-12-17T17:32:59+01:00\" class=\"datetime\"\u003ETue, 12/17/2024 - 17:32\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "c19e6ab0-479c-4c06-afc3-99f67697ce48",
             "id": 23561,
             "type": "Vaccinations - Age Periods",
-            "title": "protiv tuberkuloze",
+            "title": "Protiv tuberkuloze",
             "growth_period": 6466,
             "pinned_article": 4676,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:00",
-            "updated_at": "Sat, 08/28/2021 - 04:14"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T14:00:49+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 14:00\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-12-17T17:32:35+01:00\" class=\"datetime\"\u003ETue, 12/17/2024 - 17:32\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "0bd76915-b670-41d8-b20d-7af1cbf34c9c",
             "id": 23556,
             "type": "Vaccinations - Age Periods",
-            "title": "protiv Hepatitisa B - prva doza",
+            "title": "Protiv Hepatitisa B - prva doza",
             "growth_period": 6466,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 14:00",
-            "updated_at": "Sat, 08/28/2021 - 04:14"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T14:00:18+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 14:00\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-12-17T17:31:52+01:00\" class=\"datetime\"\u003ETue, 12/17/2024 - 17:31\u003C/time\u003E\n",
+            "old_calendar": 0
         }
     ],
     "rs-en": [
         {
-            "uuid": "7f16f821-edf9-402c-b4b9-54d8bccb0f93",
-            "id": 57106,
+            "uuid": "4ceaf41b-0043-435a-9dce-d5767985197a",
+            "id": 57021,
             "type": "Vaccinations - Age Periods",
-            "title": "on the other hand, the child receives the vaccine against: measels, mumps and rubella",
-            "growth_period": 59056,
-            "pinned_article": 5071,
-            "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 18:25",
-            "updated_at": "Sat, 08/28/2021 - 04:12"
-        },
-        {
-            "uuid": "bba230f9-5a5a-4e5a-9e01-9882c58c423c",
-            "id": 57101,
-            "type": "Vaccinations - Age Periods",
-            "title": "on the one hand the child receives revaccination against: polio, diphtheria, tetanus, pertusis",
-            "growth_period": 59056,
-            "pinned_article": 4896,
-            "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 18:25",
-            "updated_at": "Sat, 08/28/2021 - 04:12"
-        },
-        {
-            "uuid": "dc6dfc8c-b5d3-46c8-9305-ab8fd2077677",
-            "id": 57096,
-            "type": "Vaccinations - Age Periods",
-            "title": "against diphtheria, tetanus, pertussis, polio, diseases caused by Haemophilus influenzaeType b - the first revaccination",
-            "growth_period": 6560,
-            "pinned_article": 4896,
-            "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 18:24",
-            "updated_at": "Sat, 08/28/2021 - 04:12"
-        },
-        {
-            "uuid": "2f01cd4a-7af6-432f-9cfa-04ceb5bcebb0",
-            "id": 57091,
-            "type": "Vaccinations - Age Periods",
-            "title": "against diseases caused by bacteria Streptococus pneumoniae - revaccination",
-            "growth_period": 6533,
-            "pinned_article": 4796,
-            "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 18:24",
-            "updated_at": "Sat, 08/28/2021 - 04:12"
-        },
-        {
-            "uuid": "a0936ce4-b984-48b0-ad80-2274549d5290",
-            "id": 57086,
-            "type": "Vaccinations - Age Periods",
-            "title": "against measles, mumps, rubella",
-            "growth_period": 6533,
-            "pinned_article": 5071,
-            "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 18:23",
-            "updated_at": "Sat, 08/28/2021 - 04:12"
-        },
-        {
-            "uuid": "e28f005a-2d84-490d-a3f7-2311435d5ece",
-            "id": 57076,
-            "type": "Vaccinations - Age Periods",
-            "title": "against Hepatitis B - the third dose",
-            "growth_period": 6501,
-            "pinned_article": 4661,
-            "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 18:22",
-            "updated_at": "Sat, 08/28/2021 - 04:12"
-        },
-        {
-            "uuid": "2067d00e-5eed-4f2f-9937-5df8b5219fc2",
-            "id": 57071,
-            "type": "Vaccinations - Age Periods",
-            "title": "against diseases caused by bacteria Streptococus pneumoniae - the third dose",
-            "growth_period": 6496,
-            "pinned_article": 4796,
-            "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 18:22",
-            "updated_at": "Sat, 08/28/2021 - 04:12"
-        },
-        {
-            "uuid": "1bac3ba8-c773-4e37-af27-feaa51fd7382",
-            "id": 57066,
-            "type": "Vaccinations - Age Periods",
-            "title": "against diphtheria, tetanus, pertussis, polio, diseases caused by Haemophilus influenzaeType b - the third dose",
-            "growth_period": 6496,
-            "pinned_article": 4896,
-            "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 18:20",
-            "updated_at": "Sat, 08/28/2021 - 04:12"
-        },
-        {
-            "uuid": "8ac1cdb4-cfbf-4670-a8b5-2cdea180bc30",
-            "id": 57061,
-            "type": "Vaccinations - Age Periods",
-            "title": "against diseases caused by bacteria Streptococus pneumoniae - the second dose",
-            "growth_period": 6486,
-            "pinned_article": 4796,
-            "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 18:20",
-            "updated_at": "Sat, 08/28/2021 - 04:12"
-        },
-        {
-            "uuid": "2331df57-eb4b-4345-8896-e09a5823e6be",
-            "id": 57051,
-            "type": "Vaccinations - Age Periods",
-            "title": "against diseases caused by bacteria Streptococus pneumoniae - the first dose",
+            "title": "from the diseases caused by the bacteria streptococcus pneumoniae - first dose",
             "growth_period": 6476,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 18:18",
-            "updated_at": "Sat, 08/28/2021 - 04:12"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T14:34:02+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:34\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T14:34:17+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:34\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "2368bb78-2753-4aaa-9196-262f269c5931",
-            "id": 57056,
+            "uuid": "0870563f-1bd5-4d18-b282-27f76abc6e91",
+            "id": 23601,
             "type": "Vaccinations - Age Periods",
-            "title": "against diphtheria, tetanus, pertussis, polio, diseases caused by Haemophilus influenzaeType b - the second dose",
+            "title": "from hepatitis B - the third dose",
+            "growth_period": 6501,
+            "pinned_article": 4661,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T14:33:11+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:33\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T14:33:19+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:33\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "79ae380e-d42a-4d9c-8ab8-a06485dc8d40",
+            "id": 23631,
+            "type": "Vaccinations - Age Periods",
+            "title": "from diphtheria, tetanus, whooping cough, polio - the second revaccination",
+            "growth_period": 59056,
+            "pinned_article": 6891,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T14:32:08+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:32\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T14:32:24+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:32\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "85d98c51-bf2c-4eba-af25-8795f9211da4",
+            "id": 23656,
+            "type": "Vaccinations - Age Periods",
+            "title": "from measles, mumps, rubella",
+            "growth_period": 59056,
+            "pinned_article": 5071,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T14:30:30+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:30\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T14:31:07+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:31\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "fbe5157e-5221-42fb-9663-48d3257757f0",
+            "id": 23621,
+            "type": "Vaccinations - Age Periods",
+            "title": "from diphtheria, tetanus, whooping cough, polio, diseases caused by Haemophilus influenzae B type B - the first revaccination",
+            "growth_period": 6560,
+            "pinned_article": 4896,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T14:28:32+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:28\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T14:29:01+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:29\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "5e0638e8-cc8f-4372-be70-c9b951bcd23e",
+            "id": 23616,
+            "type": "Vaccinations - Age Periods",
+            "title": "from the diseases caused by the bacteria streptococcus pneumoniae - revaccination",
+            "growth_period": 6560,
+            "pinned_article": 4796,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T14:25:15+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:25\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T14:25:33+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:25\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "c243996c-b5ab-4392-a7e4-364b6dcdfd5a",
+            "id": 23596,
+            "type": "Vaccinations - Age Periods",
+            "title": "from diseases caused by bacteria streptococus pneumoniae - third dose",
+            "growth_period": 6496,
+            "pinned_article": 4796,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T14:24:06+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:24\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T14:24:18+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:24\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "56714192-64c9-4b51-a837-934bf3947836",
+            "id": 23606,
+            "type": "Vaccinations - Age Periods",
+            "title": "from measles, mumps, rubella",
+            "growth_period": 6533,
+            "pinned_article": 5071,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T14:23:40+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:23\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T14:23:48+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:23\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "2b2d6afc-7244-4aad-a4ea-ff5a63d295cc",
+            "id": 23591,
+            "type": "Vaccinations - Age Periods",
+            "title": "from hepatitis, storage, whooping cough, polio, diseases caused by Haemophilus influenzae B type B",
+            "growth_period": 6496,
+            "pinned_article": 4896,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T14:23:05+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:23\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T14:23:12+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:23\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "7739b3d4-f8d1-4f24-b4ad-0cfe751c6220",
+            "id": 23586,
+            "type": "Vaccinations - Age Periods",
+            "title": "from diseases caused by bacteria streptococus pneumoniae - second dose",
+            "growth_period": 6486,
+            "pinned_article": 4796,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T14:22:45+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:22\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T14:24:59+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:24\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "3a936eb7-99ca-4e05-ab58-1b277b77943d",
+            "id": 23581,
+            "type": "Vaccinations - Age Periods",
+            "title": "from hepatitis B, diphtheria, tetanus, whooping cough, polio, diseases caused by Haemophilus Influenzae B - second dose",
             "growth_period": 6486,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 18:18",
-            "updated_at": "Sat, 08/28/2021 - 04:12"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T14:22:18+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:22\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T14:22:26+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:22\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "e588605a-3e9a-4624-afd8-a8ec0d881acc",
-            "id": 57046,
+            "uuid": "819755b6-7fea-4483-bcc6-310eaaf774fa",
+            "id": 23571,
             "type": "Vaccinations - Age Periods",
             "title": "against diphtheria, tetanus, pertussis, polio, diseases caused by Haemophilus influenzaeType b - the first dose",
             "growth_period": 6476,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 18:17",
-            "updated_at": "Sat, 08/28/2021 - 04:12"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T14:21:06+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:21\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T14:21:13+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:21\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "328220fc-f93b-45d6-a532-600db144449d",
-            "id": 57041,
+            "uuid": "6bec3d74-20d3-4f6a-aa77-0a87b06cc931",
+            "id": 23566,
             "type": "Vaccinations - Age Periods",
             "title": "against Hepatitis B - the second dose",
             "growth_period": 6471,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 18:17",
-            "updated_at": "Sat, 08/28/2021 - 04:12"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T14:20:41+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:20\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T14:20:48+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:20\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "67c2bb62-42e0-463a-ad19-a2c263663d68",
-            "id": 57036,
+            "uuid": "c19e6ab0-479c-4c06-afc3-99f67697ce48",
+            "id": 23561,
             "type": "Vaccinations - Age Periods",
             "title": "against tuberculosis",
             "growth_period": 6466,
             "pinned_article": 4676,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 18:13",
-            "updated_at": "Sat, 08/28/2021 - 04:12"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T14:20:19+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:20\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T14:20:26+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:20\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "b2b06ec7-657e-41c1-922f-0843e3f6d7eb",
-            "id": 57031,
+            "uuid": "0bd76915-b670-41d8-b20d-7af1cbf34c9c",
+            "id": 23556,
             "type": "Vaccinations - Age Periods",
             "title": "against Hepatitis B - the first dose",
             "growth_period": 6466,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 18:13",
-            "updated_at": "Sat, 08/28/2021 - 04:12"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-29T14:19:41+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:19\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-29T14:19:57+02:00\" class=\"datetime\"\u003EMon, 08/29/2022 - 14:19\u003C/time\u003E\n",
+            "old_calendar": 0
         }
     ],
     "sk": [
@@ -2555,523 +3780,577 @@ export const vaccineData: any = {
             "uuid": "152a2191-c148-4556-8706-da8c64fe906b",
             "id": 64276,
             "type": "Vaccinations - Age Periods",
-            "title": "1. proti diftérii, tetanu, čiernemu kašľu, poliomyelitíde - štvrtá dávka",
+            "title": "Tetravakcína: preočkovanie proti diftérii, tetanu, čiernemu kašľu, poliomyelitíde",
             "growth_period": 6551,
-            "pinned_article": 0,
+            "pinned_article": 58826,
             "pinned_video_article": 0,
-            "created_at": "Mon, 10/23/2023 - 03:20",
-            "updated_at": "Mon, 10/23/2023 - 03:21",
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2023-10-22T23:50:56+02:00\" class=\"datetime\"\u003ENe, 10/22/2023 - 23:50\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-07-06T17:57:49+02:00\" class=\"datetime\"\u003ESo, 07/06/2024 - 17:57\u003C/time\u003E\n",
             "old_calendar": 0
         },
         {
             "uuid": "c7d7bf98-defb-46b0-8ed1-79fd078bf774",
             "id": 64271,
             "type": "Vaccinations - Age Periods",
-            "title": "1. proti osýpkam, rubeole a parotitíde (MMR) - druhá dávka",
+            "title": "MMR vakcína 2. dávka: proti osýpkam, rubeole a parotitíde",
             "growth_period": 6548,
-            "pinned_article": 0,
+            "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Mon, 10/23/2023 - 03:20",
-            "updated_at": "Mon, 10/23/2023 - 03:20",
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2023-10-22T23:50:04+02:00\" class=\"datetime\"\u003ENe, 10/22/2023 - 23:50\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-07-08T21:14:30+02:00\" class=\"datetime\"\u003EPo, 07/08/2024 - 21:14\u003C/time\u003E\n",
             "old_calendar": 0
         },
         {
             "uuid": "cfa4bc63-0084-449d-aee7-ea5f58943670",
             "id": 64266,
             "type": "Vaccinations - Age Periods",
-            "title": "1. proti osýpkam, rubeole a parotitíde (MMR) - prvá dávka",
+            "title": "MMR vakcína 1. dávka: proti osýpkam, rubeole a parotitíde",
             "growth_period": 135811,
-            "pinned_article": 0,
+            "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Mon, 10/23/2023 - 03:19",
-            "updated_at": "Mon, 10/23/2023 - 03:19",
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2023-10-22T23:49:20+02:00\" class=\"datetime\"\u003ENe, 10/22/2023 - 23:49\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-07-08T21:14:03+02:00\" class=\"datetime\"\u003EPo, 07/08/2024 - 21:14\u003C/time\u003E\n",
             "old_calendar": 0
         },
         {
             "uuid": "be0b7896-83a0-4f9e-a9e7-57883f818b3f",
             "id": 64261,
             "type": "Vaccinations - Age Periods",
-            "title": "2. proti pneumokokovými infekciám - tretia dávka",
+            "title": "Pneumokoková vakcína 3. dávka: proti pneumokokovými infekciám",
             "growth_period": 6526,
-            "pinned_article": 0,
+            "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Mon, 10/23/2023 - 03:18",
-            "updated_at": "Mon, 10/23/2023 - 03:19",
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2023-10-22T23:48:39+02:00\" class=\"datetime\"\u003ENe, 10/22/2023 - 23:48\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-06-10T09:30:14+02:00\" class=\"datetime\"\u003EPo, 06/10/2024 - 09:30\u003C/time\u003E\n",
             "old_calendar": 0
         },
         {
             "uuid": "cf270f47-cc35-4dd8-9c89-235b56a9866c",
             "id": 64256,
             "type": "Vaccinations - Age Periods",
-            "title": "1. proti diftérii, tetanu, čiernemu kašľu, poliomyelitíde, hemofilovým infekciám, hepatitíde B - tretia dávka",
+            "title": "Hexavakcína 3. dávka: proti diftérii, tetanu, čiernemu kašľu, poliomyelitíde, hemofilovým infekciám, hepatitíde B",
             "growth_period": 6526,
-            "pinned_article": 0,
+            "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Mon, 10/23/2023 - 03:17",
-            "updated_at": "Mon, 10/23/2023 - 03:18",
-            "old_calendar": 0
-        },
-        {
-            "uuid": "5b197707-0f05-4544-9aa4-01a33d478ef8",
-            "id": 64251,
-            "type": "Vaccinations - Age Periods",
-            "title": "3. proti rotavírusom - druhá alebo tretia dávka",
-            "growth_period": 159471,
-            "pinned_article": 0,
-            "pinned_video_article": 0,
-            "created_at": "Mon, 10/23/2023 - 03:16",
-            "updated_at": "Mon, 10/23/2023 - 03:16",
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2023-10-22T23:47:51+02:00\" class=\"datetime\"\u003ENe, 10/22/2023 - 23:47\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-07-06T18:30:49+02:00\" class=\"datetime\"\u003ESo, 07/06/2024 - 18:30\u003C/time\u003E\n",
             "old_calendar": 0
         },
         {
             "uuid": "188fb335-dddd-4b1e-9a7f-d2c2671b6fdc",
             "id": 64246,
             "type": "Vaccinations - Age Periods",
-            "title": "2. proti pneumokokovými infekciám - druhá dávka",
+            "title": "Pneumokoková vakcína 2. dávka: proti pneumokokovými infekciám",
             "growth_period": 6491,
-            "pinned_article": 0,
+            "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Mon, 10/23/2023 - 03:16",
-            "updated_at": "Mon, 10/23/2023 - 03:16",
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2023-10-22T23:46:08+02:00\" class=\"datetime\"\u003ENe, 10/22/2023 - 23:46\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-06-10T09:31:25+02:00\" class=\"datetime\"\u003EPo, 06/10/2024 - 09:31\u003C/time\u003E\n",
             "old_calendar": 0
         },
         {
             "uuid": "3397c055-bdba-4d20-aacd-5ca49bfbcf45",
             "id": 64241,
             "type": "Vaccinations - Age Periods",
-            "title": "1. proti diftérii, tetanu, čiernemu kašľu, poliomyelitíde, hemofilovým infekciám, hepatitíde B - druhá dávka",
+            "title": "Hexavakcína 2. dávka: proti diftérii, tetanu, čiernemu kašľu, poliomyelitíde, hemofilovým infekciám, hepatitíde B",
             "growth_period": 6491,
-            "pinned_article": 0,
+            "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Mon, 10/23/2023 - 03:15",
-            "updated_at": "Mon, 10/23/2023 - 03:15",
-            "old_calendar": 0
-        },
-        {
-            "uuid": "4e1017d9-18ac-45dc-8d8a-bfdbd7897f09",
-            "id": 64236,
-            "type": "Vaccinations - Age Periods",
-            "title": "3. proti rotavírusom - prvá alebo druhá dávka",
-            "growth_period": 6476,
-            "pinned_article": 0,
-            "pinned_video_article": 0,
-            "created_at": "Mon, 10/23/2023 - 03:15",
-            "updated_at": "Mon, 10/23/2023 - 03:15",
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2023-10-22T23:45:35+02:00\" class=\"datetime\"\u003ENe, 10/22/2023 - 23:45\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-07-06T18:30:25+02:00\" class=\"datetime\"\u003ESo, 07/06/2024 - 18:30\u003C/time\u003E\n",
             "old_calendar": 0
         },
         {
             "uuid": "b2d778af-052a-4583-a29e-105b0b4554e3",
             "id": 64231,
             "type": "Vaccinations - Age Periods",
-            "title": "2. proti pneumokokovými infekciám - prvá dávka",
+            "title": "Pneumokoková vakcína 1. dávka: proti pneumokokovými infekciám",
             "growth_period": 6476,
-            "pinned_article": 0,
+            "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Mon, 10/23/2023 - 03:14",
-            "updated_at": "Mon, 10/23/2023 - 03:14",
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2023-10-22T23:44:26+02:00\" class=\"datetime\"\u003ENe, 10/22/2023 - 23:44\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-06-10T19:06:08+02:00\" class=\"datetime\"\u003EPo, 06/10/2024 - 19:06\u003C/time\u003E\n",
             "old_calendar": 0
         },
         {
             "uuid": "2ad2afc4-5a05-4a9a-95bf-3c3cce6203b8",
             "id": 64226,
             "type": "Vaccinations - Age Periods",
-            "title": "1. proti diftérii, tetanu, čiernemu kašľu, poliomyelitíde, hemofilovým infekciám, hepatitíde B - prvá dávka",
+            "title": "Hexavakcína 1. dávka: proti diftérii, tetanu, čiernemu kašľu, poliomyelitíde, hemofilovým infekciám, hepatitíde B",
             "growth_period": 6476,
-            "pinned_article": 0,
+            "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Mon, 10/23/2023 - 03:13",
-            "updated_at": "Mon, 10/23/2023 - 03:14",
-            "old_calendar": 0
-        },
-        {
-            "uuid": "60f25419-3c01-43b9-8364-861a4fa04343",
-            "id": 64221,
-            "type": "Vaccinations - Age Periods",
-            "title": "1. proti rotavírusom - prvá dávka",
-            "growth_period": 159536,
-            "pinned_article": 0,
-            "pinned_video_article": 0,
-            "created_at": "Mon, 10/23/2023 - 03:13",
-            "updated_at": "Mon, 10/23/2023 - 03:13",
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2023-10-22T23:43:39+02:00\" class=\"datetime\"\u003ENe, 10/22/2023 - 23:43\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2024-07-06T18:29:52+02:00\" class=\"datetime\"\u003ESo, 07/06/2024 - 18:29\u003C/time\u003E\n",
             "old_calendar": 0
         }
     ],
     "tj-tg": [
         {
-            "uuid": "f184820a-b518-468d-a2b5-34e1f78d1c8e",
-            "id": 58926,
+            "uuid": "d15f1a35-04d5-42a9-8fc3-93cc2997efe8",
+            "id": 23486,
             "type": "Vaccinations - Age Periods",
-            "title": "Зидди фалаҷ (ОПВ 4)",
-            "growth_period": 6532,
-            "pinned_article": 58391,
-            "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 16:58",
-            "updated_at": "Wed, 10/06/2021 - 18:18"
-        },
-        {
-            "uuid": "6a3fbd6f-b64b-4a26-9b87-5bfcecfa7dc9",
-            "id": 58921,
-            "type": "Vaccinations - Age Periods",
-            "title": "Зидди сирояти ротавирусӣ (Рота 3)",
-            "growth_period": 6491,
-            "pinned_article": 58381,
-            "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 16:57",
-            "updated_at": "Wed, 10/06/2021 - 18:05"
-        },
-        {
-            "uuid": "a440727a-fb46-4889-8e22-cdd1d232a3a9",
-            "id": 58911,
-            "type": "Vaccinations - Age Periods",
-            "title": "Зидди Фалаҷ (ВДП/ОПВ 3)",
-            "growth_period": 6491,
-            "pinned_article": 58386,
-            "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 16:56",
-            "updated_at": "Wed, 10/06/2021 - 18:18"
-        },
-        {
-            "uuid": "e2bf54c7-8ca4-463e-b357-e4eb355d3bb2",
-            "id": 58906,
-            "type": "Vaccinations - Age Periods",
-            "title": "Зидди сирояти Ротавирусӣ (Рота 2)",
-            "growth_period": 6481,
-            "pinned_article": 58381,
-            "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 16:55",
-            "updated_at": "Wed, 10/06/2021 - 18:12"
-        },
-        {
-            "uuid": "c2b1f9a8-41ba-4d79-903f-98cb848137b2",
-            "id": 58901,
-            "type": "Vaccinations - Age Periods",
-            "title": "Зидди Фалаҷ (ОПВ 2)",
-            "growth_period": 6481,
-            "pinned_article": 58391,
-            "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 16:53",
-            "updated_at": "Wed, 10/06/2021 - 18:19"
-        },
-        {
-            "uuid": "8c6e7465-48ad-48f4-8429-8feb9f3ebc59",
-            "id": 58891,
-            "type": "Vaccinations - Age Periods",
-            "title": "Зидди сирояти ротавирусӣ (Рота 1)",
-            "growth_period": 6476,
-            "pinned_article": 58381,
-            "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 16:52",
-            "updated_at": "Wed, 10/06/2021 - 18:12"
-        },
-        {
-            "uuid": "d2cff64b-00d9-4e66-aef6-cbb3c4db5bf0",
-            "id": 58876,
-            "type": "Vaccinations - Age Periods",
-            "title": "Зидди Фалаҷ (ОПВ 1)",
-            "growth_period": 6476,
-            "pinned_article": 58391,
-            "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 16:46",
-            "updated_at": "Wed, 10/06/2021 - 18:07"
-        },
-        {
-            "uuid": "2684e651-ca61-4502-ac2a-ad9577f780b4",
-            "id": 56511,
-            "type": "Vaccinations - Age Periods",
-            "title": "зидди сурхча, баногӯшак, гулафшон (СБГ1) ",
-            "growth_period": 6532,
-            "pinned_article": 5071,
-            "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 12:27",
-            "updated_at": "Mon, 09/27/2021 - 20:49"
-        },
-        {
-            "uuid": "0c704404-d87b-450e-a120-00a0e1e2d2f8",
-            "id": 56506,
-            "type": "Vaccinations - Age Periods",
-            "title": "\"Зидди гулӯзиндонак, кузоз, кабудсулфа, бемориҳое, ваксина аз гемофилии типи B ва гепатите B - вояи якум (Пента 1) ",
-            "growth_period": 6476,
-            "pinned_article": 4896,
-            "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 12:25",
-            "updated_at": "Mon, 09/27/2021 - 21:18"
-        },
-        {
-            "uuid": "a60b3a9a-e6fd-4e38-a3a1-0a1e89ff89cd",
-            "id": 23381,
-            "type": "Vaccinations - Age Periods",
-            "title": "гулӯзиндонак, кабудсулфа, кузоз (АКДС 4)",
-            "growth_period": 6506,
-            "pinned_article": 58371,
-            "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:43",
-            "updated_at": "Mon, 09/27/2021 - 20:47"
-        },
-        {
-            "uuid": "8272c2ae-951c-450d-8db8-5441b56b3c5c",
-            "id": 23376,
-            "type": "Vaccinations - Age Periods",
-            "title": "зидди сирояти пневмакоккӣ - вояи дуюм (ВПК 2)",
-            "growth_period": 6491,
-            "pinned_article": 4796,
-            "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:42",
-            "updated_at": "Mon, 09/27/2021 - 20:47"
-        },
-        {
-            "uuid": "a88720d4-2661-4f56-b3a6-373da64d768f",
-            "id": 23371,
-            "type": "Vaccinations - Age Periods",
-            "title": "Зидди гулӯзиндонак, кузоз, кабудсулфа, бемориҳое, ваксина аз гемофилии типи B ва гепатите B - вояи якум (Пента 3) ",
-            "growth_period": 6491,
-            "pinned_article": 4896,
-            "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:41",
-            "updated_at": "Mon, 09/27/2021 - 21:15"
-        },
-        {
-            "uuid": "2fabebcc-4eea-476a-ba52-89fd741d496a",
-            "id": 23366,
-            "type": "Vaccinations - Age Periods",
-            "title": "Зидди гулӯзиндонак, кузоз, кабудсулфа, бемориҳое, ваксина аз гемофилии типи B ва гепатите B - вояи якум (Пента 2) ",
-            "growth_period": 6481,
-            "pinned_article": 4896,
-            "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:40",
-            "updated_at": "Mon, 09/27/2021 - 21:16"
-        },
-        {
-            "uuid": "1859a767-7154-40ae-bf46-3c4d0b19f9df",
-            "id": 23361,
-            "type": "Vaccinations - Age Periods",
-            "title": "зидди сурхча, баногӯшак, гулафшон (СБГ2) ",
-            "growth_period": 6553,
-            "pinned_article": 5071,
-            "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:39",
-            "updated_at": "Mon, 09/27/2021 - 20:48"
-        },
-        {
-            "uuid": "9687c5bc-7b11-4351-91c0-779ce8f222c2",
-            "id": 23356,
-            "type": "Vaccinations - Age Periods",
-            "title": "гулӯзиндонак ва кузоз (АДС )",
+            "title": "Бар зидди гулӯзиндонак, кабудсулфа, кузоз (АКДС)",
             "growth_period": 6553,
             "pinned_article": 58366,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:39",
-            "updated_at": "Mon, 09/27/2021 - 20:48"
-        },
-        {
-            "uuid": "e828e6f4-982a-4f89-b7b6-6dbf9bbbbf64",
-            "id": 23351,
-            "type": "Vaccinations - Age Periods",
-            "title": "зииди бемории Сил  -  BCG2",
-            "growth_period": 6553,
-            "pinned_article": 58466,
-            "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:34",
-            "updated_at": "Mon, 09/27/2021 - 21:02"
-        },
-        {
-            "uuid": "353ff4c6-33ab-4843-9a96-f91f32c198cd",
-            "id": 23346,
-            "type": "Vaccinations - Age Periods",
-            "title": "зидди сирояти пневмакоккӣ - вояи сеюм (ВПК 2)",
-            "growth_period": 6532,
-            "pinned_article": 4796,
-            "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:34",
-            "updated_at": "Mon, 09/27/2021 - 20:46"
-        },
-        {
-            "uuid": "08b705ac-c898-4d1c-9181-54998d950a00",
-            "id": 23336,
-            "type": "Vaccinations - Age Periods",
-            "title": "зидди сирояти пневмакоккӣ - вояи якум (ВПК 1)",
-            "growth_period": 6476,
-            "pinned_article": 4796,
-            "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:28",
-            "updated_at": "Mon, 09/27/2021 - 20:52"
-        },
-        {
-            "uuid": "77e81317-be93-4cdf-8938-5fa9793e69ea",
-            "id": 23326,
-            "type": "Vaccinations - Age Periods",
-            "title": "зидди бемории Сил - вояи якум (БСЖ1)",
-            "growth_period": 6466,
-            "pinned_article": 4676,
-            "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:27",
-            "updated_at": "Mon, 09/27/2021 - 20:51"
-        },
-        {
-            "uuid": "d95a9c16-e7ff-49d4-8c97-bb5fa20b3490",
-            "id": 23321,
-            "type": "Vaccinations - Age Periods",
-            "title": "зидди Гепатити B - вояи якум",
-            "growth_period": 6466,
-            "pinned_article": 4661,
-            "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:26",
-            "updated_at": "Mon, 09/27/2021 - 20:52"
-        },
-        {
-            "uuid": "82ddf79a-9cb9-4eed-b542-bbc382b8b858",
-            "id": 23316,
-            "type": "Vaccinations - Age Periods",
-            "title": "зидди бемории Фалаҷ - (ОПВ0)",
-            "growth_period": 6466,
-            "pinned_article": 58391,
-            "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:26",
-            "updated_at": "Mon, 09/27/2021 - 21:17"
-        }
-    ],
-    "tj-ru": [
-        {
-            "uuid": "98b02d8d-59c5-4f66-b755-b48aa5c5bd44",
-            "id": 58961,
-            "type": "Vaccinations - Age Periods",
-            "title": "Против полиомиелита (ОПВ 4)",
-            "growth_period": 6532,
-            "pinned_article": 58391,
-            "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 17:10",
-            "updated_at": "Wed, 10/06/2021 - 17:25"
-        },
-        {
-            "uuid": "c65130f4-30ed-4e11-a43d-8d6d14fb1973",
-            "id": 58956,
-            "type": "Vaccinations - Age Periods",
-            "title": "Против ротавирусной инфекции - (Рота3)",
-            "growth_period": 6491,
-            "pinned_article": 58381,
-            "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 17:08",
-            "updated_at": "Wed, 10/06/2021 - 17:27"
-        },
-        {
-            "uuid": "2bba85ad-6b01-4d72-974e-66b95aee88de",
-            "id": 58951,
-            "type": "Vaccinations - Age Periods",
-            "title": "Против полиомиелита - (ОПВ3)",
-            "growth_period": 6491,
-            "pinned_article": 58391,
-            "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 17:08",
-            "updated_at": "Wed, 10/06/2021 - 17:30"
-        },
-        {
-            "uuid": "46dcce1a-e198-4469-a79f-ccfa206339f8",
-            "id": 58946,
-            "type": "Vaccinations - Age Periods",
-            "title": "Против ротавирусной инфекции - (Рота2)",
-            "growth_period": 6481,
-            "pinned_article": 58381,
-            "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 17:07",
-            "updated_at": "Wed, 10/06/2021 - 17:31"
-        },
-        {
-            "uuid": "dd9b45ef-be0f-43e5-85ca-217de56445a3",
-            "id": 58941,
-            "type": "Vaccinations - Age Periods",
-            "title": "Против полиомиелита - (ОПВ2)",
-            "growth_period": 6481,
-            "pinned_article": 58381,
-            "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 17:06",
-            "updated_at": "Wed, 10/06/2021 - 17:33"
-        },
-        {
-            "uuid": "6971c076-c346-4afa-b221-280e9ad0aa2c",
-            "id": 58936,
-            "type": "Vaccinations - Age Periods",
-            "title": "Против ротавирусной инфекции - (Рота1)",
-            "growth_period": 6476,
-            "pinned_article": 58381,
-            "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 17:04",
-            "updated_at": "Wed, 10/06/2021 - 17:50"
-        },
-        {
-            "uuid": "a77016f1-1c3f-47e9-a420-aaee89968f88",
-            "id": 58931,
-            "type": "Vaccinations - Age Periods",
-            "title": "Против полиомиелита - (ОПВ1)",
-            "growth_period": 6476,
-            "pinned_article": 58391,
-            "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 17:02",
-            "updated_at": "Wed, 10/06/2021 - 17:56"
-        },
-        {
-            "uuid": "c0167f83-5a04-4dbe-959c-7fc5bfee471b",
-            "id": 56516,
-            "type": "Vaccinations - Age Periods",
-            "title": "Против кори, паротита и краснухи (КПК1)  ",
-            "growth_period": 6532,
-            "pinned_article": 5071,
-            "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 12:31",
-            "updated_at": "Mon, 09/27/2021 - 20:34"
-        },
-        {
-            "uuid": "84427ba3-0ec3-4548-89f1-cda8ec88e61e",
-            "id": 23531,
-            "type": "Vaccinations - Age Periods",
-            "title": "Против коклюша, дифтерии и столбника (АКДС 4)",
-            "growth_period": 6506,
-            "pinned_article": 58371,
-            "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:56",
-            "updated_at": "Mon, 09/27/2021 - 20:35"
-        },
-        {
-            "uuid": "021b1b28-c74e-4718-b524-187efb477adf",
-            "id": 23526,
-            "type": "Vaccinations - Age Periods",
-            "title": "против пневмококковой инфекции - вторая доза (ПКВ 2) ",
-            "growth_period": 6491,
-            "pinned_article": 4796,
-            "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:55",
-            "updated_at": "Mon, 09/27/2021 - 20:38"
-        },
-        {
-            "uuid": "6d51af6a-7aa9-492d-a5d4-4eeadc46fc91",
-            "id": 23511,
-            "type": "Vaccinations - Age Periods",
-            "title": "Против дифтерии, столбняка, коклюша, гемофилийной инфекции типа b, Гепатита B- первая доза (Пента 3) ",
-            "growth_period": 6491,
-            "pinned_article": 4896,
-            "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:55",
-            "updated_at": "Mon, 09/27/2021 - 21:14"
-        },
-        {
-            "uuid": "6bce1fc0-2161-41db-a89d-811656d3d431",
-            "id": 23506,
-            "type": "Vaccinations - Age Periods",
-            "title": "Против дифтерии, столбняка, коклюша, гемофилийной инфекции типа b, Гепатита B- первая доза (Пента 2) ",
-            "growth_period": 6481,
-            "pinned_article": 4896,
-            "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:54",
-            "updated_at": "Mon, 09/27/2021 - 21:12"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-09-01T16:53:43+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 16:53\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-09-01T16:58:58+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 16:58\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "4eeb7d7f-7b22-4683-92a9-9a207eee298e",
             "id": 23496,
             "type": "Vaccinations - Age Periods",
-            "title": "Против кори, паротита и краснухи (КПК2) ",
+            "title": "Бар зидди сурхча, баногӯшак, гулафшон (СБГ -2)",
             "growth_period": 6553,
             "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:53",
-            "updated_at": "Mon, 09/27/2021 - 20:40"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-09-01T16:34:33+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 16:34\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-09-01T16:34:40+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 16:34\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "f32c8887-2750-442d-b80c-c4b9855bc467",
+            "id": 23476,
+            "type": "Vaccinations - Age Periods",
+            "title": "Бар зидди сирояти пневмакоккӣ - (ВПК- 3)",
+            "growth_period": 6532,
+            "pinned_article": 4796,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-09-01T16:32:19+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 16:32\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-09-01T16:32:29+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 16:32\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "84427ba3-0ec3-4548-89f1-cda8ec88e61e",
+            "id": 23531,
+            "type": "Vaccinations - Age Periods",
+            "title": "Бар зидди гулӯзиндонак, кабудсулфа, кузоз (АКДС - 2)",
+            "growth_period": 6506,
+            "pinned_article": 58371,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-09-01T16:25:19+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 16:25\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-09-01T16:42:43+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 16:42\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "6bce1fc0-2161-41db-a89d-811656d3d431",
+            "id": 23506,
+            "type": "Vaccinations - Age Periods",
+            "title": "Бар зидди гулӯзиндонак, кузоз, кабудсулфа, сирояти гемофилии шакли b ва гепатити B - (Пентаваленти - 2)",
+            "growth_period": 6481,
+            "pinned_article": 4896,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-09-01T16:21:45+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 16:21\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-09-01T16:21:53+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 16:21\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "98b02d8d-59c5-4f66-b755-b48aa5c5bd44",
+            "id": 58961,
+            "type": "Vaccinations - Age Periods",
+            "title": "Бар зидди фалаҷ (ОПВ - 4)",
+            "growth_period": 6532,
+            "pinned_article": 58391,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-09-01T16:04:14+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 16:04\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-09-01T16:04:24+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 16:04\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "2bba85ad-6b01-4d72-974e-66b95aee88de",
+            "id": 58951,
+            "type": "Vaccinations - Age Periods",
+            "title": "Бар зидди Фалаҷ (ОПВ -3)",
+            "growth_period": 6491,
+            "pinned_article": 58391,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-09-01T16:00:43+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 16:00\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-09-01T16:09:15+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 16:09\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "46dcce1a-e198-4469-a79f-ccfa206339f8",
+            "id": 58946,
+            "type": "Vaccinations - Age Periods",
+            "title": "Бар зидди сирояти ротавирусӣ (Рота - 2)",
+            "growth_period": 6481,
+            "pinned_article": 58381,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-09-01T16:00:18+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 16:00\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-09-01T16:00:30+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 16:00\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "dd9b45ef-be0f-43e5-85ca-217de56445a3",
+            "id": 58941,
+            "type": "Vaccinations - Age Periods",
+            "title": "Бар зидди Фалаҷ (ОПВ -2)",
+            "growth_period": 6481,
+            "pinned_article": 58381,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-09-01T15:59:26+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 15:59\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-09-01T15:59:43+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 15:59\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "6971c076-c346-4afa-b221-280e9ad0aa2c",
+            "id": 58936,
+            "type": "Vaccinations - Age Periods",
+            "title": "Бар зидди сирояти ротавирусӣ (Рота - 1)",
+            "growth_period": 6476,
+            "pinned_article": 58381,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-09-01T15:58:51+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 15:58\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-09-01T15:59:01+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 15:59\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "a77016f1-1c3f-47e9-a420-aaee89968f88",
+            "id": 58931,
+            "type": "Vaccinations - Age Periods",
+            "title": "Бар зидди Фалаҷ (ОПВ-1)",
+            "growth_period": 6476,
+            "pinned_article": 58391,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-09-01T15:58:30+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 15:58\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-09-01T15:58:39+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 15:58\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "c0167f83-5a04-4dbe-959c-7fc5bfee471b",
+            "id": 56516,
+            "type": "Vaccinations - Age Periods",
+            "title": "Бар зидди сурхча, баногӯшак, гулафшон (СБГ-1)",
+            "growth_period": 6532,
+            "pinned_article": 5071,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-09-01T15:57:22+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 15:57\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-09-01T15:57:31+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 15:57\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "6d51af6a-7aa9-492d-a5d4-4eeadc46fc91",
+            "id": 23511,
+            "type": "Vaccinations - Age Periods",
+            "title": "Бар зидди гулӯзиндонак, кузоз, кабудсулфа, сирояти гемофилии шакли b ва гепатити B - (Пентаваленти - 3)",
+            "growth_period": 6491,
+            "pinned_article": 4896,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-09-01T15:56:28+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 15:56\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-09-01T16:46:44+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 16:46\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "021b1b28-c74e-4718-b524-187efb477adf",
+            "id": 23526,
+            "type": "Vaccinations - Age Periods",
+            "title": "Бар зидди сирояти пневмакоккӣ (ВПК - 2)",
+            "growth_period": 6491,
+            "pinned_article": 4796,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-09-01T15:56:07+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 15:56\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-09-01T15:56:15+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 15:56\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "35a18dff-32cd-4912-83b2-8706d9e89c40",
+            "id": 23446,
+            "type": "Vaccinations - Age Periods",
+            "title": "Бар зидди сирояти пневмакоккӣ - (ВПК- 1)",
+            "growth_period": 6476,
+            "pinned_article": 4796,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-09-01T15:55:20+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 15:55\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-09-01T15:55:28+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 15:55\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "245f9c5c-ea20-4076-93f9-227a1fc431d6",
+            "id": 23441,
+            "type": "Vaccinations - Age Periods",
+            "title": "Бар зидди гулӯзиндонак, кузоз, кабудсулфа, сирояти гемофилии шакли b ва гепатити B - (Пентаваленти - 1)",
+            "growth_period": 6476,
+            "pinned_article": 4896,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-09-01T15:54:40+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 15:54\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-09-01T16:45:47+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 16:45\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "e33870f8-cdf1-4d49-8525-6e49ceb822c0",
+            "id": 23426,
+            "type": "Vaccinations - Age Periods",
+            "title": "Бар зидди бемории Сил (БСЖ)",
+            "growth_period": 6466,
+            "pinned_article": 4676,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-09-01T15:54:01+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 15:54\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-09-01T15:54:09+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 15:54\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "1449a2e1-be11-43dc-a924-2d022597c1a8",
+            "id": 23416,
+            "type": "Vaccinations - Age Periods",
+            "title": "Бар зидди Гепатити B - (ГВ -1)",
+            "growth_period": 6466,
+            "pinned_article": 4661,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-09-01T15:53:36+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 15:53\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-09-01T15:53:44+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 15:53\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "60537843-a7d3-4da7-ab8b-50cea5c6dd1a",
+            "id": 23406,
+            "type": "Vaccinations - Age Periods",
+            "title": "Бар зидди бемории Фалаҷ - (ОПВ - 0)",
+            "growth_period": 6466,
+            "pinned_article": 58391,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-09-01T13:08:57+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 13:08\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-09-01T13:09:06+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 13:09\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "571b8756-e663-46a8-af93-fd83347859bd",
+            "id": 63661,
+            "type": "Vaccinations - Age Periods",
+            "title": "Зидди Фалаҷ (ИПВ -2)",
+            "growth_period": 6521,
+            "pinned_article": 0,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-07-25T12:36:32+02:00\" class=\"datetime\"\u003EMon, 07/25/2022 - 12:36\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-09-01T16:33:53+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 16:33\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "2ea81a41-1c35-4d25-a1db-0410ba7d0cfc",
+            "id": 63656,
+            "type": "Vaccinations - Age Periods",
+            "title": "Бар зидди Фалаҷ (ИПВ -1)",
+            "growth_period": 6481,
+            "pinned_article": 58786,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-07-25T12:32:58+02:00\" class=\"datetime\"\u003EMon, 07/25/2022 - 12:32\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-09-01T16:33:30+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 16:33\u003C/time\u003E\n",
+            "old_calendar": 0
+        }
+    ],
+    "tj-ru": [
+        {
+            "uuid": "571b8756-e663-46a8-af93-fd83347859bd",
+            "id": 63661,
+            "type": "Vaccinations - Age Periods",
+            "title": "Против полиомиелита (ИПВ -2)",
+            "growth_period": 6521,
+            "pinned_article": 0,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-07-25T12:40:33+02:00\" class=\"datetime\"\u003EMon, 07/25/2022 - 12:40\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-07-25T12:40:48+02:00\" class=\"datetime\"\u003EMon, 07/25/2022 - 12:40\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "2ea81a41-1c35-4d25-a1db-0410ba7d0cfc",
+            "id": 63656,
+            "type": "Vaccinations - Age Periods",
+            "title": "Против полиомиелита (ИПВ -1)",
+            "growth_period": 6481,
+            "pinned_article": 58786,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-07-25T12:39:15+02:00\" class=\"datetime\"\u003EMon, 07/25/2022 - 12:39\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-07-25T12:39:43+02:00\" class=\"datetime\"\u003EMon, 07/25/2022 - 12:39\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "98b02d8d-59c5-4f66-b755-b48aa5c5bd44",
+            "id": 58961,
+            "type": "Vaccinations - Age Periods",
+            "title": "Против полиомиелита (ОПВ -4)",
+            "growth_period": 6532,
+            "pinned_article": 58391,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T17:10:02+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 17:10\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-07-25T12:29:42+02:00\" class=\"datetime\"\u003EMon, 07/25/2022 - 12:29\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "2bba85ad-6b01-4d72-974e-66b95aee88de",
+            "id": 58951,
+            "type": "Vaccinations - Age Periods",
+            "title": "Против полиомиелита - (ОПВ- 3)",
+            "growth_period": 6491,
+            "pinned_article": 58391,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T17:08:05+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 17:08\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-07-25T12:28:27+02:00\" class=\"datetime\"\u003EMon, 07/25/2022 - 12:28\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "46dcce1a-e198-4469-a79f-ccfa206339f8",
+            "id": 58946,
+            "type": "Vaccinations - Age Periods",
+            "title": "Против ротавирусной инфекции - (Рота - 2)",
+            "growth_period": 6481,
+            "pinned_article": 58381,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T17:07:10+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 17:07\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-09-01T16:48:17+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 16:48\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "dd9b45ef-be0f-43e5-85ca-217de56445a3",
+            "id": 58941,
+            "type": "Vaccinations - Age Periods",
+            "title": "Против полиомиелита - (ОПВ-2)",
+            "growth_period": 6481,
+            "pinned_article": 58381,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T17:06:06+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 17:06\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-07-25T12:27:09+02:00\" class=\"datetime\"\u003EMon, 07/25/2022 - 12:27\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "6971c076-c346-4afa-b221-280e9ad0aa2c",
+            "id": 58936,
+            "type": "Vaccinations - Age Periods",
+            "title": "Против ротавирусной инфекции - (Рота - 1)",
+            "growth_period": 6476,
+            "pinned_article": 58381,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T17:04:53+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 17:04\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-09-01T16:47:55+02:00\" class=\"datetime\"\u003EThu, 09/01/2022 - 16:47\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "a77016f1-1c3f-47e9-a420-aaee89968f88",
+            "id": 58931,
+            "type": "Vaccinations - Age Periods",
+            "title": "Против полиомиелита - (ОПВ-1)",
+            "growth_period": 6476,
+            "pinned_article": 58391,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T17:02:24+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 17:02\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-07-25T12:19:32+02:00\" class=\"datetime\"\u003EMon, 07/25/2022 - 12:19\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "c0167f83-5a04-4dbe-959c-7fc5bfee471b",
+            "id": 56516,
+            "type": "Vaccinations - Age Periods",
+            "title": "Против кори, паротита и краснухи (КПК-1)",
+            "growth_period": 6532,
+            "pinned_article": 5071,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T12:31:10+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 12:31\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-07-25T12:29:21+02:00\" class=\"datetime\"\u003EMon, 07/25/2022 - 12:29\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "84427ba3-0ec3-4548-89f1-cda8ec88e61e",
+            "id": 23531,
+            "type": "Vaccinations - Age Periods",
+            "title": "Против коклюша, дифтерии и столбника (АКДС - 4)",
+            "growth_period": 6506,
+            "pinned_article": 58371,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T13:56:51+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 13:56\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-07-25T12:30:32+02:00\" class=\"datetime\"\u003EMon, 07/25/2022 - 12:30\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "021b1b28-c74e-4718-b524-187efb477adf",
+            "id": 23526,
+            "type": "Vaccinations - Age Periods",
+            "title": "Против пневмококковой инфекции  (ВПК - 2)",
+            "growth_period": 6491,
+            "pinned_article": 4796,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T13:55:48+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 13:55\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-07-25T12:28:56+02:00\" class=\"datetime\"\u003EMon, 07/25/2022 - 12:28\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "6d51af6a-7aa9-492d-a5d4-4eeadc46fc91",
+            "id": 23511,
+            "type": "Vaccinations - Age Periods",
+            "title": "Против дифтерии, столбняка, коклюша, гемофилийной инфекции типа b, Гепатита B (Пентавалентная- 3)",
+            "growth_period": 6491,
+            "pinned_article": 4896,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T13:55:10+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 13:55\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-07-25T12:28:04+02:00\" class=\"datetime\"\u003EMon, 07/25/2022 - 12:28\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "6bce1fc0-2161-41db-a89d-811656d3d431",
+            "id": 23506,
+            "type": "Vaccinations - Age Periods",
+            "title": "Против дифтерии, столбняка, коклюша, гемофилийной инфекции типа b, Гепатита В (Пентавалентная -2)",
+            "growth_period": 6481,
+            "pinned_article": 4896,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T13:54:31+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 13:54\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-07-25T12:26:39+02:00\" class=\"datetime\"\u003EMon, 07/25/2022 - 12:26\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "4eeb7d7f-7b22-4683-92a9-9a207eee298e",
+            "id": 23496,
+            "type": "Vaccinations - Age Periods",
+            "title": "Против кори, паротита и краснухи (КПК -2)",
+            "growth_period": 6553,
+            "pinned_article": 5071,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T13:53:56+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 13:53\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-07-25T12:31:38+02:00\" class=\"datetime\"\u003EMon, 07/25/2022 - 12:31\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "d15f1a35-04d5-42a9-8fc3-93cc2997efe8",
@@ -3081,88 +4360,130 @@ export const vaccineData: any = {
             "growth_period": 6553,
             "pinned_article": 58366,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:53",
-            "updated_at": "Mon, 09/27/2021 - 20:45"
-        },
-        {
-            "uuid": "19ec5130-92ef-4016-998c-fa17ebd8b613",
-            "id": 23481,
-            "type": "Vaccinations - Age Periods",
-            "title": "против туберкулеза - вторая доза (БСЖ2)",
-            "growth_period": 6553,
-            "pinned_article": 58466,
-            "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:52",
-            "updated_at": "Mon, 09/27/2021 - 20:44"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T13:53:12+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 13:53\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "f32c8887-2750-442d-b80c-c4b9855bc467",
             "id": 23476,
             "type": "Vaccinations - Age Periods",
-            "title": "против пневмококковой инфекции - третья доза (ПКВ 3) ",
+            "title": "Против пневмококковой инфекции -  (ВПК- 3)",
             "growth_period": 6532,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:51",
-            "updated_at": "Mon, 09/27/2021 - 20:43"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T13:51:22+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 13:51\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-07-25T12:30:09+02:00\" class=\"datetime\"\u003EMon, 07/25/2022 - 12:30\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "35a18dff-32cd-4912-83b2-8706d9e89c40",
             "id": 23446,
             "type": "Vaccinations - Age Periods",
-            "title": "против пневмококковой инфекции - первая доза (ПКВ 1) ",
+            "title": "Против пневмококковой инфекции - (ВПК-1)",
             "growth_period": 6476,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:48",
-            "updated_at": "Mon, 09/27/2021 - 20:45"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T13:48:44+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 13:48\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-07-25T12:26:01+02:00\" class=\"datetime\"\u003EMon, 07/25/2022 - 12:26\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "245f9c5c-ea20-4076-93f9-227a1fc431d6",
             "id": 23441,
             "type": "Vaccinations - Age Periods",
-            "title": "Против дифтерии, столбняка, коклюша, гемофилийной инфекции типа b, Гепатита B- первая доза (Пента 1)  ",
+            "title": "Против дифтерии, столбняка, коклюша, гемофилийной инфекции типа b, Гепатита B (Пентавалентная- 1)",
             "growth_period": 6476,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:48",
-            "updated_at": "Mon, 09/27/2021 - 21:13"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T13:48:00+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 13:48\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-07-25T12:19:06+02:00\" class=\"datetime\"\u003EMon, 07/25/2022 - 12:19\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "e33870f8-cdf1-4d49-8525-6e49ceb822c0",
             "id": 23426,
             "type": "Vaccinations - Age Periods",
-            "title": "Против туберкулеза - первая доза (БСЖ1)",
+            "title": "Против туберкулеза - (БСЖ)",
             "growth_period": 6466,
             "pinned_article": 4676,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:47",
-            "updated_at": "Mon, 09/27/2021 - 20:42"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T13:47:24+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 13:47\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-07-25T12:17:48+02:00\" class=\"datetime\"\u003EMon, 07/25/2022 - 12:17\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "1449a2e1-be11-43dc-a924-2d022597c1a8",
             "id": 23416,
             "type": "Vaccinations - Age Periods",
-            "title": "против Гепатита B - первая доза ",
+            "title": "против Гепатита B - (ГВ-1)",
             "growth_period": 6466,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:46",
-            "updated_at": "Mon, 09/27/2021 - 20:39"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T13:46:46+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 13:46\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-07-25T12:17:19+02:00\" class=\"datetime\"\u003EMon, 07/25/2022 - 12:17\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "60537843-a7d3-4da7-ab8b-50cea5c6dd1a",
             "id": 23406,
             "type": "Vaccinations - Age Periods",
-            "title": "против полиомиелита - ОПВ0",
+            "title": "против полиомиелита - (ОПВ-0)",
             "growth_period": 6466,
             "pinned_article": 58391,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:46",
-            "updated_at": "Mon, 09/27/2021 - 20:43"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T13:46:14+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 13:46\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-07-25T12:16:51+02:00\" class=\"datetime\"\u003EMon, 07/25/2022 - 12:16\u003C/time\u003E\n",
+            "old_calendar": 0
         }
     ],
     "uk": [
+        {
+            "uuid": "149f10d7-189b-449f-892c-5bca57a1c484",
+            "id": 60946,
+            "type": "Vaccinations - Age Periods",
+            "title": "проти поліомієліту (оральна)",
+            "growth_period": 6560,
+            "pinned_article": 60951,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-04-08T17:16:15+02:00\" class=\"datetime\"\u003EFri, 04/08/2022 - 17:16\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-04-21T12:26:10+02:00\" class=\"datetime\"\u003EThu, 04/21/2022 - 12:26\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "2565fc2d-d70b-4120-b9a5-5c919d95fa69",
+            "id": 60941,
+            "type": "Vaccinations - Age Periods",
+            "title": "проти поліомієліт (оральна)",
+            "growth_period": 6553,
+            "pinned_article": 60951,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-04-07T16:49:01+02:00\" class=\"datetime\"\u003EThu, 04/07/2022 - 16:49\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-04-21T12:25:52+02:00\" class=\"datetime\"\u003EThu, 04/21/2022 - 12:25\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "ea6a3b3c-878c-4b69-a4be-79ce7436477f",
+            "id": 60936,
+            "type": "Vaccinations - Age Periods",
+            "title": "проти  Дифтерія, правець - ревакцинація",
+            "growth_period": 6553,
+            "pinned_article": 60961,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-04-07T16:47:51+02:00\" class=\"datetime\"\u003EThu, 04/07/2022 - 16:47\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-04-21T12:26:02+02:00\" class=\"datetime\"\u003EThu, 04/21/2022 - 12:26\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
         {
             "uuid": "1e868924-b646-4102-bc5c-1b3e22fdd9be",
             "id": 60931,
@@ -3171,8 +4492,10 @@ export const vaccineData: any = {
             "growth_period": 6553,
             "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Thu, 04/07/2022 - 16:46",
-            "updated_at": "Fri, 04/08/2022 - 17:18"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-04-07T16:46:39+02:00\" class=\"datetime\"\u003EThu, 04/07/2022 - 16:46\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-04-08T17:18:57+02:00\" class=\"datetime\"\u003EFri, 04/08/2022 - 17:18\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "3ff2ec35-eb09-4c6f-b191-f5bbbbf887d2",
@@ -3182,8 +4505,23 @@ export const vaccineData: any = {
             "growth_period": 6560,
             "pinned_article": 6891,
             "pinned_video_article": 0,
-            "created_at": "Thu, 04/07/2022 - 16:44",
-            "updated_at": "Fri, 04/08/2022 - 17:15"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-04-07T16:44:30+02:00\" class=\"datetime\"\u003EThu, 04/07/2022 - 16:44\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-04-08T17:15:34+02:00\" class=\"datetime\"\u003EFri, 04/08/2022 - 17:15\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "6da6234b-207c-456f-ad8a-e624377de28d",
+            "id": 60921,
+            "type": "Vaccinations - Age Periods",
+            "title": "проти ХІБ-інфекція",
+            "growth_period": 6532,
+            "pinned_article": 60956,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-04-07T16:42:46+02:00\" class=\"datetime\"\u003EThu, 04/07/2022 - 16:42\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-04-21T12:26:20+02:00\" class=\"datetime\"\u003EThu, 04/21/2022 - 12:26\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "1ce0bcdd-ae35-48c3-bee3-87e9f8a979e8",
@@ -3193,8 +4531,10 @@ export const vaccineData: any = {
             "growth_period": 6532,
             "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Thu, 04/07/2022 - 16:41",
-            "updated_at": "Thu, 04/07/2022 - 16:42"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-04-07T16:41:21+02:00\" class=\"datetime\"\u003EThu, 04/07/2022 - 16:41\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-04-07T16:42:04+02:00\" class=\"datetime\"\u003EThu, 04/07/2022 - 16:42\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "a62b2f33-2333-412c-8c31-8f31c78cf239",
@@ -3204,8 +4544,23 @@ export const vaccineData: any = {
             "growth_period": 6501,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Thu, 04/07/2022 - 16:39",
-            "updated_at": "Fri, 04/08/2022 - 17:12"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-04-07T16:39:29+02:00\" class=\"datetime\"\u003EThu, 04/07/2022 - 16:39\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-04-08T17:12:08+02:00\" class=\"datetime\"\u003EFri, 04/08/2022 - 17:12\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "0dc39a4e-16ff-4702-92b7-72dcdb494e57",
+            "id": 60906,
+            "type": "Vaccinations - Age Periods",
+            "title": "проти поліомієліту (оральна)",
+            "growth_period": 6501,
+            "pinned_article": 60951,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-04-07T16:38:14+02:00\" class=\"datetime\"\u003EThu, 04/07/2022 - 16:38\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-04-21T12:26:29+02:00\" class=\"datetime\"\u003EThu, 04/21/2022 - 12:26\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "e59213d5-ae8c-4d4c-8dc6-8e02c3aea000",
@@ -3215,8 +4570,10 @@ export const vaccineData: any = {
             "growth_period": 6501,
             "pinned_article": 6891,
             "pinned_video_article": 0,
-            "created_at": "Thu, 04/07/2022 - 16:34",
-            "updated_at": "Fri, 04/08/2022 - 17:09"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-04-07T16:34:16+02:00\" class=\"datetime\"\u003EThu, 04/07/2022 - 16:34\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-04-08T17:09:32+02:00\" class=\"datetime\"\u003EFri, 04/08/2022 - 17:09\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "6dd05b5c-d9ff-40f6-baa4-0e3ffa57651d",
@@ -3226,8 +4583,10 @@ export const vaccineData: any = {
             "growth_period": 6491,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Thu, 04/07/2022 - 16:32",
-            "updated_at": "Fri, 04/08/2022 - 17:03"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-04-07T16:32:26+02:00\" class=\"datetime\"\u003EThu, 04/07/2022 - 16:32\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-04-08T17:03:37+02:00\" class=\"datetime\"\u003EFri, 04/08/2022 - 17:03\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "98a4afea-2feb-42c1-b340-6b58ffb8fced",
@@ -3237,8 +4596,10 @@ export const vaccineData: any = {
             "growth_period": 6476,
             "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Thu, 04/07/2022 - 16:28",
-            "updated_at": "Fri, 04/08/2022 - 17:04"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-04-07T16:28:48+02:00\" class=\"datetime\"\u003EThu, 04/07/2022 - 16:28\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-04-08T17:04:28+02:00\" class=\"datetime\"\u003EFri, 04/08/2022 - 17:04\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "fd5855eb-ab6f-4b76-ae82-c14bf0fbcb80",
@@ -3248,8 +4609,10 @@ export const vaccineData: any = {
             "growth_period": 6476,
             "pinned_article": 0,
             "pinned_video_article": 0,
-            "created_at": "Thu, 04/07/2022 - 16:26",
-            "updated_at": "Fri, 04/08/2022 - 16:59"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-04-07T16:26:36+02:00\" class=\"datetime\"\u003EThu, 04/07/2022 - 16:26\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-04-08T16:59:33+02:00\" class=\"datetime\"\u003EFri, 04/08/2022 - 16:59\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "9f436c3d-f853-434f-924b-a82e78a25850",
@@ -3259,8 +4622,10 @@ export const vaccineData: any = {
             "growth_period": 6466,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Thu, 04/07/2022 - 16:19",
-            "updated_at": "Fri, 04/08/2022 - 16:58"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-04-07T16:19:57+02:00\" class=\"datetime\"\u003EThu, 04/07/2022 - 16:19\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-04-08T16:58:07+02:00\" class=\"datetime\"\u003EFri, 04/08/2022 - 16:58\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "6b016c1c-64fa-4e47-adbd-93e0a7255e65",
@@ -3270,21 +4635,77 @@ export const vaccineData: any = {
             "growth_period": 6466,
             "pinned_article": 4676,
             "pinned_video_article": 0,
-            "created_at": "Thu, 04/07/2022 - 16:17",
-            "updated_at": "Thu, 04/07/2022 - 16:18"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-04-07T16:17:43+02:00\" class=\"datetime\"\u003EThu, 04/07/2022 - 16:17\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-04-07T16:18:48+02:00\" class=\"datetime\"\u003EThu, 04/07/2022 - 16:18\u003C/time\u003E\n",
+            "old_calendar": 0
         }
     ],
     "uz-uz": [
         {
+            "uuid": "f92d34cd-de7f-4420-8d55-9958b89187d4",
+            "id": 58986,
+            "type": "Vaccinations - Age Periods",
+            "title": "Bo‘g'maga, qoqsholga qarshi - beshinchi doza",
+            "growth_period": 6557,
+            "pinned_article": 59151,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T17:21:09+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 17:21\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "cd60c9be-d498-498e-ad42-a6730e1cc215",
+            "id": 58976,
+            "type": "Vaccinations - Age Periods",
+            "title": "Sholga qarshi faolsizlantirilgan (mushak orasiga yuboriladigan) vaksina ",
+            "growth_period": 6491,
+            "pinned_article": 0,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T17:19:12+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 17:19\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "f0390c91-4d96-49b8-a5bc-1cf9e30bc650",
+            "id": 58971,
+            "type": "Vaccinations - Age Periods",
+            "title": "Rota virusga qarshi (virusli diareya) - uchinchi doza",
+            "growth_period": 6491,
+            "pinned_article": 59131,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T17:18:13+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 17:18\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "bbcdc58b-d458-4eb6-9105-29d38935b54f",
+            "id": 58966,
+            "type": "Vaccinations - Age Periods",
+            "title": "Sholga qarshi (og'iz orqali ichadigan) - uchinchi doza",
+            "growth_period": 6491,
+            "pinned_article": 59126,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T17:16:14+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 17:16\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
             "uuid": "dc93fdb3-ff95-4a2c-846b-ad2ed0eff39c",
             "id": 58916,
             "type": "Vaccinations - Age Periods",
-            "title": "Sholga qarshi (og'iz orqali ichadigan) - to'rtinchi doza.",
+            "title": "Sholga qarshi (og'iz orqali ichadigan) - to'rtinchi doza",
             "growth_period": 6535,
             "pinned_article": 0,
             "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 16:53",
-            "updated_at": "Wed, 10/06/2021 - 16:57"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T16:53:17+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 16:53\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "a71c42c5-20a0-4c17-b605-5af21a8cec16",
@@ -3292,10 +4713,12 @@ export const vaccineData: any = {
             "type": "Vaccinations - Age Periods",
             "title": "Rota virusga qarshi (virusli diareya) - ikkinchi doza",
             "growth_period": 6481,
-            "pinned_article": 0,
+            "pinned_article": 59131,
             "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 16:51",
-            "updated_at": "Wed, 10/06/2021 - 16:52"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T16:51:46+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 16:51\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "8d4345ea-ad10-45f8-b0e6-d052ce334a44",
@@ -3303,21 +4726,25 @@ export const vaccineData: any = {
             "type": "Vaccinations - Age Periods",
             "title": "Sholga qarshi (og'iz orqali ichadigan) -  ikkinchi doza",
             "growth_period": 6481,
-            "pinned_article": 0,
+            "pinned_article": 59126,
             "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 16:50",
-            "updated_at": "Wed, 10/06/2021 - 16:51"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T16:50:54+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 16:50\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "c8b5cd6b-2e9f-49c9-9e99-c174a2182779",
             "id": 58881,
             "type": "Vaccinations - Age Periods",
-            "title": "Streptokokk keltirib chiqadigan  pnevmokokkli zotiljamga qarshi -ikkinchi doza ",
+            "title": "Streptokokk keltirib chiqadigan pnevmokokkli zotiljamga qarshi - ikkinchi doza",
             "growth_period": 6481,
-            "pinned_article": 0,
+            "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Wed, 10/06/2021 - 16:49",
-            "updated_at": "Wed, 10/06/2021 - 16:50"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-10-06T16:49:23+02:00\" class=\"datetime\"\u003EWed, 10/06/2021 - 16:49\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "1bebcdcd-62a1-45ab-8130-bd48747b72cc",
@@ -3327,52 +4754,62 @@ export const vaccineData: any = {
             "growth_period": 6532,
             "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 15:12",
-            "updated_at": "Sat, 08/28/2021 - 04:19"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T15:12:41+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 15:12\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "63d78f6e-ceb8-4b97-8e20-df9208cf070b",
             "id": 56736,
             "type": "Vaccinations - Age Periods",
-            "title": "Bo‘gmaga,ko‘kyo‘talga,qoqsholga qarshi uchunchi doza.Gepatit B ga qarshi to‘rtinchi doza,  B turdagi gemofil tayoqcha keltirib chiqaradigan  kasalliklarga qarshi - uchunchi doza. ",
+            "title": "Bo‘g'maga, ko‘kyo‘talga, qoqsholga qarshi - uchinchi doza. Gepatit B ga qarshi - to‘rtinchi doza,  B turdagi gemofil tayoqcha keltirib chiqaradigan  kasalliklarga qarshi - uchinchi doza",
             "growth_period": 6491,
-            "pinned_article": 0,
+            "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 14:21",
-            "updated_at": "Wed, 09/29/2021 - 16:22"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T14:21:21+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 14:21\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "decfb101-a468-44fc-84ea-50aecc4fdb45",
             "id": 56731,
             "type": "Vaccinations - Age Periods",
-            "title": "Bo‘gmaga,ko‘kyo‘talga,qoqsholga qarshi ikkinchi doza.Gepatit B ga qarshi uchunchi doza,  B turdagi gemofil tayoqcha keltirib chiqaradigan  kasalliklarga qarshi - ikkinchi doza. ",
+            "title": "Bo‘gmaga, ko‘kyo‘talga, qoqsholga qarshi ikkinchi doza. Gepatit B ga qarshi uchinchi doza, B turdagi gemofil tayoqcha keltirib chiqaradigan kasalliklarga qarshi - ikkinchi doza",
             "growth_period": 6481,
-            "pinned_article": 0,
+            "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 14:21",
-            "updated_at": "Wed, 09/29/2021 - 16:09"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-26T14:21:20+02:00\" class=\"datetime\"\u003EMon, 07/26/2021 - 14:21\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "91b174b8-2b70-4f05-b19a-09110cf9c79c",
             "id": 23146,
             "type": "Vaccinations - Age Periods",
-            "title": "Bo‘gmaga,qoqsholga va sholga  qarshi beshinchi doza.",
+            "title": "Sholga qarshi (og'iz orqali ichadigan) - beshinchi doza",
             "growth_period": 6557,
-            "pinned_article": 0,
+            "pinned_article": 59126,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 12:42",
-            "updated_at": "Sat, 08/28/2021 - 04:19"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T12:42:20+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 12:42\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "cbcb2409-14b6-455c-b529-7e67ec67e7fe",
             "id": 23141,
             "type": "Vaccinations - Age Periods",
-            "title": "Streptokokk keltirib chiqadigan  pnevmokokkli zotiljamga qarshi -uchunchi doza ",
+            "title": "Streptokokk keltirib chiqadigan  pnevmokokkli zotiljamga qarshi - uchunchi doza ",
             "growth_period": 6532,
-            "pinned_article": 0,
+            "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 12:23",
-            "updated_at": "Sat, 08/28/2021 - 04:19"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T12:23:21+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 12:23\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "937960b2-7f4a-4756-b6af-57d2d966e3f6",
@@ -3382,19 +4819,23 @@ export const vaccineData: any = {
             "growth_period": 6553,
             "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 12:21",
-            "updated_at": "Sat, 08/28/2021 - 04:19"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T12:21:36+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 12:21\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "31881809-7e96-4d6c-89ba-a37fe7ef6714",
             "id": 23126,
             "type": "Vaccinations - Age Periods",
-            "title": "Bo‘gmaga,ko‘kyo‘talga,qoqsholga va sholga qarshi tortinchi doza.",
+            "title": "Bo‘g'maga, ko‘kyo‘talga, qoqsholga qarshi - to'rtinchi doza",
             "growth_period": 6535,
-            "pinned_article": 0,
+            "pinned_article": 59136,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 12:19",
-            "updated_at": "Sat, 08/28/2021 - 04:19"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T12:19:40+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 12:19\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "a69d707b-29f5-40ea-a1d4-53db2eda6f19",
@@ -3404,19 +4845,23 @@ export const vaccineData: any = {
             "growth_period": 6466,
             "pinned_article": 4676,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 11:50",
-            "updated_at": "Sat, 08/28/2021 - 04:19"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T11:50:56+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 11:50\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "f3d0a824-637b-43c0-81c9-0bc295e33158",
             "id": 23111,
             "type": "Vaccinations - Age Periods",
-            "title": "Rota virusga qarshi (virusli diareya) birinchi doza.",
+            "title": "Rota virusga qarshi (virusli diareya) birinchi doza",
             "growth_period": 6476,
-            "pinned_article": 0,
+            "pinned_article": 59131,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 11:50",
-            "updated_at": "Sat, 08/28/2021 - 04:19"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T11:50:19+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 11:50\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "55707ae0-fdaf-407a-95e2-b1529bfbcefd",
@@ -3426,19 +4871,23 @@ export const vaccineData: any = {
             "growth_period": 6476,
             "pinned_article": 0,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 11:46",
-            "updated_at": "Sat, 08/28/2021 - 04:19"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T11:46:43+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 11:46\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "79dae502-3cee-41de-85c2-5abe436a952a",
             "id": 23101,
             "type": "Vaccinations - Age Periods",
-            "title": "Bo‘gmaga,ko‘kyo‘talga,qoqsholga qarshi birinchi doza.Gepatit B ga qarshi ikkinchi doza,  B turdagi gemofil tayoqcha keltirib chiqaradigan  kasalliklarga qarshi - birinchi doza.",
+            "title": "Bo‘gmaga, ko‘kyo‘talga, qoqsholga qarshi birinchi doza. Gepatit B ga qarshi ikkinchi doza, B turdagi gemofil tayoqcha keltirib chiqaradigan kasalliklarga qarshi - birinchi doza",
             "growth_period": 6476,
-            "pinned_article": 0,
+            "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 11:46",
-            "updated_at": "Sat, 08/28/2021 - 04:19"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T11:46:01+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 11:46\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "5d2d0ab2-195d-4c3e-8c5b-e4c5709a55c7",
@@ -3448,164 +4897,586 @@ export const vaccineData: any = {
             "growth_period": 6466,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 11:28",
-            "updated_at": "Sat, 08/28/2021 - 04:19"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T11:28:42+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 11:28\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
             "uuid": "7e63ff5a-35c6-4da1-924c-4567a1d0eff6",
             "id": 23091,
             "type": "Vaccinations - Age Periods",
-            "title": "Streptokokk keltirib chiqadigan  pnevmokokkli zotiljamga qarshi -birinchi doza ",
+            "title": "Streptokokk keltirib chiqadigan  pnevmokokkli zotiljamga qarshi - birinchi doza ",
             "growth_period": 6476,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 11:18",
-            "updated_at": "Sat, 08/28/2021 - 04:19"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2021-07-16T11:18:06+02:00\" class=\"datetime\"\u003EFri, 07/16/2021 - 11:18\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2021-11-22T05:29:28+01:00\" class=\"datetime\"\u003EMon, 11/22/2021 - 05:29\u003C/time\u003E\n",
+            "old_calendar": 0
         }
     ],
     "uz-ru": [
         {
-            "uuid": "739acbe6-5736-42b0-b85c-59e0fd392c27",
-            "id": 56746,
+            "uuid": "f23516d2-1ee7-4812-ba24-8add1a4305b1",
+            "id": 63906,
             "type": "Vaccinations - Age Periods",
-            "title": "Против дифтерии, столбняка, коклюша - третья доза. Против гепатита B - четвертая доза доза. Против  заболеваний вызванных гемофильной палочкой типа b - третья доза.",
-            "growth_period": 6491,
-            "pinned_article": 0,
+            "title": "Против ротавирусной инфекции (вирусная диарея) - первая доза",
+            "growth_period": 6476,
+            "pinned_article": 59131,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 14:45",
-            "updated_at": "Wed, 09/29/2021 - 16:25"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2023-03-03T14:44:17+01:00\" class=\"datetime\"\u003EFri, 03/03/2023 - 14:44\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2023-03-03T14:46:20+01:00\" class=\"datetime\"\u003EFri, 03/03/2023 - 14:46\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "01a602d8-84b4-4d18-a448-18a613c4cd83",
-            "id": 56741,
+            "uuid": "8d4345ea-ad10-45f8-b0e6-d052ce334a44",
+            "id": 58886,
             "type": "Vaccinations - Age Periods",
-            "title": "Против дифтерии, столбняка, коклюша - вторая доза. Против гепатита B - третья доза доза. Против  заболеваний вызванных гемофильной палочкой типа b - вторая доза. ",
+            "title": "Против полиомиелита (оральная полиомиелитная вакцина) - вторая доза",
             "growth_period": 6481,
-            "pinned_article": 0,
+            "pinned_article": 59126,
             "pinned_video_article": 0,
-            "created_at": "Mon, 07/26/2021 - 14:45",
-            "updated_at": "Wed, 09/29/2021 - 15:52"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-30T14:54:08+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:54\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-30T14:54:34+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:54\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "672ea026-26d2-4f1f-91db-cca3f7eecb50",
-            "id": 23311,
+            "uuid": "f92d34cd-de7f-4420-8d55-9958b89187d4",
+            "id": 58986,
             "type": "Vaccinations - Age Periods",
-            "title": "Против полиомиелита - пятая доза. ",
+            "title": "Против дифтерии, столбняка - пятая доза",
             "growth_period": 6557,
-            "pinned_article": 0,
+            "pinned_article": 59151,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:23",
-            "updated_at": "Wed, 09/29/2021 - 17:13"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-30T14:38:47+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:38\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-30T14:38:53+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:38\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "0ce95378-e0a4-4d4e-bce6-d9b6b7a805cb",
-            "id": 23306,
+            "uuid": "cd60c9be-d498-498e-ad42-a6730e1cc215",
+            "id": 58976,
             "type": "Vaccinations - Age Periods",
-            "title": "Против кори, эпидемического паротита и краснухи-вторая доза.",
+            "title": "Против полиомиелита ИПВ (инактивированная вакцина против полимиелита)",
+            "growth_period": 6491,
+            "pinned_article": 59146,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-30T14:38:30+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:38\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-30T14:38:38+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:38\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "91b174b8-2b70-4f05-b19a-09110cf9c79c",
+            "id": 23146,
+            "type": "Vaccinations - Age Periods",
+            "title": "Против полиомиелита (оральная полиомиелитная вакцина) - пятая доза",
+            "growth_period": 6557,
+            "pinned_article": 59126,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-30T14:37:52+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:37\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-30T14:38:16+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:38\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "dc93fdb3-ff95-4a2c-846b-ad2ed0eff39c",
+            "id": 58916,
+            "type": "Vaccinations - Age Periods",
+            "title": "Против полиомиелита - четвертая доза",
+            "growth_period": 6535,
+            "pinned_article": 59141,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-30T14:37:31+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:37\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-30T14:37:38+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:37\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "31881809-7e96-4d6c-89ba-a37fe7ef6714",
+            "id": 23126,
+            "type": "Vaccinations - Age Periods",
+            "title": "Против дифтерии, столбняка, коклюша - четвертая доза",
+            "growth_period": 6535,
+            "pinned_article": 59136,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-30T14:37:09+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:37\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-30T14:37:15+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:37\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "f0390c91-4d96-49b8-a5bc-1cf9e30bc650",
+            "id": 58971,
+            "type": "Vaccinations - Age Periods",
+            "title": "Против ротавирусной инфекции (вирусная диарея) - третья доза",
+            "growth_period": 6491,
+            "pinned_article": 59131,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-30T14:36:43+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:36\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-30T14:36:50+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:36\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "a71c42c5-20a0-4c17-b605-5af21a8cec16",
+            "id": 58896,
+            "type": "Vaccinations - Age Periods",
+            "title": "Против ротавирусной инфекции (вирусная диарея) - вторая доза",
+            "growth_period": 6481,
+            "pinned_article": 59131,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-30T14:36:23+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:36\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-30T14:36:32+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:36\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "f3d0a824-637b-43c0-81c9-0bc295e33158",
+            "id": 23111,
+            "type": "Vaccinations - Age Periods",
+            "title": "Против кори, эпидемического паротита и краснухи-первая доза",
+            "growth_period": 6476,
+            "pinned_article": 59131,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-30T14:36:04+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:36\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-30T15:03:23+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 15:03\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "bbcdc58b-d458-4eb6-9105-29d38935b54f",
+            "id": 58966,
+            "type": "Vaccinations - Age Periods",
+            "title": "Против полиомиелита (оральная полиомиелитная вакцина) - третья доза",
+            "growth_period": 6491,
+            "pinned_article": 59126,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-30T14:35:48+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:35\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-30T15:04:21+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 15:04\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "937960b2-7f4a-4756-b6af-57d2d966e3f6",
+            "id": 23131,
+            "type": "Vaccinations - Age Periods",
+            "title": "Против кори, эпидемического паротита и краснухи-вторая доза",
             "growth_period": 6553,
             "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:22",
-            "updated_at": "Sat, 08/28/2021 - 04:18"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-30T14:35:26+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:35\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-30T14:35:34+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:35\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "277ab49c-0551-4e9a-aefd-89dcd4117cac",
-            "id": 23296,
+            "uuid": "cbcb2409-14b6-455c-b529-7e67ec67e7fe",
+            "id": 23141,
             "type": "Vaccinations - Age Periods",
-            "title": "Против полиомиелита - четвертая доза. ",
-            "growth_period": 6535,
-            "pinned_article": 0,
-            "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:21",
-            "updated_at": "Wed, 09/29/2021 - 16:47"
-        },
-        {
-            "uuid": "98c38bc6-2a49-474b-bf5f-faad9737faaa",
-            "id": 23286,
-            "type": "Vaccinations - Age Periods",
-            "title": "Против туберкулеза",
-            "growth_period": 6466,
-            "pinned_article": 4676,
-            "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:20",
-            "updated_at": "Sat, 08/28/2021 - 04:18"
-        },
-        {
-            "uuid": "7965f3ac-d0e1-4718-aa7a-ce31831d0553",
-            "id": 23281,
-            "type": "Vaccinations - Age Periods",
-            "title": "Против заболеваний, вызванных бактериями стрептококка пневмонии - третья  доза",
+            "title": "Против заболеваний, вызванных бактериями стрептококка пневмонии - третья доза",
             "growth_period": 6532,
-            "pinned_article": 0,
+            "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:19",
-            "updated_at": "Sat, 08/28/2021 - 04:18"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-30T14:33:42+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:33\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-30T14:33:50+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:33\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "3e134daf-9f76-4190-bfc8-b02896c111d4",
-            "id": 23261,
+            "uuid": "1bebcdcd-62a1-45ab-8130-bd48747b72cc",
+            "id": 56751,
             "type": "Vaccinations - Age Periods",
-            "title": "Против кори, эпидемического паротита и краснухи-первая доза.",
+            "title": "Против кори, эпидемического паротита и краснухи-первая доза",
             "growth_period": 6532,
             "pinned_article": 5071,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:16",
-            "updated_at": "Sat, 08/28/2021 - 04:18"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-30T14:33:22+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:33\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-30T14:33:29+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:33\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "79f35f9a-b3ca-4af0-88df-3b83216ba33e",
-            "id": 23251,
-            "type": "Vaccinations - Age Periods",
-            "title": "Против ротавирусной инфекции (вирусная диарея) первая доза",
-            "growth_period": 6476,
-            "pinned_article": 0,
-            "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:15",
-            "updated_at": "Sat, 08/28/2021 - 04:18"
-        },
-        {
-            "uuid": "7597d3b5-34a5-4b0d-bc45-0efe34249b23",
-            "id": 23246,
+            "uuid": "55707ae0-fdaf-407a-95e2-b1529bfbcefd",
+            "id": 23106,
             "type": "Vaccinations - Age Periods",
             "title": "Против полиомиелита первая доза",
             "growth_period": 6476,
-            "pinned_article": 0,
+            "pinned_article": 59141,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:14",
-            "updated_at": "Sat, 08/28/2021 - 04:18"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-30T14:32:56+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:32\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-30T14:33:03+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:33\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "7fd4f89a-d054-44b0-a2ba-816ecd29c638",
-            "id": 23241,
+            "uuid": "63d78f6e-ceb8-4b97-8e20-df9208cf070b",
+            "id": 56736,
+            "type": "Vaccinations - Age Periods",
+            "title": "Против дифтерии, столбняка, коклюша - третья доза. Против гепатита B - четвертая доза доза. Против заболеваний вызванных гемофильной палочкой типа b - третья доза",
+            "growth_period": 6491,
+            "pinned_article": 4896,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-30T14:32:34+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:32\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-30T14:32:41+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:32\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "c8b5cd6b-2e9f-49c9-9e99-c174a2182779",
+            "id": 58881,
+            "type": "Vaccinations - Age Periods",
+            "title": "Против заболеваний, вызванных бактериями стрептококка пневмонии - вторая доза",
+            "growth_period": 6481,
+            "pinned_article": 4796,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-30T14:32:12+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:32\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-30T14:32:20+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:32\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "decfb101-a468-44fc-84ea-50aecc4fdb45",
+            "id": 56731,
+            "type": "Vaccinations - Age Periods",
+            "title": "Против дифтерии, столбняка, коклюша - вторая доза. Против гепатита B - третья доза доза. Против заболеваний вызванных гемофильной палочкой типа b - вторая доза",
+            "growth_period": 6481,
+            "pinned_article": 4896,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-30T14:31:50+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:31\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-30T14:51:34+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:51\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "7e63ff5a-35c6-4da1-924c-4567a1d0eff6",
+            "id": 23091,
             "type": "Vaccinations - Age Periods",
             "title": "Против заболеваний, вызванных бактериями стрептококка пневмонии - первая доза",
             "growth_period": 6476,
             "pinned_article": 4796,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:12",
-            "updated_at": "Sat, 08/28/2021 - 04:18"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-30T14:31:19+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:31\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-30T14:31:26+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:31\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "95f35453-d2e4-48b4-a576-d381961d128f",
-            "id": 23226,
+            "uuid": "79dae502-3cee-41de-85c2-5abe436a952a",
+            "id": 23101,
             "type": "Vaccinations - Age Periods",
-            "title": "Против дифтерии, столбняка, коклюша- первая доза. Против гепатита B - вторая доза.Против  заболеваний вызванных гемофильной палочкой типа b - первая доза.",
+            "title": "Против дифтерии, столбняка, коклюша- первая доза. Против гепатита B - вторая доза.Против заболеваний вызванных гемофильной палочкой типа b - первая доза",
             "growth_period": 6476,
-            "pinned_article": 0,
+            "pinned_article": 4896,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 13:09",
-            "updated_at": "Sat, 08/28/2021 - 04:18"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-30T14:30:58+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:30\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-30T14:31:05+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:31\u003C/time\u003E\n",
+            "old_calendar": 0
         },
         {
-            "uuid": "4e1bc4f7-31d8-4e48-b8c6-735ec65de749",
-            "id": 23206,
+            "uuid": "a69d707b-29f5-40ea-a1d4-53db2eda6f19",
+            "id": 23116,
+            "type": "Vaccinations - Age Periods",
+            "title": "Против туберкулеза",
+            "growth_period": 6466,
+            "pinned_article": 4676,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-30T14:30:19+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:30\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-30T14:30:39+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:30\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "5d2d0ab2-195d-4c3e-8c5b-e4c5709a55c7",
+            "id": 23096,
             "type": "Vaccinations - Age Periods",
             "title": "Против гепатита B - первая доза",
             "growth_period": 6466,
             "pinned_article": 4661,
             "pinned_video_article": 0,
-            "created_at": "Fri, 07/16/2021 - 12:43",
-            "updated_at": "Sat, 08/28/2021 - 04:18"
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2022-08-30T14:29:34+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:29\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2022-08-30T14:29:48+02:00\" class=\"datetime\"\u003ETue, 08/30/2022 - 14:29\u003C/time\u003E\n",
+            "old_calendar": 0
+        }
+    ],
+    "uz-kaa": [
+        {
+            "uuid": "f92d34cd-de7f-4420-8d55-9958b89187d4",
+            "id": 58986,
+            "type": "Vaccinations - Age Periods",
+            "title": "Buwmaǵa, stolbnyakǵa qarsı-besinshi doza",
+            "growth_period": 6557,
+            "pinned_article": 59151,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2025-08-06T14:22:20+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:22\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2026-03-28T20:02:10+01:00\" class=\"datetime\"\u003ESat, 03/28/2026 - 20:02\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "cd60c9be-d498-498e-ad42-a6730e1cc215",
+            "id": 58976,
+            "type": "Vaccinations - Age Periods",
+            "title": "Sholǵaya qarsı aktivsizlantirilgan (bulshıq et arasına jiberiletuǵın) vaksina",
+            "growth_period": 6491,
+            "pinned_article": 59146,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2025-08-06T14:22:20+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:22\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2026-03-28T20:02:51+01:00\" class=\"datetime\"\u003ESat, 03/28/2026 - 20:02\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "f0390c91-4d96-49b8-a5bc-1cf9e30bc650",
+            "id": 58971,
+            "type": "Vaccinations - Age Periods",
+            "title": "Rota virusqa qarsı (viruslı ish ótiw)-úshinshi doza",
+            "growth_period": 6491,
+            "pinned_article": 59131,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2025-08-06T14:22:20+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:22\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2026-03-28T20:03:23+01:00\" class=\"datetime\"\u003ESat, 03/28/2026 - 20:03\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "bbcdc58b-d458-4eb6-9105-29d38935b54f",
+            "id": 58966,
+            "type": "Vaccinations - Age Periods",
+            "title": "Sholǵaya qarsı (awız arqalı ishetuǵın)-úshinshi doza",
+            "growth_period": 6491,
+            "pinned_article": 59126,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2025-08-06T14:22:20+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:22\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2026-03-28T20:03:51+01:00\" class=\"datetime\"\u003ESat, 03/28/2026 - 20:03\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "dc93fdb3-ff95-4a2c-846b-ad2ed0eff39c",
+            "id": 58916,
+            "type": "Vaccinations - Age Periods",
+            "title": "Sholǵaya qarsı (awız arqalı ishetuǵın)-tórtinshi doza",
+            "growth_period": 6535,
+            "pinned_article": 59141,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2025-08-06T14:22:20+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:22\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2026-03-28T20:07:53+01:00\" class=\"datetime\"\u003ESat, 03/28/2026 - 20:07\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "a71c42c5-20a0-4c17-b605-5af21a8cec16",
+            "id": 58896,
+            "type": "Vaccinations - Age Periods",
+            "title": "Rota virusqa qarsı (viruslı ish ótiw)-ekinshi doza",
+            "growth_period": 6481,
+            "pinned_article": 59131,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2025-08-06T14:22:20+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:22\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2026-03-28T20:07:03+01:00\" class=\"datetime\"\u003ESat, 03/28/2026 - 20:07\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "8d4345ea-ad10-45f8-b0e6-d052ce334a44",
+            "id": 58886,
+            "type": "Vaccinations - Age Periods",
+            "title": "Sholǵaya qarsı (awız arqalı ishetuǵın)-ekinshi doza",
+            "growth_period": 6481,
+            "pinned_article": 59126,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2025-08-06T14:22:20+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:22\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2026-03-28T20:06:22+01:00\" class=\"datetime\"\u003ESat, 03/28/2026 - 20:06\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "c8b5cd6b-2e9f-49c9-9e99-c174a2182779",
+            "id": 58881,
+            "type": "Vaccinations - Age Periods",
+            "title": "Streptokokk keltirip shıǵıs pnevmokokkli pnevmoniyaǵa qarsı-ekinshi doza",
+            "growth_period": 6481,
+            "pinned_article": 4796,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2025-08-06T14:22:20+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:22\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2026-03-28T20:05:44+01:00\" class=\"datetime\"\u003ESat, 03/28/2026 - 20:05\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "1bebcdcd-62a1-45ab-8130-bd48747b72cc",
+            "id": 56751,
+            "type": "Vaccinations - Age Periods",
+            "title": "Qızılsha, Qızılsha, tepkine qarsı birinshi doza",
+            "growth_period": 6532,
+            "pinned_article": 5071,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2025-08-06T14:22:20+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:22\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2026-03-28T20:04:56+01:00\" class=\"datetime\"\u003ESat, 03/28/2026 - 20:04\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "decfb101-a468-44fc-84ea-50aecc4fdb45",
+            "id": 56731,
+            "type": "Vaccinations - Age Periods",
+            "title": "Ba'gmaga, kók jótelge, stolbnyakǵa qarsı ekinshi doza. Gepatit B ǵa qarsı úshinshi doza, B túrdegi gemofil tayaqsha keltirip shıǵaratuǵın keselliklerge qarsı-ekinshi doza",
+            "growth_period": 6481,
+            "pinned_article": 4896,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2025-08-06T14:22:19+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:22\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2026-03-28T20:01:41+01:00\" class=\"datetime\"\u003ESat, 03/28/2026 - 20:01\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "63d78f6e-ceb8-4b97-8e20-df9208cf070b",
+            "id": 56736,
+            "type": "Vaccinations - Age Periods",
+            "title": "Buwmaǵa, kók jótelge, stolbnyakǵa qarsı-úshinshi doza. Gepatit B ǵa qarsı-tórtinshi doza, B túrdegi gemofil tayaqsha keltirip shıǵaratuǵın keselliklerge qarsı-úshinshi doza",
+            "growth_period": 6491,
+            "pinned_article": 4896,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2025-08-06T14:22:19+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:22\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2026-03-28T20:04:26+01:00\" class=\"datetime\"\u003ESat, 03/28/2026 - 20:04\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "91b174b8-2b70-4f05-b19a-09110cf9c79c",
+            "id": 23146,
+            "type": "Vaccinations - Age Periods",
+            "title": "Sholǵaya qarsı (awız arqalı ishetuǵın)-besinshi doza",
+            "growth_period": 6557,
+            "pinned_article": 59126,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2025-08-06T14:22:18+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:22\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2026-03-28T20:09:37+01:00\" class=\"datetime\"\u003ESat, 03/28/2026 - 20:09\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "cbcb2409-14b6-455c-b529-7e67ec67e7fe",
+            "id": 23141,
+            "type": "Vaccinations - Age Periods",
+            "title": "Streptokokk keltirip shıǵıs pnevmokokkli pnevmoniyaǵa qarsı-úshinshi doza",
+            "growth_period": 6532,
+            "pinned_article": 4796,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2025-08-06T14:22:18+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:22\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2026-03-28T20:10:44+01:00\" class=\"datetime\"\u003ESat, 03/28/2026 - 20:10\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "7e63ff5a-35c6-4da1-924c-4567a1d0eff6",
+            "id": 23091,
+            "type": "Vaccinations - Age Periods",
+            "title": "Streptokokk keltirip shıǵıs pnevmokokkli pnevmoniyaǵa qarsı-birinshi doza",
+            "growth_period": 6476,
+            "pinned_article": 4796,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2025-08-06T14:22:17+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:22\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2026-03-28T20:09:00+01:00\" class=\"datetime\"\u003ESat, 03/28/2026 - 20:09\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "937960b2-7f4a-4756-b6af-57d2d966e3f6",
+            "id": 23131,
+            "type": "Vaccinations - Age Periods",
+            "title": "Qızılsha, Qızılsha, tepkine qarsı ekinshi doza",
+            "growth_period": 6553,
+            "pinned_article": 5071,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2025-08-06T14:22:17+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:22\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2026-03-28T20:11:11+01:00\" class=\"datetime\"\u003ESat, 03/28/2026 - 20:11\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "31881809-7e96-4d6c-89ba-a37fe7ef6714",
+            "id": 23126,
+            "type": "Vaccinations - Age Periods",
+            "title": "Buwmaǵa, kók jótelge, stolbnyakǵa qarsı-tórtinshi doza",
+            "growth_period": 6535,
+            "pinned_article": 59136,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2025-08-06T14:22:17+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:22\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2026-03-28T20:11:45+01:00\" class=\"datetime\"\u003ESat, 03/28/2026 - 20:11\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "a69d707b-29f5-40ea-a1d4-53db2eda6f19",
+            "id": 23116,
+            "type": "Vaccinations - Age Periods",
+            "title": "Tuberkulyoz qarsı",
+            "growth_period": 6466,
+            "pinned_article": 4676,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2025-08-06T14:22:17+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:22\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2026-03-28T20:12:15+01:00\" class=\"datetime\"\u003ESat, 03/28/2026 - 20:12\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "f3d0a824-637b-43c0-81c9-0bc295e33158",
+            "id": 23111,
+            "type": "Vaccinations - Age Periods",
+            "title": "Rota virusqa qarsı (viruslı ish ótiw) birinshi doza",
+            "growth_period": 6476,
+            "pinned_article": 59131,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2025-08-06T14:22:17+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:22\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2026-03-28T20:12:48+01:00\" class=\"datetime\"\u003ESat, 03/28/2026 - 20:12\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "55707ae0-fdaf-407a-95e2-b1529bfbcefd",
+            "id": 23106,
+            "type": "Vaccinations - Age Periods",
+            "title": "Sholǵaya qarsı birinshi doza",
+            "growth_period": 6476,
+            "pinned_article": 59141,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2025-08-06T14:22:17+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:22\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2026-03-28T20:13:16+01:00\" class=\"datetime\"\u003ESat, 03/28/2026 - 20:13\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "79dae502-3cee-41de-85c2-5abe436a952a",
+            "id": 23101,
+            "type": "Vaccinations - Age Periods",
+            "title": "Ba'gmaga, kók jótelge, stolbnyakǵa qarsı birinshi doza. Gepatit B ǵa qarsı ekinshi doza, B túrdegi gemofil tayaqsha keltirip shıǵaratuǵın keselliklerge qarsı-birinshi doza",
+            "growth_period": 6476,
+            "pinned_article": 4896,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2025-08-06T14:22:17+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:22\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2026-03-28T20:13:44+01:00\" class=\"datetime\"\u003ESat, 03/28/2026 - 20:13\u003C/time\u003E\n",
+            "old_calendar": 0
+        },
+        {
+            "uuid": "5d2d0ab2-195d-4c3e-8c5b-e4c5709a55c7",
+            "id": 23096,
+            "type": "Vaccinations - Age Periods",
+            "title": "Gepatit B ǵa qarsı-birinshi doza",
+            "growth_period": 6466,
+            "pinned_article": 4661,
+            "pinned_video_article": 0,
+            "related_articles": [],
+            "created_at": "\u003Ctime datetime=\"2025-08-06T14:22:17+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:22\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2026-03-28T20:14:08+01:00\" class=\"datetime\"\u003ESat, 03/28/2026 - 20:14\u003C/time\u003E\n",
+            "old_calendar": 0
         }
     ],
 

@@ -597,7 +597,7 @@ const en = {
     a11yMilestoneComplete: "Mark milestone as achieved: {{title}}",
     a11yVaccinationPeriod: "Show vaccinations: {{title}}",
     articleSpeechPause: "Pause reading",
-    articleSpeechPlay: "Read article aloud",
+    articleSpeechPlay: "Read aloud",
     articleSpeechListen: "Listen",
     articleSpeechProgress: "Reading progress",
     articleSpeechBack: "Rewind about 15 seconds",
