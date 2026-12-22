@@ -7478,7 +7478,7 @@ export const taxonomydata: any = {
         }
     }],
     "kg-ky": [{
-        "langCode": "gr-el",
+        "langCode": "kg-ky",
         "allData": {
             "activity_category": [
                 {
@@ -8532,7 +8532,7 @@ export const taxonomydata: any = {
         }
     }],
     "kg-ru": [{
-        "langCode": "gr-el",
+        "langCode": "kg-ru",
         "allData": {
             "activity_category": [
                 {
@@ -19117,7 +19117,7 @@ export const taxonomydata: any = {
         }
     }],
     "uk": [{
-        "langCode": "en",
+        "langCode": "uk",
         "allData": {
             "activity_category": [
                 {
@@ -22276,7 +22276,7 @@ export const taxonomydata: any = {
         }
     }],
     "uz-kaa": [{
-        "langCode": "uz-ru",
+        "langCode": "uz-kaa",
         "allData": {
             "activity_category": [
                 {

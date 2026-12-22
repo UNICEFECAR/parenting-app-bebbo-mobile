@@ -96,7 +96,6 @@ interface HardcodedDataType {
   surveryData: string;
   faqsData: string;
   userOnboardedDate: number;
-  weeklyDownloadDate: number;
   monthlyDownloadDate: number;
   bufferDataDownloadFlag: boolean;
   incrementalSyncDT: {
@@ -204,7 +203,6 @@ const initialState: HardcodedDataType = {
   surveryData: "",
   faqsData: "",
   userOnboardedDate: 0,
-  weeklyDownloadDate: 0,
   monthlyDownloadDate: 0,
   bufferDataDownloadFlag: false,
   incrementalSyncDT: {

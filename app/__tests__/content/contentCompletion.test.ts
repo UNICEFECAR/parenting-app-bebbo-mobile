@@ -50,7 +50,7 @@ beforeEach(() => {
   });
 });
 function finish(prevPage: string) {
-  return onHomeapiSuccess([], dispatch, {reset: jest.fn()}, 'en', prevPage, {}, [], 'new-version', true, true, false);
+  return onHomeapiSuccess([], dispatch, {reset: jest.fn()}, 'en', prevPage, {}, [], 'new-version', true, false);
 }
 
 test.each([true, false])('post-import completion preserves restored manual alarms when CMS refresh succeeds: %s', async complete => {
@@ -62,7 +62,7 @@ test.each([true, false])('post-import completion preserves restored manual alarm
       utilsData: {taxonomy: {allTaxonomyData: ''}},
     });
     const navigation = {reset: jest.fn()};
-    await onHomeapiSuccess([], dispatch, navigation, 'en', 'ImportScreen', {}, [], undefined, false, false, false);
+    await onHomeapiSuccess([], dispatch, navigation, 'en', 'ImportScreen', {}, [], undefined, false, false);
     expect(LocalNotifications.cancelAllReminderLocalNotification).not.toHaveBeenCalled();
     expect(dispatch).toHaveBeenCalledWith({type: 'notificationGeneration', payload: {
       generateFlag: true, generateType: 'add', childuuid: 'all',
@@ -146,7 +146,7 @@ test.each(['Home', 'DownloadAllData', 'ForceUpdate', 'PeriodicSync'])(
     });
     await onHomeapiSuccess([{apiEndpoint: 'articles', status: 200, data: {status: 200}}],
       dispatch, {reset: jest.fn()}, 'en', prevPage, {},
-      [{apiEndpoint: 'articles', postdata: {childAge: 'all'}}], undefined, false, false, false);
+      [{apiEndpoint: 'articles', postdata: {childAge: 'all'}}], undefined, false, false);
     expect(dispatch).toHaveBeenCalledWith({type: 'bufferCoverage', payload: [49, 50, 51, 52]});
   },
 );
@@ -157,7 +157,7 @@ test('failed articles never mark buffer ages as downloaded', async () => {
     utilsData: {taxonomy: {allTaxonomyData: JSON.stringify({child_age: [{id: 51}]})}},
   });
   await onHomeapiSuccess([], dispatch, {reset: jest.fn()}, 'en', 'Home', {},
-    [{apiEndpoint: 'articles', postdata: {childAge: 'all'}}], '123', false, false, false);
+    [{apiEndpoint: 'articles', postdata: {childAge: 'all'}}], '123', false, false);
   expect(dispatch.mock.calls.some(([action]) => action.type === 'bufferCoverage')).toBe(false);
   expect(AsyncStorage.setItem).not.toHaveBeenCalled();
 });
@@ -168,7 +168,7 @@ test.each(['Home', 'DownloadAllData', 'DownloadUpdate'])(
       failedOnloadApiObjReducer: {errorObj: []},
       utilsData: {taxonomy: {allTaxonomyData: ''}},
     });
-    await onHomeapiSuccess([], dispatch, {reset: jest.fn()}, 'en', prevPage, {}, [], '123', false, false, false);
+    await onHomeapiSuccess([], dispatch, {reset: jest.fn()}, 'en', prevPage, {}, [], '123', false, false);
     expect(AsyncStorage.setItem).toHaveBeenCalledWith('forceUpdateTime', '123');
   },
 );

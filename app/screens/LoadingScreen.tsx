@@ -1,3 +1,4 @@
+import fallbackEnglish from "../instances/bebbo/assets/locale/en";
 import {appConfig} from "../instances";
 import {useLoadingNavigation} from "../customHooks/useLoadingNavigation";
 import {useCommittedRef} from "../customHooks/useCommittedRef";
@@ -6,7 +7,7 @@ import FocusAwareStatusBar from "@components/FocusAwareStatusBar";
 import { RootStackParamList } from "@navigation/types";
 import { useFocusEffect } from "@react-navigation/native";
 import { StackNavigationProp } from "@react-navigation/stack";
-import { DateTime } from "luxon";
+import {Alert} from "react-native";
 import React, {useEffect, useState} from 'react';
 import { useAppDispatch, useAppSelector } from "../../App";
 import LoadingScreenComponent from "../components/LoadingScreenComponent";
@@ -14,7 +15,7 @@ import useNetInfoHook from "../customHooks/useNetInfoHook";
 import { setDownloadedBufferAgeBracket } from "../redux/reducers/childSlice";
 import { fetchAPI } from "../redux/sagaMiddleware/sagaActions";
 import { receiveAPIFailure } from "../redux/sagaMiddleware/sagaSlice";
-import { apiJsonDataGet, getAge } from "../services/childCRUD";
+import { apiJsonDataGet } from "../services/childCRUD";
 import KeepAwake from "@sayem314/react-native-keep-awake";
 import i18next from "i18next";
 import {
@@ -27,9 +28,6 @@ import {
   selectActiveChild,
   selectAllCountries,
   selectAllDataDownloadFlag,
-  selectBufferAgeBracket,
-  selectChildAge,
-  selectChildList,
   selectLanguageCode,
   selectLowBandwidth,
   selectSponsors,
@@ -47,71 +45,54 @@ type Props = {
 const LoadingScreen = ({ route, navigation: screenNavigation }: Props): any => {
   const navigation = useLoadingNavigation(screenNavigation);
   const dispatch = useAppDispatch();
-  const childAge = useAppSelector(selectChildAge);
-  const childList = useAppSelector(selectChildList);
   const sponsors = useAppSelector(selectSponsors);
   const {
     apiJsonData = null,
     prevPage = null,
-    downloadWeeklyData = null,
     downloadMonthlyData = null,
     forceupdatetime = null,
     isFirst = false,
-  } = route.params || {};
+  } = route?.params || {};
 
   const [languageReady, setLanguageReady] = useState(!isFirst);
   const allCountries = useAppSelector(selectAllCountries);
 
   const languageCode = useAppSelector(selectLanguageCode);
   const activeChild = useAppSelector(selectActiveChild);
-  const bufferAgeBracket = useAppSelector(selectBufferAgeBracket);
+  const userIsOnboarded = useAppSelector(
+    (state: any) => state.utilsData?.userIsOnboarded === true,
+  );
   const toggleSwitchVal = useAppSelector(selectLowBandwidth);
   const allDataDownloadFlag = useAppSelector(selectAllDataDownloadFlag);
   const netInfo = useNetInfoHook();
   const [netflag, setnetflag] = useState(false);
-  const getAgeWithAgeBrackets = async (prevPage: any): Promise<any> => {
-    const alldataarr: any[] = [],
-      deltadataarr: any[] = [];
-    if (allDataDownloadFlag == true && prevPage != "CountryLangChange") {
-      bufferAgeBracket.map((x: any) => deltadataarr.push(x));
-    } else {
-      const Ages = await getAge(childList, childAge);
-      const ageBrackets: any = [];
-      childList.map((child: any) => {
-        const childAgedays = DateTime.now()
-          .diff(DateTime.fromISO(child.birthDate), "days")
-          .toObject().days;
-        if (childAgedays) {
-          if (
-            childAgedays >=
-            child.taxonomyData.days_to - child.taxonomyData.buffers_days
-          ) {
-            const i = childAge.findIndex(
-              (item: any) => item?.id === child?.taxonomyData?.id
-            );
-            if (i > -1 && i < childAge.length - 1) {
-              const nextchildAgeData = childAge[i + 1];
-              if (nextchildAgeData.age_bracket.length > 0) {
-                nextchildAgeData.age_bracket.map((ages: any) => {
-                  ageBrackets.push(ages);
-                });
-              }
-            }
-          }
-        }
-      });
-      const newAges = [...new Set([...Ages, ...ageBrackets])];
-      newAges.map((x) => {
-        if (bufferAgeBracket.indexOf(x) == -1) {
-          alldataarr.push(x);
-        } else {
-          deltadataarr.push(x);
-        }
-      });
-    }
-    return { alldataarr: alldataarr, deltadataarr: deltadataarr };
+  const startupFailureOpen = React.useRef(false);
+  const recoverStartupFailure = (): void => {
+    if (startupFailureOpen.current) return;
+    startupFailureOpen.current = true;
+    setnetflag(false);
+    // Country changes return to selection; showing the previous cache under a
+    // newly selected country is not a safe fallback. No content is changed here.
+    const destination = prevPage === "CountryLangChange" || !userIsOnboarded
+      ? (prevPage === "ChildSetup" || prevPage === "AddEditChild" ? "ChildSetup" : "Localization")
+      : "HomeDrawerNavigator";
+    Alert.alert(i18next.t("generalErrorTitle"), i18next.t("generalError"), [
+      {text: i18next.t("cancelPopUpBtn"), onPress: () => navigation.reset({
+        index: 0, routes: [{name: destination}],
+      })},
+    ], {cancelable: false});
   };
   const callSagaApi = async (enableImageDownload: any): Promise<any> => {
+    // Import constructs its own all-age article request. Every other flow must
+    // supply a complete request list; never turn bad input into a partial sync.
+    if (prevPage !== "ImportScreen" && (
+      !Array.isArray(apiJsonData) || apiJsonData.length === 0 ||
+      !apiJsonData.every((request: any) => request &&
+        typeof request.apiEndpoint === "string" && request.apiEndpoint.trim().length > 0 &&
+        typeof request.method === "string" && request.method.trim().length > 0)
+    )) {
+      throw new Error("Invalid content download requests");
+    }
     const routes = navigation.getState().routes;
     console.log(routes, "Routes is");
     console.log(
@@ -132,7 +113,6 @@ const LoadingScreen = ({ route, navigation: screenNavigation }: Props): any => {
           apiJsonData,
           netInfo.isConnected,
           forceupdatetime,
-          downloadWeeklyData,
           downloadMonthlyData,
           enableImageDownload
         )
@@ -150,7 +130,6 @@ const LoadingScreen = ({ route, navigation: screenNavigation }: Props): any => {
           apiJsonData,
           netInfo.isConnected,
           forceupdatetime,
-          downloadWeeklyData,
           downloadMonthlyData,
           enableImageDownload
         )
@@ -161,9 +140,6 @@ const LoadingScreen = ({ route, navigation: screenNavigation }: Props): any => {
       prevPage == "ForceUpdate" ||
       prevPage == "DownloadAllData"
     ) {
-      //when downloading all data replace agebrackets
-      await getAgeWithAgeBrackets(prevPage);
-
       // Replace the parameterless article entry with one explicit full request.
       const downloadRequests = [
         ...apiJsonData.filter((request: any) => request.apiEndpoint !== appConfig.apiConfig.articles),
@@ -188,7 +164,6 @@ const LoadingScreen = ({ route, navigation: screenNavigation }: Props): any => {
           downloadRequests,
           netInfo.isConnected,
           forceupdatetime,
-          downloadWeeklyData,
           downloadMonthlyData,
           enableImageDownload,
           replaceContent
@@ -210,7 +185,6 @@ const LoadingScreen = ({ route, navigation: screenNavigation }: Props): any => {
           downloadRequests,
           netInfo.isConnected,
           forceupdatetime,
-          downloadWeeklyData,
           downloadMonthlyData,
           enableImageDownload
         )
@@ -239,7 +213,6 @@ const LoadingScreen = ({ route, navigation: screenNavigation }: Props): any => {
           apiJsonDataarticle,
           netInfo.isConnected,
           forceupdatetime,
-          downloadWeeklyData,
           downloadMonthlyData,
           enableImageDownload
         )
@@ -256,7 +229,6 @@ const LoadingScreen = ({ route, navigation: screenNavigation }: Props): any => {
           apiJsonData,
           netInfo.isConnected,
           forceupdatetime,
-          downloadWeeklyData,
           downloadMonthlyData,
           enableImageDownload
         )
@@ -264,12 +236,12 @@ const LoadingScreen = ({ route, navigation: screenNavigation }: Props): any => {
     }
   };
   // Only focus and readiness transitions start a download, not progress renders.
-  const startupInputs = useCommittedRef(() => ({callSagaApi, netflag, toggleSwitchVal}));
+  const startupInputs = useCommittedRef(() => ({callSagaApi, netflag, toggleSwitchVal, recoverStartupFailure}));
   useFocusEffect(
     React.useCallback(() => {
-    const {callSagaApi: inputCallSagaApi, netflag: inputNetflag, toggleSwitchVal: inputToggleSwitchVal} = startupInputs.current();
+    const {callSagaApi: inputCallSagaApi, netflag: inputNetflag, toggleSwitchVal: inputToggleSwitchVal, recoverStartupFailure: inputRecoverStartupFailure} = startupInputs.current();
 
-      if (languageReady && netInfo.isConnected != null && inputNetflag == false) {
+      if (languageReady && netInfo.isConnected != null && inputNetflag == false && !startupFailureOpen.current) {
         let enableImageDownload = false;
         if (inputToggleSwitchVal == false && netInfo.isConnected == true) {
           enableImageDownload = true;
@@ -278,14 +250,17 @@ const LoadingScreen = ({ route, navigation: screenNavigation }: Props): any => {
         }
         console.log("keep awake activated");
         setnetflag(true);
-        inputCallSagaApi(enableImageDownload);
+        inputCallSagaApi(enableImageDownload).catch(() => {
+          console.error("Unable to start content download");
+          inputRecoverStartupFailure();
+        });
       }
     }, [netInfo.isConnected, languageReady, startupInputs])
   );
   // Read the current navigation context when initial-language metadata changes.
-  const initialLocaleInputs = useCommittedRef(() => ({dispatch, route}));
+  const initialLocaleInputs = useCommittedRef(() => ({dispatch, route, navigation}));
   useEffect(() => {
-    const {dispatch: inputDispatch, route: inputRoute} = initialLocaleInputs.current();
+    const {dispatch: inputDispatch, route: inputRoute, navigation: inputNavigation} = initialLocaleInputs.current();
 
     let active = true;
     const selectInitialLanguage = async (): Promise<void> => {
@@ -297,12 +272,39 @@ const LoadingScreen = ({ route, navigation: screenNavigation }: Props): any => {
         inputDispatch(onLocalizationSelect({languages: allCountries[0].languages, countryId: allCountries[0].CountryID}));
         if (await applyLanguageDirection(language, {
           screen: "LoadingScreen",
-          params: {...inputRoute.params, isFirst: false},
+          params: {...inputRoute?.params, isFirst: false},
         })) return;
       }
       if (active) setLanguageReady(true);
     };
-    selectInitialLanguage().catch(error => console.error('Unable to apply initial language', error));
+    const initialize = (): void => {
+      if (!active) return;
+      selectInitialLanguage().catch(async () => {
+        if (!active) return;
+        console.error('Unable to apply initial language; using ROTW English');
+        try {
+          // A startup fallback must change the selection and direction together.
+          // Return to selection, rather than downloading this edition's content
+          // using a language that it might not ship.
+          const language = {locale: "en", languageCode: "en", luxonLocale: "en-US", pluralShow: false};
+          i18next.addResourceBundle("en", "translation", fallbackEnglish.translation, true, true);
+          await i18next.changeLanguage("en");
+          moment.locale("en");
+          inputDispatch(onLocalizationSelect({country: {countryId: 126}, language}));
+          inputDispatch(setSponsorStore([]));
+          if (await applyLanguageDirection(language, {screen: "Localization"})) return;
+          if (active) inputNavigation.reset({index: 0, routes: [{name: "Localization"}]});
+        } catch {
+          // Persistent storage/native-direction failures still need a retry;
+          // never claim LTR was applied when the OS rejected it.
+          if (!active) return;
+          Alert.alert("Error", "Unable to start. Please try again.", [
+            {text: "Retry", onPress: initialize},
+          ], {cancelable: false});
+        }
+      });
+    };
+    initialize();
     return () => { active = false; };
   }, [isFirst, allCountries, initialLocaleInputs]);
 

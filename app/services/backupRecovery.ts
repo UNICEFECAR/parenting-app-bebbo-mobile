@@ -6,6 +6,7 @@ import {validateBackupChildren} from './backupFormat';
 import * as RNFS from '@dr.pogodin/react-native-fs';
 import LocalNotifications from './LocalNotifications';
 const JOURNAL = '__backup_restore_v1';
+const REMINDER_REPAIR = '__backup_reminder_repair_v1';
 type State = {children: any[]; settings: Record<string,string>; preferences: BackupPreferences};
 type Journal = {version: 1; direction: 'forward' | 'rollback'; before: State; after: State};
 let recovering: Promise<void> | undefined;
@@ -24,6 +25,9 @@ function writeJournal(realm: any, journal: Journal) {
   });
 }
 export async function commitPortableRestore(children: any[], settings: Record<string,string>, preferences: BackupPreferences): Promise<void> {
+  // Reject malformed input before creating durable recovery work.
+  validateBackupChildren(children);
+  validatePreferences(settings, preferences);
   const user = await userRealmCommon.openRealm(), data = await dataRealmCommon.openRealm();
   if (!user || !data) throw new Error('Restore storage unavailable');
   if (data.objects('ConfigSettings').filtered('key == $0', JOURNAL).length) throw new Error('An interrupted restore must finish first');
@@ -53,8 +57,11 @@ export async function recoverPendingBackup(rollback = false): Promise<void> {
         const children = JSON.parse(JSON.stringify(user.objects('ChildEntity')));
         // Also repair profiles restored by an earlier app run/version.
         try {
-          if (await LocalNotifications.restoreChildReminderNotifications(children.map((child: any) => child.uuid))) {
+          const pendingRepair = data.objects<{key: string}>('ConfigSettings').filtered('key == $0', REMINDER_REPAIR).length > 0;
+          const repairRequired = await LocalNotifications.restoreChildReminderNotifications(children.map((child: any) => child.uuid));
+          if (pendingRepair || repairRequired) {
             await backupRuntime().regenerateReminders();
+            data.write(() => data.delete(data.objects('ConfigSettings').filtered('key == $0', REMINDER_REPAIR)));
           }
         } catch {
           // Without a restore journal the saved profiles are already committed.
@@ -81,15 +88,27 @@ export async function recoverPendingBackup(rollback = false): Promise<void> {
     const childIds = children.map(child => child.uuid);
     const removedIds = [...new Set([...j.before.children, ...j.after.children]
       .map(child => child.uuid).filter(id => !childIds.includes(id)))];
-    await LocalNotifications.restoreChildReminderNotifications(childIds, removedIds);
-    await backupRuntime().regenerateReminders();
+    await LocalNotifications.prepareChildReminderRestore(childIds, removedIds);
     data.write(()=>{
       for (const key of preferenceKeys) {
         data.delete(data.objects('ConfigSettings').filtered('key == $0',key));
         if (Object.prototype.hasOwnProperty.call(target.settings,key)) data.create('ConfigSettings',{key,value:target.settings[key],createdAt:new Date(),updatedAt:new Date()});
       }
+      // This repair marker commits with the profile settings. A process exit or
+      // scheduler failure can retry alarms without replaying profile restoration.
+      data.delete(data.objects('ConfigSettings').filtered('key == $0', REMINDER_REPAIR));
+      data.create('ConfigSettings', {key: REMINDER_REPAIR, value: '1', createdAt: new Date(), updatedAt: new Date()});
       data.delete(data.objects('ConfigSettings').filtered('key == $0',JOURNAL));
     });
+    try {
+      await LocalNotifications.restoreChildReminderNotifications(childIds, removedIds);
+      await backupRuntime().regenerateReminders();
+      data.write(() => data.delete(data.objects('ConfigSettings').filtered('key == $0', REMINDER_REPAIR)));
+    } catch {
+      // Profiles, settings, deletion protection and stale-alarm cancellation are
+      // committed. A channel/scheduling failure must not lock the restored app.
+      console.warn('Restored profiles available; reminder scheduling deferred');
+    }
     // Failed orphan cleanup is retried on startup, never reverses a committed restore.
     await cleanupRestorePhotos(children).catch(()=>{});
   })().finally(()=>{recovering=undefined;});

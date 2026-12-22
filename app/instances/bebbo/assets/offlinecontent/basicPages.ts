@@ -831,172 +831,39 @@ export const basicPagesData: any = {
     ],
     "sk": [
         {
-            "id": 12012,
-            "type": "Child Development - Age Periods",
-            "title": "Pripravenosť na nové prostredie",
-            "child_age": [
-                58
+            "id": 4516,
+            "type": "Basic page",
+            "title": "O nás",
+            "created_at": "\u003Ctime datetime=\"2021-08-12T21:45:54+02:00\" class=\"datetime\"\u003EŠt, 08/12/2021 - 21:45\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2026-05-19T09:50:28+02:00\" class=\"datetime\"\u003EUt, 05/19/2026 - 09:50\u003C/time\u003E\n",
+            "body": "\u003Cp\u003E\u003Cstrong\u003EUNICEF\u003C/strong\u003E pôsobí vo viac ako 150 krajinách a územiach, aby pomohol deťom prežiť a prosperovať od raného detstva až po dospievanie.\u003Cbr\u003EUNICEF svojou činnosťou v Európe a Strednej Ázii (ECA), zameranou na rozvoj detí v ranom veku, &nbsp;dokazuje svoje presvedčenie, že každé rastúce dieťa potrebuje starostlivú opateru, dobré zdravie, optimálnu výživu a stimulujúce a bezpečné prostredie. To všetko je nevyhnutné pre optimálne poskytovanie raného vzdelávania. Všetky rodiny potrebujú podporu, aby zabezpečili pre svoje deti čo najlepší štart do života. Zraniteľné rodiny, ktoré čelia takým výzvam, ako je chudoba, zdravotné postihnutie alebo sociálne vylúčenie, potrebujú väčšiu pomoc ako ostatné a sú v centre našej pozornosti.\u003Cbr\u003EUNICEF si uvedomuje, že rodičia a opatrovatelia sú tými, ktorí poskytujú všestrannú starostlivosť o malé deti, preto vo svojich programoch kladie dôraz na budovanie rodičovských kompetencií, ako aj podporu celkovej rodičovskej pohody.&nbsp;\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EPediatri deťom\u003C/strong\u003E, občianske združenie bolo založené detskými lekármi - pediatrami, ktorým záleží na zdraví, bezpečnosti a všestrannom prospievaní detí od narodenia po ukončenie dospievania. V spolupráci s odborníkmi a špecialistami z rôznych oblastí starostlivosti o deti vytvárajú \u003Cstrong\u003Erodičovský portál\u003C/strong\u003E Pediatri deťom (\u003Ca href=\"https://pediatridetom.sk\"\u003Ehttps://pediatridetom.sk\u003C/a\u003E), kde chcú poskytovať spoľahlivé informácie o zdraví a chorobách &nbsp;rodičom a opatrovníkom ako aj všetkým, ktorí si uvedomujú zodpovednosť za zdravie detí a chcú rozumieť a robiť informované rozhodnutia.&nbsp;\u003C/p\u003E\u003Cp\u003EPediatri deťom, občianske združenie pod záštitou \u003Cstrong\u003ESlovenskej spoločnosti primárnej pediatrickej starostlivosti Slovenskej lekárskej spoločnosti\u003C/strong\u003E sa stalo partnerom UNICEF a prináša na Slovensko aplikáciu pre rodičov detí od 0 do 5 rokov. Široký kolektív expertov preložil, adaptoval a vytvoril nový obsah aplikácie v slovenskom jazyku a pre slovenské podmienky. Naďalej bude dotváraná a zdokonaľovaná tak, aby bola službou pre všetky deti na Slovensku.\u003Cbr\u003E&nbsp;\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EO aplikácii\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003EAplikáciu Bebbo vyvinula Regionálna kancelária UNICEF pre Európu a Strednú Áziu na základe aplikácie \"HaloBeba\" ako prototypu vyvinutého kanceláriou UNICEF v Srbsku v úzkej spolupráci s Inštitútom verejného zdravia v Belehrade a spoločnosťou Nordeus.\u003Cbr\u003EBebbo je aplikácia, ktorá podporuje citlivé a pozitívne rodičovstvo. Jej cieľom je poskytnúť komplexné informácie o vývine dieťaťa v ranom veku a rodičovskej starostlivosti vo forme, ktorá je pre rodičov prístupná a prijateľná.&nbsp;\u003C/p\u003E\u003Cp\u003E\u003Cimg src=\"/sites/default/files/inline-images/Bebbo%20logotype%20.jpg\" alt=\"Logotyp Bebbo \" data-entity-type=\"file\" data-entity-uuid=\"6e601f8a-9a87-47a3-b938-28388049b21f\" width=\"3679\" height=\"2069\" loading=\"lazy\"\u003E\u003C/p\u003E\u003Cp\u003EAplikáciu môžu využívať aj poskytovatelia služieb ako zdroj informácií pri práci s rodičmi a ako nástroj na budovanie dôveryhodných vzťahov a partnerstva v prospech malých detí.\u003Cbr\u003EAplikácia je vyvinutá s cieľom podporiť rodičov, aby sa prostredníctvom hier a aktivít so svojimi deťmi venovali vývinovo stimulujúcim metódam, a pomôže im sledovať rast, vývin a zdravotný stav dieťaťa.\u003Cbr\u003EAplikácia obsahuje bohatú knižnicu článkov a videí rozdelených do tematických kategórií:\u003C/p\u003E\u003Cul\u003E\u003Cli\u003EZdravie a prospievanie.\u003C/li\u003E\u003Cli\u003EVýživa a dojčenie.\u003C/li\u003E\u003Cli\u003EBezpečnosť a ochrana.\u003C/li\u003E\u003Cli\u003EHra a učenie.\u003C/li\u003E\u003Cli\u003EResponzívne rodičovstvo.\u003C/li\u003E\u003Cli\u003ERodičovský kútik.\u003C/li\u003E\u003C/ul\u003E\u003Cp\u003EAplikácia využíva informácie o dátume narodenia dieťaťa, pohlaví a ďalšie informácie zadané rodičom na odporúčanie vhodného, na mieru prispôsobeného obsahu.\u003C/p\u003E\u003Cp\u003ENiektoré časti obsahu tejto aplikácie sú zo zdrojov austrálskeho webového portálu Raising Children Network \u003Ca href=\"https://raisingchildren.net.au/\"\u003E(Sie\u003C/a\u003Eť pre výchovu detí), Real Play Coalition \u003Ca href=\"https://realplaycoalition.com/\"\u003E(https://www.realplaycoalition.com\u003C/a\u003E), Afinidata \u003Ca href=\"https://afinidata.com/en/home/\"\u003E(https://afinidata.com/en/home/\u003C/a\u003E a boli upravené a preložené s ich súhlasom.\u003C/p\u003E\u003Cp\u003EAplikácia si na stiahnutie obsahu a zobrazenie mediálneho obsahu vyžaduje pripojenie na internet.\u003C/p\u003E\u003Cp\u003EAplikácia môže fungovať aj v off-line režime v prostredí s obmedzeným pripojením na internet. Predpokladom je, že používateľ bol predtým aspoň raz online, keď si sťahoval aplikáciu a prihlasoval sa do nej. Používateľ si môže v nastaveniach aplikácie vybrať, či si chce stiahnuť obsah aplikácie špecifický pre aktuálny vek svojho dieťaťa, alebo si chce stiahnuť celý obsah, aby ho mohol používať v režime úplne offline.\u003C/p\u003E\u003Cp\u003EVývoj niektorých komponentov regionálnej verzie aplikácie a jej obsahu podporila Rakúska rozvojová agentúra a Európska únia.\u003C/p\u003E\u003Cp\u003E&nbsp;\u003C/p\u003E",
+            "mandatory": 1,
+            "embedded_images": [
+                "/sites/default/files/styles/content_1200xh_/public/inline-images/Bebbo%20logotype%20.webp?itok=Ht-aD_7P"
             ],
-            "boy_video_article": 7986,
-            "girl_video_article": 7981,
-            "milestone": "<p>Sledujte správanie svojho dieťaťa a poraďte sa so svojím pediatrom, ak si všimnete, že na konci šiesteho roku života Vaše dieťa:</p>\n\n<ul><li>má veľmi malý rozsah pozornosti,</li>\n\t<li>vôbec sa nezaujíma o písmená, čísla, čítanie alebo písanie,</li>\n\t<li>zdá sa, že dobre nepočuje,</li>\n\t<li>nehovorí jasne vety zložené z 5 alebo viac slov,</li>\n\t<li>nevyrozpráva dlhšie príbehy pomocou celých viet,</li>\n\t<li>neoblečie sa a nepoužije toaletu bez pomoci,</li>\n\t<li>nevie sa zúčastňovať rozhovorov,</li>\n\t<li>nevie sa hrať viac ako jedným spôsobom,</li>\n\t<li>nevie uviesť svoje meno a adresu,</li>\n\t<li>nevie stáť alebo skákať na jednej nohe.</li>\n</ul>",
-            "created_at": "Tue, 07/11/2023 - 02:13",
-            "updated_at": "Thu, 08/31/2023 - 23:19",
-            "mandatory": 1
+            "unique_name": "about_us"
         },
         {
-            "id": 12011,
-            "type": "Child Development - Age Periods",
-            "title": "Radosť z asociácie",
-            "child_age": [
-                57
-            ],
-            "boy_video_article": 7996,
-            "girl_video_article": 7991,
-            "milestone": "<p>Sledujte správanie svojho dieťaťa a poraďte sa so svojím pediatrom, ak si všimnete, že na konci piateho roku života Vaše dieťa:</p>\n\n<ul><li>nevie s istotou chodiť, behať, liezť, skákať alebo používať schody,</li>\n\t<li>nevie odpovedať na jednoduché otázky (Ako sa voláš? Kto je tvoja rodina? Aká je tvoja obľúbená rozprávka?),</li>\n\t<li>nerozumie dvojčlenným pokynom (Polož šálku na stôl! alebo Daj loptu pod posteľ!),</li>\n\t<li>nevie samo vykonávať každodenné činnosti, ako je jedenie alebo obliekanie,</li>\n\t<li>zdá sa, že má problém s držaním ceruzky,</li>\n\t<li>prejavuje sa extrémnym správaním (napríklad je extrémne bojazlivé, agresívne alebo smutné),</li>\n\t<li>nehovorí o denných činnostiach,</li>\n\t<li>neprejavuje záujem o interakciu s dospelými ani s deťmi.</li>\n</ul>",
-            "created_at": "Tue, 07/11/2023 - 01:47",
-            "updated_at": "Thu, 08/31/2023 - 23:19",
-            "mandatory": 1
+            "id": 4836,
+            "type": "Basic page",
+            "title": "Podmienky a pravidlá",
+            "created_at": "\u003Ctime datetime=\"2021-08-12T21:45:54+02:00\" class=\"datetime\"\u003EŠt, 08/12/2021 - 21:45\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2026-05-19T09:50:28+02:00\" class=\"datetime\"\u003EUt, 05/19/2026 - 09:50\u003C/time\u003E\n",
+            "body": "\u003Cp\u003EPoužívaním aplikácie Bebbo (\"Bebbo\") akceptujete tieto podmienky. Ak s týmito podmienkami nesúhlasíte, nesmiete používať službu Bebbo.\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EObsah\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003EBebbo je aplikácia poskytujúca informácie a poradenstvo rodičom malých detí (0-6 rokov) o rôznych aspektoch zdravia, rastu a vývinu detí. &nbsp;Bebbo tiež sprístupňuje databázu, do ktorej možno ukladať dátumy očkovania a zdravotných prehliadok, a umožňuje používateľom nastaviť upozornenia, ktoré im ich pripomenú.\u003C/p\u003E\u003Cp\u003ENepoužívajte Bebbo na žiadne lekárske účely. Obsah tejto aplikácie nenahrádza zdravotné prehliadky, lekárske vyšetrenia, posúdenia alebo diagnostické postupy. Ak máte obavy o zdravie alebo vývin svojho dieťaťa, UNICEF odporúča, aby ste sa poradili s lekárom, zdravotnou sestrou alebo iným zdravotným pracovníkom. Ak používanie akýchkoľvek informácií obsiahnutých v aplikácii vedie k strate alebo škode alebo ich spôsobí, UNICEF nenesie a nemôže niesť akúkoľvek zodpovednosť.\u003C/p\u003E\u003Cp\u003EVšetky informácie a pokyny v tejto aplikácii slúžia výlučne na informačné a vzdelávacie účely.\u003C/p\u003E\u003Cp\u003EObsah poskytovaný v Bebbo nie je určený na komerčné použitie a môže sa používať len na osobné, domáce a súkromné použitie. Jeho komerčné použitie je zakázané. UNICEF nenesie žiadnu zodpovednosť za stratu zisku, stratu podnikania, prerušenie podnikania alebo stratu obchodných príležitostí.\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EÚdaje a používanie\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003EBebbo poskytuje všeobecný informačný obsah o raste a vývine detí. Lokálne ukladá údaje, ktoré používatelia zadávajú v súvislosti so zdravím a vývojom svojich detí. Informácie o údajoch, ktoré UNICEF zhromažďuje a používa, nájdete v Zásadách ochrany osobných údajov.\u003C/p\u003E\u003Cp\u003EAplikácia Bebbo môže poskytnúť oznámenie o termínoch očkovania a zdravotných prehliadok. Tieto oznámenia sú založené na spracovaní informácií poskytnutých používateľom a použití jednoduchých matematických/štatistických vzorcov. Odporúča sa, aby si používateľ tieto dátumy a pripomienky zapisoval osobitne a nespoliehal sa len na oznámenia Bebbo.\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EAktualizácie obsahu\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003EHoci UNICEF vynakladá primerané úsilie na aktualizáciu informácií v Bebbo, UNICEF neposkytuje žiadne vyhlásenia, záruky ani garancie, či už výslovné alebo implicitné, že obsah v Bebbo je presný, úplný alebo aktuálny.\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EZmeny zmluvných podmienok\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003EUNICEF môže tieto podmienky z času na čas zmeniť. Zakaždým, keď chcete používať službu Bebbo, skontrolujte si tieto podmienky, aby ste sa uistili, že rozumiete podmienkam, ktoré sa v danom čase uplatňujú.\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EZmeny v aplikácii\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003EUNICEF môže z času na čas aktualizovať a meniť Bebbo, aby poskytol aktualizované informácie, odkazy alebo nové funkcie a zohľadnil zmeny potrieb našich používateľov.\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EPozastavenie alebo stiahnutie aplikácie\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003EBebbo je k dispozícii bezplatne. UNICEF nezaručuje, že Bebbo alebo akýkoľvek obsah na ňom bude vždy a nepretržite dostupný. UNICEF môže z prevádzkových alebo iných dôvodov pozastaviť, zrušiť alebo obmedziť dostupnosť celej služby Bebbo alebo jej časti. UNICEF sa vás bude snažiť primerane upozorniť na akékoľvek pozastavenie alebo zrušenie. UNICEF za to nenesie žiadnu zodpovednosť.&nbsp;\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EOboznámenie ostatných používateľov s týmito podmienkami\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003EAk niekto iný používa Bebbo prostredníctvom Vášho zariadenia, ste tiež zodpovední za to, aby sa oboznámil s týmito podmienkami používania a ďalšími platnými podmienkami a aby ich dodržiaval.\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EExterné odkazy a zdroje\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003EBebbo môže odkazovať na iné webové stránky a zdroje, ktoré nie sú pod kontrolou UNICEF alebo jeho partnerov. Umiestnenie takýchto odkazov neznamená, že UNICEF podporuje alebo schvaľuje akúkoľvek webovú stránku, produkt alebo službu.\u003C/p\u003E\u003Cp\u003EUNICEF nepreberá žiadnu zodpovednosť za tieto webové stránky, vrátane napríklad zodpovednosti za presnosť alebo spoľahlivosť akýchkoľvek informácií, údajov, názorov, rád alebo vyhlásení uvedených na týchto webových stránkach.\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EPráva duševného vlastníctva\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003ENiektorý obsah dostupný na stránke Bebbo sme vytvorili alebo poskytli my alebo naši ďalší poskytovatelia licencií.\u003C/p\u003E\u003Cp\u003ESpoločnosť Bebbo oprávňuje používateľa na prístup a používanie obsahu a zdrojov, ako je uvedené v týchto podmienkach používania. V súlade s týmito podmienkami používania môže používateľ používať zdroje spôsobmi, ktoré sú mu povolené, ako je opísané na tejto stránke.\u003C/p\u003E\u003Cp\u003EPoužívateľ môže pristupovať a používať iba zdroje obsahu v Bebbo a nesmie prenášať obsah alebo zdroje inej osobe alebo \"zrkadliť\" obsah alebo zdroje na inom serveri.\u003C/p\u003E\u003Cp\u003EPoužívateľ nesmie vytvárať digitálne kópie obsahu ani ho upravovať a nesmie používať žiadne ilustrácie, fotografie, video alebo zvukové sekvencie ani žiadnu grafiku.\u003C/p\u003E\u003Cp\u003ES výnimkou používateľského obsahu sú obsah a zdroje a všetky ostatné časti Bebbo majetkom UNICEF a/alebo poskytovateľov licencií a sú chránené autorskými právami, patentmi a/alebo inými právami duševného vlastníctva podľa vnútroštátneho a medzinárodného práva. UNICEF a/alebo naši poskytovatelia licencií si vyhradzujú všetky práva na túto stránku a na zdroje, ktoré nie sú výslovne udelené v týchto podmienkach používania.\u003C/p\u003E\u003Cp\u003ENesmiete spätne analyzovať, dekompilovať, rozoberať ani inak pristupovať k zdrojovému kódu akéhokoľvek softvéru, ktorý sa môže používať na prevádzku tejto stránky. Nesmiete odstrániť žiadne upozornenia na autorské práva, licencie alebo iné upozornenia na akýchkoľvek zdrojoch alebo inak na tejto stránke.\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EOsobné informácie\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003EUNICEF bude používať osobné údaje len tak, ako je uvedené v Zásadách ochrany osobných údajov spoločnosti Bebbo.\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003ENázov a emblém UNICEF\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003ENázov a emblém UNICEF sú výlučným vlastníctvom UNICEF. Sú chránené podľa medzinárodného práva. Neoprávnené používanie je zakázané. Bez predchádzajúceho písomného súhlasu UNICEF sa nesmú žiadnym spôsobom kopírovať ani reprodukovať. Ak máte akékoľvek otázky, obráťte sa na UNICEF.\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EVýsady a imunity\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003ENič v týchto Podmienkach používania, Zásadách ochrany osobných údajov alebo v súvislosti s nimi sa nepovažuje za zrieknutie sa akýchkoľvek výsad a imunít UNICEF podľa Dohovoru o výsadách a imunitách OSN.\u003C/p\u003E\u003Cp\u003E&nbsp;\u003C/p\u003E",
+            "mandatory": 1,
+            "embedded_images": [],
+            "unique_name": "terms_and_conditions"
         },
         {
-            "id": 12010,
-            "type": "Child Development - Age Periods",
-            "title": "Kladenie otázok",
-            "child_age": [
-                52
-            ],
-            "boy_video_article": 7976,
-            "girl_video_article": 7971,
-            "milestone": "<p>Sledujte správanie svojho dieťaťa a porozprávajte sa so svojím pediatrom, ak si všimnete, že na konci štvrtého roka života Vaše dieťa:</p>\n\n<ul><li>neprejavuje záujem o hranie hier s ostatnými alebo hranie predstieraných hier,</li>\n\t<li>ignoruje iné deti alebo nereaguje na ľudí mimo rodiny,</li>\n\t<li>neskáče na mieste,</li>\n\t<li>má problém čmárať (vytvárať znaky/stopy na papieri),</li>\n\t<li>nerozumie pokynu, ktorý má tri časti,</li>\n\t<li>nerozpráva obľúbený príbeh.</li>\n</ul>",
-            "created_at": "Tue, 07/11/2023 - 01:19",
-            "updated_at": "Thu, 08/31/2023 - 23:19",
-            "mandatory": 1
-        },
-        {
-            "id": 12007,
-            "type": "Child Development - Age Periods",
-            "title": "Prvý krok a prvé slovo",
-            "child_age": [
-                49
-            ],
-            "boy_video_article": 7951,
-            "girl_video_article": 7946,
-            "milestone": "<p>Pozorujte správanie svojho dieťaťa a poraďte sa s Vašim pediatrom, ak si všimnete, že Vaše dieťa:</p>\n\n<ul><li>má problémy s videním alebo počutím,</li>\n\t<li>nehovorí žiadne slová,</li>\n\t<li>má ťažkosti s dodržiavaním aj veľmi jednoduchých pokynov a požiadaviek,</li>\n\t<li>nepoužíva pri komunikácii gestá a ukazovanie,</li>\n\t<li>nenadväzuje s Vami očný kontakt a odmieta sa s Vami objímať,</li>\n\t<li>nechodí samostatne.</li>\n</ul>",
-            "created_at": "Fri, 06/30/2023 - 17:40",
-            "updated_at": "Thu, 08/31/2023 - 23:22",
-            "mandatory": 1
-        },
-        {
-            "id": 12009,
-            "type": "Child Development - Age Periods",
-            "title": "Predstavivosť sa rozvíja",
-            "child_age": [
-                51
-            ],
-            "boy_video_article": 7881,
-            "girl_video_article": 7966,
-            "milestone": "<p>Pozorujte správanie svojho dieťaťa a poraďte sa s Vašim pediatrom, ak si všimnete, že na konci tretieho roku života Vaše dieťa:</p>\n\n<ul><li>nepozerá sa na vás (neudržiava s Vami očný kontakt),</li>\n\t<li>má ťažkosti so sluchom alebo zrakom (nevidí niektoré veci/ detaily),</li>\n\t<li>nehovorí v krátkych vetách (aspoň 3 slovná veta),</li>\n\t<li>má ťažko zrozumiteľnú reč,</li>\n\t<li>nenasleduje jednoduché pokyny,</li>\n\t<li>nechce sa hrať s inými deťmi alebo s hračkami a inými predmetmi,</li>\n\t<li>nepozorujete hru “akože” a predstieranie,</li>\n\t<li>má ťažkosti bežať,</li>\n\t<li>na papier nečmára alebo nekreslí,</li>\n\t<li>neudrží v ruke drobné objekty.</li>\n</ul>",
-            "created_at": "Tue, 06/20/2023 - 11:49",
-            "updated_at": "Thu, 08/31/2023 - 23:26",
-            "mandatory": 1
-        },
-        {
-            "id": 12008,
-            "type": "Child Development - Age Periods",
-            "title": "Osamostatňovanie sa ",
-            "child_age": [
-                50
-            ],
-            "boy_video_article": 7961,
-            "girl_video_article": 7956,
-            "milestone": "<p>Pozorujte správanie svojho dieťaťa a poraďte sa s Vašim pediatrom, ak si všimnete, že na konci svojho druhého roka Vaše dieťa:</p>\n\n<ul><li>s Vami nenadväzuje očný kontakt,</li>\n\t<li>má ťažkosti vidieť alebo počuť určité veci,</li>\n\t<li>nehovorí žiadne slová,</li>\n\t<li>neukazuje prstom na objekty,</li>\n\t<li>nenasleduje jednoduché inštrukcie,</li>\n\t<li>neprejavuje a nezdieľa emócie,</li>\n\t<li>chôdza nie je stabilná, koordinovaná a istá.</li>\n</ul>",
-            "created_at": "Tue, 06/20/2023 - 11:46",
-            "updated_at": "Thu, 08/31/2023 - 23:24",
-            "mandatory": 1
-        },
-        {
-            "id": 12006,
-            "type": "Child Development - Age Periods",
-            "title": "Vytváranie návykov",
-            "child_age": [
-                48
-            ],
-            "boy_video_article": 7941,
-            "girl_video_article": 7936,
-            "milestone": "<p>Pozorujte správanie svojho dieťaťa a poraďte sa s Vašim pediatrom, ak si všimnete, že na konci prvého roka života Vaše dieťa:</p>\n\n<ul><li>nenadväzuje s Vami očný kontakt alebo nesleduje očami pohybujúce sa predmety,</li>\n\t<li>nereaguje na zvuky,</li>\n\t<li>nereaguje na svoje meno, keď ho oslovíte alebo naň zavoláte,</li>\n\t<li>nie je prítomné džavotanie,</li>\n\t<li>nedáva najavo svoju potrebu alebo záujem,</li>\n\t<li>neukazuje prstom na objekty,</li>\n\t<li>nezdieľa s vami svoje emócie (radosť, strach, úspech),</li>\n\t<li>neštvornožkuje.</li>\n</ul>",
-            "created_at": "Tue, 06/20/2023 - 11:43",
-            "updated_at": "Thu, 08/31/2023 - 23:26",
-            "mandatory": 1
-        },
-        {
-            "id": 12005,
-            "type": "Child Development - Age Periods",
-            "title": "Nové objavy",
-            "child_age": [
-                47
-            ],
-            "boy_video_article": 7931,
-            "girl_video_article": 7926,
-            "milestone": "<p>Pozorujte správanie svojho dieťaťa a porozprávajte sa so svojím pediatrom, ak si všimnete, že na konci deviateho mesiaca Vaše dieťa: </p>\n\n<ul><li>nenadväzuje s Vami očný kontakt alebo zrakom nesleduje pohybujúce sa objekty,</li>\n\t<li>nedžavoce („mama“, „baba“ atď.),</li>\n\t<li>neotáča hlavu za zdrojom zvuku,</li>\n\t<li>nepozerá sa kam ukazujete,</li>\n\t<li>neprejavuje náklonnosť k svojim primárnym opatrovateľom – neusmieva sa na nich,</li>\n\t<li>nereaguje na svoje meno,</li>\n\t<li>zdá sa, že nerozpoznáva známe osoby,</li>\n\t<li>nepretáča sa,</li>\n\t<li>keď ju/ho dvíhate, je buď poddajný/á alebo príliš stuhnutý/á,</li>\n\t<li>nesedí ani s Vašou pomocou a podporou,</li>\n\t<li>má ťažkosti s jedením tuhej stravy.</li>\n</ul>",
-            "created_at": "Tue, 06/20/2023 - 11:43",
-            "updated_at": "Thu, 08/31/2023 - 23:18",
-            "mandatory": 1
-        },
-        {
-            "id": 12001,
-            "type": "Child Development - Age Periods",
-            "title": "Vzájomné spoznávanie sa",
-            "child_age": [
-                43
-            ],
-            "boy_video_article": 7886,
-            "girl_video_article": 7891,
-            "milestone": "<p>Pozorujte správanie svjoho dieťaťa a poraďte sa s Vašim pediatrom, ak si všimnete, že na konci prvého mesiaca Vaše dieťa: </p>\n\n<ul><li>veľa plače a nedá sa utíšiť,</li>\n\t<li>s ťažkosťami saje a veľmi pomaly je možné ho nakŕmiť,</li>\n\t<li>spí viac ako 16 hodín denne, alebo spí nepokojne,</li>\n\t<li>vôbec nehýbe rukami alebo nohami,</li>\n\t<li>pri hlasnom zvuku sa nezľakne,</li>\n\t<li>pri jasnom svetle neprižmúri oči.</li>\n</ul>",
-            "created_at": "Thu, 06/15/2023 - 20:20",
-            "updated_at": "Thu, 08/31/2023 - 23:20",
-            "mandatory": 1
-        },
-        {
-            "id": 12004,
-            "type": "Child Development - Age Periods",
-            "title": "Intenzívne skúmanie",
-            "child_age": [
-                46
-            ],
-            "boy_video_article": 7921,
-            "girl_video_article": 7916,
-            "milestone": "<p>Pozorujte správanie svojho dieťaťa a poraďte sa s Vašim pediatrom, ak si všimnete, že na konci šiesteho mesiaca Vaše dieťa: </p>\n\n<ul><li>pravidelne a dlho plače a nie je možné ho utíšiť,</li>\n\t<li>nenadväzuje s vami očný kontakt a nepozorujte očami pohybujúce sa predmety,</li>\n\t<li>nedžavoce a neotáča sa za zdrojom zvuku,</li>\n\t<li>nesmeje sa a nevýska,</li>\n\t<li>nepretáča sa z chrbta na brucho,</li>\n\t<li>nemá pod kontrolou pohyby krku a hlavy,</li>\n\t<li>nedokáže sedieť s Vašou oporou,</li>\n\t<li>nenaťahuje sa za predmetmi ani keď ho povzbudzujete ,</li>\n\t<li>nesnaží sa dočiahnuť na predmety, ktoré má na dosah ruky,</li>\n\t<li>nedáva si predmety k ústam.</li>\n</ul>",
-            "created_at": "Thu, 06/15/2023 - 20:19",
-            "updated_at": "Thu, 08/31/2023 - 23:20",
-            "mandatory": 1
-        },
-        {
-            "id": 12003,
-            "type": "Child Development - Age Periods",
-            "title": "Rozmanité skúsenosti",
-            "child_age": [
-                45
-            ],
-            "boy_video_article": 7911,
-            "girl_video_article": 7906,
-            "milestone": "<p>Pozorujte správanie svojho dieťaťa a poraďte sa s Vašim pediatrom, ak si na konci štvrtého mesiaca všimnete, že Vaše dieťa: </p>\n\n<ul><li>často plače a nedá sa utíšiť,</li>\n\t<li>nenadväzuje očný kontakt alebo nevenuje pozornosť tvári iných ľudí,</li>\n\t<li>nepozoruje predmety v pohybe,</li>\n\t<li>nevydáva žiadne zvuky ani na ne nereaguje,</li>\n\t<li>nedokáže udržať hlavu v osi tela,</li>\n\t<li>nesiaha na hračku alebo predmet, ktorý má pred sebou,</li>\n\t<li>nevkladá si hračky do úst.</li>\n</ul>",
-            "created_at": "Thu, 06/15/2023 - 14:12",
-            "updated_at": "Thu, 08/31/2023 - 23:21",
-            "mandatory": 1
-        },
-        {
-            "id": 12002,
-            "type": "Child Development - Age Periods",
-            "title": "Vzájomné vyladenie sa a zavedenie rutín",
-            "child_age": [
-                44
-            ],
-            "boy_video_article": 7901,
-            "girl_video_article": 7896,
-            "milestone": "<p>Pozorujte správanie svojho dieťaťa a poraďte sa s Vašim pediatrom, ak si na konci druhého mesiaca všimnete, že Vaše dieťa:  </p>\n\n<ul><li>často a veľa plače a zvyčajne nie je možné ho utíšiť,</li>\n\t<li>nepozoruje tvár dospelého človeka ani na krátky čas,</li>\n\t<li>nereaguje na jasné svetlo alebo hlasné zvuky,</li>\n\t<li>nespí, alebo spí viac ako 16 hodín denne,</li>\n\t<li>pozorujete ťažkosti s kŕmením,</li>\n\t<li>vôbec nehýbe rukami alebo nohami,</li>\n\t<li>nedáva si svoje ruky k ústam,</li>\n\t<li>neopätuje Vám úsmev.</li>\n</ul>",
-            "created_at": "Thu, 06/15/2023 - 14:11",
-            "updated_at": "Thu, 08/31/2023 - 23:21",
-            "mandatory": 1
+            "id": 5911,
+            "type": "Basic page",
+            "title": "Zásady ochrany osobných údajov",
+            "created_at": "\u003Ctime datetime=\"2021-08-12T21:45:54+02:00\" class=\"datetime\"\u003EŠt, 08/12/2021 - 21:45\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2026-05-19T09:50:28+02:00\" class=\"datetime\"\u003EUt, 05/19/2026 - 09:50\u003C/time\u003E\n",
+            "body": "\u003Cp\u003ETieto zásady ochrany osobných údajov sa vzťahujú na aplikáciu Bebbo - Váš spoločník v rodičovstve. Aplikácia Bebbo bola navrhnutá tak, aby poskytovala informácie a poradenstvo rodičom malých detí vo veku 0 až 6 rokov. Tieto zásady ochrany osobných údajov opisujú, ako aplikácia zhromažďuje, používa a ukladá Vaše údaje a ako budú Vaše údaje chránené.\u003C/p\u003E\u003Cp\u003EV týchto zásadách \"osobné údaje\" znamenajú akékoľvek informácie, ktoré nám umožňujú identifikovať Vás, Vaše dieťa alebo zariadenie, ktoré používate pri prístupe a interakcii s aplikáciou Bebbo.\u003C/p\u003E\u003Cp\u003EPrístup do aplikácie Bebbo nie je určený pre deti a mládež mladšie ako 18 rokov.\u003C/p\u003E\u003Cp\u003EPred použitím aplikácie si pozorne prečítajte naše zásady ochrany osobných údajov. Prístupom do aplikácie Bebbo a jej používaním súhlasíte s ustanoveniami týchto zásad ochrany osobných údajov.\u003C/p\u003E\u003Cp\u003EPojmy \"Vy\", \"Váš\", \"Vaše\" a \"používateľ\" sa vzťahujú na Vás ako na osobu, ktorá pristupuje k aplikácii Bebbo alebo ju používa.\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003ENa čo sa zásady ochrany osobných údajov nevzťahujú?\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003EAplikácia Bebbo môže obsahovať odkazy na iné stránky alebo služby, na ktoré sa nevzťahujú tieto zásady ochrany osobných údajov. Môže ísť o prevzaté články s odkazmi na externý zdroj.\u003C/p\u003E\u003Cp\u003ETieto zásady ochrany osobných údajov sa vzťahujú len na spracovanie Vašich údajov zo strany UNICEF a oprávnených národných partnerov UNICEF v súvislosti s aplikáciou Bebbo. Zhromažďovanie, používanie a spracovanie Vašich údajov na webových stránkach alebo v službách tretích strán, na ktoré aplikácia alebo jej obsah odkazuje, sa riadi zásadami ochrany osobných údajov týchto tretích strán.\u003C/p\u003E\u003Cp\u003EDôrazne odporúčame, aby ste si pred aktívnym používaním stránok tretích strán prečítali ich podmienky používania a zásady ochrany osobných údajov a aby ste sa s nimi oboznámili.\u003C/p\u003E\u003Cp\u003EÚdaje sa získavajú z rôznych zdrojov, ako je opísané nižšie:\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EAnonymné údaje, ktoré sa automaticky zhromažďujú počas Vášho používania aplikácie\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003ETzv. anonymné informácie sa používajú na sledovanie celkového počtu používateľov, frekvencie používania rôznych funkcií a obsahu aplikácie s cieľom zlepšiť aplikáciu. Tieto údaje sa používajú výlučne na analytické účely a na zlepšenie služieb pre používateľa.\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EUkladanie informácií a údajov\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003EAby sme Vám mohli poskytnúť obsah zodpovedajúci veku a pohlaviu Vášho dieťaťa, musíte zadať dátum narodenia a pohlavie dieťaťa. Tieto funkcie Vám umožňujú sledovať rast a vývin Vášho dieťaťa prostredníctvom aplikácie, ako aj dátumy očkovaní a zdravotných prehliadok.\u003C/p\u003E\u003Cp\u003EAplikácia nezhromažďuje žiadne osobné údaje, ktoré by mohli identifikovať rodiča alebo dieťa, a neukladá ich automaticky na žiadnom externom serveri. Všetky údaje zadané do aplikácie sa ukladajú len v osobnom zariadení používateľa - v telefóne. Používatelia sú plne zodpovední za všetky údaje uložené v ich zariadeniach v súlade s príslušnými zásadami ochrany osobných údajov spoločností Google a Apple (v závislosti od toho, ktorý operačný systém je v smartfóne používateľa).\u003C/p\u003E\u003Cp\u003EViac informácií o zásadách ochrany osobných údajov spoločností Google a Apple nájdete na stránke:\u003C/p\u003E\u003Cp\u003E\u003Ca href=\"https://policies.google.com/privacy\"\u003Ehttps://policies.google.com/privacy\u003C/a\u003E\u003C/p\u003E\u003Cp\u003E\u003Ca href=\"https://www.apple.com/legal/privacy\"\u003Ehttps://www.apple.com/legal/privacy\u003C/a\u003E\u003C/p\u003E\u003Cp\u003EAplikácia pozostáva z nešifrovaných databáz umiestnených v osobnom digitálnom zariadení používateľa. Databáza obsahuje všeobecné informácie o aplikácii, ako sú údaje o hrách, rady, často kladené otázky a všetky informácie o dieťati, ktoré rodič zadal do aplikácie, napríklad vybrané udalosti, očkovania atď. Databáza neobsahuje žiadne osobné údaje.\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EZálohovanie údajov\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003ERodič sa môže rozhodnúť zálohovať všetky údaje (napr. v prípade, že používateľ chce načítať všetky údaje do svojho iného zariadenia). V tomto prípade sa jedine na základe akcie, ktorú môže manuálne spustiť výlučne používateľ, všetky textové údaje zálohujú a uložia na osobný disk Google alebo do úložiska súborov používateľa.\u003C/p\u003E\u003Cp\u003EÚdaje používateľa, ktoré budú uložené v záložnom súbore, budú z bezpečnostných dôvodov zašifrované.\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EAko UNICEF používa informácie zhromaždené v aplikácii?\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003EPoužívateľ si môže byť istý, že UNICEF nezachytáva, nepredáva, neobchoduje ani žiadnym iným spôsobom neposkytuje informácie o osobnej identite používateľa.\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EAnalýza a zlepšovanie aplikácií\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003EUNICEF a jeho spolupracovníci môžu používať informácie zozbierané v aplikácii, ako sú aktivity používateľov v aplikácii alebo odpovede používateľov prostredníctvom prieskumov obsiahnutých v aplikácii. Tieto prieskumy môže, ale nemusí používateľ vyplniť. Používajú sa na monitorovanie a analýzu používania aplikácie a na jej zlepšovanie a zdokonaľovanie.\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EKonsolidované údaje\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003EUNICEF môže zhormažďovať a zoskupovať anonymné údaje, ktoré sa spracúvajú na zlepšenie aplikácie, ako aj údaje zozbierané v aplikácii na štatistickú analýzu. UNICEF môže takto získané súhrnné údaje použiť na iné legitímne účely, napríklad na propagačné alebo výskumné činnosti. Takto získané výsledky sa môžu poskytnúť tretím stranám, napríklad našim partnerom, podporovateľom, pedagógom a výskumníkom prostredníctvom konferencií, časopisov a iných publikácií.\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EPrávny aspekt\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003EVydavateľ aplikácie nezhromažďuje ani nespracúva osobné údaje, t. j. údaje, na základe ktorých by bolo možné identifikovať rodiča, ktorý používa aplikáciu zo svojho zariadenia, alebo dieťa, ktorého údaje boli zadané.\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EWebové stránky, aplikácie a služby tretích strán\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003EAplikácia môže obsahovať odkazy na iné stránky alebo služby, na ktoré sa nevzťahujú tieto zásady ochrany osobných údajov. Týka sa to uverejňovania článkov, ktoré môžu obsahovať odkaz na externý zdroj, ktorý nie je pod kontrolou UNICEF.\u003C/p\u003E\u003Cp\u003ETieto zásady ochrany osobných údajov sa vzťahujú len na spracovanie Vašich údajov zo strany UNICEF v súvislosti s touto aplikáciou. UNICEF nezodpovedá za bezpečnosť a zásady ochrany osobných údajov žiadnej tretej strany, webovej stránky alebo služby, na ktorú aplikácia odkazuje pomocou uvedeného odkazu. Upozorňujeme, že podmienky týchto zásad ochrany osobných údajov sa nevzťahujú na externé stránky alebo externý obsah, ani na akékoľvek zhromažďovanie údajov súvisiacich s externými stránkami.\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EKontaktujte nás\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003EAk máte otázky alebo obavy týkajúce sa ochrany osobných údajov a ich používania v aplikácii, neváhajte nás kontaktovať na adrese admin@bebbo.app.\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EVáš súhlas\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003EPoužívaním aplikácie Bebbo súhlasíte s jej online zásadami ochrany osobných údajov.\u003C/p\u003E\u003Cp\u003EPosledná aktualizácia: 13. októbra 2021\u003C/p\u003E",
+            "mandatory": 1,
+            "embedded_images": [],
+            "unique_name": "privacy_policy"
         }
     ],
 };

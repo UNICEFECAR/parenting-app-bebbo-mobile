@@ -46,8 +46,7 @@ const config = {
   tempFuseJsonPath: `${RNFS.DocumentDirectoryPath}/fuse-index.json`,
   backUpPath: `${RNFS.DocumentDirectoryPath}/mybackup.json`,
   tempbackUpPath: `${RNFS.TemporaryDirectoryPath}mybackup.json`,
-  firstPeriodicSyncDays: 7,
-  secondPeriodicSyncDays: 30,
+  monthlyPeriodicSyncDays: 30,
   shareText: `\nhttps://www.bebbo.app/foleja/share/`,
   shareTextButton: "https://www.bebbo.app/foleja/share/",
   maleData: {

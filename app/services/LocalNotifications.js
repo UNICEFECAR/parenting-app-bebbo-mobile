@@ -23,10 +23,10 @@ class LocalNotifications {
   }
 
   // Existing callers schedule/cancel in loops without awaiting. Preserve their order.
-  enqueue(work, propagateFailure = false) {
+  enqueue(work, propagateFailure = false, initialize = true) {
     this.scheduleGroup = null; // A read/cancellation is an ordering barrier.
     const result = this.queue.then(async () => {
-      await this.initialize();
+      if (initialize) await this.initialize();
       return work();
     });
     this.queue = result.catch(error => console.warn('Local notifications:', error));
@@ -217,6 +217,61 @@ class LocalNotifications {
       for (const id of ids) await notifications.cancelNotification(id);
       await this.reconcile();
     }, true);
+  }
+
+  // Restore safety must not depend on creating an OS notification channel.
+  // Persist eligibility and remove stale/manual alarms before the profile
+  // recovery journal is cleared. Scheduling fresh alarms is retried separately.
+  prepareChildReminderRestore(childIds, removedChildIds = []) {
+    return this.enqueue(async () => {
+      const allowed = new Set(childIds.map(String));
+      const rawDeleted = await AsyncStorage.getItem(DELETED_CHILDREN_KEY);
+      let deleted;
+      try {
+        const values = JSON.parse(rawDeleted || '[]');
+        if (!Array.isArray(values) || values.some(id => !['string', 'number'].includes(typeof id))) {
+          throw new Error('Invalid deleted-child cache');
+        }
+        deleted = new Set(values.map(String));
+      } catch {
+        await AsyncStorage.setItem(`${DELETED_CHILDREN_KEY}-damaged`, rawDeleted);
+        deleted = new Set();
+      }
+      const rawReminders = await AsyncStorage.getItem(REMINDERS_KEY);
+      let reminders;
+      try {
+        reminders = JSON.parse(rawReminders || '{}');
+        if (!reminders || Array.isArray(reminders) || typeof reminders !== 'object' ||
+            Object.values(reminders).some(item => !item || !Number.isFinite(item.timestamp))) {
+          throw new Error('Invalid reminder cache');
+        }
+      } catch {
+        await AsyncStorage.setItem(`${REMINDERS_KEY}-damaged`, rawReminders);
+        reminders = {};
+      }
+      const pending = await notifications.getTriggerNotifications();
+      const legacy = await AsyncStorage.getItem(MIGRATION_KEY) ? [] :
+        JSON.parse(await legacyNotifications.getPendingNotifications());
+      const stale = item => !allowed.has(String(item.data?.uuid)) || ['vcr', 'hcr'].includes(item.data?.notitype);
+      const known = [...Object.values(reminders), ...pending.filter(item =>
+        item.notification?.data?.bebboReminder === '1').map(item => item.notification), ...legacy];
+      for (const item of known) if (item.data?.uuid != null && !allowed.has(String(item.data.uuid))) {
+        deleted.add(String(item.data.uuid));
+      }
+      for (const id of removedChildIds) deleted.add(String(id));
+      for (const id of allowed) deleted.delete(id);
+      await AsyncStorage.setItem(DELETED_CHILDREN_KEY, JSON.stringify([...deleted]));
+      this.deletedChildren = deleted;
+      await AsyncStorage.setItem(MANUAL_IDS_KEY, '');
+      this.manualReminderRepairRequired = true;
+      this.reminders = Object.fromEntries(Object.entries(reminders).filter(([, item]) => !stale(item)));
+      await this.persist();
+      for (const item of pending) if (item.notification?.data?.bebboReminder === '1' && stale(item.notification)) {
+        await notifications.cancelNotification(item.notification.id);
+      }
+      const staleLegacyIds = legacy.filter(stale).map(item => item.id);
+      if (staleLegacyIds.length) await legacyNotifications.completeMigration(JSON.stringify(staleLegacyIds));
+    }, true, false);
   }
 
   // A successful restore can bring back a previously deleted UUID. Only allow

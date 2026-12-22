@@ -1,3 +1,4 @@
+import {contentRequestScope} from '../../services/forceUpdateRequests';
 
 import { appConfig } from "../../instances";
 import { createSlice } from "@reduxjs/toolkit";
@@ -37,7 +38,10 @@ export const sagaSlice = createSlice({
       const succeeded = attempted.filter((item: any) =>
         !failed.some((failure: any) => requestKey(failure) === requestKey(item)));
       state.errorObj = state.errorObj.filter((item: any) =>
-        !succeeded.some((success: any) => requestKey(success) === requestKey(item)));
+        !succeeded.some((success: any) => requestKey(success) === requestKey(item) || (
+          !success.postdata?.datetime && contentRequestScope(success) === contentRequestScope(item) &&
+          (!item.replaceContent || success.replaceContent)
+        )));
       for (const item of failed) {
         if (!state.errorObj.some((pending: any) => requestKey(pending) === requestKey(item))) {
           state.errorObj.push(item as never);

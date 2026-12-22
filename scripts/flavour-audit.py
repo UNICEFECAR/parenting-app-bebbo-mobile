@@ -55,7 +55,11 @@ for flavour,(variant,target,group,bundle,project_id) in flavours.items():
     assert manifest.exists(), f'{flavour}: missing branded manifest'
     source=ET.parse(manifest).getroot()
     permissions=sorted(n.get(android_ns+'name') for n in source.findall('uses-permission'))
-    phase_names = [name for key,(name,_) in phases.items() if key in body]
+    # Script objects are defined independently of a target's execution order.
+    build_phases = re.search(r'buildPhases = \((.*?)\);', body, re.S)
+    assert build_phases, f'{target}: missing build phases'
+    phase_ids = re.findall(r'[A-F0-9]{24}', build_phases[1])
+    phase_names = [phases[key][0] for key in phase_ids if key in phases]
     row={'flavour':flavour,'android_variant':variant,'application_id':bundle,'ios_target':target,
       'firebase_project_candidate_from_console':project_id,'firebase_configuration_verified':False,
       'firebase_association_status':'unverified without real release GoogleServices files; project existence is not flavour routing proof',

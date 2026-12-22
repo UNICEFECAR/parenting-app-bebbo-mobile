@@ -5,13 +5,13 @@ export function withStringSync(
   requests: ApiJsonArray[],
   stringsEndpoint: string,
   prevPage: string,
-  downloadWeeklyData = false,
+  downloadMonthlyData = false,
 ): ApiJsonArray[] {
   const shouldSync = prevPage === 'CountryLanguageSelection' ||
     prevPage === 'CountryLangChange' || prevPage === 'ForceUpdate' ||
     prevPage === 'DownloadUpdate' || prevPage === 'DownloadAllData' ||
     prevPage === 'Home' ||
-    (prevPage === 'PeriodicSync' && downloadWeeklyData === true);
+    (prevPage === 'PeriodicSync' && downloadMonthlyData === true);
   if (!shouldSync || requests.some(item => item.apiEndpoint === stringsEndpoint)) return requests;
   return [...requests, {apiEndpoint: stringsEndpoint, method: 'get', postdata: {}, saveinDB: false}];
 }

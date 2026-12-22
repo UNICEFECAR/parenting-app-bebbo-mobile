@@ -7,7 +7,7 @@ export const INSERT_IN_STORE = 'api/INSERT_IN_STORE';
 export interface ApiJsonArray {
   apiEndpoint: string; method: string; postdata: any; saveinDB?: boolean; replaceContent?: boolean;
 }
-export const fetchAPI = (apiJsonData: Array<ApiJsonArray>, prevPage?: string, dispatch?: Dispatch<AnyAction> | undefined, navigation?: any, languageCode?: string, activeChild?: any, oldErrorObj?: Array<ApiJsonArray>, netInfoIsConnected?: boolean | null, forceupdatetime?: any, downloadWeeklyData?: any, downloadMonthlyData?: any, enableImageDownload?: any, replaceContent = false): any => ({
+export const fetchAPI = (apiJsonData: Array<ApiJsonArray>, prevPage?: string, dispatch?: Dispatch<AnyAction> | undefined, navigation?: any, languageCode?: string, activeChild?: any, oldErrorObj?: Array<ApiJsonArray>, netInfoIsConnected?: boolean | null, forceupdatetime?: any, downloadMonthlyData?: any, enableImageDownload?: any, replaceContent = false): any => ({
   type: FETCH_API,
   payload: apiJsonData,
   prevPage: prevPage,
@@ -18,7 +18,6 @@ export const fetchAPI = (apiJsonData: Array<ApiJsonArray>, prevPage?: string, di
   oldErrorObj: oldErrorObj,
   netInfoIsConnected: netInfoIsConnected,
   forceupdatetime: forceupdatetime,
-  downloadWeeklyData: downloadWeeklyData,
   downloadMonthlyData: downloadMonthlyData,
   enableImageDownload: enableImageDownload,
   replaceContent,

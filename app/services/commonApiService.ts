@@ -448,7 +448,6 @@ export const onHomeapiSuccess = async (
   activeChild: any,
   oldErrorObj: any,
   forceupdatetime: any,
-  downloadWeeklyData: any,
   downloadMonthlyData: any,
   enableImageDownload: any
 ): Promise<any> => {
@@ -476,10 +475,8 @@ export const onHomeapiSuccess = async (
       prevPage == "DownloadAllData"
     )
   ) {
-    dispatch(setSyncDate({ key: "weeklyDownloadDate", value: currentDate }));
     dispatch(setSyncDate({ key: "monthlyDownloadDate", value: currentDate }));
     if (prevPage == "ForceUpdate") {
-      AsyncStorage.setItem("forceUpdateTime", forceupdatetime);
       LocalNotifications.cancelAutomaticReminderNotifications();
       dispatch(setAllNotificationData([]));
       const notiFlagObj = { key: "generateNotifications", value: true };
@@ -495,24 +492,18 @@ export const onHomeapiSuccess = async (
   // A recovered offline onboarding batch establishes the first real download dates.
   if (downloadComplete && prevPage === "Home") {
     const syncDates = store.getState().utilsData;
-    if (!syncDates.weeklyDownloadDate) {
-      dispatch(setSyncDate({ key: "weeklyDownloadDate", value: currentDate }));
-    }
     if (!syncDates.monthlyDownloadDate) {
       dispatch(setSyncDate({ key: "monthlyDownloadDate", value: currentDate }));
     }
   }
   if (downloadComplete && prevPage == "PeriodicSync") {
-    if (downloadWeeklyData == true) {
-      dispatch(setSyncDate({ key: "weeklyDownloadDate", value: currentDate }));
-    }
     if (downloadMonthlyData == true) {
       dispatch(setSyncDate({ key: "monthlyDownloadDate", value: currentDate }));
     }
   }
 
   // Record coverage for every successfully persisted full article response,
-  // including pending onboarding recovery and periodic buffer downloads.
+  // including pending onboarding recovery and monthly downloads.
   for (const articleRequest of oldErrorObj.filter((item: any) =>
     item.apiEndpoint === appConfig.apiConfig.articles &&
     !item.postdata?.datetime && item.postdata?.childAge)) {
@@ -534,8 +525,14 @@ export const onHomeapiSuccess = async (
   }
   // Use the caller's known version or an early parallel check. The saga ignores
   // late checks so a newer publication is not accidentally acknowledged.
-  if (downloadComplete && forceupdatetime != null && prevPage !== "ForceUpdate") {
-    await AsyncStorage.setItem("forceUpdateTime", String(forceupdatetime));
+  if (downloadComplete && forceupdatetime != null) {
+    try {
+      await AsyncStorage.setItem("forceUpdateTime", String(forceupdatetime));
+    } catch {
+      // Content is already committed. Retain the previous version so a later
+      // update check retries acknowledgement without trapping the user here.
+      console.warn("Content version acknowledgement deferred");
+    }
   }
 
   if (prevPage == "CountryLangChange" || prevPage == "ImportScreen") {
@@ -599,10 +596,16 @@ export const onHomeapiSuccess = async (
     );
   } else if (prevPage == "DownloadAllData" && errorObj?.length == 0) {
     if (enableImageDownload) {
-      await downloadArticleImages();
+      let imagePreloadFailed = false;
+      try {
+        await downloadArticleImages();
+      } catch {
+        imagePreloadFailed = true;
+        console.warn("Content saved; image preloading failed");
+      }
       Alert.alert(
-        i18n.t("downloadAllSuccessPopupTitle"),
-        i18n.t("downloadAllSuccessPopupText"),
+        i18n.t(imagePreloadFailed ? "generalErrorTitle" : "downloadAllSuccessPopupTitle"),
+        i18n.t(imagePreloadFailed ? "generalError" : "downloadAllSuccessPopupText"),
         [
           {
             text: i18n.t("downloadAllSuccessOkBtn"),

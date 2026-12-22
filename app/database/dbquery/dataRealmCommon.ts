@@ -82,6 +82,8 @@ class DataRealmCommon {
     }
 
     public async create<Entity>(entitySchema: RealmInstance.ObjectSchema, records: Entity[], _articleRelation?: string): Promise<any> {
+        // Reject malformed collections before opening or changing the cache.
+        if (!Array.isArray(records)) return "fail";
         // return new Promise(async (resolve, reject) => {
             let result: any='';
             try {

@@ -1,5 +1,8 @@
 import ProfileEditIcon from "@components/shared/ProfileEditIcon";
 import {useCommittedRef} from "../../customHooks/useCommittedRef";
+import {saveContentReplacement} from "../../services/contentReplacement";
+import {withStringSync} from "../../localization/stringSyncPlan";
+import {apiJsonDataGet} from "../../services/childCRUD";
 import {applyLanguageDirection} from "../../localization/layoutDirection";
 import FocusAwareStatusBar from "@components/FocusAwareStatusBar";
 import {
@@ -357,6 +360,17 @@ const CountryLanguageConfirmation = ({ route }: Props): any => {
           ],
         });
       } else {
+        if (userIsOnboarded === true) {
+          const fullRequests = [
+            ...appConfig.allApisObject(false, incrementalSyncDT).filter((request: any) => request.apiEndpoint !== appConfig.apiConfig.articles),
+            ...apiJsonDataGet("all"),
+          ];
+          await saveContentReplacement({
+            fallbackToBundled: true,
+            target: {...newLanguage, countryId: countryData?.CountryID ?? countryData?.countryId, sponsors: sponsorsData || countryData},
+            requests: withStringSync(fullRequests, appConfig.apiConfig.strings, "CountryLangChange").map(request => ({...request, replaceContent: true})),
+          });
+        }
         if (route?.params && Object.keys(route.params).length !== 0) {
           dispatch(onLocalizationSelect({country: countryData, language: newLanguage}));
           dispatch(setInfoModalOpened({ key: "dailyMessageNotification", value: "" }));

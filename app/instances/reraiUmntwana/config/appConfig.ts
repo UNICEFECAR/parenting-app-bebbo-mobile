@@ -47,8 +47,7 @@ const config = {
   tempFuseJsonPath: `${RNFS.DocumentDirectoryPath}/fuse-index.json`,
   backUpPath: `${RNFS.DocumentDirectoryPath}/mybackup.json`,
   tempbackUpPath: `${RNFS.TemporaryDirectoryPath}mybackup.json`,
-  firstPeriodicSyncDays: 7,
-  secondPeriodicSyncDays: 30,
+  monthlyPeriodicSyncDays: 30,
   shareText: `\nhttps://rerai.umntwana.app/share/`,
   shareTextButton: "https://rerai.umntwana.app/share/",
   maleData: {

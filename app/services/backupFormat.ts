@@ -21,6 +21,17 @@ export function validateBackupChildren(data: unknown): any[] {
       const records = typeof source === 'string' ? JSON.parse(source) : source;
       if (!Array.isArray(records) || records.some(record => !record || typeof record !== 'object' || Array.isArray(record)))
         throw new Error('Backup contains invalid nested records');
+      if (field === 'measures') {
+        for (const record of records) for (const name of ['weight', 'height']) {
+          const value = record[name];
+          // Legacy exports may use numbers, strings or empty values. Objects,
+          // arrays and booleans cannot represent a stored measurement value.
+          if (value != null && typeof value !== 'string' &&
+            !(typeof value === 'number' && Number.isFinite(value))) {
+            throw new Error('Backup contains invalid measurement values');
+          }
+        }
+      }
       const ids = records.filter(record => record.uuid != null).map(record => record.uuid);
       if (ids.some(id => typeof id !== 'string' || !id.trim()) || new Set(ids).size !== ids.length)
         throw new Error('Backup contains duplicate nested records');

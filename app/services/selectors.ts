@@ -270,9 +270,6 @@ export const selectScheduledLocalNotifications = (state: any) =>
 export const selectCountryId = (state: any) =>
   state.selectedCountry?.countryId;
 
-export const selectWeeklyDownloadDate = (state: any) =>
-  state.utilsData.weeklyDownloadDate;
-
 export const selectMonthlyDownloadDate = (state: any) =>
   state.utilsData.monthlyDownloadDate;
 

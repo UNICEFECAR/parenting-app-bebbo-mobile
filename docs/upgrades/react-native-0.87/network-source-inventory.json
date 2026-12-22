@@ -8,6 +8,13 @@
       "productionApi": "External configuration required; CI fixtures are not production evidence",
       "hosts": [
         {
+          "origin": "http://babuni.app",
+          "references": 240,
+          "sourceFiles": [
+            "app/instances/babuni/assets/offlinecontent/article.ts"
+          ]
+        },
+        {
           "origin": "https://afinidata.com",
           "references": 2,
           "sourceFiles": [
@@ -117,7 +124,7 @@
         },
         {
           "origin": "https://afinidata.com",
-          "references": 40,
+          "references": 42,
           "sourceFiles": [
             "app/instances/bebbo/assets/offlinecontent/basicPages.ts"
           ]
@@ -211,6 +218,13 @@
           ]
         },
         {
+          "origin": "https://pediatridetom.sk",
+          "references": 1,
+          "sourceFiles": [
+            "app/instances/bebbo/assets/offlinecontent/basicPages.ts"
+          ]
+        },
+        {
           "origin": "https://play.google.com",
           "references": 2,
           "sourceFiles": [
@@ -220,21 +234,21 @@
         },
         {
           "origin": "https://policies.google.com",
-          "references": 29,
+          "references": 30,
           "sourceFiles": [
             "app/instances/bebbo/assets/offlinecontent/basicPages.ts"
           ]
         },
         {
           "origin": "https://raisingchildren.net.au",
-          "references": 20,
+          "references": 21,
           "sourceFiles": [
             "app/instances/bebbo/assets/offlinecontent/basicPages.ts"
           ]
         },
         {
           "origin": "https://realplaycoalition.com",
-          "references": 3,
+          "references": 4,
           "sourceFiles": [
             "app/instances/bebbo/assets/offlinecontent/basicPages.ts"
           ]
@@ -255,7 +269,7 @@
         },
         {
           "origin": "https://www.apple.com",
-          "references": 29,
+          "references": 30,
           "sourceFiles": [
             "app/instances/bebbo/assets/offlinecontent/basicPages.ts"
           ]
@@ -286,7 +300,7 @@
         },
         {
           "origin": "https://www.realplaycoalition.com",
-          "references": 23,
+          "references": 24,
           "sourceFiles": [
             "app/instances/bebbo/assets/offlinecontent/basicPages.ts"
           ]
@@ -313,6 +327,13 @@
       "productionApi": "External configuration required; CI fixtures are not production evidence",
       "hosts": [
         {
+          "origin": "http://med.uz",
+          "references": 3,
+          "sourceFiles": [
+            "app/instances/bebboDev/assets/offlinecontent/article.ts"
+          ]
+        },
+        {
           "origin": "http://www.halobeba.rs",
           "references": 2,
           "sourceFiles": [
@@ -320,8 +341,15 @@
           ]
         },
         {
+          "origin": "http://www.spid.uz",
+          "references": 3,
+          "sourceFiles": [
+            "app/instances/bebboDev/assets/offlinecontent/article.ts"
+          ]
+        },
+        {
           "origin": "https://afinidata.com",
-          "references": 41,
+          "references": 42,
           "sourceFiles": [
             "app/instances/bebboDev/assets/offlinecontent/basicPages.ts"
           ]
@@ -335,14 +363,87 @@
         },
         {
           "origin": "https://bebbo.app",
-          "references": 30,
+          "references": 3156,
           "sourceFiles": [
+            "app/instances/bebboDev/assets/offlinecontent/ActivitiesData.ts",
+            "app/instances/bebboDev/assets/offlinecontent/VideoArticleData.ts",
             "app/instances/bebboDev/assets/offlinecontent/article.ts",
+            "app/instances/bebboDev/assets/offlinecontent/basicPages.ts",
             "app/instances/bebboDev/assets/offlinecontent/countryData.ts"
           ]
         },
         {
+          "origin": "https://docs.google.com",
+          "references": 2,
+          "sourceFiles": [
+            "app/instances/bebboDev/assets/offlinecontent/SurveyData.ts"
+          ]
+        },
+        {
+          "origin": "https://forms.cloud.microsoft",
+          "references": 1,
+          "sourceFiles": [
+            "app/instances/bebboDev/assets/offlinecontent/SurveyData.ts"
+          ]
+        },
+        {
+          "origin": "https://forms.gle",
+          "references": 1,
+          "sourceFiles": [
+            "app/instances/bebboDev/assets/offlinecontent/SurveyData.ts"
+          ]
+        },
+        {
+          "origin": "https://forms.office.com",
+          "references": 2,
+          "sourceFiles": [
+            "app/instances/bebboDev/assets/offlinecontent/SurveyData.ts"
+          ]
+        },
+        {
           "origin": "https://goo.gl",
+          "references": 1,
+          "sourceFiles": [
+            "app/instances/bebboDev/assets/offlinecontent/basicPages.ts"
+          ]
+        },
+        {
+          "origin": "https://lh3.googleusercontent.com",
+          "references": 20,
+          "sourceFiles": [
+            "app/instances/bebboDev/assets/offlinecontent/article.ts"
+          ]
+        },
+        {
+          "origin": "https://lh4.googleusercontent.com",
+          "references": 24,
+          "sourceFiles": [
+            "app/instances/bebboDev/assets/offlinecontent/article.ts"
+          ]
+        },
+        {
+          "origin": "https://lh5.googleusercontent.com",
+          "references": 24,
+          "sourceFiles": [
+            "app/instances/bebboDev/assets/offlinecontent/article.ts"
+          ]
+        },
+        {
+          "origin": "https://lh6.googleusercontent.com",
+          "references": 8,
+          "sourceFiles": [
+            "app/instances/bebboDev/assets/offlinecontent/article.ts"
+          ]
+        },
+        {
+          "origin": "https://lh7-rt.googleusercontent.com",
+          "references": 20,
+          "sourceFiles": [
+            "app/instances/bebboDev/assets/offlinecontent/article.ts"
+          ]
+        },
+        {
+          "origin": "https://pediatridetom.sk",
           "references": 1,
           "sourceFiles": [
             "app/instances/bebboDev/assets/offlinecontent/basicPages.ts"
@@ -358,23 +459,30 @@
         },
         {
           "origin": "https://policies.google.com",
-          "references": 31,
+          "references": 30,
           "sourceFiles": [
             "app/instances/bebboDev/assets/offlinecontent/basicPages.ts"
           ]
         },
         {
           "origin": "https://raisingchildren.net.au",
-          "references": 19,
+          "references": 21,
           "sourceFiles": [
             "app/instances/bebboDev/assets/offlinecontent/basicPages.ts"
           ]
         },
         {
           "origin": "https://realplaycoalition.com",
-          "references": 3,
+          "references": 4,
           "sourceFiles": [
             "app/instances/bebboDev/assets/offlinecontent/basicPages.ts"
+          ]
+        },
+        {
+          "origin": "https://ru.m.wikipedia.org",
+          "references": 2,
+          "sourceFiles": [
+            "app/instances/bebboDev/assets/offlinecontent/article.ts"
           ]
         },
         {
@@ -393,7 +501,7 @@
         },
         {
           "origin": "https://www.bebbo.app",
-          "references": 332,
+          "references": 302,
           "sourceFiles": [
             "app/instances/bebboDev/assets/offlinecontent/ActivitiesData.ts",
             "app/instances/bebboDev/assets/offlinecontent/article.ts",
@@ -402,22 +510,37 @@
           ]
         },
         {
+          "origin": "https://www.goldenpages.uz",
+          "references": 6,
+          "sourceFiles": [
+            "app/instances/bebboDev/assets/offlinecontent/article.ts"
+          ]
+        },
+        {
+          "origin": "https://www.kinderkrebsinfo.de",
+          "references": 1,
+          "sourceFiles": [
+            "app/instances/bebboDev/assets/offlinecontent/article.ts"
+          ]
+        },
+        {
           "origin": "https://www.realplaycoalition.com",
-          "references": 22,
+          "references": 24,
           "sourceFiles": [
             "app/instances/bebboDev/assets/offlinecontent/basicPages.ts"
           ]
         },
         {
           "origin": "https://www.youtube.com",
-          "references": 11,
+          "references": 179,
           "sourceFiles": [
-            "app/instances/bebboDev/assets/offlinecontent/VideoArticleData.ts"
+            "app/instances/bebboDev/assets/offlinecontent/VideoArticleData.ts",
+            "app/instances/bebboDev/assets/offlinecontent/article.ts"
           ]
         },
         {
           "origin": "https://youtu.be",
-          "references": 110,
+          "references": 363,
           "sourceFiles": [
             "app/instances/bebboDev/assets/offlinecontent/VideoArticleData.ts"
           ]

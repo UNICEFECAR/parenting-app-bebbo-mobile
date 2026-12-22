@@ -52,6 +52,7 @@ import { EventProvider } from "react-native-outside-press";
 import RNRestart from "react-native-restart";
 import { setAllTaxonomyData, setTaxonomyIds } from "./app/redux/reducers/utilsSlice";
 import { recordError } from "./app/services/firebaseAnalytics";
+import {recoverContentReplacement} from "./app/services/contentReplacement";
 import {applyLanguageDirection, configureLayoutDirection} from "./app/localization/layoutDirection";
 import { primaryColor } from "@styles/style";
 const flavor = process.env.FLAVOR || "bebbo";
@@ -154,10 +155,14 @@ const App = () => {
     return releaseBackupRuntime;
   },[]);
   if (backupRecoveryRequired) return <BackupRecoveryScreen onComplete={() => {setBackupRecoveryRequired(false); RNRestart.Restart();}} />;
-  if (directionError) return <CustomFallback error={directionError} resetError={() => setDirectionError(null)} />;
+  if (directionError) return <CustomFallback error={directionError} resetError={() => RNRestart.Restart()} />;
   if (!persistor) return <ActivityIndicator size="large" color="#0000ff" />;
   const onBeforeLift = async () => {
     try {await recoverPendingBackup();} catch {setBackupRecoveryRequired(true); return;}
+    try {await recoverContentReplacement(store.dispatch);} catch (error) {
+      setDirectionError(error instanceof Error ? error : new Error('Content recovery failed'));
+      return;
+    }
     seedStartupCountries(store.getState().selectedCountry.countries, countryData, appConfig.languageCode, store.dispatch);
     try {
       const cleanup = await cleanupAbandonedBackupFiles();

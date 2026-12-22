@@ -125,7 +125,6 @@ import {
   selectScheduledLocalNotifications,
   selectTaxonomyIds,
   selectVchcEnabledFlag,
-  selectWeeklyDownloadDate,
 } from "../../services/selectors";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 // import { allApisObject, appConfig, tempbackUpPath, tempRealmFile } from '@assets/translations/appOfflineData/apiConstants';
@@ -159,7 +158,6 @@ const SettingScreen = (props: any): any => {
   );
   const countryId = useAppSelector(selectCountryId);
   const allCountries = useAppSelector(selectAllCountries);
-  const weeklyDownloadDate = useAppSelector(selectWeeklyDownloadDate);
   const monthlyDownloadDate = useAppSelector(selectMonthlyDownloadDate);
   const incrementalSyncDT = useAppSelector(selectIncrementalSyncDT);
   const childAge = useAppSelector(selectChildAge);
@@ -183,10 +181,7 @@ const SettingScreen = (props: any): any => {
 
   const netInfo = useNetInfoHook();
   const insets = useSafeAreaInsets();
-  const lastUpdatedDate =
-    weeklyDownloadDate < monthlyDownloadDate
-      ? weeklyDownloadDate
-      : monthlyDownloadDate;
+  const lastUpdatedDate = monthlyDownloadDate;
 
   useLayoutEffect(() => {
     navigation.closeDrawer();

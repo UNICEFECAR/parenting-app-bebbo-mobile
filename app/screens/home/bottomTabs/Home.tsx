@@ -124,8 +124,6 @@ const Home = ({ route: _route, navigation }: any): any => {
   const headerTextColor = themeContext?.colors.PRIMARY_BLUE_TEXTCOLOR;
   const headerColorChildInfo = themeContext?.colors.CHILDDEVELOPMENT_COLOR;
   const [modalVisible, setModalVisible] = useState<boolean>(false);
-  const [date1, setdate1] = useState<Date | null>(null);
-  const [show, setShow] = useState(false);
   const [date2, setdate2] = useState<Date | null>(null);
   const [show2, setShow2] = useState(false);
   const { width } = useWindowDimensions();
@@ -159,11 +157,8 @@ const Home = ({ route: _route, navigation }: any): any => {
   const lastBackPress = React.useRef(0);
 
   const {
-    downloadWeeklyData,
     downloadMonthlyData,
     apiJsonData,
-    downloadBufferData,
-    ageBrackets,
   } = useAllPeriodicSyncData();
   const onBackPress = (): any => {
     const now = Date.now();
@@ -191,10 +186,7 @@ const Home = ({ route: _route, navigation }: any): any => {
     navigation.navigate("LoadingScreen", {
       apiJsonData: apiJsonData,
       prevPage: "PeriodicSync",
-      downloadWeeklyData: downloadWeeklyData,
       downloadMonthlyData: downloadMonthlyData,
-      downloadBufferData: downloadBufferData,
-      ageBrackets: ageBrackets,
     });
   };
   const callFailedApis = (): any => {
@@ -228,7 +220,7 @@ const Home = ({ route: _route, navigation }: any): any => {
   const onNoForceUpdate = (): any => {
     if (!netInfo.isConnected || !showDownloadPopup) return;
     const pending = errorObj.length > 0;
-    if (!pending && !downloadBufferData && !downloadWeeklyData && !downloadMonthlyData) return;
+    if (!pending && !downloadMonthlyData) return;
     showUpdatePrompt(
       t(pending ? "downloadOnLoadPopupTitle" : "SyncOnLoadPopupTitle"),
       t(pending ? "downloadOnLoadPopupText" : "SyncOnLoadPopupText"),
@@ -329,7 +321,6 @@ const Home = ({ route: _route, navigation }: any): any => {
         inputDispatch(setSyncDate({ key: "userOnboardedDate", value: currentDate }));
         // Bundled content is not a successful server download.
         if (netInfo.isConnected && inputErrors.length === 0) {
-          inputDispatch(setSyncDate({ key: "weeklyDownloadDate", value: currentDate }));
           inputDispatch(setSyncDate({ key: "monthlyDownloadDate", value: currentDate }));
         }
         const obj = { key: "showDownloadPopup", value: false };
@@ -690,16 +681,6 @@ const Home = ({ route: _route, navigation }: any): any => {
     catch { inputOnNoForceUpdate(); }
   }, isHomeFocused, netInfo.isConnected, showDownloadPopup);
 
-  const ondobChange = (event: any, selectedDate: any): any => {
-    setShow(Platform.OS === "ios");
-    setdate1(selectedDate);
-    dispatch(
-      setSyncDate({
-        key: "weeklyDownloadDate",
-        value: DateTime.fromJSDate(new Date(selectedDate)).toMillis(),
-      })
-    );
-  };
   const ondobChange2 = (event: any, selectedDate: any): any => {
     setShow2(Platform.OS === "ios");
     setdate2(selectedDate);
@@ -732,18 +713,6 @@ const Home = ({ route: _route, navigation }: any): any => {
           <CountryAppBanner countryId={countryId} />
           <FlexCol>
             <BabyNotification />
-
-            {show && (
-              <DateTimePicker
-                testID="dobdatePicker"
-                dateFormat={"day month year"}
-                value={date1 != null || date1 != undefined ? date1 : new Date()}
-                locale={locale}
-                mode={"date"}
-                display="spinner"
-                onChange={ondobChange}
-              />
-            )}
 
             {show2 && (
               <DateTimePicker

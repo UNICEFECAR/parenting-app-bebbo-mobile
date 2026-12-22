@@ -1,3 +1,5 @@
+import {saveContentReplacement, readContentReplacement, clearContentReplacement, resetContentCursors} from '../../services/contentReplacement';
+import {installBundledCatalogue} from '../../services/bundledCatalogue';
 import {withPendingForceUpdateRequests} from '../../services/forceUpdateRequests';
 import { onAddEditChildSuccess, onHomeapiSuccess, onHomeSurveyapiSuccess, onHomeVideoartapiSuccess, onSponsorApiSuccess, updateIncrementalSyncDT } from './../../services/commonApiService';
 import { all, call, cancel, fork, put, select, takeEvery } from 'redux-saga/effects';
@@ -22,6 +24,7 @@ function* apiCall(data: ApiJsonArray, dispatch: any, errors: ApiJsonArray[], ver
     // Incremental endpoints report 204 when there is nothing new to download.
     // Keep the existing cache and accept the response without attempting a write.
     if (response?.status == 204 || (response?.status == 200 && response?.data?.status == 204)) {
+      if (data.replaceContent) { errors.push(data); return null; }
       return response;
     }
     if (response?.status != 200 || ((data.saveinDB || isStrings) && response?.data?.status != 200)) {
@@ -51,7 +54,7 @@ function* apiCall(data: ApiJsonArray, dispatch: any, errors: ApiJsonArray[], ver
     return null;
   }
 }
-function* onApiSuccess(response: any[], prevPage: string, dispatch: any, navigation: any, languageCode: string, activeChild: any, oldErrorObj: any, netInfoIsConnected: any, forceupdatetime: any, downloadWeeklyData: any, downloadMonthlyData: any, enableImageDownload: any, errorArr: ApiJsonArray[], attempted: ApiJsonArray[]): any {
+function* onApiSuccess(response: any[], prevPage: string, dispatch: any, navigation: any, languageCode: string, activeChild: any, oldErrorObj: any, netInfoIsConnected: any, forceupdatetime: any, downloadMonthlyData: any, enableImageDownload: any, errorArr: ApiJsonArray[], attempted: ApiJsonArray[]): any {
 
   try {
     const payload = { errorArr: errorArr, fromPage: prevPage, attempted }
@@ -110,7 +113,7 @@ function* onApiSuccess(response: any[], prevPage: string, dispatch: any, navigat
   else if (prevPage == 'Home' || prevPage == 'CountryLangChange' || prevPage == 'PeriodicSync' || prevPage == 'ImportScreen' || prevPage == 'DownloadUpdate' || prevPage == 'ForceUpdate' || prevPage == 'DownloadAllData') {
     try {
 
-      yield call(onHomeapiSuccess, response, dispatch, navigation, languageCode, prevPage, activeChild, oldErrorObj, forceupdatetime, downloadWeeklyData, downloadMonthlyData, enableImageDownload)
+      yield call(onHomeapiSuccess, response, dispatch, navigation, languageCode, prevPage, activeChild, oldErrorObj, forceupdatetime, downloadMonthlyData, enableImageDownload)
     } catch (error) {
       console.log('error7', error)
     }
@@ -138,12 +141,17 @@ function* onApiSuccess(response: any[], prevPage: string, dispatch: any, navigat
 
 export function* onFetchAPI(value: any): any {
   const {payload, prevPage, dispatch, navigation, languageCode, activeChild, oldErrorObj,
-    netInfoIsConnected, forceupdatetime, downloadWeeklyData, downloadMonthlyData, enableImageDownload, replaceContent} = value;
+    netInfoIsConnected, forceupdatetime, downloadMonthlyData, enableImageDownload, replaceContent} = value;
   const accepted: any[] = [];
-  let pending: ApiJsonArray[] = withStringSync(payload, appConfig.apiConfig.strings, prevPage, downloadWeeklyData);
+  let pending: ApiJsonArray[] = withStringSync(payload, appConfig.apiConfig.strings, prevPage, downloadMonthlyData);
   if (prevPage === 'ForceUpdate') {
     const queued: ApiJsonArray[] = yield select(state => state.failedOnloadApiObjReducer?.errorObj || []);
     pending = withPendingForceUpdateRequests(pending, queued);
+    if (pending.some(request => request.replaceContent)) {
+      // A full catalogue already excludes archived rows. Do not let archive
+      // deletions bypass the transaction while that catalogue is staged.
+      pending = pending.filter(request => request.apiEndpoint !== appConfig.apiConfig.archive);
+    }
   }
   // Persist the replacement intent with failed requests so a later Home retry
   // cannot accidentally merge part of a new catalogue into the previous one.
@@ -151,9 +159,29 @@ export function* onFetchAPI(value: any): any {
   const replacementRequests = pending.filter(request => request.replaceContent && request.saveinDB);
   const versionCheck: VersionCheck = {value: forceupdatetime, contentReceived: false};
   let versionTask;
+  let replacementIntent;
   const initialRecovery = prevPage === 'Home' && (yield select(state =>
-    state.utilsData?.weeklyDownloadDate === 0 && state.utilsData?.monthlyDownloadDate === 0));
+    state.utilsData?.monthlyDownloadDate === 0));
   const fullRefresh = ['DownloadAllData', 'DownloadUpdate', 'CountryLangChange'].includes(prevPage) || initialRecovery;
+  let fallbackToBundled = prevPage === 'CountryLangChange';
+  const replacementTarget = replacementRequests.length ? yield select(state => state.selectedCountry) : null;
+  if (replacementRequests.length) {
+    // Await a real storage write before starting any version or content request.
+    // The target and complete batch survive an immediate process termination.
+    try {
+      const previousIntent = yield call(readContentReplacement);
+      if (versionCheck.value == null && previousIntent?.target?.languageCode === replacementTarget.languageCode &&
+        previousIntent?.target?.countryId === replacementTarget.countryId) versionCheck.value = previousIntent.version;
+      fallbackToBundled = fallbackToBundled || (previousIntent?.target?.languageCode === replacementTarget.languageCode &&
+        previousIntent?.target?.countryId === replacementTarget.countryId && previousIntent.fallbackToBundled === true);
+      replacementIntent = {target: replacementTarget, requests: pending, version: versionCheck.value, fallbackToBundled};
+      yield call(saveContentReplacement, replacementIntent);
+    } catch {
+      yield call(cancelRetryAlert);
+      navigation.reset({index: 0, routes: [{name: "Localization"}]});
+      return;
+    }
+  }
   if (netInfoIsConnected && fullRefresh && versionCheck.value == null) {
     versionTask = yield fork(function* (): any {
       try {
@@ -213,8 +241,24 @@ export function* onFetchAPI(value: any): any {
     }
   }
 
+  if (replacementRequests.length) {
+    if (failed.length && fallbackToBundled) {
+      try {
+        yield call(installBundledCatalogue, replacementTarget.languageCode);
+        yield call(resetContentCursors, dispatch);
+      } catch {
+        // Do not expose the previous country's cache under the new selection.
+        yield call(cancelRetryAlert);
+        navigation.reset({index: 0, routes: [{name: "Localization"}]});
+        return;
+      }
+    } else if (!failed.length) {
+      try { yield call(clearContentReplacement, replacementIntent); } catch { /* Replay safely after a later startup. */ }
+    }
+  }
+
   yield call(onApiSuccess, accepted, prevPage, dispatch, navigation, languageCode, activeChild,
-    oldErrorObj, netInfoIsConnected, versionCheck.value, downloadWeeklyData, downloadMonthlyData,
+    oldErrorObj, netInfoIsConnected, versionCheck.value, downloadMonthlyData,
     enableImageDownload, failed, attempted);
   yield put(receiveAPISuccess(accepted));
 }
