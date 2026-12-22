@@ -29,6 +29,8 @@ jest.mock('react-i18next', () => ({useTranslation: () => ({
   i18n: {changeLanguage: mockChangeLanguage, getFixedT: () => (key: string) => key},
 })}));
 jest.mock('../../customHooks/useNetInfoHook', () => () => ({isConnected: true}));
+jest.mock('../../services/contentReplacement', () => ({saveContentReplacement: jest.fn()}));
+jest.mock('../../services/childCRUD', () => ({apiJsonDataGet: jest.fn()}));
 jest.mock('../../services/checkCountryAppAvailability', () => ({checkCountryAppAvailability: jest.fn()}));
 jest.mock('../../localization/layoutDirection', () => ({applyLanguageDirection: jest.fn(async () => false)}));
 jest.mock('../../services/firebaseAnalytics', () => ({setUserProperties: jest.fn()}));

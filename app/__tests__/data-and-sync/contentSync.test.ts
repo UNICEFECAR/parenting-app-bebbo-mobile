@@ -13,6 +13,11 @@ jest.mock('../../services/commonApiService', () => ({
   retryAlert: jest.fn(), cancelRetryAlert: jest.fn(),
   onSponsorApiSuccess: jest.fn(), onOnLoadApiSuccess: jest.fn(), onChildSetupApiSuccess: jest.fn(),
 }));
+jest.mock('../../services/contentReplacement', () => ({
+  readContentReplacement: jest.fn(async () => null), saveContentReplacement: jest.fn(),
+  clearContentReplacement: jest.fn(), resetContentCursors: jest.fn(),
+}));
+jest.mock('../../services/bundledCatalogue', () => ({installBundledCatalogue: jest.fn()}));
 jest.mock('../../services/Utils', () => ({addApiDataInRealm: jest.fn(), replaceApiDataInRealm: jest.fn()}));
 jest.mock('../../redux/sagaMiddleware/sagaSlice', () => ({
   fetchAPIStart: () => ({type: 'start'}),
@@ -150,10 +155,10 @@ test('retry keeps accepted responses and reissues only the failed request, inclu
 test.each([
   ['CountryLanguageSelection', false], ['CountryLangChange', false],
   ['ForceUpdate', false], ['DownloadUpdate', false], ['DownloadAllData', false], ['Home', false], ['PeriodicSync', true],
-])('strings use the shared API and persistence path during %s', async (prevPage, downloadWeeklyData) => {
+])('strings use the shared API and persistence path during %s', async (prevPage, downloadMonthlyData) => {
   const stringsResponse = {apiEndpoint: 'strings', status: 200, data: {status: 200, langcode: 'al-sq', data: []}};
   jest.mocked(commonApiService).mockImplementation(async (endpoint: any) => endpoint === 'strings' ? stringsResponse : response as any);
-  await start({prevPage, downloadWeeklyData}).toPromise();
+  await start({prevPage, downloadMonthlyData}).toPromise();
   expect(commonApiService).toHaveBeenCalledWith('strings', 'get', {});
   expect(remoteStrings.acceptResponse).toHaveBeenCalledWith('ALsq', 'al-sq', stringsResponse.data);
   expect(addApiDataInRealm).toHaveBeenCalledTimes(1);
@@ -277,7 +282,7 @@ test('force update includes pending full onboarding requests alongside increment
   const deltaGames = {...fullGames, postdata: {datetime: 'previous-download'}};
   await start({prevPage: 'ForceUpdate', payload: [deltaGames], queued: [fullGames, fullGames]}).toPromise();
   const gamesCalls = jest.mocked(commonApiService).mock.calls.filter(([endpoint]) => endpoint === 'activities');
-  expect(gamesCalls.map(call => call[2])).toEqual([{datetime: 'previous-download'}, {}]);
+  expect(gamesCalls.map(call => call[2])).toEqual([{}]);
   const completion = actions.find(action => action.type === 'failure').payload;
   expect(completion.errorArr).toEqual([]);
   expect(completion.attempted).toContainEqual(fullGames);

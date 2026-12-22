@@ -106,13 +106,13 @@ test.each(['DownloadUpdate', 'ForceUpdate', 'PeriodicSync'])(
 );
 
 test.each(['ForceUpdate', 'PeriodicSync'])(
-  'completed %s advances both download dates', async prevPage => {
+  'completed %s advances the monthly download date', async prevPage => {
     (store.getState as jest.Mock).mockReturnValue({
       failedOnloadApiObjReducer: {errorObj: []}, utilsData: {taxonomy: {allTaxonomyData: ''}},
     });
     await finish(prevPage);
     expect(dispatch.mock.calls.filter(([action]) => action.type === 'syncDate').map(([action]) => action.payload.key))
-      .toEqual(['weeklyDownloadDate', 'monthlyDownloadDate']);
+      .toEqual(['monthlyDownloadDate']);
     if (prevPage === 'ForceUpdate') expect(AsyncStorage.setItem).toHaveBeenCalledWith('forceUpdateTime', 'new-version');
   },
 );
@@ -120,16 +120,16 @@ test.each(['ForceUpdate', 'PeriodicSync'])(
 test.each([true, false])('offline onboarding recovery initializes dates only when complete (%s)', async complete => {
   (store.getState as jest.Mock).mockReturnValue({
     failedOnloadApiObjReducer: {errorObj: complete ? [] : [failed]},
-    utilsData: {weeklyDownloadDate: 0, monthlyDownloadDate: 0, taxonomy: {allTaxonomyData: ''}},
+    utilsData: {monthlyDownloadDate: 0, taxonomy: {allTaxonomyData: ''}},
   });
   await finish('Home');
-  expect(dispatch.mock.calls.filter(([action]) => action.type === 'syncDate').length).toBe(complete ? 2 : 0);
+  expect(dispatch.mock.calls.filter(([action]) => action.type === 'syncDate').length).toBe(complete ? 1 : 0);
 });
 
-test('ordinary pending recovery preserves existing weekly/monthly dates', async () => {
+test('ordinary pending recovery preserves the existing monthly date', async () => {
   (store.getState as jest.Mock).mockReturnValue({
     failedOnloadApiObjReducer: {errorObj: []},
-    utilsData: {weeklyDownloadDate: 123, monthlyDownloadDate: 123, taxonomy: {allTaxonomyData: ''}},
+    utilsData: {monthlyDownloadDate: 123, taxonomy: {allTaxonomyData: ''}},
   });
   await finish('Home');
   expect(dispatch.mock.calls.filter(([action]) => action.type === 'syncDate')).toEqual([]);
@@ -137,10 +137,10 @@ test('ordinary pending recovery preserves existing weekly/monthly dates', async 
 
 
 test.each(['Home', 'DownloadAllData', 'ForceUpdate', 'PeriodicSync'])(
-  '%s records downloaded article ages so buffer sync does not prompt again', async prevPage => {
+  '%s records article coverage after a successful all-age download', async prevPage => {
     (store.getState as jest.Mock).mockReturnValue({
       failedOnloadApiObjReducer: {errorObj: []},
-      utilsData: {weeklyDownloadDate: 123, monthlyDownloadDate: 123,
+      utilsData: {monthlyDownloadDate: 123,
         taxonomy: {allTaxonomyData: JSON.stringify({child_age: [{id: 50}, {id: 51}, {id: 52}]})}},
       childData: {childDataSet: {bufferAgeBracket: [49]}},
     });

@@ -124,12 +124,12 @@ test.each([[true, false, true], [true, true, false], [false, false, false]])(
     mockLowBandwidth = lowBandwidth;
     await act(async () => {
       view = TestRenderer.create(<LoadingScreen navigation={navigation as any} route={{params: {
-        ...params, forceupdatetime: 123, downloadWeeklyData: true, downloadMonthlyData: false,
+        ...params, forceupdatetime: 123, downloadMonthlyData: true,
       }}} />);
     });
     expect(downloads()).toHaveLength(1);
     expect(downloads()[0]).toMatchObject({netInfoIsConnected: connected, enableImageDownload: images,
-      forceupdatetime: 123, downloadWeeklyData: true, downloadMonthlyData: false});
+      forceupdatetime: 123, downloadMonthlyData: true});
   },
 );
 

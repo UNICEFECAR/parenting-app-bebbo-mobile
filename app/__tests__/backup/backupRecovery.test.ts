@@ -1,5 +1,5 @@
 jest.mock('react-native-aes-crypto',()=>({randomKey:jest.fn()}));
-jest.mock('../../services/LocalNotifications',()=>({__esModule:true,default:{restoreChildReminderNotifications:jest.fn()}}));
+jest.mock('../../services/LocalNotifications',()=>({__esModule:true,default:{restoreChildReminderNotifications:jest.fn(),prepareChildReminderRestore:jest.fn()}}));
 jest.mock('../../database/dbquery/userRealmCommon',()=>({userRealmCommon:{openRealm:jest.fn()}}));
 jest.mock('../../database/dbquery/dataRealmCommon',()=>({dataRealmCommon:{openRealm:jest.fn()}}));
 jest.mock('@dr.pogodin/react-native-fs',()=>({DocumentDirectoryPath:'/documents',exists:jest.fn().mockResolvedValue(true),readDir:jest.fn().mockResolvedValue([]),unlink:jest.fn()}));
@@ -14,6 +14,7 @@ let children:any[],settings:any[],failInsert=false,failSettings=false,failFlags=
 const journal=()=>settings.find(x=>x.key==='__backup_restore_v1');
 beforeEach(()=>{
  jest.mocked(LocalNotifications.restoreChildReminderNotifications).mockReset().mockResolvedValue(false);
+ jest.mocked(LocalNotifications.prepareChildReminderRestore).mockReset().mockResolvedValue(undefined);
  children=[profile('old')];settings=[{key:'userName',value:'Previous caregiver'},{key:'otherCountrySetting',value:'untouched'}];failInsert=false;failSettings=false;failFlags=false;
  const user={objects:()=>children,deleteAll:()=>{children=[];},create:(_s:string,c:any)=>{if(failInsert&&c.uuid==='two')throw new Error('insert failed');children.push({...c});},write:(work:()=>void)=>{const before=children;children=[...children];try{work();}catch(e){children=before;throw e;}}};
  const data={objects:()=>({filtered:(_q:string,key:string)=>settings.filter(x=>x.key===key)}),delete:(rows:any[])=>{settings=settings.filter(x=>!rows.includes(x));},create:(_s:string,x:any)=>{if(failSettings&&x.key==='userName')throw new Error('settings failed');settings.push({...x});},write:(work:()=>void)=>{const before=settings;settings=[...settings];try{work();}catch(e){settings=before;throw e;}}};
@@ -54,7 +55,9 @@ test('restore only permits reminders after the restored profiles and flags are c
  jest.mocked(LocalNotifications.restoreChildReminderNotifications).mockImplementation(async ids=>{
   expect(children.map(c=>c.uuid)).toEqual(ids);
   expect(runtime.applyFlags).toHaveBeenCalledWith(newFlags);
-  expect(journal()).toBeDefined();
+  expect(journal()).toBeUndefined();
+  expect(settings.some(x=>x.key==='__backup_reminder_repair_v1')).toBe(true);
+  expect(LocalNotifications.prepareChildReminderRestore).toHaveBeenCalledWith(ids,['old']);
   return true;
  });
  await commitPortableRestore([profile('one'),profile('two')],{},newFlags);
@@ -68,7 +71,7 @@ test('failed profile insertion never removes reminder deletion protection',async
 });
 
 test('reminder eligibility failure retains the journal for retry and rollback restores only previous profiles',async()=>{
- jest.mocked(LocalNotifications.restoreChildReminderNotifications).mockRejectedValueOnce(new Error('disk full'));
+ jest.mocked(LocalNotifications.prepareChildReminderRestore).mockRejectedValueOnce(new Error('disk full'));
  await expect(commitPortableRestore([profile('one')],{},newFlags)).rejects.toThrow('Restore interrupted');
  expect(journal()).toBeDefined();
  expect(runtime.recoveryRequired).toHaveBeenCalled();
@@ -92,12 +95,16 @@ test('normal startup does not reset reminders when no restored child was blocked
  expect(runtime.regenerateReminders).not.toHaveBeenCalled();
 });
 
-test('failed queue regeneration keeps the recovery journal for the next attempt',async()=>{
+test('failed queue regeneration defers reminder repair without replaying the committed restore',async()=>{
  runtime.regenerateReminders.mockRejectedValueOnce(new Error('Redux persistence failed'));
- await expect(commitPortableRestore([profile('one')],{},newFlags)).rejects.toThrow('Restore interrupted');
- expect(journal()).toBeDefined();
+ await expect(commitPortableRestore([profile('one')],{},newFlags)).resolves.toBeUndefined();
+ expect(journal()).toBeUndefined();
+ expect(settings.some(x=>x.key==='__backup_reminder_repair_v1')).toBe(true);
+ children[0].name='Edited after restore';
  await recoverPendingBackup();
  expect(runtime.regenerateReminders).toHaveBeenCalledTimes(2);
+ expect(children[0].name).toBe('Edited after restore');
+ expect(settings.some(x=>x.key==='__backup_reminder_repair_v1')).toBe(false);
  expect(journal()).toBeUndefined();
 });
 

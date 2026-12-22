@@ -12,15 +12,25 @@ export function withPendingForceUpdateRequests(
 ): ApiJsonArray[] {
   const merged: ApiJsonArray[] = [];
   for (const request of [...pending, ...requests]) {
-    const index = merged.findIndex(item => contentRequestScope(item) === contentRequestScope(request));
+    const scope = contentRequestScope(request);
+    const index = merged.findIndex(item => contentRequestScope(item) === scope);
     if (index < 0) { merged.push(request); continue; }
-    const existing = merged[index];
-    const full = !existing.postdata?.datetime ? existing : !request.postdata?.datetime ? request : null;
+    const matching = merged.filter(item => contentRequestScope(item) === scope);
+    const full = matching.find(item => !item.postdata?.datetime) ||
+      (!request.postdata?.datetime ? request : null);
     if (full) {
-      merged[index] = {...full, ...(existing.replaceContent || request.replaceContent ? {replaceContent: true} : {})};
-    } else if (existing.postdata.datetime !== request.postdata.datetime) {
+      merged[index] = {...full, ...(matching.some(item => item.replaceContent) || request.replaceContent ? {replaceContent: true} : {})};
+      // A full read covers every queued cursor for this scope, not just the first.
+      for (let cursor = merged.length - 1; cursor > index; cursor--) {
+        if (contentRequestScope(merged[cursor]) === scope) merged.splice(cursor, 1);
+      }
+    } else if (!matching.some(item => item.postdata.datetime === request.postdata.datetime)) {
       merged.push(request);
-    } else if (request.replaceContent) merged[index] = {...existing, replaceContent: true};
+    } else if (request.replaceContent) {
+      const duplicate = merged.findIndex(item => contentRequestScope(item) === scope &&
+        item.postdata.datetime === request.postdata.datetime);
+      merged[duplicate] = {...merged[duplicate], replaceContent: true};
+    }
   }
   return merged;
 }
