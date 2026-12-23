@@ -176,3 +176,17 @@ test('Terms Back returns directly to confirmation after country/language editing
     expect(navigation.getCurrentRoute()?.params).toBeUndefined();
   }
 });
+
+
+test('competing completion callbacks keep the first destination for a loader', () => {
+  const finish = completionNavigation;
+  act(() => {
+    finish.replace('ChildSetup');
+    finish.reset({index: 0, routes: [{name: 'Terms'}]});
+    finish.navigate('ChildSetupList');
+  });
+  expect(navigation.getCurrentRoute()?.name).toBe('ChildSetup');
+  expect(navigation.getRootState()!.routes.some(route => route.name === 'LoadingScreen')).toBe(false);
+  act(() => navigation.goBack());
+  expect(navigation.getCurrentRoute()?.name).toBe('Terms');
+});

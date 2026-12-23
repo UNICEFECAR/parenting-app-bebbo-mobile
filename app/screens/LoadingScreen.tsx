@@ -88,8 +88,10 @@ const LoadingScreen = ({ route, navigation: screenNavigation }: Props): any => {
     if (prevPage !== "ImportScreen" && (
       !Array.isArray(apiJsonData) || apiJsonData.length === 0 ||
       !apiJsonData.every((request: any) => request &&
-        typeof request.apiEndpoint === "string" && request.apiEndpoint.trim().length > 0 &&
-        typeof request.method === "string" && request.method.trim().length > 0)
+        typeof request.apiEndpoint === "string" && Object.values(appConfig.apiConfig).includes(request.apiEndpoint) &&
+        typeof request.method === "string" && request.method.toLowerCase() === "get" &&
+        (request.postdata == null || (typeof request.postdata === "object" && !Array.isArray(request.postdata))) &&
+        (request.saveinDB === undefined || typeof request.saveinDB === "boolean"))
     )) {
       throw new Error("Invalid content download requests");
     }

@@ -1,4 +1,5 @@
 import React from 'react';
+import {Alert} from 'react-native';
 import TestRenderer, {act} from 'react-test-renderer';
 import LoadingScreen from '../../screens/LoadingScreen';
 import {dataRealmCommon} from '../../database/dbquery/dataRealmCommon';
@@ -29,13 +30,13 @@ jest.mock('../../customHooks/useLoadingNavigation', () => ({useLoadingNavigation
 jest.mock('../../customHooks/useNetInfoHook', () => () => ({isConnected: mockConnected}));
 jest.mock('../../services/childCRUD', () => ({apiJsonDataGet: jest.fn(() => [mockArticle]), getAge: jest.fn(async () => [])}));
 jest.mock('../../services/Utils', () => ({getLanguageCode: () => 'en'}));
-jest.mock('../../instances', () => ({appConfig: {apiConfig: {articles: 'articles'}}}));
+jest.mock('../../instances', () => ({appConfig: {apiConfig: {articles: 'articles', activities: 'activities'}}}));
 jest.mock('../../database/dbquery/dataRealmCommon', () => ({dataRealmCommon: {deleteOneByOne: jest.fn()}}));
 jest.mock('../../redux/reducers/childSlice', () => ({setDownloadedBufferAgeBracket: jest.fn()}));
 jest.mock('../../redux/reducers/localizationSlice', () => ({onLocalizationSelect: jest.fn(), setSponsorStore: jest.fn()}));
 jest.mock('../../redux/sagaMiddleware/sagaSlice', () => ({receiveAPIFailure: () => ({type: 'failure'})}));
 jest.mock('../../redux/sagaMiddleware/sagaActions', () => jest.requireActual('../../redux/sagaMiddleware/sagaActions'));
-jest.mock('i18next', () => ({__esModule: true, default: {changeLanguage: jest.fn(async () => {})}}));
+jest.mock('i18next', () => ({__esModule: true, default: {changeLanguage: jest.fn(async () => {}), t: (key: string) => key}}));
 jest.mock('../../components/FocusAwareStatusBar', () => () => null);
 jest.mock('../../components/LoadingScreenComponent', () => () => null);
 jest.mock('@sayem314/react-native-keep-awake', () => () => null);
@@ -168,4 +169,34 @@ test.each([false, true])('first launch waits for localization and honors directi
     screen: 'LoadingScreen', params: {...params, prevPage: 'CountryLanguageSelection', isFirst: false},
   });
   expect(downloads()).toHaveLength(restart ? 0 : 1);
+});
+
+
+test.each([true, false])('invalid content request fields exit safely without dispatch while connected=%s', async connected => {
+  mockConnected = connected;
+  const alert = jest.spyOn(Alert, 'alert').mockImplementation(() => {});
+  const log = jest.spyOn(console, 'error').mockImplementation(() => {});
+  const invalid = [
+    {...mockArticle, apiEndpoint: 'unknown-content'},
+    {...mockArticle, method: 'delete'},
+    {...mockArticle, method: 'not-a-method'},
+    {...mockArticle, apiEndpoint: 'unknown-content', method: 'post'},
+    {...mockArticle, postdata: []},
+    {...mockArticle, saveinDB: 'true'},
+  ];
+  try {
+    for (const request of invalid) {
+      mockDispatch.mockClear(); alert.mockClear();
+      const reset = jest.fn();
+      await act(async () => {
+        view = TestRenderer.create(<LoadingScreen navigation={{getState: () => ({routes: []}), reset} as any}
+          route={{params: {prevPage: 'Home', apiJsonData: [request]}}} />);
+      });
+      expect(downloads()).toHaveLength(0);
+      expect(alert).toHaveBeenCalledTimes(1);
+      act(() => alert.mock.calls[0][2]![0].onPress!());
+      expect(reset).toHaveBeenCalledWith({index: 0, routes: [{name: 'Localization'}]});
+      act(() => view.unmount());
+    }
+  } finally {alert.mockRestore(); log.mockRestore();}
 });

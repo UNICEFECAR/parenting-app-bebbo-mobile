@@ -31,11 +31,16 @@ export function useLoadingNavigation<T extends FlowNavigation>(navigation: T): T
     }
   }, [completion]);
 
-  return useMemo(() => ({
-    ...navigation,
-    navigate: (...args: any[]) => setCompletion({run: () => navigation.navigate(...args)}),
-    replace: (...args: any[]) => setCompletion({run: () => navigation.replace(...args)}),
-    reset: (...args: any[]) => setCompletion({run: () => navigation.reset(...args)}),
-    dispatch: (...args: any[]) => setCompletion({run: () => navigation.dispatch(...args)}),
-  }) as T, [navigation]);
+  return useMemo(() => {
+    // A completion can race another callback before React commits the unlock.
+    // Keep the first destination for this loader instance.
+    const complete = (run: () => void) => setCompletion(current => current ?? {run});
+    return {
+      ...navigation,
+      navigate: (...args: any[]) => complete(() => navigation.navigate(...args)),
+      replace: (...args: any[]) => complete(() => navigation.replace(...args)),
+      reset: (...args: any[]) => complete(() => navigation.reset(...args)),
+      dispatch: (...args: any[]) => complete(() => navigation.dispatch(...args)),
+    } as T;
+  }, [navigation]);
 }
