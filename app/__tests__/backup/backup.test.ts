@@ -1,7 +1,8 @@
+import {validateBackupChildren} from '../../services/backupFormat';
 jest.mock('../../services/backupPassword',()=>({requestBackupPassword:jest.fn().mockResolvedValue({protection:'passphrase',passphrase:'a long backup passphrase'}),setBackupOperationBusy:jest.fn()}));
-jest.mock('../../services/backupRuntime',()=>({backupRuntime:()=>({context:()=>({flavour:'bebbo',country:'1',language:'en'}),flags:()=>({growthEnabled:true,developmentEnabled:true,vchcEnabled:true}),regenerateReminders:jest.fn().mockResolvedValue(undefined)})}));
+jest.mock('../../services/backupRuntime',()=>({backupRuntime:()=>({context:()=>({flavour:'bebbo',country:'1',language:'en'}),flags:()=>({growthEnabled:true,developmentEnabled:true,vchcEnabled:true}),regenerateReminders:jest.fn().mockResolvedValue(undefined),applyFlags:jest.fn().mockResolvedValue(undefined),recoveryRequired:jest.fn()})}));
 jest.mock('../../services/firebaseAnalytics', () => ({logAnalyticsEvent: jest.fn().mockResolvedValue(undefined)}));
-jest.mock('../../services/LocalNotifications',()=>({__esModule:true,default:{restoreChildReminderNotifications:jest.fn().mockResolvedValue(undefined)}}));
+jest.mock('../../services/LocalNotifications',()=>({__esModule:true,default:{restoreChildReminderNotifications:jest.fn().mockResolvedValue(undefined),prepareChildReminderRestore:jest.fn().mockResolvedValue(undefined)}}));
 import {Platform} from 'react-native';
 import Share from 'react-native-share';
 import {normaliseBackupCiphertext, parseBackupChildren} from '../../services/backupFormat';
@@ -57,11 +58,19 @@ const restore = () => backup.import(navigation, 'en', jest.fn(), [], [], {});
 beforeEach(() => {
   jest.clearAllMocks();
   Object.defineProperty(Platform, "OS", {value: "android", configurable: true});
-  realm = { write: jest.fn((callback: () => void) => callback()), deleteAll: jest.fn(), create: jest.fn() };
+  realm = { objects: () => [child], write: jest.fn((callback: () => void) => callback()), deleteAll: jest.fn(), create: jest.fn() };
+  let settings: any[] = [{key: 'userName', value: 'Current caregiver'}];
+  jest.mocked(dataRealmCommon.openRealm).mockResolvedValue({
+    objects: () => ({filtered: (_query: string, key: string) => settings.filter(row => row.key === key)}),
+    delete: (rows: any[]) => {settings = settings.filter(row => !rows.includes(row));},
+    create: (_schema: string, row: any) => {settings.push(row);},
+    write: (work: () => void) => {const before = [...settings]; try {work();} catch (error) {settings = before; throw error;}},
+  } as any);
   navigation = { navigate: jest.fn() };
   auth.ensureSignedIn.mockResolvedValue(true);
   userData.openRealm.mockResolvedValue(realm);
   userData.exportUserRealmDataToJson.mockResolvedValue([child]);
+  jest.mocked(RNFS.exists).mockResolvedValue(true);
   crypto.encrypt.mockResolvedValue('encrypted');
   crypto.decrypt.mockResolvedValue(JSON.stringify([child]));
   drive.findBackupFiles.mockResolvedValue([{ id: 'old', name: 'mybackup.json', parents: ['folder'] }] as any);
@@ -165,7 +174,7 @@ test('restores all children within one transaction and reports completion', asyn
 
 test('returns an insertion failure to the caller instead of navigating as success', async () => {
   realm.create.mockImplementation(() => { throw new Error('schema mismatch'); });
-  expect(await restore()).toEqual(new Error('schema mismatch'));
+  expect(await restore()).toEqual(new Error('Restore interrupted: retry recovery or keep the previous data'));
   expect(navigation.navigate).not.toHaveBeenCalled();
 });
 
@@ -375,7 +384,7 @@ test('a failure inserting the second child rolls back deletion and earlier inser
     contents.push(value);
   });
   const result = await backup.importFromFile([child, {...child, uuid: 'broken-child'}], navigation, [], jest.fn(), [], 'en');
-  expect(result).toEqual(new Error('Invalid nested measurement'));
+  expect(result).toEqual(new Error('Restore interrupted: retry recovery or keep the previous data'));
   expect(contents).toEqual(previous);
   expect(realm.write).toHaveBeenCalledTimes(1);
   expect(navigation.navigate).not.toHaveBeenCalled();
@@ -478,7 +487,7 @@ test('each completed restore reports imported records without reporting new prof
 });
 test('a failed restore never reports imported records', async () => {
   realm.create.mockImplementationOnce(() => {throw new Error('disk full');});
-  await expect(backup.restoreChildren([child], [])).rejects.toThrow('disk full');
+  await expect(backup.restoreChildren([child], [])).rejects.toThrow('Restore interrupted');
   expect(require('../../services/firebaseAnalytics').logAnalyticsEvent).not.toHaveBeenCalled();
   expect(LocalNotifications.restoreChildReminderNotifications).not.toHaveBeenCalled();
 });
@@ -490,7 +499,7 @@ test('legacy restore allows reminders only after the profile replacement commits
     return true;
   });
   await backup.restoreChildren([child], []);
-  expect(LocalNotifications.restoreChildReminderNotifications).toHaveBeenCalledWith(['child']);
+  expect(LocalNotifications.restoreChildReminderNotifications).toHaveBeenCalledWith(['child'], []);
 });
 
 
@@ -651,4 +660,35 @@ test.each(['local','drive'])('encryption failure never saves plaintext for a %s 
   await expect(destination === 'local' ? backup.exportToFile() : backup.export()).rejects.toThrow('Encryption failed');
   expect(RNFS.writeFile).not.toHaveBeenCalled();
   expect(drive.createFileMultipart).not.toHaveBeenCalled();
+});
+
+
+test('legacy Settings imports succeed after profile commit when notification scheduling fails', async () => {
+  jest.mocked(LocalNotifications.restoreChildReminderNotifications).mockRejectedValueOnce(new Error('Channel unavailable'));
+  await expect(backup.importFromFile([child], navigation, [], jest.fn(), [], 'en')).resolves.toBe('Imported');
+  expect(realm.create).toHaveBeenCalledWith('ChildEntity', expect.objectContaining({uuid: 'child'}), 'modified');
+  const data = await dataRealmCommon.openRealm();
+  expect(data!.objects('ConfigSettings').filtered('key == $0', 'userName')[0].value).toBe('Current caregiver');
+  expect(data!.objects('ConfigSettings').filtered('key == $0', '__backup_restore_v1')).toHaveLength(0);
+  expect(data!.objects('ConfigSettings').filtered('key == $0', '__backup_reminder_repair_v1')).toHaveLength(1);
+  expect(navigation.navigate).toHaveBeenCalledWith('LoadingScreen', {apiJsonData: [], prevPage: 'ImportScreen'});
+});
+
+
+test.each([true, {}, [], NaN, Infinity])('rejects unsupported measurement-array values (%j) before starting restore recovery', async weight => {
+  const source = {...child, measures: [{uuid: 'measurement', weight, height: '40'}]};
+  await expect(backup.restoreChildren([source], [])).rejects.toThrow('invalid measurement values');
+  expect(userData.openRealm).not.toHaveBeenCalled();
+  expect(realm.write).not.toHaveBeenCalled();
+});
+
+test('historical JSON-string measurements still accept numeric values for legacy conversion', () => {
+  const source = {...child, measures: JSON.stringify([{uuid: 'old', length: 40, weight: 3500}])};
+  expect(validateBackupChildren([source])).toEqual([source]);
+});
+
+
+test.each([3.5, 0, null, undefined])('accepts measurement-array values (%j) for string conversion', weight => {
+  const source = {...child, measures: [{uuid: 'measurement', weight, height: 40}]};
+  expect(validateBackupChildren([source])).toEqual([source]);
 });

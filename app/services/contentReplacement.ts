@@ -11,22 +11,32 @@ import {installBundledCatalogue} from './bundledCatalogue';
 const KEY = `pending-content-replacement-v1:${backupFlavor}`;
 export type ReplacementIntent = {target: any; requests: ApiJsonArray[]; version?: any; fallbackToBundled?: boolean};
 
+function normaliseReplacementIntent(intent: ReplacementIntent): ReplacementIntent {
+  const rawId = intent?.target?.countryId;
+  // Bundled/Realm countries use string IDs; API selections may use numbers.
+  const countryId = typeof rawId === 'string' && /^\d+$/.test(rawId.trim())
+    ? Number(rawId.trim()) : rawId;
+  if (!intent?.target?.languageCode || !intent.target.locale ||
+    typeof countryId !== 'number' || !Number.isSafeInteger(countryId) || countryId <= 0 ||
+    !Array.isArray(intent.requests) || !intent.requests.length ||
+    !intent.requests.every((request: any) => typeof request?.apiEndpoint === 'string' && typeof request.method === 'string')) {
+    throw new Error('Invalid pending content replacement');
+  }
+  return {...intent, target: {...intent.target, countryId}};
+}
+
 export async function saveContentReplacement(intent: ReplacementIntent): Promise<void> {
-  await AsyncStorage.setItem(KEY, JSON.stringify(intent));
+  await AsyncStorage.setItem(KEY, JSON.stringify(normaliseReplacementIntent(intent)));
 }
 export async function clearContentReplacement(expected?: ReplacementIntent): Promise<void> {
-  if (expected && JSON.stringify(await readContentReplacement()) !== JSON.stringify(expected)) return;
+  if (expected && JSON.stringify(await readContentReplacement()) !== JSON.stringify(normaliseReplacementIntent(expected))) return;
   await AsyncStorage.removeItem(KEY);
 }
 export async function readContentReplacement(): Promise<ReplacementIntent | null> {
   const value = await AsyncStorage.getItem(KEY);
   if (!value) return null;
-  const intent = JSON.parse(value);
-  if (!intent?.target?.languageCode || !intent.target.locale || !Number.isFinite(intent.target.countryId) || !Array.isArray(intent.requests) || !intent.requests.length ||
-    !intent.requests.every((request: any) => typeof request?.apiEndpoint === 'string' && typeof request.method === 'string')) {
-    throw new Error('Invalid pending content replacement');
-  }
-  return intent;
+  // Read old string-ID records too, so an already affected install can recover.
+  return normaliseReplacementIntent(JSON.parse(value));
 }
 export function resetContentCursors(dispatch: (action: any) => unknown): void {
   for (const key of ['articlesDatetime', 'videoArticlesDatetime', 'activitiesDatetime',

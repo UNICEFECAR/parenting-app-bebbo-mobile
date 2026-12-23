@@ -1,10 +1,17 @@
+import {getBundledContentResponse, installBundledCatalogue} from '../../services/bundledCatalogue';
 import {remoteStrings} from '../../localization/stringResources';
 import {runSaga} from 'redux-saga';
 import {onFetchAPI} from '../../redux/sagaMiddleware/saga';
 import commonApiService, {onHomeapiSuccess, onHomeSurveyapiSuccess, onSponsorApiSuccess, onOnLoadApiSuccess, onChildSetupApiSuccess, retryAlert, updateIncrementalSyncDT} from '../../services/commonApiService';
 import {addApiDataInRealm, replaceApiDataInRealm} from '../../services/Utils';
 
-jest.mock('../../instances', () => ({appConfig: {apiConfig: {strings: 'strings', checkUpdate: 'check-update'}}}));
+jest.mock('../../instances', () => ({
+  appConfig: {apiConfig: {strings: 'strings', checkUpdate: 'check-update', faqs: 'faqs', articles: 'articles', activities: 'activities', videoArticles: 'video-articles', archive: 'archive'}},
+  articledata: {'al-sq': [{id: 331}]}, FaqsData: {'al-sq': [{id: 17}], uk: []},
+  ActivitiesData: {}, basicPagesData: {}, taxonomydata: {}, dailyHomeNotificationdata: {},
+  standardDevData: {}, vaccineData: {}, healthCheckupsData: {}, ChildDevelopmentData: {},
+  MileStonesData: {}, VideoArticleData: {}, SurveyData: {},
+}));
 jest.mock('../../localization/stringResources', () => ({remoteStrings: {acceptResponse: jest.fn()}}));
 
 jest.mock('../../services/commonApiService', () => ({
@@ -17,7 +24,7 @@ jest.mock('../../services/contentReplacement', () => ({
   readContentReplacement: jest.fn(async () => null), saveContentReplacement: jest.fn(),
   clearContentReplacement: jest.fn(), resetContentCursors: jest.fn(),
 }));
-jest.mock('../../services/bundledCatalogue', () => ({installBundledCatalogue: jest.fn()}));
+jest.mock('../../services/bundledCatalogue', () => ({installBundledCatalogue: jest.fn(), getBundledContentResponse: jest.fn()}));
 jest.mock('../../services/Utils', () => ({addApiDataInRealm: jest.fn(), replaceApiDataInRealm: jest.fn()}));
 jest.mock('../../redux/sagaMiddleware/sagaSlice', () => ({
   fetchAPIStart: () => ({type: 'start'}),
@@ -39,6 +46,9 @@ beforeEach(() => {
   jest.mocked(commonApiService).mockResolvedValue(response as any);
   jest.mocked(addApiDataInRealm).mockResolvedValue('successinsert');
   jest.mocked(replaceApiDataInRealm).mockResolvedValue('successinsert');
+  jest.mocked(getBundledContentResponse).mockImplementation((_language, apiEndpoint) => ({
+    apiEndpoint, status: 200, data: {status: 200, data: []},
+  }));
   jest.mocked(retryAlert).mockRejectedValue(new Error('Cancel retry'));
 });
 afterEach(() => jest.restoreAllMocks());
@@ -386,4 +396,79 @@ test('retrying a failed replacement download commits the complete staged catalog
  expect(replaceApiDataInRealm).toHaveBeenCalledWith([response, {...response, apiEndpoint: 'activities'}]);
  expect(actions.filter(action => action.type === 'failure').at(-1).payload.errorArr).toEqual([]);
  expect(addApiDataInRealm).not.toHaveBeenCalled();
+});
+
+
+test.each([true, false])('a failed same-language app-version refresh preserves downloaded content (online: %s)', async connected => {
+  jest.mocked(commonApiService).mockResolvedValue({...response, status: 503} as any);
+  await start({prevPage: 'AppVersionUpdate', replaceContent: true, netInfoIsConnected: connected}).toPromise();
+  expect(installBundledCatalogue).not.toHaveBeenCalled();
+  expect(replaceApiDataInRealm).not.toHaveBeenCalled();
+  expect(actions.filter(action => action.type === 'failure').at(-1).payload.errorArr)
+    .toContainEqual({...request, replaceContent: true});
+  expect(onHomeapiSuccess).toHaveBeenCalledTimes(1);
+});
+
+
+test.each([204, 200])('full Ukrainian-style downloads accept empty FAQs and unchanged translations (HTTP %s)', async status => {
+  const faq = {...request, apiEndpoint: 'faqs'};
+  const unchanged = (apiEndpoint: string) => status === 204
+    ? {apiEndpoint, status: 204}
+    : {apiEndpoint, status: 200, data: {status: 204}};
+  jest.mocked(commonApiService).mockImplementation(async endpoint => endpoint === 'articles'
+    ? response as any : unchanged(endpoint) as any);
+  await start({payload: [request, faq, {...request, apiEndpoint: 'strings', saveinDB: false}],
+    replaceContent: true, prevPage: 'DownloadAllData'}).toPromise();
+  expect(retryAlert).not.toHaveBeenCalled();
+  expect(replaceApiDataInRealm).toHaveBeenCalledWith([
+    response, expect.objectContaining({apiEndpoint: 'faqs', status: 200, data: expect.objectContaining({status: 200, data: []})}),
+  ]);
+  expect(actions.filter(action => action.type === 'failure').at(-1).payload.errorArr).toEqual([]);
+  expect(onHomeapiSuccess).toHaveBeenCalledTimes(1);
+});
+
+test.each([204, 200])('a full 204 uses selected-language bundled content without retry or queued work (HTTP %s)', async status => {
+  const bundled = {...response, data: {status: 200, data: [{id: 331, title: 'Bundled article'}]}};
+  jest.mocked(getBundledContentResponse).mockReturnValue(bundled);
+  jest.mocked(commonApiService).mockResolvedValue({apiEndpoint: 'articles', status, data: {status: 204}} as any);
+  await start({replaceContent: true, prevPage: 'DownloadAllData'}).toPromise();
+  expect(getBundledContentResponse).toHaveBeenCalledWith('al-sq', 'articles');
+  expect(replaceApiDataInRealm).toHaveBeenCalledWith([bundled]);
+  expect(retryAlert).not.toHaveBeenCalled();
+  expect(actions.filter(action => action.type === 'failure').at(-1).payload.errorArr).toEqual([]);
+  expect(onHomeapiSuccess).toHaveBeenCalledTimes(1);
+});
+
+test('a full 204 for an endpoint without a bundle keeps its saved table without retrying', async () => {
+  jest.mocked(getBundledContentResponse).mockReturnValue(undefined);
+  jest.mocked(commonApiService).mockResolvedValue({apiEndpoint: 'articles', status: 204} as any);
+  await start({replaceContent: true, prevPage: 'DownloadAllData'}).toPromise();
+  expect(replaceApiDataInRealm).toHaveBeenCalledWith([]);
+  expect(retryAlert).not.toHaveBeenCalled();
+  expect(actions.filter(action => action.type === 'failure').at(-1).payload.errorArr).toEqual([]);
+});
+
+
+test.each([
+  ['Home', true], ['Home', false], ['ForceUpdate', true], ['ForceUpdate', false],
+])('%s defers old archive work and retires it only after a successful full replacement (%s)', async (prevPage, succeeds) => {
+  const full = ['articles', 'activities', 'faqs', 'video-articles'].map(apiEndpoint => ({...request, apiEndpoint, replaceContent: true}));
+  const archive = {...request, apiEndpoint: 'archive', postdata: {datetime: 'old'}};
+  jest.mocked(commonApiService).mockImplementation(async endpoint => ({...response, apiEndpoint: endpoint,
+    status: !succeeds && endpoint === 'activities' ? 503 : 200}) as any);
+  await start({prevPage, payload: [...full, archive], queued: [...full, archive]}).toPromise();
+  expect(jest.mocked(commonApiService).mock.calls.some(([endpoint]) => endpoint === 'archive')).toBe(false);
+  expect(addApiDataInRealm).not.toHaveBeenCalled();
+  expect(actions.some(action => action.type === 'failure' && action.payload.attempted?.includes(archive))).toBe(succeeds);
+  expect(replaceApiDataInRealm).toHaveBeenCalledTimes(succeeds ? 1 : 0);
+});
+
+
+test('204 fallback reads only the selected language bundle and supports empty FAQs', () => {
+  const {getBundledContentResponse: readBundle} = jest.requireActual('../../services/bundledCatalogue');
+  expect(readBundle('al-sq', 'articles').data.data).toEqual([{id: 331}]);
+  expect(readBundle('al-sq', 'faqs').data.data).toEqual([{id: 17}]);
+  expect(readBundle('uk', 'faqs').data.data).toEqual([]);
+  expect(readBundle('without-faqs', 'faqs').data.data).toEqual([]);
+  expect(readBundle('al-sq', 'unknown-api')).toBeUndefined();
 });

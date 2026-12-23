@@ -1,3 +1,6 @@
+import {saveContentReplacement} from '../../services/contentReplacement';
+import {withStringSync} from '../../localization/stringSyncPlan';
+import {apiJsonDataGet} from '../../services/childCRUD';
 import {accessibilityLabel} from '../../components/shared/accessibilityLabels';
 import {initialLanguage} from "../../services/initialLanguage";
 import {useCommittedRef} from "../../customHooks/useCommittedRef";
@@ -191,6 +194,18 @@ const LanguageSelection = ({ route, navigation }: Props): any => {
           ],
         }));
       } else {
+        if (userIsOnboarded === true) {
+          const targetCountry = route.params?.country ?? country;
+          const fullRequests = [
+            ...appConfig.allApisObject(false, incrementalSyncDT).filter((request: any) => request.apiEndpoint !== appConfig.apiConfig.articles),
+            ...apiJsonDataGet("all"),
+          ];
+          await saveContentReplacement({
+            fallbackToBundled: true,
+            target: {...language, countryId: targetCountry?.CountryID ?? targetCountry?.countryId, sponsors: sponsorsData || targetCountry},
+            requests: withStringSync(fullRequests, appConfig.apiConfig.strings, "CountryLangChange").map(request => ({...request, replaceContent: true})),
+          });
+        }
         console.log(language, "..newLanguage");
         if (Object.keys(route.params ?? {}).length !== 0) {
           console.log(route.params?.country?.CountryID, "routeparams is");

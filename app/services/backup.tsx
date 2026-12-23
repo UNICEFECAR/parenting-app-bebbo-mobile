@@ -2,11 +2,9 @@ import {BACKUP_EXPORT_COMPLETED, BACKUP_RESTORE_COMPLETED} from '../assets/data/
 import {requestBackupPassword, setBackupOperationBusy} from './backupPassword';
 import {encryptProtectedBackup, decryptProtectedBackup, backupProtection, readUnprotectedBackup, backupUtf8Bytes, MAX_BACKUP_TEXT} from './protectedBackupCipher';
 import {backupRuntime} from './backupRuntime';
-import LocalNotifications from './LocalNotifications';
 import {createSnapshot, validateSnapshot, stagePhotos, PortableSnapshot} from './backupSnapshot';
 import {commitPortableRestore, readPortableSettings, cleanupUnjournaledBackupPhotos} from './backupRecovery';
 import {logAnalyticsEvent} from './firebaseAnalytics';
-import type {UpdateMode} from 'realm';
 import {googleAuth} from './googleAuth';
 import {googleDrive} from './googleDrive';
 import * as RNFS from '@dr.pogodin/react-native-fs';
@@ -16,7 +14,6 @@ import {dataRealmCommon} from '../database/dbquery/dataRealmCommon';
 import {ConfigSettingsEntity, ConfigSettingsSchema} from '../database/schema/ConfigSettingsSchema';
 import {getAllChildren, setActiveChild} from './childCRUD';
 import {safeOpenRealm, safeDeleteRealm} from '../redux/reducers/realmSafe';
-import {ChildEntitySchema} from '../database/schema/ChildDataSchema';
 import {setInfoModalOpened} from '../redux/reducers/utilsSlice';
 import {encryptBackup, decryptBackup} from './backupCipher';
 import {encryptionsIVKey, encryptionsKey, legacyBackupReadKeys} from 'react-native-dotenv';
@@ -188,21 +185,12 @@ class Backup {
     }
     const realm = await userRealmCommon.openRealm();
     if (!realm) throw new Error('Cannot open user data');
-    // A bad nested record rolls back the deletion and preceding insertions.
-    if (snapshot || caregiver) {
-      const settingsRealm = !snapshot && await dataRealmCommon.openRealm();
-      if (!snapshot && !settingsRealm) throw new Error('Cannot open preferences');
-      const settings = snapshot?.settings ?? readPortableSettings(settingsRealm);
-      await commitPortableRestore(children, {...settings, ...caregiver}, snapshot?.preferences ?? backupRuntime().flags());
-    }
-    else {
-      realm.write(() => {
-        realm.deleteAll();
-        children.forEach(child => realm.create(ChildEntitySchema.name, child, 'modified' as UpdateMode));
-      });
-      await LocalNotifications.restoreChildReminderNotifications(children.map(child => child.uuid));
-      await backupRuntime().regenerateReminders();
-    }
+    // Older child-only exports retain current preferences, but use the same
+    // journal and deferred reminder repair as portable snapshots.
+    const settingsRealm = !snapshot && await dataRealmCommon.openRealm();
+    if (!snapshot && !settingsRealm) throw new Error('Cannot open preferences');
+    const settings = snapshot?.settings ?? readPortableSettings(settingsRealm);
+    await commitPortableRestore(children, {...settings, ...caregiver}, snapshot?.preferences ?? backupRuntime().flags());
     void logAnalyticsEvent(BACKUP_RESTORE_COMPLETED, {restored_count: children.length});
     return children;
     } finally { if (staged) await cleanupUnjournaledBackupPhotos().catch(() => {}); }

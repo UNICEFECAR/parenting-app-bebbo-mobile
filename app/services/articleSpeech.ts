@@ -45,15 +45,19 @@ export function articleSpeechText(...fields: unknown[]): string {
 export function selectArticleVoice(
   voices: VoiceProps[],
   language: string,
+  connected = true,
 ): VoiceProps | undefined {
   const normalize = (tag: string) => tag.toLowerCase().replace(/_/g, '-');
   const tag = normalize(language);
   const matching = voices.filter(
-    v => normalize(v.language).split('-')[0] === tag.split('-')[0],
+    v => {
+      const availability = v as VoiceProps & {notInstalled?: boolean; requiresNetwork?: boolean};
+      return !availability.notInstalled &&
+        (connected || !(availability.requiresNetwork || /(?:^|[-_])network(?:$|[-_])/i.test(v.identifier))) &&
+        normalize(v.language).split('-')[0] === tag.split('-')[0];
+    },
   );
-  // Android engines sometimes label downloaded voices as "local". Prefer those
-  // when present. This library does not expose network/installation metadata,
-  // so offline availability ultimately depends on the device's voice data.
+  // Prefer installed local voices, including while a connection is available.
   const local = matching.filter(v =>
     /(?:^|[-_])local(?:$|[-_])/i.test(v.identifier),
   );
@@ -108,6 +112,7 @@ export class ArticleSpeech {
     private text: string,
     private language: string,
     private changed: (state: SpeechState) => void,
+    private connected = true,
   ) {
     this.subscriptions = [
       Speech.onProgress(event => {
@@ -151,6 +156,7 @@ export class ArticleSpeech {
         const voice = selectArticleVoice(
           await getArticleVoices(),
           this.language,
+          this.connected,
         );
         if (generation !== this.generation) return;
         if (!voice) {

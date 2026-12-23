@@ -1,12 +1,12 @@
-import {getDataToStore} from '../../assets/translations/appOfflineData/getDataToStore';
+import {getDataToStore, getAllDataOnRetryToStore} from '../../assets/translations/appOfflineData/getDataToStore';
 import {dataRealmCommon} from '../../database/dbquery/dataRealmCommon';
 import {TaxonomySchema} from '../../database/schema/TaxonomySchema';
 
-jest.mock('../../instances', () => ({appConfig: {}}));
+jest.mock('../../instances', () => ({appConfig: {apiConfig: {articles: 'articles'}}, articledata: {uk: []}}));
 jest.mock('../../database/dbquery/dataRealmCommon', () => ({dataRealmCommon: {
   getData: jest.fn(), create: jest.fn(),
 }}));
-jest.mock('../../redux/reducers/articlesSlice', () => ({}));
+jest.mock('../../redux/reducers/articlesSlice', () => ({setAllArticleData: (payload: any) => ({type: 'articles', payload})}));
 jest.mock('../../redux/reducers/utilsSlice', () => ({}));
 jest.mock('../../redux/reducers/localizationSlice', () => ({}));
 
@@ -30,4 +30,13 @@ test('offline taxonomy persists as a row and subsequent reads use the stored met
   // A later offline load must use saved metadata rather than a bundled fallback.
   await expect(getDataToStore('en', dispatch, TaxonomySchema, {}, {}, action)).resolves.toEqual(stored);
   expect(dataRealmCommon.create).toHaveBeenCalledTimes(1);
+});
+
+
+test('restart recovery refreshes article selectors from Realm without an active child', async () => {
+  const targetArticles = [{id: 331, title: 'Ukrainian article'}];
+  jest.mocked(dataRealmCommon.getData).mockResolvedValue(targetArticles);
+  const dispatch = jest.fn();
+  await getAllDataOnRetryToStore('articles', 'uk', dispatch, 'CountryLangChange');
+  expect(dispatch).toHaveBeenCalledWith({type: 'articles', payload: targetArticles});
 });

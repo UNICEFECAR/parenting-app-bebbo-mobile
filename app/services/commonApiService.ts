@@ -470,6 +470,7 @@ export const onHomeapiSuccess = async (
   if (
     downloadComplete && (
       prevPage == "CountryLangChange" ||
+      prevPage == "AppVersionUpdate" ||
       prevPage == "DownloadUpdate" ||
       prevPage == "ForceUpdate" ||
       prevPage == "DownloadAllData"
@@ -535,11 +536,11 @@ export const onHomeapiSuccess = async (
     }
   }
 
-  if (prevPage == "CountryLangChange" || prevPage == "ImportScreen") {
+  if (prevPage == "CountryLangChange" || prevPage == "AppVersionUpdate" || prevPage == "ImportScreen") {
     await userRealmCommon.verifyFavorites();
     // Import has already restored manual alarms from the committed profiles.
     // Automatic reminder generation does not recreate those manual alarms.
-    if (prevPage === "CountryLangChange") LocalNotifications.cancelAutomaticReminderNotifications();
+    if (prevPage === "CountryLangChange" || prevPage === "AppVersionUpdate") LocalNotifications.cancelAutomaticReminderNotifications();
     dispatch(setDailyArticleGamesCategory({}));
     dispatch(setShowedDailyDataCategory({}));
     dispatch(setAllNotificationData([]));

@@ -119,7 +119,7 @@ export const getDataToStore = async (
     dispatch(setAllHardcodedData(JSON.stringify(offlineData)));
     return offlineData;
   };
-const getAllDataToStore = async (languageCode: string, dispatch: any, prevPage: string, activeChild?: any): Promise<any> => {
+const getAllDataToStore = async (languageCode: string, dispatch: any, prevPage: string, _activeChild?: any): Promise<any> => {
     // return new Promise(async (resolve) => {
     if (prevPage == "CountryLanguageSelection") {
         // try {
@@ -130,12 +130,7 @@ const getAllDataToStore = async (languageCode: string, dispatch: any, prevPage: 
     }
     else if (prevPage == "AddEditChild") {
         let Entity: any;
-        const currentChildData = {
-            "gender": activeChild.gender,
-            "parent_gender": activeChild.parent_gender,
-            "taxonomyData": activeChild.taxonomyData
-        }
-        await getDataToStore(languageCode, dispatch, ArticleEntitySchema, Entity as ArticleEntity, articledata, setAllArticleData, "", currentChildData);
+        await getDataToStore(languageCode, dispatch, ArticleEntitySchema, Entity as ArticleEntity, articledata, setAllArticleData, "");
         return "success";
     }
     else if (prevPage == "") {
@@ -160,12 +155,7 @@ const getAllDataToStore = async (languageCode: string, dispatch: any, prevPage: 
         return "success";
     } else if (prevPage == "ChildSetup") {
         let Entity: any;
-        const currentChildData = {
-            "gender": activeChild.gender,
-            "parent_gender": activeChild.parent_gender,
-            "taxonomyData": activeChild.taxonomyData
-        }
-        await getDataToStore(languageCode, dispatch, ArticleEntitySchema, Entity as ArticleEntity, articledata, setAllArticleData, "", currentChildData);
+        await getDataToStore(languageCode, dispatch, ArticleEntitySchema, Entity as ArticleEntity, articledata, setAllArticleData, "");
         return "success";
     } else {
         return "fail";
@@ -175,7 +165,7 @@ const getAllDataToStore = async (languageCode: string, dispatch: any, prevPage: 
 
 }
 
-export const getAllDataOnRetryToStore = async (apiEndpoint: string, languageCode: string, dispatch: any, _prevPage: string, activeChild?: any): Promise<any> => {
+export const getAllDataOnRetryToStore = async (apiEndpoint: string, languageCode: string, dispatch: any, _prevPage: string, _activeChild?: any): Promise<any> => {
     // return new Promise(async (resolve) => {
     console.log("apiEndpoint",apiEndpoint)
     let Entity: any;
@@ -300,12 +290,7 @@ export const getAllDataOnRetryToStore = async (apiEndpoint: string, languageCode
     }
     else if (apiEndpoint === appConfig.apiConfig.articles) {
         try {
-            const currentChildData = {
-                "gender": activeChild.gender,
-                "parent_gender": activeChild.parent_gender,
-                "taxonomyData": activeChild.taxonomyData
-            }
-            await getDataToStore(languageCode, dispatch, ArticleEntitySchema, Entity as ArticleEntity, articledata, setAllArticleData, "", currentChildData);
+            await getDataToStore(languageCode, dispatch, ArticleEntitySchema, Entity as ArticleEntity, articledata, setAllArticleData, "");
         } catch (error) {
             console.error('Error fetching articles data:', error);
         }

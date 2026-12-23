@@ -623,84 +623,84 @@
     },
     {
       "file": "app/screens/home/SettingScreen.tsx",
-      "line": 654,
+      "line": 649,
       "api": "logEvent",
       "event": "{ name: GROWTH_NOTIFICATION_OFF }",
       "connectivity": "netInfo.isConnected"
     },
     {
       "file": "app/screens/home/SettingScreen.tsx",
-      "line": 655,
+      "line": 650,
       "api": "logEvent",
       "event": "{ name: DEVELOPMENT_NOTIFICATION_OFF }",
       "connectivity": "netInfo.isConnected"
     },
     {
       "file": "app/screens/home/SettingScreen.tsx",
-      "line": 656,
+      "line": 651,
       "api": "logEvent",
       "event": "{ name: VACCINE_HEALTHCHECKUP_NOTIFICATION_OFF }",
       "connectivity": "netInfo.isConnected"
     },
     {
       "file": "app/screens/home/SettingScreen.tsx",
-      "line": 668,
+      "line": 663,
       "api": "logEvent",
       "event": "{ name: GROWTH_NOTIFICATION_ON }",
       "connectivity": "netInfo.isConnected"
     },
     {
       "file": "app/screens/home/SettingScreen.tsx",
-      "line": 669,
+      "line": 664,
       "api": "logEvent",
       "event": "{ name: DEVELOPMENT_NOTIFICATION_ON }",
       "connectivity": "netInfo.isConnected"
     },
     {
       "file": "app/screens/home/SettingScreen.tsx",
-      "line": 670,
+      "line": 665,
       "api": "logEvent",
       "event": "{ name: VACCINE_HEALTHCHECKUP_NOTIFICATION_ON }",
+      "connectivity": "netInfo.isConnected"
+    },
+    {
+      "file": "app/screens/home/SettingScreen.tsx",
+      "line": 843,
+      "api": "logEvent",
+      "event": "{ name: GROWTH_NOTIFICATION_ON }",
       "connectivity": "netInfo.isConnected"
     },
     {
       "file": "app/screens/home/SettingScreen.tsx",
       "line": 848,
       "api": "logEvent",
-      "event": "{ name: GROWTH_NOTIFICATION_ON }",
-      "connectivity": "netInfo.isConnected"
-    },
-    {
-      "file": "app/screens/home/SettingScreen.tsx",
-      "line": 853,
-      "api": "logEvent",
       "event": "{ name: GROWTH_NOTIFICATION_OFF }",
       "connectivity": "netInfo.isConnected"
     },
     {
       "file": "app/screens/home/SettingScreen.tsx",
-      "line": 902,
+      "line": 897,
       "api": "logEvent",
       "event": "{ name: DEVELOPMENT_NOTIFICATION_ON }",
       "connectivity": "netInfo.isConnected"
     },
     {
       "file": "app/screens/home/SettingScreen.tsx",
-      "line": 907,
+      "line": 902,
       "api": "logEvent",
       "event": "{ name: DEVELOPMENT_NOTIFICATION_OFF }",
       "connectivity": "netInfo.isConnected"
     },
     {
       "file": "app/screens/home/SettingScreen.tsx",
-      "line": 956,
+      "line": 951,
       "api": "logEvent",
       "event": "{ name: VACCINE_HEALTHCHECKUP_NOTIFICATION_ON }",
       "connectivity": "netInfo.isConnected"
     },
     {
       "file": "app/screens/home/SettingScreen.tsx",
-      "line": 961,
+      "line": 956,
       "api": "logEvent",
       "event": "{ name: VACCINE_HEALTHCHECKUP_NOTIFICATION_OFF }",
       "connectivity": "netInfo.isConnected"
@@ -777,7 +777,7 @@
     },
     {
       "file": "app/screens/home/bottomTabs/Home.tsx",
-      "line": 846,
+      "line": 815,
       "api": "openMeasuredLink",
       "event": "SURVEY_SUBMIT",
       "connectivity": "netInfo.isConnected"
@@ -805,21 +805,21 @@
     },
     {
       "file": "app/services/backup.tsx",
-      "line": 89,
+      "line": 86,
       "api": "logAnalyticsEvent",
       "event": "BACKUP_EXPORT_COMPLETED",
       "parameters": "{source: 'local_file'}"
     },
     {
       "file": "app/services/backup.tsx",
-      "line": 119,
+      "line": 116,
       "api": "logAnalyticsEvent",
       "event": "BACKUP_EXPORT_COMPLETED",
       "parameters": "{source: 'drive'}"
     },
     {
       "file": "app/services/backup.tsx",
-      "line": 206,
+      "line": 194,
       "api": "logAnalyticsEvent",
       "event": "BACKUP_RESTORE_COMPLETED",
       "parameters": "{restored_count: children.length}"
@@ -908,22 +908,22 @@
     },
     {
       "file": "app/screens/localization/CountryLanguageConfirmation.tsx",
-      "line": 364,
+      "line": 378,
       "properties": "{ country: countryData?.name, language: newLanguage?.displayName, }"
     },
     {
       "file": "app/screens/localization/CountryLanguageConfirmation.tsx",
-      "line": 390,
+      "line": 404,
       "properties": "{ country: countryData?.name, language: newLanguage?.displayName, }"
     },
     {
       "file": "app/screens/localization/LanguageSelection.tsx",
-      "line": 209,
+      "line": 224,
       "properties": "{ country: route.params?.country?.name, language: language?.displayName, }"
     },
     {
       "file": "app/screens/localization/LanguageSelection.tsx",
-      "line": 221,
+      "line": 236,
       "properties": "{ country: country?.displayName, language: language?.displayName, }"
     },
     {

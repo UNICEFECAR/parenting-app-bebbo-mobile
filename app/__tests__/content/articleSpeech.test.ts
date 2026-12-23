@@ -17,6 +17,9 @@ jest.mock('react-native-svg', () => {
   return {__esModule: true, default: View, G: View, Path: View, Rect: View, Text: View};
 });
 
+let mockConnected = true;
+jest.mock('../../customHooks/useNetInfoHook', () => () => ({isConnected: mockConnected}));
+
 const mockListeners: Record<string, (event: any) => void> = {};
 let mockId = 0;
 jest.mock('@mhpdev/react-native-speech', () => {
@@ -61,6 +64,7 @@ afterAll(() => appStateSpy.mockRestore());
 describe('Speech synthesis and controls', () => {
   beforeEach(() => {
     clearArticleVoiceCache();
+    mockConnected = true;
     jest.replaceProperty(Platform, 'OS', 'android');
     jest.clearAllMocks();
     (Speech.getAvailableVoices as jest.Mock).mockResolvedValue([
@@ -215,6 +219,7 @@ describe('Read-aloud player availability', () => {
   const emit = (appState: AppStateStatus) => {for (const listener of [...listeners]) listener(appState);};
 
   beforeEach(() => {
+    mockConnected = true;
     jest.replaceProperty(Platform, 'OS', 'android');
     jest.clearAllMocks();
     clearArticleVoiceCache();
@@ -298,11 +303,42 @@ describe('Read-aloud player availability', () => {
     expect(visible()).toBe(true);
   });
 
-  test('playback failures still show the existing engine-error message', async () => {
+  test('playback failures hide the whole unavailable speech section', async () => {
     await act(async () => {view = TestRenderer.create(player());});
     jest.mocked(Speech.speak).mockRejectedValueOnce(new Error('Playback failed'));
     await act(async () => view!.root.findAllByProps({testID: 'article-speech-play'})[0].props.onPress());
-    expect(visible()).toBe(true);
-    expect(JSON.stringify(view!.toJSON())).toContain('articleSpeechUnavailable');
+    expect(visible()).toBe(false);
+    expect(view!.toJSON()).toBeNull();
   });
+  test('advertised Ukrainian voices without installed data do not show a player', async () => {
+    jest.mocked(Speech.getAvailableVoices).mockResolvedValue([
+      {identifier: 'uk-ua-local', language: 'uk-UA', notInstalled: true},
+    ] as any);
+    await act(async () => {view = TestRenderer.create(player('uk'));});
+    expect(visible()).toBe(false);
+    expect(Speech.speak).not.toHaveBeenCalled();
+  });
+
+  test('network-only voices disappear offline and return when connectivity returns', async () => {
+    jest.mocked(Speech.getAvailableVoices).mockResolvedValue([
+      {identifier: 'uk-ua-network', language: 'uk-UA', requiresNetwork: true},
+    ] as any);
+    await act(async () => {view = TestRenderer.create(player('uk'));});
+    expect(visible()).toBe(true);
+    mockConnected = false;
+    await act(async () => view!.update(player('uk')));
+    expect(visible()).toBe(false);
+    mockConnected = true;
+    await act(async () => view!.update(player('uk')));
+    expect(visible()).toBe(true);
+  });
+
+  test('installed local voices remain available offline', async () => {
+    mockConnected = false;
+    await act(async () => {view = TestRenderer.create(player());});
+    expect(visible()).toBe(true);
+    await act(async () => view!.root.findAllByProps({testID: 'article-speech-play'})[0].props.onPress());
+    expect(Speech.speak).toHaveBeenCalled();
+  });
+
 });

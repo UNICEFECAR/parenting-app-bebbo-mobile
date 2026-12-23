@@ -89,6 +89,14 @@ export async function applyLanguageDirection(
     return true;
   } catch (error) {
     restarting = false;
+    if (resume) {
+      // The native restart never happened. Do not resume this abandoned
+      // download if English fallback or a later cold launch succeeds.
+      persistence.dispatch(setrestartOnLangChange('no'));
+      persistence.dispatch(setAppLayoutDirectionParams({}));
+      persistence.dispatch(setAppLayoutDirectionScreen('Localization'));
+      try { await persistence.flush(); } catch { /* Preserve the original storage failure for Retry. */ }
+    }
     throw error;
   }
 }

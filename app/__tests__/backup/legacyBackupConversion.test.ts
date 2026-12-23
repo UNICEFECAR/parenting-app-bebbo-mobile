@@ -58,3 +58,22 @@ test.each([[706,40], ['711',41], ['boy',40], [41,41], [0,0]])('maps known source
   const target = [{unique_name:'girl',id:41},{unique_name:'boy',id:40}];
   expect((await getChild({...child,gender,measures:[]},target)).gender).toBe(expected);
 });
+
+
+test.each([
+  [3.5, 40, '3.5', '40'],
+  [0, 0, '0', '0'],
+  [null, undefined, '', ''],
+])('normalises array measurement values without changing units or the source backup', async (weight, height, expectedWeight, expectedHeight) => {
+  const measure = Object.freeze({uuid: 'current', weight, height, doctorComment: 'Keep this'});
+  const measures = Object.freeze([measure]);
+  const restored = await getChild({...child, measures}, []);
+  expect(restored.measures[0]).toEqual({...measure, weight: expectedWeight, height: expectedHeight});
+  expect(restored.measures[0]).not.toBe(measure);
+  expect(measure.weight).toBe(weight);
+  expect(measure.height).toBe(height);
+});
+
+test.each([true, {}, [], NaN, Infinity])('rejects invalid measurement values during conversion (%j)', async weight => {
+  await expect(getChild({...child, measures: [{uuid: 'bad', weight, height: '40'}]}, [])).rejects.toThrow('invalid measurement values');
+});

@@ -4,6 +4,7 @@ const articles = {apiEndpoint: 'articles', method: 'get', postdata: {}, saveinDB
 test.each([
   ['CountryLanguageSelection', false],
   ['CountryLangChange', false],
+  ['AppVersionUpdate', false],
   ['ForceUpdate', false],
   ['DownloadUpdate', false],
   ['DownloadAllData', false],

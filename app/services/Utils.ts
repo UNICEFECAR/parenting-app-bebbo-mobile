@@ -511,7 +511,15 @@ const formatImportedMeasures = async (measures: any): Promise<any> => {
     if (typeof measures === "object" && measures !== null) {
       //import from new app's exported files
       console.log("here us1");
-      return measures;
+      return measures.map((measure: any) => {
+        const normaliseValue = (value: unknown): string => {
+          if (value == null) return "";
+          if (typeof value === "string") return value;
+          if (typeof value === "number" && Number.isFinite(value)) return String(value);
+          throw new Error("Backup contains invalid measurement values");
+        };
+        return {...measure, weight: normaliseValue(measure.weight), height: normaliseValue(measure.height)};
+      });
     } else {
       //import from old app's exported files
       const importedMeasures = JSON.parse(measures);

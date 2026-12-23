@@ -5,12 +5,9 @@ import {
 } from '../instances';
 import {replaceApiDataInRealm} from './Utils';
 
-/** Replace the complete language catalogue in one transaction, never with another locale. */
-export async function installBundledCatalogue(languageCode: string): Promise<void> {
+/** Read the selected language's bundled records without writing to Realm. */
+function bundledCatalogueResponses(languageCode: string): any[] {
   const taxonomy = taxonomydata[languageCode]?.[0];
-  if (!taxonomy?.allData || !Array.isArray(articledata[languageCode])) {
-    throw new Error('Selected language has no bundled catalogue');
-  }
   const api = appConfig.apiConfig;
   const entries: [string, any][] = [
     [api.articles, articledata[languageCode]], [api.activities, ActivitiesData[languageCode]],
@@ -23,10 +20,24 @@ export async function installBundledCatalogue(languageCode: string): Promise<voi
   const responses = entries.map(([apiEndpoint, records]) => ({
     apiEndpoint, status: 200, data: {status: 200, data: records ?? []},
   }));
-  responses.push({apiEndpoint: api.taxonomies, status: 200,
+  if (taxonomy?.allData) responses.push({apiEndpoint: api.taxonomies, status: 200,
     data: {status: 200, langcode: taxonomy.langCode, data: {...taxonomy.allData, standard_deviation: taxonomy.standardDevData?.standard_deviation ?? taxonomy.allData.standard_deviation ?? []}}} as any);
   responses.push({apiEndpoint: api.standardDeviation, status: 200,
     data: {status: 200, data: standardDevData[languageCode]?.[0] ?? {weight_for_height: [], height_for_age: []}}});
+  return responses;
+}
+
+/** A 204 full response can use the same per-language data as offline startup. */
+export function getBundledContentResponse(languageCode: string, apiEndpoint: string): any {
+  return bundledCatalogueResponses(languageCode).find(response => response.apiEndpoint === apiEndpoint);
+}
+
+/** Replace the complete language catalogue in one transaction, never with another locale. */
+export async function installBundledCatalogue(languageCode: string): Promise<void> {
+  if (!taxonomydata[languageCode]?.[0]?.allData || !Array.isArray(articledata[languageCode])) {
+    throw new Error('Selected language has no bundled catalogue');
+  }
+  const responses = bundledCatalogueResponses(languageCode);
   if (await replaceApiDataInRealm(responses) !== 'successinsert') {
     throw new Error('Unable to install selected language catalogue');
   }

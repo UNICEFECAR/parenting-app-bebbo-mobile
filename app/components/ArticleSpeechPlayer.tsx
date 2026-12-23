@@ -10,6 +10,7 @@ import {
 import {useTranslation} from 'react-i18next';
 import Svg, {G, Path, Rect, Text as SvgText} from 'react-native-svg';
 import {ThemeContext} from 'styled-components/native';
+import useNetInfoHook from '../customHooks/useNetInfoHook';
 import {
   ArticleSpeech,
   articleSpeechText,
@@ -70,6 +71,7 @@ export default function ArticleSpeechPlayer({
   borderColor,
 }: Props) {
   const {t} = useTranslation();
+  const connected = useNetInfoHook().isConnected === true;
   const theme = useContext(ThemeContext);
   const accent = theme?.colors.PRIMARY_COLOR ?? '#2B2F84';
   const text = useMemo(
@@ -78,7 +80,7 @@ export default function ArticleSpeechPlayer({
   );
   const controller = useRef<ArticleSpeech | null>(null);
   const [state, setState] = useState(initialState);
-  const [voice, setVoice] = useState<{language: string; id?: string}>({language});
+  const [voice, setVoice] = useState<{language: string; connected: boolean; id?: string}>({language, connected});
   const hasText = Boolean(text);
   useEffect(() => {
     if (!active || !hasText) return;
@@ -87,9 +89,9 @@ export default function ArticleSpeechPlayer({
     const checkVoice = async () => {
       const current = ++generation;
       let id: string | undefined;
-      try { id = selectArticleVoice(await getArticleVoices(), language)?.identifier; }
+      try { id = selectArticleVoice(await getArticleVoices(), language, connected)?.identifier; }
       catch { /* An unavailable speech engine must not block reading the article. */ }
-      if (mounted && current === generation) setVoice({language, id});
+      if (mounted && current === generation) setVoice({language, connected, id});
     };
     void checkVoice();
     const subscription = AppState.addEventListener('change', value => {
@@ -97,12 +99,12 @@ export default function ArticleSpeechPlayer({
       else generation++;
     });
     return () => {mounted = false; subscription.remove();};
-  }, [language, active, hasText]);
-  const voiceId = voice.language === language ? voice.id : undefined;
+  }, [language, active, hasText, connected]);
+  const voiceId = voice.language === language && voice.connected === connected ? voice.id : undefined;
   useEffect(() => {
     setState(initialState);
     if (!active || !text || !voiceId) return;
-    const reader = new ArticleSpeech(text, language, setState);
+    const reader = new ArticleSpeech(text, language, setState, connected);
     controller.current = reader;
     const subscription = AppState.addEventListener('change', value => {
       if (value !== 'active') reader.pause();
@@ -112,8 +114,8 @@ export default function ArticleSpeechPlayer({
       controller.current = null;
       subscription.remove();
     };
-  }, [text, language, active, voiceId]);
-  if (!text || !voiceId || state.error === 'voice') return null;
+  }, [text, language, active, voiceId, connected]);
+  if (!text || !voiceId || state.status === 'error') return null;
 
   const playing = state.status === 'playing';
   const loading = state.status === 'loading';
@@ -236,11 +238,6 @@ export default function ArticleSpeechPlayer({
           })}
         </Text>
       </View>
-      {state.status === 'error' ? (
-        <Text accessibilityRole="alert" style={styles.error}>
-          {t('articleSpeechUnavailable')}
-        </Text>
-      ) : null}
     </View>
   );
 }
@@ -286,5 +283,4 @@ const styles = StyleSheet.create({
     textAlign: 'right',
     writingDirection: 'ltr',
   },
-  error: {fontSize: 14, color: '#9A2735', marginTop: 8},
 });

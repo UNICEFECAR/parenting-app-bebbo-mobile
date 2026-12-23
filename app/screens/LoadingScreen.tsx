@@ -136,6 +136,7 @@ const LoadingScreen = ({ route, navigation: screenNavigation }: Props): any => {
       );
     } else if (
       prevPage == "CountryLangChange" ||
+      prevPage == "AppVersionUpdate" ||
       prevPage == "DownloadUpdate" ||
       prevPage == "ForceUpdate" ||
       prevPage == "DownloadAllData"
@@ -148,6 +149,7 @@ const LoadingScreen = ({ route, navigation: screenNavigation }: Props): any => {
       // Keep the current catalogue until every replacement response is ready.
       const replaceContent = !(prevRoute?.name === "DetailsScreen") && (
         prevPage === "CountryLangChange" ||
+        prevPage === "AppVersionUpdate" ||
         (prevPage === "DownloadAllData" && allDataDownloadFlag === false)
       );
       if (prevPage === "CountryLangChange") {

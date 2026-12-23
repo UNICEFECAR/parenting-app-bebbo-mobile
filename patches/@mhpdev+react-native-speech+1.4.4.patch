@@ -1,0 +1,12 @@
+diff --git a/node_modules/@mhpdev/react-native-speech/android/src/main/java/com/speech/RNSpeechModule.kt b/node_modules/@mhpdev/react-native-speech/android/src/main/java/com/speech/RNSpeechModule.kt
+index 081cea8..ff9e5fa 100644
+--- a/node_modules/@mhpdev/react-native-speech/android/src/main/java/com/speech/RNSpeechModule.kt
++++ b/node_modules/@mhpdev/react-native-speech/android/src/main/java/com/speech/RNSpeechModule.kt
+@@ -185,5 +185,7 @@ class RNSpeechModule(reactContext: ReactApplicationContext) :
+       putString("name", voice.name)
+       putString("identifier", voice.name)
+       putString("language", voice.locale.toLanguageTag())
++      putBoolean("requiresNetwork", voice.isNetworkConnectionRequired)
++      putBoolean("notInstalled", voice.features?.contains(TextToSpeech.Engine.KEY_FEATURE_NOT_INSTALLED) == true)
+     }
+   }

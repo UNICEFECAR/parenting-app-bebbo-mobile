@@ -8,7 +8,7 @@ export function withStringSync(
   downloadMonthlyData = false,
 ): ApiJsonArray[] {
   const shouldSync = prevPage === 'CountryLanguageSelection' ||
-    prevPage === 'CountryLangChange' || prevPage === 'ForceUpdate' ||
+    prevPage === 'CountryLangChange' || prevPage === 'AppVersionUpdate' || prevPage === 'ForceUpdate' ||
     prevPage === 'DownloadUpdate' || prevPage === 'DownloadAllData' ||
     prevPage === 'Home' ||
     (prevPage === 'PeriodicSync' && downloadMonthlyData === true);

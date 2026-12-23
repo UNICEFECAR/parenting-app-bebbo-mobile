@@ -279,6 +279,19 @@ describe('native language direction changes', () => {
     expect(RNRestart.Restart).not.toHaveBeenCalled();
     expect(I18nManager.allowRTL).toHaveBeenCalledWith(false);
   });
+  test.each(['language write', 'flush'])('a failed %s clears staged loading-screen resume state', async failure => {
+    I18nManager.isRTL = false;
+    if (failure === 'language write') jest.mocked(AsyncStorage.setItem).mockRejectedValueOnce(new Error('write failed'));
+    else flush.mockRejectedValueOnce(new Error('write failed'));
+    await expect(applyLanguageDirection({locale: 'GRarb'}, {
+      screen: 'LoadingScreen', params: {prevPage: 'CountryLangChange'},
+    })).rejects.toThrow('write failed');
+    expect(dispatch).toHaveBeenCalledWith({type: 'localization/setrestartOnLangChange', payload: 'no'});
+    expect(dispatch).toHaveBeenCalledWith({type: 'localization/setAppLayoutDirectionParams', payload: {}});
+    expect(dispatch).toHaveBeenCalledWith({type: 'localization/setAppLayoutDirectionScreen', payload: 'Localization'});
+    expect(RNRestart.Restart).not.toHaveBeenCalled();
+    expect(await applyLanguageDirection({locale: 'en'})).toBe(false);
+  });
   test('a failed persistence flush does not restart or change native direction', async () => {
     I18nManager.isRTL = false;
     flush.mockRejectedValueOnce(new Error('write failed'));

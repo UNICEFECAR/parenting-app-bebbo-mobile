@@ -82,6 +82,7 @@ const params = {apiJsonData: requests, prevPage: 'Home'};
 
 // Replacement is only valid for a full catalogue, never a delta or child-specific batch.
 test.each([
+  ['AppVersionUpdate', true, true], ['AppVersionUpdate', false, true],
   ['CountryLangChange', true, true], ['CountryLangChange', false, true],
   ['DownloadAllData', false, true], ['DownloadAllData', true, false],
   ['DownloadUpdate', false, false], ['ForceUpdate', false, false],

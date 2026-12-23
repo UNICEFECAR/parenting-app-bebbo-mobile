@@ -1,5 +1,5 @@
 import {saveContentReplacement, readContentReplacement, clearContentReplacement, resetContentCursors} from '../../services/contentReplacement';
-import {installBundledCatalogue} from '../../services/bundledCatalogue';
+import {getBundledContentResponse, installBundledCatalogue} from '../../services/bundledCatalogue';
 import {withPendingForceUpdateRequests} from '../../services/forceUpdateRequests';
 import { onAddEditChildSuccess, onHomeapiSuccess, onHomeSurveyapiSuccess, onHomeVideoartapiSuccess, onSponsorApiSuccess, updateIncrementalSyncDT } from './../../services/commonApiService';
 import { all, call, cancel, fork, put, select, takeEvery } from 'redux-saga/effects';
@@ -24,7 +24,14 @@ function* apiCall(data: ApiJsonArray, dispatch: any, errors: ApiJsonArray[], ver
     // Incremental endpoints report 204 when there is nothing new to download.
     // Keep the existing cache and accept the response without attempting a write.
     if (response?.status == 204 || (response?.status == 200 && response?.data?.status == 204)) {
-      if (data.replaceContent) { errors.push(data); return null; }
+      // A full 204 is accepted without retrying. Use this locale's bundled
+      // collection (including an empty FAQ list) rather than an absent body.
+      if (data.replaceContent && data.saveinDB) {
+        const selected = yield select(state => state.selectedCountry);
+        const bundled = yield call(getBundledContentResponse, selected.languageCode, data.apiEndpoint);
+        if (bundled) return bundled;
+      }
+      // Incremental 204 and unchanged translations keep their existing cache.
       return response;
     }
     if (response?.status != 200 || ((data.saveinDB || isStrings) && response?.data?.status != 200)) {
@@ -110,7 +117,7 @@ function* onApiSuccess(response: any[], prevPage: string, dispatch: any, navigat
     }
 
   }
-  else if (prevPage == 'Home' || prevPage == 'CountryLangChange' || prevPage == 'PeriodicSync' || prevPage == 'ImportScreen' || prevPage == 'DownloadUpdate' || prevPage == 'ForceUpdate' || prevPage == 'DownloadAllData') {
+  else if (prevPage == 'Home' || prevPage == 'CountryLangChange' || prevPage == 'AppVersionUpdate' || prevPage == 'PeriodicSync' || prevPage == 'ImportScreen' || prevPage == 'DownloadUpdate' || prevPage == 'ForceUpdate' || prevPage == 'DownloadAllData') {
     try {
 
       yield call(onHomeapiSuccess, response, dispatch, navigation, languageCode, prevPage, activeChild, oldErrorObj, forceupdatetime, downloadMonthlyData, enableImageDownload)
@@ -147,22 +154,22 @@ export function* onFetchAPI(value: any): any {
   if (prevPage === 'ForceUpdate') {
     const queued: ApiJsonArray[] = yield select(state => state.failedOnloadApiObjReducer?.errorObj || []);
     pending = withPendingForceUpdateRequests(pending, queued);
-    if (pending.some(request => request.replaceContent)) {
-      // A full catalogue already excludes archived rows. Do not let archive
-      // deletions bypass the transaction while that catalogue is staged.
-      pending = pending.filter(request => request.apiEndpoint !== appConfig.apiConfig.archive);
-    }
   }
   // Persist the replacement intent with failed requests so a later Home retry
   // cannot accidentally merge part of a new catalogue into the previous one.
   if (replaceContent) pending = pending.map(request => ({...request, replaceContent: true}));
+  // Home can retry an earlier failed archive alongside a catalogue replacement.
+  // Defer those deletions on every route until the replacement has committed.
+  const deferredArchives = pending.some(request => request.replaceContent && request.saveinDB)
+    ? pending.filter(request => request.apiEndpoint === appConfig.apiConfig.archive) : [];
+  if (deferredArchives.length) pending = pending.filter(request => request.apiEndpoint !== appConfig.apiConfig.archive);
   const replacementRequests = pending.filter(request => request.replaceContent && request.saveinDB);
   const versionCheck: VersionCheck = {value: forceupdatetime, contentReceived: false};
   let versionTask;
   let replacementIntent;
   const initialRecovery = prevPage === 'Home' && (yield select(state =>
     state.utilsData?.monthlyDownloadDate === 0));
-  const fullRefresh = ['DownloadAllData', 'DownloadUpdate', 'CountryLangChange'].includes(prevPage) || initialRecovery;
+  const fullRefresh = ['DownloadAllData', 'DownloadUpdate', 'CountryLangChange', 'AppVersionUpdate'].includes(prevPage) || initialRecovery;
   let fallbackToBundled = prevPage === 'CountryLangChange';
   const replacementTarget = replacementRequests.length ? yield select(state => state.selectedCountry) : null;
   if (replacementRequests.length) {
@@ -171,9 +178,9 @@ export function* onFetchAPI(value: any): any {
     try {
       const previousIntent = yield call(readContentReplacement);
       if (versionCheck.value == null && previousIntent?.target?.languageCode === replacementTarget.languageCode &&
-        previousIntent?.target?.countryId === replacementTarget.countryId) versionCheck.value = previousIntent.version;
+        previousIntent?.target?.countryId === Number(replacementTarget.countryId)) versionCheck.value = previousIntent.version;
       fallbackToBundled = fallbackToBundled || (previousIntent?.target?.languageCode === replacementTarget.languageCode &&
-        previousIntent?.target?.countryId === replacementTarget.countryId && previousIntent.fallbackToBundled === true);
+        previousIntent?.target?.countryId === Number(replacementTarget.countryId) && previousIntent.fallbackToBundled === true);
       replacementIntent = {target: replacementTarget, requests: pending, version: versionCheck.value, fallbackToBundled};
       yield call(saveContentReplacement, replacementIntent);
     } catch {
@@ -239,6 +246,14 @@ export function* onFetchAPI(value: any): any {
     for (let index = accepted.length - 1; index >= 0; index--) {
       if (replacementRequests.some(request => request.apiEndpoint === accepted[index].apiEndpoint)) accepted.splice(index, 1);
     }
+  }
+
+  if (!failed.length && deferredArchives.length &&
+    [appConfig.apiConfig.articles, appConfig.apiConfig.activities, appConfig.apiConfig.faqs, appConfig.apiConfig.videoArticles]
+      .every(endpoint => replacementRequests.some(request => request.apiEndpoint === endpoint && !request.postdata?.datetime))) {
+    // These full tables already exclude archived rows. Retire the covered work
+    // only after commit; a failed replacement must retain it for a later retry.
+    yield put(receiveAPIFailure({errorArr: [], attempted: deferredArchives, fromPage: prevPage}));
   }
 
   if (replacementRequests.length) {

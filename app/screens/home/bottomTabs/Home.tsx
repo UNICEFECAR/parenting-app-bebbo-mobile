@@ -281,7 +281,7 @@ const Home = ({ route: _route, navigation }: any): any => {
             dispatch(setAppVersion(VersionInfo.appVersion));
             navigation.navigate("LoadingScreen", {
               apiJsonData: appConfig.allApisObject(false, incrementalSyncDT),
-              prevPage: "CountryLangChange",
+              prevPage: "AppVersionUpdate",
             });
           },
         },
@@ -362,7 +362,7 @@ const Home = ({ route: _route, navigation }: any): any => {
                       false,
                       inputIncrementalSyncDT
                     ),
-                    prevPage: "CountryLangChange",
+                    prevPage: "AppVersionUpdate",
                   });
                 },
               },
