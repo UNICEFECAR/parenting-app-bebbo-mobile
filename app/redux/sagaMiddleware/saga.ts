@@ -1,4 +1,5 @@
-import {saveContentReplacement, readContentReplacement, clearContentReplacement, resetContentCursors} from '../../services/contentReplacement';
+import {catalogueIdentity, sameCatalogue} from '../../services/catalogueIdentity';
+import {canUseSelectedCatalogue, saveContentReplacement, readContentReplacement, clearContentReplacement, resetContentCursors} from '../../services/contentReplacement';
 import {getBundledContentResponse, installBundledCatalogue} from '../../services/bundledCatalogue';
 import {withPendingForceUpdateRequests} from '../../services/forceUpdateRequests';
 import { onAddEditChildSuccess, onHomeapiSuccess, onHomeSurveyapiSuccess, onHomeVideoartapiSuccess, onSponsorApiSuccess, updateIncrementalSyncDT } from './../../services/commonApiService';
@@ -151,15 +152,28 @@ export function* onFetchAPI(value: any): any {
     netInfoIsConnected, forceupdatetime, downloadMonthlyData, enableImageDownload, replaceContent} = value;
   const accepted: any[] = [];
   let pending: ApiJsonArray[] = withStringSync(payload, appConfig.apiConfig.strings, prevPage, downloadMonthlyData);
-  if (prevPage === 'ForceUpdate') {
-    const queued: ApiJsonArray[] = yield select(state => state.failedOnloadApiObjReducer?.errorObj || []);
+  const selectedTarget = yield select(state => state.selectedCountry);
+  let previousIntent;
+  if (['Home', 'DownloadUpdate', 'DownloadAllData', 'ForceUpdate', 'CountryLangChange', 'AppVersionUpdate'].includes(prevPage) || replaceContent) {
+    try { previousIntent = yield call(readContentReplacement); }
+    catch {
+      yield call(cancelRetryAlert);
+      navigation.reset({index: 0, routes: [{name: 'Localization'}]});
+      return;
+    }
+  }
+  // A later manual update must complete the outstanding transaction, rather
+  // than merge new data and leave a bundle-replay marker behind.
+  if (previousIntent && sameCatalogue(previousIntent.target, selectedTarget)) {
+    pending = withPendingForceUpdateRequests(pending, previousIntent.requests);
+  }
+  if (replaceContent) pending = pending.map(request => ({...request, replaceContent: true}));
+  let queued: ApiJsonArray[] = [];
+  const hasReplacement = pending.some(request => request.replaceContent && request.saveinDB);
+  if (prevPage === 'Home' || prevPage === 'ForceUpdate' || hasReplacement) {
+    queued = yield select(state => state.failedOnloadApiObjReducer?.errorObj || []);
     pending = withPendingForceUpdateRequests(pending, queued);
   }
-  // Persist the replacement intent with failed requests so a later Home retry
-  // cannot accidentally merge part of a new catalogue into the previous one.
-  if (replaceContent) pending = pending.map(request => ({...request, replaceContent: true}));
-  // Home can retry an earlier failed archive alongside a catalogue replacement.
-  // Defer those deletions on every route until the replacement has committed.
   const deferredArchives = pending.some(request => request.replaceContent && request.saveinDB)
     ? pending.filter(request => request.apiEndpoint === appConfig.apiConfig.archive) : [];
   if (deferredArchives.length) pending = pending.filter(request => request.apiEndpoint !== appConfig.apiConfig.archive);
@@ -176,13 +190,14 @@ export function* onFetchAPI(value: any): any {
     // Await a real storage write before starting any version or content request.
     // The target and complete batch survive an immediate process termination.
     try {
-      const previousIntent = yield call(readContentReplacement);
       if (versionCheck.value == null && previousIntent?.target?.languageCode === replacementTarget.languageCode &&
         previousIntent?.target?.countryId === Number(replacementTarget.countryId)) versionCheck.value = previousIntent.version;
       fallbackToBundled = fallbackToBundled || (previousIntent?.target?.languageCode === replacementTarget.languageCode &&
         previousIntent?.target?.countryId === Number(replacementTarget.countryId) && previousIntent.fallbackToBundled === true);
-      replacementIntent = {target: replacementTarget, requests: pending, version: versionCheck.value, fallbackToBundled};
-      yield call(saveContentReplacement, replacementIntent);
+      replacementIntent = {target: replacementTarget, requests: [...pending, ...deferredArchives], version: versionCheck.value, fallbackToBundled,
+        ...(sameCatalogue(previousIntent?.target, replacementTarget) ? {operationId: previousIntent?.operationId} : {})};
+      const savedIntent = yield call(saveContentReplacement, replacementIntent);
+      if (savedIntent) replacementIntent = savedIntent;
     } catch {
       yield call(cancelRetryAlert);
       navigation.reset({index: 0, routes: [{name: "Localization"}]});
@@ -220,7 +235,9 @@ export function* onFetchAPI(value: any): any {
     if (!failed.length && replacementRequests.length) {
       const staged = accepted.filter(response => replacementRequests.some(request =>
         request.apiEndpoint === response.apiEndpoint) && response?.status === 200 && response?.data?.status === 200);
-      const saved = yield call(replaceApiDataInRealm, staged);
+      const saved = replacementIntent?.operationId
+        ? yield call(replaceApiDataInRealm, staged, catalogueIdentity(replacementTarget, replacementIntent.operationId))
+        : yield call(replaceApiDataInRealm, staged);
       if (saved !== 'successinsert') {
         failed = [...replacementRequests];
         // Discard uncommitted responses before retrying the entire transaction.
@@ -242,7 +259,7 @@ export function* onFetchAPI(value: any): any {
   if (failed.length && replacementRequests.length) {
     // Staged successes are not durable. Requeue the whole replacement after
     // cancellation/offline exit and do not advance its cursors or expose it.
-    failed = [...new Set([...failed, ...replacementRequests])];
+    failed = [...new Set([...failed, ...replacementRequests, ...deferredArchives])];
     for (let index = accepted.length - 1; index >= 0; index--) {
       if (replacementRequests.some(request => request.apiEndpoint === accepted[index].apiEndpoint)) accepted.splice(index, 1);
     }
@@ -253,14 +270,17 @@ export function* onFetchAPI(value: any): any {
       .every(endpoint => replacementRequests.some(request => request.apiEndpoint === endpoint && !request.postdata?.datetime))) {
     // These full tables already exclude archived rows. Retire the covered work
     // only after commit; a failed replacement must retain it for a later retry.
-    yield put(receiveAPIFailure({errorArr: [], attempted: deferredArchives, fromPage: prevPage}));
+    yield put(receiveAPIFailure({errorArr: [], attempted: [...deferredArchives, ...queued.filter(request => request.apiEndpoint === appConfig.apiConfig.archive)], fromPage: prevPage}));
   }
 
   if (replacementRequests.length) {
     if (failed.length && fallbackToBundled) {
       try {
-        yield call(installBundledCatalogue, replacementTarget.languageCode);
-        yield call(resetContentCursors, dispatch);
+        const alreadyInstalled = yield call(canUseSelectedCatalogue, replacementTarget, replacementTarget);
+        if (!alreadyInstalled) {
+          yield call(installBundledCatalogue, replacementTarget.languageCode, replacementTarget);
+          yield call(resetContentCursors, dispatch);
+        }
       } catch {
         // Do not expose the previous country's cache under the new selection.
         yield call(cancelRetryAlert);
@@ -271,6 +291,10 @@ export function* onFetchAPI(value: any): any {
       try { yield call(clearContentReplacement, replacementIntent); } catch { /* Replay safely after a later startup. */ }
     }
   }
+
+  // Clear the previous locale's cursors even when this locale returned 204.
+  // onApiSuccess then applies only timestamps supplied by the new responses.
+  if (!failed.length && replacementRequests.length && fallbackToBundled) yield call(resetContentCursors, dispatch);
 
   yield call(onApiSuccess, accepted, prevPage, dispatch, navigation, languageCode, activeChild,
     oldErrorObj, netInfoIsConnected, versionCheck.value, downloadMonthlyData,

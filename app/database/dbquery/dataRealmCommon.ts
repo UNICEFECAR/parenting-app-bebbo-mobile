@@ -1,3 +1,4 @@
+import {CATALOGUE_IDENTITY_KEY, CatalogueIdentity} from '../../services/catalogueIdentity';
 import {diagnosticError} from '../../services/diagnostics';
 import { appConfig } from '../../instances';
 import { deleteDataRealm, openDataRealm } from '../config/dataDbConfig';
@@ -131,7 +132,7 @@ class DataRealmCommon {
     /** All replacement tables change in one synchronous Realm transaction.
      * A failed record or process interruption leaves the previous catalogue intact.
      */
-    public async replaceContent(batches: {schema: RealmInstance.ObjectSchema; records: any; articleRelation: string}[]): Promise<'success' | 'fail'> {
+    public async replaceContent(batches: {schema: RealmInstance.ObjectSchema; records: any; articleRelation: string}[], identity?: CatalogueIdentity): Promise<'success' | 'fail'> {
         try {
             const realm = await this.openRealm();
             if (!realm) return 'fail';
@@ -153,6 +154,10 @@ class DataRealmCommon {
             realm.write(() => {
                 for (const name of new Set(writes.map(write => write.name))) realm.delete(realm.objects(name));
                 for (const write of writes) for (const record of write.records) realm.create(write.name, record, 'modified' as UpdateMode);
+                if (identity) {
+                    realm.delete(realm.objects(ConfigSettingsSchema.name).filtered('key == $0', CATALOGUE_IDENTITY_KEY));
+                    realm.create(ConfigSettingsSchema.name, {key: CATALOGUE_IDENTITY_KEY, value: JSON.stringify(identity), createdAt: new Date(), updatedAt: new Date()});
+                }
             });
             return 'success';
         } catch (error) {
@@ -180,41 +185,22 @@ class DataRealmCommon {
         }
     }
     public async createStandardDev<Entity>(records: {weight_for_height?: Entity[]; height_for_age?: Entity[]}): Promise<any> {
-        // return new Promise(async (resolve, reject) => {
-            let result: any='';
-            try {
-                const realm = await this.openRealm();
-                if (realm) {
-                    realm.write(() => {
-                        const weightforheight = records.weight_for_height ?? [];
-                        const heightforAge = records.height_for_age ?? [];
-                        if (weightforheight?.length > 0) {
-                            realm.delete(realm.objects(StandardDevWeightForHeightSchema.name));
-                            weightforheight.forEach((record: any) => {
-                                realm?.create<Entity>(StandardDevWeightForHeightSchema.name, record, "modified" as UpdateMode);
-                            })
-                        }
-                        if (heightforAge?.length > 0) {
-                            realm.delete(realm.objects(StandardDevHeightForAgeSchema.name));
-                            heightforAge.forEach((record: any) => {
-                                realm?.create<Entity>(StandardDevHeightForAgeSchema.name, record, "modified" as UpdateMode);
-                            })
-                        }
-                        result="success";
-                        return result;
-                    });
-                    return result;
+        const weight = records?.weight_for_height, height = records?.height_for_age;
+        if (!Array.isArray(weight) || !Array.isArray(height)) return "fail";
+        try {
+            const realm = await this.openRealm();
+            if (!realm) return "fail";
+            realm.write(() => {
+                for (const [schema, values] of [[StandardDevWeightForHeightSchema, weight], [StandardDevHeightForAgeSchema, height]] as const) {
+                    realm.delete(realm.objects(schema.name));
+                    for (const record of values) realm.create<Entity>(schema.name, record, "modified" as UpdateMode);
                 }
-                else {
-                    result="fail";
-                        return result;
-                }
-            } catch (e) {
-                console.error("data insert err", diagnosticError(e instanceof Error ? e : "Cache operation failed"));
-                result="fail";
-                return result;
-            }
-        // });
+            });
+            return "success";
+        } catch (error) {
+            console.error("Chart reference update failed", diagnosticError(error instanceof Error ? error : "Cache operation failed"));
+            return "fail";
+        }
     }
     // eslint-disable-next-line @typescript-eslint/no-unused-vars -- Retain the existing generic caller API for settings updates.
     public async updateSettings<Entity>(_entitySchema: RealmInstance.ObjectSchema, key: string, value: string): Promise<string> {
@@ -385,6 +371,9 @@ class DataRealmCommon {
                         console.log("write")
                         // This method is used only by country/language content resets.
                         // Caregiver settings and unsent events are not content cache.
+                        for (const row of realm.objects<ConfigSettingsEntity>(ConfigSettingsSchema.name)) {
+                            if (row.key === CATALOGUE_IDENTITY_KEY) realm.delete(row);
+                        }
                         for (const schema of realm.schema) {
                             if (!schema.embedded && ![ConfigSettingsSchema.name, 'Event'].includes(schema.name)) {
                                 realm.delete(realm.objects(schema.name));

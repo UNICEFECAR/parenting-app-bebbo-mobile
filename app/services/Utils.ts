@@ -1,3 +1,5 @@
+import {normaliseTaxonomyContent} from './taxonomyRecovery';
+import type {CatalogueIdentity} from './catalogueIdentity';
 import {diagnosticError} from './diagnostics';
 import {localisedDigits} from './localisedDigits';
 import { CHILDREN_PATH } from "@app-types/types";
@@ -85,7 +87,7 @@ function prepareApiData(response: any) {
     insertData = response.payload.data.data;
     EntitySchema = BasicPagesSchema;
   } else if (response.payload.apiEndpoint == appConfig.apiConfig.taxonomies) {
-    const { ...allData } = response.payload.data.data;
+    const allData = normaliseTaxonomyContent(response.payload.data.data);
     insertData.push({
       langCode: response.payload.data.langcode,
       allData: JSON.stringify(allData),
@@ -133,13 +135,13 @@ function prepareApiData(response: any) {
   return {EntitySchema, EntitySchema2, EntitySchema3, EntitySchema4, insertData, pinnedArticle};
 }
 
-export const replaceApiDataInRealm = async (responses: any[]): Promise<string> => {
+export const replaceApiDataInRealm = async (responses: any[], identity?: CatalogueIdentity): Promise<string> => {
   try {
     const batches = responses.map(payload => prepareApiData({payload}));
     const result = await dataRealmCommon.replaceContent(batches.map(batch => ({
       schema: batch.EntitySchema, records: batch.insertData,
       articleRelation: batch.pinnedArticle,
-    })));
+    })), identity);
     return result === 'success' ? 'successinsert' : '';
   } catch { return ''; }
 };
@@ -500,64 +502,34 @@ export const getVimeoId = (url: string): string => {
 
   return rval;
 };
-const formatImportedMeasures = async (measures: any): Promise<any> => {
-  console.log(" here us");
-  console.log("measurement length is", measures.length);
-  //imported from old app
-  if (measures.length == 0) {
-    console.log("here us1...");
-    return measures;
-  } else {
-    if (typeof measures === "object" && measures !== null) {
-      //import from new app's exported files
-      console.log("here us1");
-      return measures.map((measure: any) => {
-        const normaliseValue = (value: unknown): string => {
-          if (value == null) return "";
-          if (typeof value === "string") return value;
-          if (typeof value === "number" && Number.isFinite(value)) return String(value);
-          throw new Error("Backup contains invalid measurement values");
-        };
-        return {...measure, weight: normaliseValue(measure.weight), height: normaliseValue(measure.height)};
-      });
-    } else {
-      //import from old app's exported files
-      const importedMeasures = JSON.parse(measures);
-      importedMeasures.forEach((measure: any) => {
-        measure.uuid = uuidv4();
-        if (measure.didChildGetVaccines == false) measure.vaccineIds = "";
-        else {
-          const allmeausreVaccineIds: any[] = [];
-          measure.vaccineIds.forEach((element: any) => {
-            // added for testing
-            allmeausreVaccineIds.push({ uuid: element });
-          });
-          measure.vaccineIds = JSON.stringify(allmeausreVaccineIds);
-        }
-        if (
-          typeof measure?.measurementPlace === "string" ||
-          measure?.measurementPlace instanceof String
-        ) {
-          if (measure?.measurementPlace == "doctor") {
-            measure.measurementPlace = 0;
-          } else {
-            measure.measurementPlace = 1;
-          }
-        } //titleDateInMonth
-        if ("length" in measure) {
-          // Old vaccination/health-only records legitimately have blank or
-          // null measurements. Realm still requires string height/weight fields.
-          const height = parseFloat(measure.length);
-          const weight = parseFloat(measure.weight);
-          measure.isChildMeasured = Number.isFinite(height) && Number.isFinite(weight);
-          measure.height = Number.isFinite(height) ? height.toFixed(2) : "";
-          measure.weight = Number.isFinite(weight) ? (weight / 1000).toFixed(2) : "";
-          delete measure.length;
-        }
-      });
-      return importedMeasures;
+const formatImportedMeasures = async (source: any): Promise<any> => {
+  const legacy = typeof source === "string";
+  const measures = legacy ? JSON.parse(source || "[]") : source;
+  if (!Array.isArray(measures)) throw new Error("Backup contains invalid nested records");
+  const normaliseValue = (value: unknown): string => {
+    if (value == null) return "";
+    if (typeof value === "string") return value;
+    if (typeof value === "number" && Number.isFinite(value)) return String(value);
+    throw new Error("Backup contains invalid measurement values");
+  };
+  return measures.map((sourceMeasure: any) => {
+    const measure = {...sourceMeasure};
+    if (legacy) {
+      measure.uuid = uuidv4();
+      if (measure.didChildGetVaccines == false) measure.vaccineIds = "";
+      else measure.vaccineIds = JSON.stringify((measure.vaccineIds || []).map((uuid: any) => ({uuid})));
+      if (typeof measure.measurementPlace === "string") measure.measurementPlace = measure.measurementPlace === "doctor" ? 0 : 1;
+      if ("length" in measure) {
+        const height = parseFloat(normaliseValue(measure.length));
+        const weight = parseFloat(normaliseValue(measure.weight));
+        measure.isChildMeasured = Number.isFinite(height) && Number.isFinite(weight);
+        measure.height = Number.isFinite(height) ? height.toFixed(2) : "";
+        measure.weight = Number.isFinite(weight) ? (weight / 1000).toFixed(2) : "";
+        delete measure.length;
+      }
     }
-  }
+    return {...measure, weight: normaliseValue(measure.weight), height: normaliseValue(measure.height)};
+  });
 };
 const callAsyncOperationdatetime = async (rem: any): Promise<any> => {
   const remnew = {

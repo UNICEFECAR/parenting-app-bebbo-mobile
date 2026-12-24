@@ -908,12 +908,12 @@
     },
     {
       "file": "app/screens/localization/CountryLanguageConfirmation.tsx",
-      "line": 378,
+      "line": 381,
       "properties": "{ country: countryData?.name, language: newLanguage?.displayName, }"
     },
     {
       "file": "app/screens/localization/CountryLanguageConfirmation.tsx",
-      "line": 404,
+      "line": 407,
       "properties": "{ country: countryData?.name, language: newLanguage?.displayName, }"
     },
     {

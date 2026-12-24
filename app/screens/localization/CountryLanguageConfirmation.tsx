@@ -1,6 +1,6 @@
 import ProfileEditIcon from "@components/shared/ProfileEditIcon";
 import {useCommittedRef} from "../../customHooks/useCommittedRef";
-import {saveContentReplacement} from "../../services/contentReplacement";
+import {canUseSelectedCatalogue, saveContentReplacement} from "../../services/contentReplacement";
 import {withStringSync} from "../../localization/stringSyncPlan";
 import {apiJsonDataGet} from "../../services/childCRUD";
 import {applyLanguageDirection} from "../../localization/layoutDirection";
@@ -347,7 +347,10 @@ const CountryLanguageConfirmation = ({ route }: Props): any => {
       if (
         userIsOnboarded === true &&
         language.locale === locale &&
-        (countryData?.CountryID ?? countryData?.countryId) === countryId
+        await canUseSelectedCatalogue(
+          {...language, countryId: countryData?.CountryID ?? countryData?.countryId},
+          {countryId, languageCode},
+        )
       ) {
         if (await applyLanguageDirection(language, { screen: "HomeDrawerNavigator" }))
           return;

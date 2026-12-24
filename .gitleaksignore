@@ -1,0 +1,3 @@
+# Exact false positives: published CocoaPods spec checksums, not credentials.
+1572dea9c0a3dc8965620e75d492fd3dcc93eeb9:ios/Podfile.lock:generic-api-key:3318
+1572dea9c0a3dc8965620e75d492fd3dcc93eeb9:ios/Podfile.lock:generic-api-key:3348

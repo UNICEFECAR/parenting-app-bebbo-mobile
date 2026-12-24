@@ -22,7 +22,7 @@ export function validateBackupChildren(data: unknown): any[] {
       if (!Array.isArray(records) || records.some(record => !record || typeof record !== 'object' || Array.isArray(record)))
         throw new Error('Backup contains invalid nested records');
       if (field === 'measures') {
-        for (const record of records) for (const name of ['weight', 'height']) {
+        for (const record of records) for (const name of ['weight', 'height', 'length']) {
           const value = record[name];
           // Legacy exports may use numbers, strings or empty values. Objects,
           // arrays and booleans cannot represent a stored measurement value.

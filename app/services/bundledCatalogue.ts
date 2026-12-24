@@ -1,3 +1,4 @@
+import {catalogueIdentity} from './catalogueIdentity';
 import {
   appConfig, articledata, ActivitiesData, basicPagesData, taxonomydata,
   dailyHomeNotificationdata, standardDevData, vaccineData, healthCheckupsData,
@@ -33,12 +34,12 @@ export function getBundledContentResponse(languageCode: string, apiEndpoint: str
 }
 
 /** Replace the complete language catalogue in one transaction, never with another locale. */
-export async function installBundledCatalogue(languageCode: string): Promise<void> {
+export async function installBundledCatalogue(languageCode: string, target?: any): Promise<void> {
   if (!taxonomydata[languageCode]?.[0]?.allData || !Array.isArray(articledata[languageCode])) {
     throw new Error('Selected language has no bundled catalogue');
   }
   const responses = bundledCatalogueResponses(languageCode);
-  if (await replaceApiDataInRealm(responses) !== 'successinsert') {
+  if (await replaceApiDataInRealm(responses, target ? catalogueIdentity({...target, languageCode}) : undefined) !== 'successinsert') {
     throw new Error('Unable to install selected language catalogue');
   }
 }

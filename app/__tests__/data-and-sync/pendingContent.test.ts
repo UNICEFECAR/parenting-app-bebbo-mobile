@@ -4,9 +4,12 @@
  */
 import reducer, {receiveAPIFailure} from '../../redux/sagaMiddleware/sagaSlice';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import {saveContentReplacement, readContentReplacement, clearContentReplacement} from '../../services/contentReplacement';
+import {saveContentReplacement, readContentReplacement, clearContentReplacement, canUseSelectedCatalogue, recoverContentReplacement} from '../../services/contentReplacement';
+jest.mock('i18next', () => ({__esModule: true, default: {changeLanguage: jest.fn(async () => {})}}));
 jest.mock('../../instances', () => ({backupFlavor: 'bebbo', appConfig: {apiConfig: {surveys: 'surveys'}}}));
 let mockSavedReplacement: string | null = null;
+let mockInstalledCatalogue: any = null;
+jest.mock('../../database/dbquery/dataRealmCommon', () => ({dataRealmCommon: {openRealm: jest.fn(async () => ({objects: () => ({filtered: () => mockInstalledCatalogue ? [{key: "__content_catalogue_v1", value: JSON.stringify(mockInstalledCatalogue)}] : []})}))}}));
 jest.mock('@react-native-async-storage/async-storage', () => ({
   getItem: jest.fn(async () => mockSavedReplacement),
   setItem: jest.fn(async (_key: string, value: string) => {mockSavedReplacement = value;}),
@@ -76,7 +79,7 @@ describe('saved replacement country IDs', () => {
     await saveContentReplacement(original);
     expect(JSON.parse(mockSavedReplacement!).target.countryId).toBe(141);
     expect(original.target.countryId).toBe(countryId);
-    expect(await readContentReplacement()).toEqual(intent(141));
+    expect(await readContentReplacement()).toMatchObject(intent(141));
     await clearContentReplacement(original);
     expect(mockSavedReplacement).toBeNull();
   });
@@ -101,7 +104,7 @@ describe('saved replacement country IDs', () => {
   test('a different pending country is retained when an older request completes', async () => {
     await saveContentReplacement(intent('141'));
     await clearContentReplacement(intent(6));
-    expect(await readContentReplacement()).toEqual(intent(141));
+    expect(await readContentReplacement()).toMatchObject(intent(141));
     expect(AsyncStorage.removeItem).not.toHaveBeenCalled();
   });
 
@@ -115,4 +118,50 @@ describe('saved replacement country IDs', () => {
       expect(AsyncStorage.removeItem).not.toHaveBeenCalled();
     },
   );
+});
+
+
+describe('committed catalogue recovery', () => {
+  const target = {countryId: '141', languageCode: 'ro-ro', locale: 'ro'};
+  const intent = {target, requests: [{...request('articles'), replaceContent: true}], fallbackToBundled: true};
+  const {installBundledCatalogue} = require('../../services/bundledCatalogue');
+  beforeEach(() => {mockSavedReplacement = null; mockInstalledCatalogue = null; jest.clearAllMocks();});
+  test('a failed bundle cannot be bypassed by reconfirming its already selected country', async () => {
+    mockInstalledCatalogue = {countryId: 6, languageCode: 'al-sq'};
+    await saveContentReplacement(intent);
+    await expect(canUseSelectedCatalogue(target, {...target, countryId: 141})).resolves.toBe(false);
+  });
+  test('numeric and string IDs identify the same successfully installed catalogue', async () => {
+    mockInstalledCatalogue = {countryId: 141, languageCode: 'ro-ro'};
+    await expect(canUseSelectedCatalogue(target, {...target, countryId: 141})).resolves.toBe(true);
+  });
+  test('existing same-country installations without a marker keep their downloaded content', async () => {
+    await expect(canUseSelectedCatalogue(target, {...target, countryId: 141})).resolves.toBe(true);
+    await saveContentReplacement(intent);
+    await expect(canUseSelectedCatalogue(target, {...target, countryId: 141})).resolves.toBe(false);
+  });
+  test('recovery does not reinstall a matching bundle over later downloaded records', async () => {
+    await saveContentReplacement(intent);
+    mockInstalledCatalogue = {countryId: 141, languageCode: 'ro-ro'};
+    const dispatch = jest.fn();
+    await recoverContentReplacement(dispatch);
+    expect(installBundledCatalogue).not.toHaveBeenCalled();
+    expect(dispatch).toHaveBeenCalledWith(expect.objectContaining({payload: expect.objectContaining({errorArr: intent.requests})}));
+  });
+  test('process exit after Realm commit does not replay the completed transaction', async () => {
+    const saved = await saveContentReplacement(intent);
+    mockInstalledCatalogue = {...target, countryId: 141, operationId: saved.operationId};
+    const dispatch = jest.fn();
+    await recoverContentReplacement(dispatch);
+    expect(installBundledCatalogue).not.toHaveBeenCalled();
+    expect(await readContentReplacement()).toBeNull();
+    expect(dispatch).toHaveBeenCalledWith(expect.objectContaining({payload: expect.objectContaining({errorArr: [], attempted: intent.requests})}));
+  });
+  test('an older attempt cannot clear a newer identical request', async () => {
+    const old = await saveContentReplacement(intent);
+    const newer = await saveContentReplacement(intent);
+    expect(old.operationId).not.toBe(newer.operationId);
+    await clearContentReplacement(old);
+    expect((await readContentReplacement())?.operationId).toBe(newer.operationId);
+  });
 });

@@ -10,6 +10,7 @@ import {
 import {useTranslation} from 'react-i18next';
 import Svg, {G, Path, Rect, Text as SvgText} from 'react-native-svg';
 import {ThemeContext} from 'styled-components/native';
+import {useCommittedRef} from '../customHooks/useCommittedRef';
 import useNetInfoHook from '../customHooks/useNetInfoHook';
 import {
   ArticleSpeech,
@@ -71,7 +72,9 @@ export default function ArticleSpeechPlayer({
   borderColor,
 }: Props) {
   const {t} = useTranslation();
-  const connected = useNetInfoHook().isConnected === true;
+  const network = useNetInfoHook();
+  const connected = network.isConnected === true && network.netValue?.isReachable !== false;
+  const latestConnectivity = useCommittedRef(connected);
   const theme = useContext(ThemeContext);
   const accent = theme?.colors.PRIMARY_COLOR ?? '#2B2F84';
   const text = useMemo(
@@ -80,7 +83,8 @@ export default function ArticleSpeechPlayer({
   );
   const controller = useRef<ArticleSpeech | null>(null);
   const [state, setState] = useState(initialState);
-  const [voice, setVoice] = useState<{language: string; connected: boolean; id?: string}>({language, connected});
+  const [voice, setVoice] = useState<{language: string; networkOnly?: boolean; id?: string}>({language});
+  const latestVoice = useCommittedRef(voice);
   const hasText = Boolean(text);
   useEffect(() => {
     if (!active || !hasText) return;
@@ -88,10 +92,15 @@ export default function ArticleSpeechPlayer({
     let generation = 0;
     const checkVoice = async () => {
       const current = ++generation;
-      let id: string | undefined;
-      try { id = selectArticleVoice(await getArticleVoices(), language, connected)?.identifier; }
+      let selected: ReturnType<typeof selectArticleVoice> = undefined;
+      try {
+        const voices = await getArticleVoices();
+        const previous = voices.find(item => item.identifier === latestVoice.current.id);
+        const previousIsLocal = previous && !(previous as any).requiresNetwork && !/(?:^|[-_])network(?:$|[-_])/i.test(previous.identifier);
+        selected = previousIsLocal && selectArticleVoice([previous], language, connected) || selectArticleVoice(voices, language, connected);
+      }
       catch { /* An unavailable speech engine must not block reading the article. */ }
-      if (mounted && current === generation) setVoice({language, connected, id});
+      if (mounted && current === generation) setVoice({language, id: selected?.identifier, networkOnly: Boolean((selected as any)?.requiresNetwork || /(?:^|[-_])network(?:$|[-_])/i.test(selected?.identifier || ''))});
     };
     void checkVoice();
     const subscription = AppState.addEventListener('change', value => {
@@ -99,12 +108,12 @@ export default function ArticleSpeechPlayer({
       else generation++;
     });
     return () => {mounted = false; subscription.remove();};
-  }, [language, active, hasText, connected]);
-  const voiceId = voice.language === language && voice.connected === connected ? voice.id : undefined;
+  }, [language, active, hasText, connected, latestVoice]);
+  const voiceId = voice.language === language && (connected || !voice.networkOnly) ? voice.id : undefined;
   useEffect(() => {
     setState(initialState);
     if (!active || !text || !voiceId) return;
-    const reader = new ArticleSpeech(text, language, setState, connected);
+    const reader = new ArticleSpeech(text, language, setState, latestConnectivity.current);
     controller.current = reader;
     const subscription = AppState.addEventListener('change', value => {
       if (value !== 'active') reader.pause();
@@ -114,7 +123,7 @@ export default function ArticleSpeechPlayer({
       controller.current = null;
       subscription.remove();
     };
-  }, [text, language, active, voiceId, connected]);
+  }, [text, language, active, voiceId, latestConnectivity]);
   if (!text || !voiceId || state.status === 'error') return null;
 
   const playing = state.status === 'playing';

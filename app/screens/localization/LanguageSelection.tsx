@@ -1,4 +1,4 @@
-import {saveContentReplacement} from '../../services/contentReplacement';
+import {canUseSelectedCatalogue, saveContentReplacement} from '../../services/contentReplacement';
 import {withStringSync} from '../../localization/stringSyncPlan';
 import {apiJsonDataGet} from '../../services/childCRUD';
 import {accessibilityLabel} from '../../components/shared/accessibilityLabels';
@@ -77,7 +77,7 @@ const LanguageSelection = ({ route, navigation }: Props): any => {
   const { t, i18n } = useTranslation();
   const dispatch = useAppDispatch();
   const isVisible = useIsFocused();
-  useAppSelector((state:any)=>state.selectedCountry.languageCode);
+  const languageCode = useAppSelector((state:any)=>state.selectedCountry.languageCode);
 
 
   useIsFocused();
@@ -178,10 +178,10 @@ const LanguageSelection = ({ route, navigation }: Props): any => {
       if (
         userIsOnboarded === true &&
         language?.locale === locale &&
-        (route.params?.country?.CountryID ??
-          route.params?.country?.countryId ??
-          country?.CountryID ??
-          country?.countryId) === countryId
+        await canUseSelectedCatalogue(
+          {...language, countryId: route.params?.country?.CountryID ?? route.params?.country?.countryId ?? country?.CountryID ?? country?.countryId},
+          {countryId, languageCode},
+        )
       ) {
         if (await applyLanguageDirection(language, { screen: "HomeDrawerNavigator" }))
           return;

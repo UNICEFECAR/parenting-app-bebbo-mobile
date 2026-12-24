@@ -8,6 +8,7 @@ beforeEach(() => {
   rows = [{id: 1, title: 'Old content', isarticle_pinned: ''}];
   realm = {
     write: (work: () => void) => work(),
+    delete: jest.fn(),
     objects: () => ({filtered: (query: string) => rows.filter(row => query.includes(String(row.id)))}),
     objectForPrimaryKey: (_schema: string, id: number) => rows.find(row => row.id === id),
     create: (_schema: string, record: any) => {const i = rows.findIndex(row => row.id === record.id); if (i < 0) rows.push({...record}); else rows[i] = {...rows[i], ...record};},
@@ -167,8 +168,12 @@ describe('atomic full content replacement', () => {
  beforeEach(() => {
   groups = {ArticleEntity: [{id: 9001, title: 'Downloaded article', do_not_feature: 0}],
    Activities: [{id: 9002, title: 'Downloaded game'}], ConfigSettings: [{key: 'userName', value: 'Saved caregiver'}]};
-  realm.objects = (name: string) => groups[name] ?? [];
-  realm.delete = (records: any[]) => {for (const name of Object.keys(groups)) if (groups[name] === records) groups[name] = [];};
+  realm.objects = (name: string) => {
+   const values: any = groups[name] ?? [];
+   values.filtered = (_query: string, key: string) => values.filter((row: any) => row.key === key);
+   return values;
+  };
+  realm.delete = (records: any[]) => {for (const name of Object.keys(groups)) groups[name] = groups[name].filter(row => !records.includes(row));};
   realm.objectForPrimaryKey = (name: string, id: number) => groups[name]?.find(row => row.id === id);
   realm.create = (name: string, record: any) => {
    if (record.id === 666) throw new Error('Invalid downloaded record');
@@ -208,4 +213,23 @@ describe('atomic full content replacement', () => {
    expect(groups.ArticleEntity[0].id).toBe(9001);
   } finally {logged.mockRestore();}
  });
+ test.each([false,true])('catalogue identity and rows commit together, including rollback on metadata failure=%s', async fails => {
+  const create = realm.create;
+  realm.create = (name: string, value: any) => {if (fails && value.key === '__content_catalogue_v1') throw new Error('metadata write failed'); return create(name,value);};
+  const logged = jest.spyOn(console,'error').mockImplementation(()=>{});
+  try {
+   const identity = {countryId:141,languageCode:'ro-ro',operationId:'one'};
+   expect(await dataRealmCommon.replaceContent([{schema:ArticleEntitySchema,records:[{id:4}],articleRelation:''}],identity)).toBe(fails?'fail':'success');
+   expect(groups.ArticleEntity.map(row=>row.id)).toEqual(fails?[9001]:[4]);
+   const marker = groups.ConfigSettings.find(row=>row.key==='__content_catalogue_v1');
+   if (fails) expect(marker).toBeUndefined(); else expect(JSON.parse(marker.value)).toEqual(identity);
+  } finally {logged.mockRestore();}
+ });
+ test.each([{}, {weight_for_height:[{id:1}],height_for_age:{}}, {weight_for_height:null,height_for_age:[]}])('malformed growth references leave both collections untouched (%j)', async records => {
+  groups.StandardDevWeightForHeight = [{id:20}]; groups.StandardDevHeightForAge = [{id:30}];
+  const before = JSON.stringify(groups);
+  expect(await dataRealmCommon.createStandardDev(records as any)).toBe('fail');
+  expect(JSON.stringify(groups)).toBe(before);
+ });
+
 });

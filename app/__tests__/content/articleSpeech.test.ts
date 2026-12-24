@@ -18,7 +18,8 @@ jest.mock('react-native-svg', () => {
 });
 
 let mockConnected = true;
-jest.mock('../../customHooks/useNetInfoHook', () => () => ({isConnected: mockConnected}));
+let mockReachable: boolean | null = null;
+jest.mock('../../customHooks/useNetInfoHook', () => () => ({isConnected: mockConnected, netValue: {isReachable: mockReachable}}));
 
 const mockListeners: Record<string, (event: any) => void> = {};
 let mockId = 0;
@@ -64,7 +65,7 @@ afterAll(() => appStateSpy.mockRestore());
 describe('Speech synthesis and controls', () => {
   beforeEach(() => {
     clearArticleVoiceCache();
-    mockConnected = true;
+    mockConnected = true; mockReachable = null;
     jest.replaceProperty(Platform, 'OS', 'android');
     jest.clearAllMocks();
     (Speech.getAvailableVoices as jest.Mock).mockResolvedValue([
@@ -219,7 +220,7 @@ describe('Read-aloud player availability', () => {
   const emit = (appState: AppStateStatus) => {for (const listener of [...listeners]) listener(appState);};
 
   beforeEach(() => {
-    mockConnected = true;
+    mockConnected = true; mockReachable = null;
     jest.replaceProperty(Platform, 'OS', 'android');
     jest.clearAllMocks();
     clearArticleVoiceCache();
@@ -328,7 +329,7 @@ describe('Read-aloud player availability', () => {
     mockConnected = false;
     await act(async () => view!.update(player('uk')));
     expect(visible()).toBe(false);
-    mockConnected = true;
+    mockConnected = true; mockReachable = null;
     await act(async () => view!.update(player('uk')));
     expect(visible()).toBe(true);
   });
@@ -339,6 +340,34 @@ describe('Read-aloud player availability', () => {
     expect(visible()).toBe(true);
     await act(async () => view!.root.findAllByProps({testID: 'article-speech-play'})[0].props.onPress());
     expect(Speech.speak).toHaveBeenCalled();
+  });
+
+  test('installed local playback and progress survive network and reachability changes', async () => {
+    jest.mocked(Speech.getAvailableVoices).mockResolvedValue([
+      {identifier:'english-network',language:'en-US',requiresNetwork:true},
+      {identifier:'device-voice',language:'en-US',requiresNetwork:false},
+    ] as any);
+    await act(async () => {view = TestRenderer.create(player('en', 'A readable article. '.repeat(30)));});
+    await act(async () => view!.root.findByProps({testID:'article-speech-play'}).props.onPress());
+    act(() => mockListeners.onProgress({id: String(mockId), location: 200, length: 8}));
+    const progress = () => view!.root.findByProps({accessibilityRole:'progressbar'}).props.accessibilityValue.now;
+    const before = progress();
+    expect(before).toBeGreaterThan(0);
+    const stops = jest.mocked(Speech.stop).mock.calls.length;
+    mockConnected = false;
+    await act(async () => view!.update(player('en', 'A readable article. '.repeat(30))));
+    expect(progress()).toBe(before);
+    expect(Speech.stop).toHaveBeenCalledTimes(stops);
+    mockConnected = true; mockReachable = false;
+    await act(async () => view!.update(player('en', 'A readable article. '.repeat(30))));
+    expect(progress()).toBe(before);
+    expect(Speech.stop).toHaveBeenCalledTimes(stops);
+  });
+  test('Wi-Fi without internet reachability does not offer a network-only voice', async () => {
+    mockReachable = false;
+    jest.mocked(Speech.getAvailableVoices).mockResolvedValue([{identifier:'uk-network',language:'uk-UA',requiresNetwork:true}] as any);
+    await act(async () => {view = TestRenderer.create(player('uk'));});
+    expect(visible()).toBe(false);
   });
 
 });

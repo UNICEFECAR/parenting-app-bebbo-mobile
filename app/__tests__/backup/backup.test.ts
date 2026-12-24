@@ -692,3 +692,10 @@ test.each([3.5, 0, null, undefined])('accepts measurement-array values (%j) for 
   const source = {...child, measures: [{uuid: 'measurement', weight, height: 40}]};
   expect(validateBackupChildren([source])).toEqual([source]);
 });
+
+
+test.each([[42], {}, true])('invalid historical length is rejected before creating restore recovery (%j)', async length => {
+  const source = {...child, measures: JSON.stringify([{length, weight:3500, didChildGetVaccines:false}])};
+  await expect(backup.restoreChildren([source], [])).rejects.toThrow('invalid measurement values');
+  expect(userData.openRealm).not.toHaveBeenCalled();
+});

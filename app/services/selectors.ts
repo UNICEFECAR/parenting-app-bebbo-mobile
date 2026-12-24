@@ -318,7 +318,8 @@ export const selectChildGenders = createSelector(
   (data) => {
     if (data && data !== "") {
       try {
-        return memoizedJsonParse(data)?.child_gender ?? [];
+        const genders = memoizedJsonParse(data)?.child_gender;
+        return Array.isArray(genders) ? genders : [];
       } catch (e) {
         console.warn("Invalid taxonomy JSON (child_gender):", e);
       }

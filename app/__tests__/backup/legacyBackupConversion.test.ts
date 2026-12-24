@@ -77,3 +77,14 @@ test.each([
 test.each([true, {}, [], NaN, Infinity])('rejects invalid measurement values during conversion (%j)', async weight => {
   await expect(getChild({...child, measures: [{uuid: 'bad', weight, height: '40'}]}, [])).rejects.toThrow('invalid measurement values');
 });
+
+
+test.each([[3.5, 40, '3.5', '40'], [null, null, '', ''], [0, 0, '0', '0']])(
+  'legacy JSON without length normalises measurements without applying grams conversion', async (weight, height, expectedWeight, expectedHeight) => {
+    const restored = await getChild({...child, measures: JSON.stringify([{uuid:'old', weight, height, didChildGetVaccines:false}])}, []);
+    expect(restored.measures[0]).toMatchObject({weight: expectedWeight, height: expectedHeight});
+  },
+);
+test.each([[42], {}, true])('malformed legacy length is rejected rather than coerced (%j)', async length => {
+  await expect(getChild({...child, measures: JSON.stringify([{length, weight: 3500, didChildGetVaccines:false}])}, [])).rejects.toThrow('invalid measurement values');
+});

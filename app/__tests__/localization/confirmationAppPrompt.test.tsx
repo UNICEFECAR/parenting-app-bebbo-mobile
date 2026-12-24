@@ -1,3 +1,4 @@
+import {canUseSelectedCatalogue} from '../../services/contentReplacement';
 import React from 'react';
 import TestRenderer, {act} from 'react-test-renderer';
 import {Alert, Linking, Modal, Platform, ScrollView} from 'react-native';
@@ -9,16 +10,17 @@ import {checkCountryAppAvailability} from '../../services/checkCountryAppAvailab
 const mockLanguage = {locale: 'en', languageCode: 'en', displayName: 'English'};
 const mockCountries = [{CountryID: 999, name: 'Rest of the world', languages: [mockLanguage]}];
 const mockNavigation = {navigate: jest.fn(), reset: jest.fn(), dispatch: jest.fn(), canGoBack: jest.fn()};
+let mockOnboarded = false;
 const mockChangeLanguage = jest.fn(async () => {});
 jest.mock('../../../App', () => ({
   useAppDispatch: () => jest.fn(),
-  useAppSelector: (selector: any) => selector({selectedCountry: {countryId: 999, locale: 'en', languageCode: 'en'}, utilsData: {userIsOnboarded: false}}),
+  useAppSelector: (selector: any) => selector({selectedCountry: {countryId: 999, locale: 'en', languageCode: 'en'}, utilsData: {userIsOnboarded: mockOnboarded}}),
 }));
 jest.mock('../../services/selectors', () => ({selectAllCountries: () => mockCountries}));
 jest.mock('../../redux/reducers/localizationSlice', () => ({onLocalizationSelect: jest.fn(), setSponsorStore: jest.fn()}));
 jest.mock('../../redux/reducers/utilsSlice', () => ({setInfoModalOpened: jest.fn()}));
 jest.mock('../../instances', () => ({
-  appConfig: {restOfTheWorldCountryId: 999, apiConfig: {}},
+  appConfig: {restOfTheWorldCountryId: 999, apiConfig: {articles:"articles",strings:"strings"}, allApisObject: () => []},
   localization: [{languages: [{locale: 'en'}, {locale: 'ru'}]}],
 }));
 jest.mock('@react-navigation/native', () => ({
@@ -29,8 +31,8 @@ jest.mock('react-i18next', () => ({useTranslation: () => ({
   i18n: {changeLanguage: mockChangeLanguage, getFixedT: () => (key: string) => key},
 })}));
 jest.mock('../../customHooks/useNetInfoHook', () => () => ({isConnected: true}));
-jest.mock('../../services/contentReplacement', () => ({saveContentReplacement: jest.fn()}));
-jest.mock('../../services/childCRUD', () => ({apiJsonDataGet: jest.fn()}));
+jest.mock('../../services/contentReplacement', () => ({saveContentReplacement: jest.fn(), canUseSelectedCatalogue: jest.fn()}));
+jest.mock('../../services/childCRUD', () => ({apiJsonDataGet: jest.fn(() => [])}));
 jest.mock('../../services/checkCountryAppAvailability', () => ({checkCountryAppAvailability: jest.fn()}));
 jest.mock('../../localization/layoutDirection', () => ({applyLanguageDirection: jest.fn(async () => false)}));
 jest.mock('../../services/firebaseAnalytics', () => ({setUserProperties: jest.fn()}));
@@ -48,6 +50,7 @@ async function press(id: string) {
 beforeEach(async () => {
   (globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
   jest.clearAllMocks();
+  mockOnboarded = false;
   jest.spyOn(require('react-native'), 'useWindowDimensions').mockReturnValue({width: 400, height: 800, scale: 1, fontScale: 1});
   jest.spyOn(Alert, 'alert').mockImplementation(() => {});
   jest.mocked(checkCountryAppAvailability).mockResolvedValue(update);
@@ -116,4 +119,21 @@ test('short viewports scroll the same layout without compact styling', () => {
   expect(view.root.findByType(styles.OnboardingConfirmationHead).props.style).toBeUndefined();
   expect(view.root.findByType(styles.LocalizationRow).props.style).toBeUndefined();
   expect(view.root.findAllByType(styles.LocalizationAction)).toHaveLength(1);
+});
+
+
+test.each([true,false])('reconfirmation returns Home only when the selected catalogue is installed=%s', async installed => {
+  mockOnboarded = true;
+  jest.mocked(canUseSelectedCatalogue).mockResolvedValue(installed);
+  jest.mocked(checkCountryAppAvailability).mockResolvedValue(null);
+  await act(async () => view.update(<ThemeProvider theme={appTheme}><Confirmation route={{}} navigation={mockNavigation as any} /></ThemeProvider>));
+  await press('localization-confirm');
+  const buttons = jest.mocked(Alert.alert).mock.calls.at(-1)![2]!;
+  await act(async () => {await buttons[0].onPress!();});
+  expect(canUseSelectedCatalogue).toHaveBeenCalled();
+  if (installed) expect(mockNavigation.reset).toHaveBeenCalledWith({index:0,routes:[{name:'HomeDrawerNavigator'}]});
+  else {
+    expect(mockNavigation.reset).not.toHaveBeenCalled();
+    expect(mockNavigation.navigate).toHaveBeenCalledWith('LoadingScreen',expect.objectContaining({prevPage:'CountryLangChange'}));
+  }
 });

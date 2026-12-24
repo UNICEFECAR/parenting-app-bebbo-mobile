@@ -1,3 +1,4 @@
+import {canUseSelectedCatalogue, saveContentReplacement, readContentReplacement, resetContentCursors} from '../../services/contentReplacement';
 import {getBundledContentResponse, installBundledCatalogue} from '../../services/bundledCatalogue';
 import {remoteStrings} from '../../localization/stringResources';
 import {runSaga} from 'redux-saga';
@@ -22,7 +23,7 @@ jest.mock('../../services/commonApiService', () => ({
 }));
 jest.mock('../../services/contentReplacement', () => ({
   readContentReplacement: jest.fn(async () => null), saveContentReplacement: jest.fn(),
-  clearContentReplacement: jest.fn(), resetContentCursors: jest.fn(),
+  clearContentReplacement: jest.fn(), resetContentCursors: jest.fn(), canUseSelectedCatalogue: jest.fn(async () => false),
 }));
 jest.mock('../../services/bundledCatalogue', () => ({installBundledCatalogue: jest.fn(), getBundledContentResponse: jest.fn()}));
 jest.mock('../../services/Utils', () => ({addApiDataInRealm: jest.fn(), replaceApiDataInRealm: jest.fn()}));
@@ -35,7 +36,7 @@ const request = {apiEndpoint: 'articles', method: 'get', postdata: {}, saveinDB:
 const response = {apiEndpoint: 'articles', status: 200, data: {status: 200, datetime: 'new-cursor', data: [{id: 1}]}};
 let actions: any[];
 function start(options: any = {}) {
-  return runSaga({getState: () => ({selectedCountry: {locale: 'ALsq', languageCode: 'al-sq'}, failedOnloadApiObjReducer: {errorObj: options.queued || []}}), dispatch: action => {actions.push(action);}}, onFetchAPI, {
+  return runSaga({getState: () => ({selectedCountry: {locale: 'ALsq', languageCode: 'al-sq', countryId: 6}, failedOnloadApiObjReducer: {errorObj: options.queued || []}}), dispatch: action => {actions.push(action);}}, onFetchAPI, {
     payload: [request], prevPage: 'ImportScreen', dispatch: jest.fn(), netInfoIsConnected: true, ...options,
   });
 }
@@ -471,4 +472,61 @@ test('204 fallback reads only the selected language bundle and supports empty FA
   expect(readBundle('uk', 'faqs').data.data).toEqual([]);
   expect(readBundle('without-faqs', 'faqs').data.data).toEqual([]);
   expect(readBundle('al-sq', 'unknown-api')).toBeUndefined();
+});
+
+
+test('Home merges eager taxonomy twins into the outstanding replacement transaction', async () => {
+  const taxonomy = {...request, apiEndpoint:'taxonomies'};
+  const vaccine = {...request, apiEndpoint:'vaccinations', replaceContent:true};
+  const fullTaxonomy = {...taxonomy, replaceContent:true};
+  jest.mocked(commonApiService).mockImplementation(async endpoint => endpoint === 'vaccinations'
+    ? {apiEndpoint:endpoint,status:503} as any : {...response,apiEndpoint:endpoint} as any);
+  await start({prevPage:'Home',payload:[fullTaxonomy,vaccine,taxonomy],queued:[taxonomy,fullTaxonomy,vaccine]}).toPromise();
+  expect(jest.mocked(commonApiService).mock.calls.filter(([endpoint])=>endpoint==='taxonomies')).toHaveLength(1);
+  expect(addApiDataInRealm).not.toHaveBeenCalled();
+  expect(replaceApiDataInRealm).not.toHaveBeenCalled();
+});
+
+test('a first Download all supersedes an earlier queued archive only after the covering transaction commits', async () => {
+  const full = ['articles','activities','faqs','video-articles'].map(apiEndpoint=>({...request,apiEndpoint}));
+  const archive = {...request,apiEndpoint:'archive',postdata:{datetime:'old'}};
+  jest.mocked(commonApiService).mockImplementation(async endpoint=>({...response,apiEndpoint:endpoint} as any));
+  await start({prevPage:'DownloadAllData',payload:full,queued:[archive],replaceContent:true}).toPromise();
+  expect(jest.mocked(commonApiService).mock.calls.some(([endpoint])=>endpoint==='archive')).toBe(false);
+  expect(actions.some(action=>action.type==='failure'&&action.payload.attempted?.some((item:any)=>item.apiEndpoint==='archive'))).toBe(true);
+});
+
+test('deferred archive work survives a failed Home replacement in its durable intent', async () => {
+  const full = ['articles','activities','faqs','video-articles'].map(apiEndpoint=>({...request,apiEndpoint,replaceContent:true}));
+  const archive = {...request,apiEndpoint:'archive',postdata:{datetime:'old'}};
+  jest.mocked(commonApiService).mockResolvedValue({...response,status:503} as any);
+  await start({prevPage:'Home',payload:full,queued:[...full,archive]}).toPromise();
+  expect(saveContentReplacement).toHaveBeenCalledWith(expect.objectContaining({requests:expect.arrayContaining([archive])}));
+  expect(actions.filter(action=>action.type==='failure').at(-1).payload.errorArr).toContainEqual(archive);
+});
+
+test('Download update resumes a saved replacement and commits its completion identity with the content', async () => {
+  jest.mocked(commonApiService).mockImplementation(async endpoint => ({...response, apiEndpoint: endpoint} as any));
+  const full = {...request,replaceContent:true};
+  jest.mocked(readContentReplacement).mockResolvedValueOnce({target:{countryId:6,languageCode:'al-sq',locale:'ALsq'},requests:[full],operationId:'saved-operation'});
+  jest.mocked(saveContentReplacement).mockImplementationOnce(async intent=>({...intent,operationId:'saved-operation'}));
+  await start({prevPage:'DownloadUpdate',payload:[request]}).toPromise();
+  expect(addApiDataInRealm).not.toHaveBeenCalled();
+  expect(replaceApiDataInRealm).toHaveBeenCalledWith([response],{countryId:6,languageCode:'al-sq',operationId:'saved-operation'});
+});
+
+test('successful country changes reset all old cursors before new response timestamps are applied', async () => {
+  jest.mocked(commonApiService).mockResolvedValue({apiEndpoint:'articles',status:204} as any);
+  await start({prevPage:'CountryLangChange',replaceContent:true}).toPromise();
+  expect(resetContentCursors).toHaveBeenCalledTimes(1);
+  expect(jest.mocked(resetContentCursors).mock.invocationCallOrder[0]).toBeLessThan(jest.mocked(updateIncrementalSyncDT).mock.invocationCallOrder[0]);
+});
+
+
+test('a failed retry keeps an already matching catalogue rather than reinstalling its starter bundle', async () => {
+  jest.mocked(canUseSelectedCatalogue).mockResolvedValueOnce(true);
+  jest.mocked(commonApiService).mockResolvedValue({...response,status:503} as any);
+  await start({prevPage:'CountryLangChange',replaceContent:true}).toPromise();
+  expect(installBundledCatalogue).not.toHaveBeenCalled();
+  expect(actions.filter(action=>action.type==='failure').at(-1).payload.errorArr).toContainEqual({...request,replaceContent:true});
 });

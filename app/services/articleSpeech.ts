@@ -58,7 +58,8 @@ export function selectArticleVoice(
     },
   );
   // Prefer installed local voices, including while a connection is available.
-  const local = matching.filter(v =>
+  const installedLocal = matching.filter(v => (v as VoiceProps & {requiresNetwork?: boolean}).requiresNetwork === false);
+  const local = installedLocal.length ? installedLocal : matching.filter(v =>
     /(?:^|[-_])local(?:$|[-_])/i.test(v.identifier),
   );
   const preferred = local.length ? local : matching;
