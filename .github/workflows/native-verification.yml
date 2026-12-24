@@ -135,7 +135,7 @@ jobs:
       - name: Resolve pinned CocoaPods tooling
         if: inputs.platform == 'ios'
         working-directory: ios
-        run: bundle exec pod install --deployment
+        run: python3 ../scripts/run-gradle-with-retry.py bundle exec pod install --deployment
       - name: Compile unsigned iOS archive
         if: inputs.platform == 'ios'
         run: |
