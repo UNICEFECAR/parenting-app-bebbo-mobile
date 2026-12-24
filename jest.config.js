@@ -9,7 +9,7 @@ const application = {
     '<rootDir>/app/instances/.*/assets/images/package.json',
   ],
   transformIgnorePatterns: [
-    'node_modules/(?!((jest-)?react-native|@react-native(-community)?|@react-navigation|@react-native-firebase|nanoid)/)',
+    'node_modules/(?!((jest-)?react-native|@react-native(-community)?|@react-navigation|@react-native-firebase|nanoid|domutils|domhandler|dom-serializer|domelementtype|entities)/)',
   ],
 };
 

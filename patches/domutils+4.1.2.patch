@@ -1,0 +1,24 @@
+diff --git a/node_modules/domutils/dist/index.d.ts b/node_modules/domutils/dist/index.d.ts
+index c55fb09..256ba85 100644
+--- a/node_modules/domutils/dist/index.d.ts
++++ b/node_modules/domutils/dist/index.d.ts
+@@ -5,4 +5,6 @@ export * from "./manipulation.js";
+ export * from "./querying.js";
+ export * from "./stringify.js";
+ export * from "./traversal.js";
++// Preserve the domutils 2/3 adapter API used by css-select and cheerio-select.
++export { isTag, isCDATA, isComment, isDocument, isText, hasChildren } from "domhandler";
+ //# sourceMappingURL=index.d.ts.map
+\ No newline at end of file
+diff --git a/node_modules/domutils/dist/index.js b/node_modules/domutils/dist/index.js
+index 6ad123e..7847f10 100644
+--- a/node_modules/domutils/dist/index.js
++++ b/node_modules/domutils/dist/index.js
+@@ -5,4 +5,6 @@ export * from "./manipulation.js";
+ export * from "./querying.js";
+ export * from "./stringify.js";
+ export * from "./traversal.js";
++// Preserve the domutils 2/3 adapter API used by css-select and cheerio-select.
++export { isTag, isCDATA, isComment, isDocument, isText, hasChildren } from "domhandler";
+ //# sourceMappingURL=index.js.map
+\ No newline at end of file
