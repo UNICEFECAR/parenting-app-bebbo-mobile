@@ -53,3 +53,21 @@ test.each(['bebbo', 'bebboDev', 'babuni', 'foleja', 'bebboPacific', 'merhabaBebe
   expect(()=>validateGrowthReferenceContent(data,reference)).toThrow('Incomplete growth reference guidance');
   expect(()=>validateGrowthReferenceContent({weight_for_height:[],height_for_age:[]},reference)).toThrow('Missing growth reference collections');
  });
+
+test.each([
+  [[{id:59, unique_name:'both'}]],
+  [[{id:'0', unique_name:'boy'}, {id:'0', unique_name:'girl'}]],
+  [[{id:40, unique_name:'boy'}, {id:40, unique_name:'girl'}]],
+])('rejects unusable selectable gender options before replacement (%j)', child_gender => {
+  expect(()=>normaliseTaxonomyContent({child_gender},true,['boy','girl'])).toThrow('Invalid selectable child gender');
+});
+test.each(['bebbo','bebboDev','babuni','foleja','bebboPacific','merhabaBebek','reraiUmntwana','wawamor'])(
+  'required selectable genders accept every existing language pack in %s', flavour => {
+    const {taxonomydata}=require(`../../instances/${flavour}/assets/offlinecontent/taxonomies`);
+    for(const rows of Object.values(taxonomydata) as any[])for(const row of rows){
+      const genders=row.allData.child_gender || [];
+      const names=genders.map((g:any)=>g.unique_name);
+      expect(normaliseTaxonomyContent(row.allData,Boolean(genders.length),names)).toEqual(row.allData);
+    }
+  },
+);

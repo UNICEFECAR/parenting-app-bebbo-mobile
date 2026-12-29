@@ -1,3 +1,4 @@
+import {validateBackupMeasurementValue} from './backupFormat';
 import {normaliseTaxonomyContent, validateGrowthReferenceContent} from './taxonomyRecovery';
 import type {CatalogueIdentity} from './catalogueIdentity';
 import {diagnosticError} from './diagnostics';
@@ -87,7 +88,10 @@ function prepareApiData(response: any) {
     insertData = response.payload.data.data;
     EntitySchema = BasicPagesSchema;
   } else if (response.payload.apiEndpoint == appConfig.apiConfig.taxonomies) {
-    const allData = normaliseTaxonomyContent(response.payload.data.data, Boolean(taxonomydata?.[response.payload.data.langcode]?.[0]?.allData?.child_gender?.length));
+    const bundledGenders = taxonomydata?.[response.payload.data.langcode]?.[0]?.allData?.child_gender || [];
+    const requiredGenderNames = bundledGenders.filter((item: any) => item.unique_name !== appConfig.childGenderUniqueName?.bothChildGender)
+      .map((item: any) => item.unique_name).filter((name: any) => typeof name === 'string' && name.length > 0);
+    const allData = normaliseTaxonomyContent(response.payload.data.data, Boolean(bundledGenders.length), requiredGenderNames);
     insertData.push({
       langCode: response.payload.data.langcode,
       allData: JSON.stringify(allData),
@@ -509,6 +513,7 @@ const formatImportedMeasures = async (source: any): Promise<any> => {
   const measures = legacy ? JSON.parse(source || "[]") : source;
   if (!Array.isArray(measures)) throw new Error("Backup contains invalid nested records");
   const normaliseValue = (value: unknown): string => {
+    validateBackupMeasurementValue(value);
     if (value == null) return "";
     if (typeof value === "string") return value;
     if (typeof value === "number" && Number.isFinite(value)) return String(value);
@@ -517,9 +522,6 @@ const formatImportedMeasures = async (source: any): Promise<any> => {
   const legacyNumber = (value: unknown): number => {
     const text = normaliseValue(value).trim();
     if (!text) return NaN;
-    if (!/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?$/i.test(text) || !Number.isFinite(Number(text))) {
-      throw new Error("Backup contains invalid measurement values");
-    }
     return Number(text);
   };
   return measures.map((sourceMeasure: any) => {
@@ -562,8 +564,8 @@ const callAsyncOperationdatetime = async (rem: any): Promise<any> => {
 const formatImportedReminders = async (reminders: any): Promise<any> => {
   console.log("remideer length is", reminders.length);
   if (reminders.length == 0) {
-    // in old app reminders were string, new app has reminders array
-    return reminders;
+    // Both historical empty strings and current empty arrays mean no alarms.
+    return [];
   } else {
     if (typeof reminders === "object" && reminders !== null) {
       //import from new app's exported files
@@ -578,7 +580,11 @@ const formatImportedReminders = async (reminders: any): Promise<any> => {
     } else {
       //import from old app's exported files
       const importedReminders = JSON.parse(reminders);
-      importedReminders.forEach((reminder: any) => {
+      const results = await Promise.all(importedReminders.map(async (reminder: any) => {
+        // JSON framing alone does not establish which reminder fields were used.
+        if (!("date" in reminder) && !("time" in reminder)) {
+          return callAsyncOperationdatetime(reminder);
+        }
         const reminderUUID = reminder.uuid;
         reminder.reminderDate = Number(reminder.date);
         reminder.reminderTime = Number(reminder.time);
@@ -588,8 +594,9 @@ const formatImportedReminders = async (reminders: any): Promise<any> => {
         reminder.uuid = reminderUUID;
         delete reminder.date;
         delete reminder.time;
-      });
-      return importedReminders;
+        return reminder;
+      }));
+      return results;
     }
   }
 };

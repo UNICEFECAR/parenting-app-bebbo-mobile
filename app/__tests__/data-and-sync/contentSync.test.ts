@@ -7,7 +7,7 @@ import commonApiService, {onHomeapiSuccess, onHomeSurveyapiSuccess, onSponsorApi
 import {addApiDataInRealm, replaceApiDataInRealm} from '../../services/Utils';
 
 jest.mock('../../instances', () => ({
-  appConfig: {apiConfig: {strings: 'strings', checkUpdate: 'check-update', faqs: 'faqs', articles: 'articles', activities: 'activities', videoArticles: 'video-articles', archive: 'archive'}},
+  appConfig: {apiConfig: {countryGroups: 'country-groups', strings: 'strings', checkUpdate: 'check-update', faqs: 'faqs', articles: 'articles', activities: 'activities', videoArticles: 'video-articles', archive: 'archive'}},
   articledata: {'al-sq': [{id: 331}]}, FaqsData: {'al-sq': [{id: 17}], uk: []},
   ActivitiesData: {}, basicPagesData: {}, taxonomydata: {}, dailyHomeNotificationdata: {},
   standardDevData: {}, vaccineData: {}, healthCheckupsData: {}, ChildDevelopmentData: {},
@@ -546,3 +546,31 @@ test('a failed retry keeps an already matching catalogue rather than reinstallin
   await start({prevPage:'CountryLangChange',replaceContent:true}).toPromise();
   expect(events).toEqual(['refresh','persist-and-clear']);
  });
+
+test.each([false, true])('an explicit wrong language cannot enter incremental or replacement content (replacement: %s)', async replaceContent => {
+  jest.mocked(commonApiService).mockResolvedValue({apiEndpoint:'vaccinations', status:200,
+    data:{status:200, langcode:'ro-ro', data:[{id:1}]}} as any);
+  const payload = [{...request, apiEndpoint:'vaccinations', replaceContent}];
+  await start({payload, prevPage:'PeriodicSync', navigation:{reset:jest.fn()}}).toPromise();
+  expect(retryAlert).toHaveBeenCalledTimes(1);
+  expect(addApiDataInRealm).not.toHaveBeenCalled();
+  expect(replaceApiDataInRealm).not.toHaveBeenCalled();
+  expect(actions.find(action=>action.type==='success').payload).toEqual([]);
+});
+test.each(['al-sq', undefined])('matching or omitted language metadata retains the normal save flow (%s)', async langcode => {
+  jest.mocked(commonApiService).mockResolvedValue({...response,data:{...response.data,langcode}} as any);
+  await start().toPromise();
+  expect(addApiDataInRealm).toHaveBeenCalledTimes(1);
+  expect(actions.find(action=>action.type==='failure').payload.errorArr).toEqual([]);
+});
+test('global country responses are not restricted to the selected content language', async () => {
+  jest.mocked(commonApiService).mockResolvedValue({...response,apiEndpoint:'country-groups',data:{...response.data,langcode:'en'}} as any);
+  await start({payload:[{...request,apiEndpoint:'country-groups'}]}).toPromise();
+  expect(addApiDataInRealm).toHaveBeenCalledTimes(1);
+});
+test.each([204, 200])('204 remains accepted despite irrelevant language metadata (HTTP %s)', async status => {
+  jest.mocked(commonApiService).mockResolvedValue({apiEndpoint:'articles',status,data:{status:204,langcode:'other'}} as any);
+  await start({prevPage:'PeriodicSync'}).toPromise();
+  expect(retryAlert).not.toHaveBeenCalled();
+  expect(actions.find(action=>action.type==='failure').payload.errorArr).toEqual([]);
+});

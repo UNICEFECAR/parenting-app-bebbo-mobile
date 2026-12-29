@@ -8,7 +8,7 @@ import {installBackupRuntime} from '../../services/backupRuntime';
 import {userRealmCommon} from '../../database/dbquery/userRealmCommon';
 import {dataRealmCommon} from '../../database/dbquery/dataRealmCommon';
 import LocalNotifications from '../../services/LocalNotifications';
-const profile=(id:string)=>({uuid:id,birthDate:'2024-01-01',createdAt:'2024-01-01',updatedAt:'2024-01-01',photoUri:'',measures:[],reminders:[],favoriteadvices:[],favoritegames:[]});
+const profile=(id:string)=>({uuid:id,childName:'Synthetic',gender:40,autoChild:'false',birthDate:'2024-01-01',createdAt:'2024-01-01',updatedAt:'2024-01-01',photoUri:'',measures:[],reminders:[],favoriteadvices:[],favoritegames:[]});
 const oldFlags={growthEnabled:true,developmentEnabled:false,vchcEnabled:true}, newFlags={growthEnabled:false,developmentEnabled:true,vchcEnabled:false};
 let children:any[],settings:any[],failInsert=false,failSettings=false,failFlags=false,runtime:any,release:()=>void;
 const journal=()=>settings.find(x=>x.key==='__backup_restore_v1');
@@ -146,3 +146,21 @@ test('startup reminder regeneration failure also stays outside backup recovery w
   await commitPortableRestore([{...profile('one'),measures:[measure]}],{},newFlags);
   expect(children[0].measures).toEqual([measure]);
  });
+
+test.each(['reminderTime','reminderDate','reminderType','uuid'])('unusable reminder missing %s does not block profiles or discard valid reminders',async key=>{
+  const valid={uuid:'valid',reminderType:'healthCheckup',reminderDate:123,reminderTime:456,reminderDateDefined:123,reminderTimeDefined:456};
+  const invalid:any={...valid,uuid:'invalid'};delete invalid[key];
+  const input={...profile('one'),reminders:[valid,invalid]};
+  await commitPortableRestore([input],{},newFlags);
+  expect(children[0].reminders).toEqual([valid]);expect(input.reminders).toHaveLength(2);
+  expect(journal()).toBeUndefined();expect(runtime.regenerateReminders).toHaveBeenCalled();
+});
+test('empty-string reminders restore as an empty list',async()=>{
+  await commitPortableRestore([{...profile('one'),reminders:''}],{},newFlags);
+  expect(children[0].reminders).toEqual([]);expect(journal()).toBeUndefined();
+});
+test.each(['createdAt','updatedAt','childName','gender','autoChild'])('missing required child property %s is rejected before the journal',async key=>{
+  const input:any=profile('one');delete input[key];
+  await expect(commitPortableRestore([input],{},newFlags)).rejects.toThrow('invalid child data');
+  expect(children[0].uuid).toBe('old');expect(journal()).toBeUndefined();
+});

@@ -19,7 +19,8 @@ function* apiCall(data: ApiJsonArray, dispatch: any, errors: ApiJsonArray[], ver
     const isStrings = data.apiEndpoint === appConfig.apiConfig.strings;
     // Capture the requested language before downloading; late responses must
     // never overwrite another locale if the user changes language meanwhile.
-    const language = isStrings ? yield select(state => state.selectedCountry) : undefined;
+    const localized = isStrings || data.saveinDB && data.apiEndpoint !== appConfig.apiConfig.countryGroups;
+    const language = localized ? yield select(state => state.selectedCountry) : undefined;
     const response = yield call(commonApiService, data.apiEndpoint, data.method, data.postdata);
     if (versionCheck) versionCheck.contentReceived = true;
     // Use one representation throughout validation, staging and completion.
@@ -45,6 +46,10 @@ function* apiCall(data: ApiJsonArray, dispatch: any, errors: ApiJsonArray[], ver
         httpStatus: response?.status, contentStatus: response?.data?.status});
       errors.push(data);
       return null;
+    }
+    // An omitted language tag is supported; an explicit contradictory tag is not.
+    if (language?.languageCode && response.data?.langcode != null && response.data.langcode !== language.languageCode) {
+      throw new Error('Content response language does not match its request');
     }
     if (isStrings) {
       stage = 'persistence';

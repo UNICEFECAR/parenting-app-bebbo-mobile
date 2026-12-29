@@ -13,7 +13,7 @@ export async function recoverTaxonomySnapshot(
 }
 
 /** Drupal may encode sparse term lists as numeric-keyed objects. */
-export function normaliseTaxonomyContent(value: unknown, requireChildGenders = false): Record<string, any> {
+export function normaliseTaxonomyContent(value: unknown, requireChildGenders = false, requiredGenderNames: string[] = []): Record<string, any> {
   if (!value || typeof value !== 'object' || Array.isArray(value)) throw new Error('Invalid taxonomy content');
   const data = {...value} as Record<string, any>;
   const groups = ['activity_category', 'category', 'chatbot_category', 'chatbot_child_age', 'chatbot_subcategory',
@@ -35,6 +35,13 @@ export function normaliseTaxonomyContent(value: unknown, requireChildGenders = f
     }) : records;
   }
   if (requireChildGenders && !data.child_gender?.length) throw new Error('Missing child gender options');
+  if (requireChildGenders) {
+    const genders = data.child_gender;
+    if (genders.some((item: any) => item.id <= 0) || new Set(genders.map((item: any) => item.id)).size !== genders.length ||
+      requiredGenderNames.some(name => genders.filter((item: any) => item.unique_name === name).length !== 1)) {
+      throw new Error('Invalid selectable child gender options');
+    }
+  }
   return data;
 }
 

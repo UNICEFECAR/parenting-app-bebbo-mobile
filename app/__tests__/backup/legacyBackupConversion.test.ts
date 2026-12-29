@@ -12,7 +12,7 @@ jest.mock('@app-types/types',()=>({CHILDREN_PATH:'/children/'}));
 import {getChild} from '../../services/Utils';
 import {validateBackupChildren} from '../../services/backupFormat';
 import {isFutureDate} from '../../services/childCRUD';
-const child={uuid:'one',childName:'Synthetic',gender:40,birthDate:'2024-01-01T00:00:00Z',reminders:[],favoriteadvices:[],favoritegames:[]};
+const child={uuid:'one',childName:'Synthetic',gender:40,birthDate:'2024-01-01T00:00:00Z',createdAt:'2024-01-01T00:00:00Z',updatedAt:'2024-01-01T00:00:00Z',reminders:[],favoriteadvices:[],favoritegames:[]};
 test.each([
   ['', '', '', ''],
   [null, null, '', ''],
@@ -72,14 +72,18 @@ test.each([[706,40], ['711',41], ['boy',40], [41,41], [0,0]])('maps known source
 
 
 test.each([
-  [3.5, 40, '3.5', '40'],
-  [0, 0, '0', '0'],
-  [null, undefined, '', ''],
-])('normalises array measurement values without changing units or the source backup', async (weight, height, expectedWeight, expectedHeight) => {
+  [false, 3.5, 40, '3.5', '40'],
+  [false, 0, 0, '0', '0'],
+  [false, null, undefined, '', ''],
+  [true, 3.5, 40, '3.5', '40'],
+  [true, 0, 0, '0', '0'],
+  [true, null, null, '', ''],
+])('normalises measurement values without changing units or source data (JSON: %s, %s/%s)', async (json, weight, height, expectedWeight, expectedHeight) => {
   const measure = Object.freeze({uuid: 'current', weight, height, doctorComment: 'Keep this'});
   const measures = Object.freeze([measure]);
-  const restored = await getChild({...child, measures}, []);
-  expect(restored.measures[0]).toEqual({...measure, weight: expectedWeight, height: expectedHeight});
+  const restored = await getChild({...child, measures: json ? JSON.stringify(measures) : measures}, []);
+  expect(restored.measures[0]).toMatchObject({weight: expectedWeight, height: expectedHeight, doctorComment: 'Keep this'});
+  if (!json) expect(restored.measures[0]).toEqual({...measure, weight: expectedWeight, height: expectedHeight});
   expect(restored.measures[0]).not.toBe(measure);
   expect(measure.weight).toBe(weight);
   expect(measure.height).toBe(height);
@@ -90,12 +94,6 @@ test.each([true, {}, [], NaN, Infinity])('rejects invalid measurement values dur
 });
 
 
-test.each([[3.5, 40, '3.5', '40'], [null, null, '', ''], [0, 0, '0', '0']])(
-  'legacy JSON without length normalises measurements without applying grams conversion', async (weight, height, expectedWeight, expectedHeight) => {
-    const restored = await getChild({...child, measures: JSON.stringify([{uuid:'old', weight, height, didChildGetVaccines:false}])}, []);
-    expect(restored.measures[0]).toMatchObject({weight: expectedWeight, height: expectedHeight});
-  },
-);
 test.each([[42], {}, true])('malformed legacy length is rejected rather than coerced (%j)', async length => {
   await expect(getChild({...child, measures: JSON.stringify([{length, weight: 3500, didChildGetVaccines:false}])}, [])).rejects.toThrow('invalid measurement values');
 });
@@ -103,3 +101,26 @@ test.each([[42], {}, true])('malformed legacy length is rejected rather than coe
  test.each([['4O','3500'],['40,5','3500'],['40','3500xx']])('malformed legacy measurement %s/%s is rejected without prefix conversion',async(length,weight)=>{
   await expect(getChild({...child,measures:JSON.stringify([{length,weight,didChildGetVaccines:false,measurementPlace:'doctor'}])},[])).rejects.toThrow('invalid measurement values');
  });
+
+test.each([true,false])('rejects malformed nonlegacy-unit values in either measurement representation (JSON: %s)', async json => {
+  for(const [weight,height] of [['3.5xx','40'],['3.5','4O'],['3.5','40,5']]){
+    const measures=[{uuid:'m',weight,height,isChildMeasured:true,didChildGetVaccines:false,measurementPlace:0}];
+    await expect(getChild({...child,measures:json?JSON.stringify(measures):measures},[])).rejects.toThrow('invalid measurement values');
+  }
+});
+test('historical empty-string reminders become an empty list',async()=>{
+  expect((await getChild({...child,measures:[],reminders:''},[])).reminders).toEqual([]);
+});
+
+const validAlarm = {uuid:'alarm',reminderType:'healthCheckup',
+  reminderDate:1700000000000,reminderTime:1700000060000,
+  reminderDateDefined:1700000000000,reminderTimeDefined:1700000000000};
+test.each([
+  {format:'historical JSON',reminders:JSON.stringify([{uuid:'alarm',date:'1700000000000',time:'1700000060000'}])},
+  {format:'current JSON',reminders:JSON.stringify([validAlarm])},
+  {format:'current array',reminders:[validAlarm]},
+])('valid $format reminders retain alarm values through normalized validation',async({reminders})=>{
+  const restored=await getChild({...child,measures:[],reminders},[]);
+  expect(restored.reminders).toEqual([validAlarm]);
+  expect(()=>validateBackupChildren([restored],true)).not.toThrow();
+});

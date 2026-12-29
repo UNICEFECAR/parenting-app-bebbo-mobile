@@ -46,7 +46,7 @@ jest.mock('../../redux/reducers/realmSafe', () => ({ safeOpenRealm: jest.fn(), s
 jest.mock('../../services/Utils', () => ({ getChild: jest.fn() }));
 jest.mock('../../redux/reducers/utilsSlice', () => ({ setInfoModalOpened: jest.fn() }));
 
-const child = { uuid: 'child', birthDate: '2024-01-01T00:00:00Z', createdAt: '2024-01-01T00:00:00Z', updatedAt: '2024-01-01T00:00:00Z' };
+const child = { uuid: 'child', childName: 'Synthetic', gender: 40, autoChild: 'false', birthDate: '2024-01-01T00:00:00Z', createdAt: '2024-01-01T00:00:00Z', updatedAt: '2024-01-01T00:00:00Z' };
 const auth = jest.mocked(googleAuth);
 const drive = jest.mocked(googleDrive);
 const userData = jest.mocked(userRealmCommon);
@@ -212,7 +212,7 @@ test('reads older decrypted JSON with control characters, as before', async () =
 const completeChild = {
   ...child, childName: 'Child', gender: 1, photoUri: 'photo.jpg',
   measures: [{ uuid: 'measurement', weight: '12', height: '85', isChildMeasured: true, measurementPlace: 0, didChildGetVaccines: true, vaccineIds: '1,2' }],
-  reminders: [{ uuid: 'reminder', reminderType: 'vaccine', reminderDate: 123 }],
+  reminders: [{ uuid: 'reminder', reminderType: 'vaccine', reminderDate: 123, reminderTime: 456, reminderDateDefined: 123, reminderTimeDefined: 456 }],
   checkedMilestones: [10, 20], favoriteadvices: [100], favoritegames: [200],
   comment: 'Doctor comment', isPremature: 'true', autoChild: 'false',
 };

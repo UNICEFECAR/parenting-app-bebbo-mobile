@@ -7,6 +7,29 @@ export function normaliseBackupCiphertext(input: string): string {
   return cipher;
 }
 
+export function validateBackupMeasurementValue(value: unknown): void {
+  if (value == null || typeof value === 'number' && Number.isFinite(value)) return;
+  if (typeof value === 'string') {
+    const text = value.trim();
+    if (!text || /^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?$/i.test(text) && Number.isFinite(Number(text))) return;
+  }
+  throw new Error('Backup contains invalid measurement values');
+}
+
+function validReminder(record: any): boolean {
+  return Boolean(record && typeof record === 'object' && !Array.isArray(record) &&
+    typeof record.uuid === 'string' && record.uuid.trim() &&
+    typeof record.reminderType === 'string' && record.reminderType.trim() &&
+    ['reminderDate', 'reminderTime', 'reminderDateDefined', 'reminderTimeDefined'].every(key => Number.isSafeInteger(record[key])));
+}
+
+/** Unusable alarms must not prevent restoring usable child profiles. */
+export function normaliseBackupReminders(records: unknown): any[] {
+  if (records == null || records === '') return [];
+  if (!Array.isArray(records)) throw new Error('Backup contains invalid nested records');
+  return records.filter(validReminder);
+}
+
 export function validateBackupChildren(data: unknown, normalizedMeasurements = false): any[] {
   if (!Array.isArray(data) || !data.length || data.some(child =>
     !child || typeof child !== 'object' || typeof child.uuid !== 'string' || !/^[A-Za-z0-9_:-]{1,128}$/.test(child.uuid) ||
@@ -15,6 +38,11 @@ export function validateBackupChildren(data: unknown, normalizedMeasurements = f
     throw new Error('Backup contains invalid child data');
   }
   for (const child of data) {
+    if (normalizedMeasurements && (typeof child.childName !== 'string' || !Number.isSafeInteger(child.gender) ||
+      typeof child.autoChild !== 'string' || ['createdAt', 'updatedAt'].some(key => child[key] == null ||
+        !Number.isFinite(new Date(child[key]).getTime())))) {
+      throw new Error('Backup contains invalid child data');
+    }
     for (const field of ['measures', 'reminders']) {
       const source = child[field];
       if (source == null || source === '') continue;
@@ -33,15 +61,11 @@ export function validateBackupChildren(data: unknown, normalizedMeasurements = f
           }
         }
         for (const record of records) for (const name of ['weight', 'height', 'length']) {
-          const value = record[name];
-          // Legacy exports may use numbers, strings or empty values. Objects,
-          // arrays and booleans cannot represent a stored measurement value.
-          if (value != null && typeof value !== 'string' &&
-            !(typeof value === 'number' && Number.isFinite(value))) {
-            throw new Error('Backup contains invalid measurement values');
-          }
+          validateBackupMeasurementValue(record[name]);
         }
       }
+      if (field === 'reminders' && normalizedMeasurements && records.some(record => !validReminder(record)))
+        throw new Error('Backup contains invalid reminder records');
       const ids = records.filter(record => record.uuid != null).map(record => record.uuid);
       if (ids.some(id => typeof id !== 'string' || !id.trim()) || new Set(ids).size !== ids.length)
         throw new Error('Backup contains duplicate nested records');

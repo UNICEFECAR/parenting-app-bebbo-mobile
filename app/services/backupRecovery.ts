@@ -2,7 +2,7 @@ import {userRealmCommon} from '../database/dbquery/userRealmCommon';
 import {dataRealmCommon} from '../database/dbquery/dataRealmCommon';
 import {backupRuntime, BackupPreferences} from './backupRuntime';
 import {cleanupRestorePhotos, photoPath, preferenceKeys, validatePreferences} from './backupSnapshot';
-import {validateBackupChildren} from './backupFormat';
+import {normaliseBackupReminders, validateBackupChildren} from './backupFormat';
 import * as RNFS from '@dr.pogodin/react-native-fs';
 import LocalNotifications from './LocalNotifications';
 const JOURNAL = '__backup_restore_v1';
@@ -26,6 +26,7 @@ function writeJournal(realm: any, journal: Journal) {
 }
 export async function commitPortableRestore(children: any[], settings: Record<string,string>, preferences: BackupPreferences): Promise<void> {
   // Reject malformed input before creating durable recovery work.
+  children = children.map(child => ({...child, reminders: normaliseBackupReminders(child.reminders)}));
   validateBackupChildren(children, true);
   validatePreferences(settings, preferences);
   const user = await userRealmCommon.openRealm(), data = await dataRealmCommon.openRealm();
@@ -37,6 +38,7 @@ export async function commitPortableRestore(children: any[], settings: Record<st
   catch {backupRuntime().recoveryRequired(); throw new Error('Restore interrupted: retry recovery or keep the previous data');}
 }
 function stateChildren(children: any[]): any[] {
+  children = children.map(child => ({...child, reminders: normaliseBackupReminders(child.reminders)}));
   if (children.length) validateBackupChildren(children, true);
   return children.map(c=>{
     const child = {...c};
