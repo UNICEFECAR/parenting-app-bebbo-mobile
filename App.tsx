@@ -52,7 +52,8 @@ import { EventProvider } from "react-native-outside-press";
 import RNRestart from "react-native-restart";
 import { setAllTaxonomyData, setTaxonomyIds } from "./app/redux/reducers/utilsSlice";
 import { recordError } from "./app/services/firebaseAnalytics";
-import {recoverContentReplacement} from "./app/services/contentReplacement";
+import {configureContentPersistence, recoverContentReplacement} from "./app/services/contentReplacement";
+import {flushRealmPersistence} from "./app/redux/reducers/realmPersistor";
 import {applyLanguageDirection, configureLayoutDirection} from "./app/localization/layoutDirection";
 import { primaryColor } from "@styles/style";
 const flavor = process.env.FLAVOR || "bebbo";
@@ -129,11 +130,12 @@ const App = () => {
   const [directionError, setDirectionError] = React.useState<Error | null>(null);
   React.useEffect(() => {
     const p = persistStore(store);
-    configureLayoutDirection({dispatch: store.dispatch, flush: () => p.flush()});
+    configureContentPersistence(() => flushRealmPersistence(p));
+    configureLayoutDirection({dispatch: store.dispatch, flush: () => flushRealmPersistence(p)});
     const releaseBackupRuntime = installBackupRuntime({
       context: () => ({flavour: backupFlavor, country: String(store.getState().selectedCountry.countryId), language: store.getState().selectedCountry.languageCode}),
       flags: () => {const n = store.getState().notificationData; return {growthEnabled:n.growthEnabled,developmentEnabled:n.developmentEnabled,vchcEnabled:n.vchcEnabled,lowbandWidth:store.getState().bandWidthData.lowbandWidth};},
-      applyFlags: async flags => {for (const [key,value] of Object.entries(flags)) {if(key==='lowbandWidth')store.dispatch(onNetworkStateChange(value));else store.dispatch(toggleNotificationFlags({key,value}));} await p.flush();},
+      applyFlags: async flags => {for (const [key,value] of Object.entries(flags)) {if(key==='lowbandWidth')store.dispatch(onNetworkStateChange(value));else store.dispatch(toggleNotificationFlags({key,value}));} await flushRealmPersistence(p);},
       regenerateReminders: async () => {
         const realm = await userRealmCommon.openRealm();
         if (!realm) throw new Error('Reminder restore storage unavailable');
@@ -144,7 +146,7 @@ const App = () => {
         );
         store.dispatch(setAllScheduledLocalNotificationData([]));
         store.dispatch(setAllLocalNotificationGenerateType({generateFlag:true,generateType:'add',childuuid:'all'}));
-        await p.flush();
+        await flushRealmPersistence(p);
       },
       recoveryRequired: () => setBackupRecoveryRequired(true),
     });

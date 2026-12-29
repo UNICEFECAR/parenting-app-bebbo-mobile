@@ -471,7 +471,7 @@ const UZkaa = {
     newAppInfoAccessibility: "Saqlanǵan maǵlıwmatlardı ótkeriw boyınsha kórsetpelerdi oqıw.",
     newAppInfoTitle: "Balańız haqqındaǵı maǵlıwmatlardı saqlań",
     newAppMigrationInstructions:
-      "Bul qosımshanıń ornın [Government Body] usınıp atırǵan [New App Name] qosımshası iyeleydi.\nBalalarıńızdıń ólshew nátiyjelerin, vakcinaciya haqqındaǵı maǵlıwmatların, súwretlerin hám jazbaların saqlap qalıw ushın tómendegi 3 qádemdi izbe-iz orınlań.\n1. Rezerv kóshirmesin jaratıń. Bul qosımshada Sazlamalar → Maǵlıwmatlarıńızdı saqlaw bólimine ótiń. Rezerv kóshirmesin Google Drive xızmetine saqlań.\n2. [New App Name] qosımshasın júklep alıń.\n3. Jańa qosımshanı sazlaw waqtında maǵlıwmatlarıńızdı Google Drive xızmetinen qayta tikleń.\nBarlıq qádemler ushın internet baylanısı kerek.",
+      "Bul qosımshanıń ornın UZINFOCOM usınıp atırǵan Bebbo Uzbekistan qosımshası iyeleydi.\nBalalarıńızdıń ólshew nátiyjelerin, vakcinaciya haqqındaǵı maǵlıwmatların, súwretlerin hám jazbaların saqlap qalıw ushın tómendegi 3 qádemdi izbe-iz orınlań.\n1. Rezerv kóshirmesin jaratıń. Bul qosımshada Sazlamalar → Maǵlıwmatlarıńızdı saqlaw bólimine ótiń. Rezerv kóshirmesin Google Drive xızmetine saqlań.\n2. Bebbo Uzbekistan qosımshasın júklep alıń.\n3. Jańa qosımshanı sazlaw waqtında maǵlıwmatlarıńızdı Google Drive xızmetinen qayta tikleń.\nBarlıq qádemler ushın internet baylanısı kerek.",
     newAppStoreUnavailableTitle: "Qosımshalar dúkanına kirip bolmay atır",
     newAppStoreUnavailableMessage:
       "Dúkanǵa silteme házir islemey atır. Bul qosımshadan paydalanıwdı dawam ete alasız.",

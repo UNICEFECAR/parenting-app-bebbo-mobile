@@ -30,6 +30,21 @@ function normaliseReplacementIntent(intent: ReplacementIntent): ReplacementInten
 // Serialize journal changes so an older clear cannot race a newer save.
 let journalQueue: Promise<unknown> = Promise.resolve();
 let operationSequence = 0;
+let flushPersistence: (() => Promise<unknown>) | undefined;
+export function configureContentPersistence(flush: () => Promise<unknown>): void {
+  flushPersistence = flush;
+}
+/** Keep recovery intent until the displayed catalogue and cursors are durable. */
+export async function finishContentReplacement(intent: ReplacementIntent, dispatch?: (action: any) => unknown): Promise<void> {
+  if (!flushPersistence) throw new Error('Content persistence unavailable');
+  if (dispatch) {
+    for (const request of intent.requests.filter(item => item.saveinDB)) {
+      await getAllDataOnRetryToStore(request.apiEndpoint, intent.target.languageCode, dispatch, 'CountryLangChange', undefined, true);
+    }
+  }
+  await flushPersistence();
+  await clearContentReplacement(intent);
+}
 function journalWork<T>(work: () => Promise<T>): Promise<T> {
   const result = journalQueue.then(work);
   journalQueue = result.catch(() => undefined);
@@ -101,15 +116,13 @@ export async function recoverContentReplacement(dispatch: (action: any) => unkno
   dispatch(setSponsorStore(intent.target.sponsors || []));
   dispatch(receiveAPIFailure({errorArr: committed ? [] : intent.requests,
     attempted: committed ? intent.requests : [], fromPage: 'CountryLangChange'}));
-  if (installedBundle) resetContentCursors(dispatch);
-  if (committed) {
-    try {await clearContentReplacement(intent);} catch { /* The Realm marker prevents replay on the next launch. */ }
-  }
+  if (installedBundle || intent.fallbackToBundled) resetContentCursors(dispatch);
   // Recover to the usual update prompt, not an obsolete automatic-download route.
   dispatch(setrestartOnLangChange('no'));
   dispatch(setAppLayoutDirectionParams({}));
   await i18n.changeLanguage(intent.target.locale);
   for (const request of intent.requests) {
-    await getAllDataOnRetryToStore(request.apiEndpoint, intent.target.languageCode, dispatch, 'CountryLangChange');
+    await getAllDataOnRetryToStore(request.apiEndpoint, intent.target.languageCode, dispatch, 'CountryLangChange', undefined, committed);
   }
+  if (committed) await finishContentReplacement(intent);
 }

@@ -1,5 +1,5 @@
 import {catalogueIdentity, sameCatalogue} from '../../services/catalogueIdentity';
-import {canUseSelectedCatalogue, saveContentReplacement, readContentReplacement, clearContentReplacement, resetContentCursors} from '../../services/contentReplacement';
+import {canUseSelectedCatalogue, saveContentReplacement, readContentReplacement, finishContentReplacement, resetContentCursors} from '../../services/contentReplacement';
 import {getBundledContentResponse, installBundledCatalogue} from '../../services/bundledCatalogue';
 import {withPendingForceUpdateRequests} from '../../services/forceUpdateRequests';
 import { onAddEditChildSuccess, onHomeapiSuccess, onHomeSurveyapiSuccess, onHomeVideoartapiSuccess, onSponsorApiSuccess, updateIncrementalSyncDT } from './../../services/commonApiService';
@@ -22,6 +22,11 @@ function* apiCall(data: ApiJsonArray, dispatch: any, errors: ApiJsonArray[], ver
     const language = isStrings ? yield select(state => state.selectedCountry) : undefined;
     const response = yield call(commonApiService, data.apiEndpoint, data.method, data.postdata);
     if (versionCheck) versionCheck.contentReceived = true;
+    // Use one representation throughout validation, staging and completion.
+    if (response) {
+      if (response.status === '200' || response.status === '204') response.status = Number(response.status);
+      if (response.data?.status === '200' || response.data?.status === '204') response.data.status = Number(response.data.status);
+    }
     // Incremental endpoints report 204 when there is nothing new to download.
     // Keep the existing cache and accept the response without attempting a write.
     if (response?.status == 204 || (response?.status == 200 && response?.data?.status == 204)) {
@@ -235,7 +240,12 @@ export function* onFetchAPI(value: any): any {
     if (!failed.length && replacementRequests.length) {
       const staged = accepted.filter(response => replacementRequests.some(request =>
         request.apiEndpoint === response.apiEndpoint) && response?.status === 200 && response?.data?.status === 200);
-      const saved = replacementIntent?.operationId
+      // An accepted 204 without a bundled endpoint intentionally keeps its
+      // table. Every required request still needs an accepted result.
+      const covered = replacementRequests.every(request => accepted.some(response =>
+        request.apiEndpoint === response.apiEndpoint && (response?.status === 204 ||
+          response?.status === 200 && [200, 204].includes(response?.data?.status))));
+      const saved = !covered ? '' : replacementIntent?.operationId
         ? yield call(replaceApiDataInRealm, staged, catalogueIdentity(replacementTarget, replacementIntent.operationId))
         : yield call(replaceApiDataInRealm, staged);
       if (saved !== 'successinsert') {
@@ -287,8 +297,6 @@ export function* onFetchAPI(value: any): any {
         navigation.reset({index: 0, routes: [{name: "Localization"}]});
         return;
       }
-    } else if (!failed.length) {
-      try { yield call(clearContentReplacement, replacementIntent); } catch { /* Replay safely after a later startup. */ }
     }
   }
 
@@ -300,6 +308,12 @@ export function* onFetchAPI(value: any): any {
     oldErrorObj, netInfoIsConnected, versionCheck.value, downloadMonthlyData,
     enableImageDownload, failed, attempted);
   yield put(receiveAPISuccess(accepted));
+  if (!failed.length && replacementIntent) {
+    // Completion handlers have now refreshed Redux and applied its cursors.
+    // A crash or failed persistence leaves the journal available for startup.
+    try { yield call(finishContentReplacement, replacementIntent, dispatch); }
+    catch { /* Retain recovery intent; never replay over the committed Realm catalogue. */ }
+  }
 }
 export function* fetchAPISaga(): any {
   yield takeEvery(FETCH_API, onFetchAPI);

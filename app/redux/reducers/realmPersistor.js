@@ -3,6 +3,16 @@ import { getRealmLib, safeOpenRealm } from './realmSafe';
 // Bound UTF-8 storage size too: one UTF-16 code unit takes at most three
 // UTF-8 bytes. Four million units stay below Realm's 16 MB string boundary.
 const FRAGMENT_SIZE = 4000000;
+// redux-persist handles storage rejections internally. Do not interpret a
+// resolved flush as durable completion when its underlying write failed.
+const failedWrites = new Map();
+export async function flushRealmPersistence(persistor) {
+  await persistor.flush();
+  // A failed persist write is no longer queued by redux-persist. Retry its
+  // latest serialized value even when the restored Redux state is unchanged.
+  await Promise.allSettled([...failedWrites.values()].map(retry => retry()));
+  if (failedWrites.size) throw new Error('Content persistence incomplete');
+}
 
 const ITEM_SCHEMA = {
   name: "ReduxPersistItem",
@@ -116,19 +126,19 @@ export function createRealmPersistStorage({ path } = {}) {
   }
 
   async function setItem(key, value, callback) {
+    const writeKey = `${path || 'default'}:${key}`;
     return withCallback(callback, async function() {
-      const Realm = await getRealmLib();
-      const realm = await accessRealm();
-      realm.write(() => {
-        realm.create(
-          ITEM_SCHEMA.name,
-          {
-            name: key,
-            fragments: fragmentString(value),
-          },
-          Realm.UpdateMode.Modified
-        );
-      });
+      try {
+        const Realm = await getRealmLib();
+        const realm = await accessRealm();
+        realm.write(() => {
+          realm.create(ITEM_SCHEMA.name, {name: key, fragments: fragmentString(value)}, Realm.UpdateMode.Modified);
+        });
+        failedWrites.delete(writeKey);
+      } catch (error) {
+        failedWrites.set(writeKey, () => setItem(key, value));
+        throw error;
+      }
     });
   }
 
@@ -140,6 +150,7 @@ export function createRealmPersistStorage({ path } = {}) {
         const item = items.filtered("name = $0", key);
         realm.delete(item);
       });
+      failedWrites.delete(`${path || 'default'}:${key}`);
     });
   }
 

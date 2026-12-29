@@ -1,3 +1,4 @@
+import {validateGrowthReferenceContent} from '../../services/taxonomyRecovery';
 import {CATALOGUE_IDENTITY_KEY, CatalogueIdentity} from '../../services/catalogueIdentity';
 import {diagnosticError} from '../../services/diagnostics';
 import { appConfig } from '../../instances';
@@ -140,7 +141,7 @@ class DataRealmCommon {
             for (const batch of batches) {
                 if (batch.schema.name === StandardDevWeightForHeightSchema.name) {
                     const {weight_for_height, height_for_age} = batch.records ?? {};
-                    if (!Array.isArray(weight_for_height) || !Array.isArray(height_for_age)) throw new Error('Invalid chart reference content');
+                    validateGrowthReferenceContent(batch.records, null);
                     writes.push({name: StandardDevWeightForHeightSchema.name, records: weight_for_height},
                         {name: StandardDevHeightForAgeSchema.name, records: height_for_age});
                 } else {
@@ -188,6 +189,7 @@ class DataRealmCommon {
         const weight = records?.weight_for_height, height = records?.height_for_age;
         if (!Array.isArray(weight) || !Array.isArray(height)) return "fail";
         try {
+            validateGrowthReferenceContent(records, null);
             const realm = await this.openRealm();
             if (!realm) return "fail";
             realm.write(() => {

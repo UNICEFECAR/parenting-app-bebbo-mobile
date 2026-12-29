@@ -7,7 +7,7 @@ export function normaliseBackupCiphertext(input: string): string {
   return cipher;
 }
 
-export function validateBackupChildren(data: unknown): any[] {
+export function validateBackupChildren(data: unknown, normalizedMeasurements = false): any[] {
   if (!Array.isArray(data) || !data.length || data.some(child =>
     !child || typeof child !== 'object' || typeof child.uuid !== 'string' || !/^[A-Za-z0-9_:-]{1,128}$/.test(child.uuid) ||
     (child.birthDate !== null && (!child.birthDate || !Number.isFinite(new Date(child.birthDate).getTime()))),
@@ -22,6 +22,16 @@ export function validateBackupChildren(data: unknown): any[] {
       if (!Array.isArray(records) || records.some(record => !record || typeof record !== 'object' || Array.isArray(record)))
         throw new Error('Backup contains invalid nested records');
       if (field === 'measures') {
+        if (normalizedMeasurements) for (const record of records) {
+          if (typeof record.uuid !== 'string' || !record.uuid.trim() ||
+            typeof record.weight !== 'string' || typeof record.height !== 'string' ||
+            typeof record.isChildMeasured !== 'boolean' || typeof record.didChildGetVaccines !== 'boolean' ||
+            !Number.isSafeInteger(record.measurementPlace) ||
+            record.measurementDate != null && !Number.isSafeInteger(record.measurementDate) ||
+            ['titleDateInMonth', 'vaccineIds', 'doctorComment'].some(key => record[key] != null && typeof record[key] !== 'string')) {
+            throw new Error('Backup contains invalid measurement records');
+          }
+        }
         for (const record of records) for (const name of ['weight', 'height', 'length']) {
           const value = record[name];
           // Legacy exports may use numbers, strings or empty values. Objects,

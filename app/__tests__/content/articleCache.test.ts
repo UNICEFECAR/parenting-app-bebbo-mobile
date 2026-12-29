@@ -233,3 +233,15 @@ describe('atomic full content replacement', () => {
  });
 
 });
+
+ test.each(['empty-partner'])('incomplete growth %s is rejected before changing stored references',async fault=>{
+  const {standardDevData}=require('../../instances/bebbo/assets/offlinecontent/standardDevData');
+  const data=JSON.parse(JSON.stringify(standardDevData['ro-ro'][0]));
+  if(fault==='guidance')delete data.weight_for_height[0].goodText;else data.height_for_age=[];
+  const write=jest.spyOn(realm,'write');
+  const logged=jest.spyOn(console,'error').mockImplementation(()=>{});
+  try {
+    expect(await dataRealmCommon.createStandardDev(data)).toBe('fail');
+    expect(write).not.toHaveBeenCalled();
+  } finally {logged.mockRestore();}
+ });

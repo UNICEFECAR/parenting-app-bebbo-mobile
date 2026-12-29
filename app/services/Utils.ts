@@ -1,4 +1,4 @@
-import {normaliseTaxonomyContent} from './taxonomyRecovery';
+import {normaliseTaxonomyContent, validateGrowthReferenceContent} from './taxonomyRecovery';
 import type {CatalogueIdentity} from './catalogueIdentity';
 import {diagnosticError} from './diagnostics';
 import {localisedDigits} from './localisedDigits';
@@ -10,7 +10,7 @@ import * as RNFS from "@dr.pogodin/react-native-fs";
 import { requestNotifications } from "react-native-permissions";
 import {ObjectSchema} from 'realm';
 import { v4 as uuidv4 } from "uuid";
-import { appConfig } from "../instances";
+import { appConfig, taxonomydata, standardDevData } from "../instances";
 import { dataRealmCommon } from "../database/dbquery/dataRealmCommon";
 import {ActivitiesEntitySchema} from '../database/schema/ActivitiesSchema';
 import {
@@ -87,7 +87,7 @@ function prepareApiData(response: any) {
     insertData = response.payload.data.data;
     EntitySchema = BasicPagesSchema;
   } else if (response.payload.apiEndpoint == appConfig.apiConfig.taxonomies) {
-    const allData = normaliseTaxonomyContent(response.payload.data.data);
+    const allData = normaliseTaxonomyContent(response.payload.data.data, Boolean(taxonomydata?.[response.payload.data.langcode]?.[0]?.allData?.child_gender?.length));
     insertData.push({
       langCode: response.payload.data.langcode,
       allData: JSON.stringify(allData),
@@ -127,6 +127,8 @@ function prepareApiData(response: any) {
     response.payload.apiEndpoint == appConfig.apiConfig.standardDeviation
   ) {
     insertData = response.payload.data.data;
+    const language = response.payload.data.langcode || store?.getState?.()?.selectedCountry?.languageCode;
+    validateGrowthReferenceContent(insertData, standardDevData?.[language]?.[0]);
     EntitySchema = StandardDevWeightForHeightSchema;
   } else if (response.payload.apiEndpoint == appConfig.apiConfig.faqs) {
     insertData = response.payload.data.data;
@@ -512,6 +514,14 @@ const formatImportedMeasures = async (source: any): Promise<any> => {
     if (typeof value === "number" && Number.isFinite(value)) return String(value);
     throw new Error("Backup contains invalid measurement values");
   };
+  const legacyNumber = (value: unknown): number => {
+    const text = normaliseValue(value).trim();
+    if (!text) return NaN;
+    if (!/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?$/i.test(text) || !Number.isFinite(Number(text))) {
+      throw new Error("Backup contains invalid measurement values");
+    }
+    return Number(text);
+  };
   return measures.map((sourceMeasure: any) => {
     const measure = {...sourceMeasure};
     if (legacy) {
@@ -520,8 +530,8 @@ const formatImportedMeasures = async (source: any): Promise<any> => {
       else measure.vaccineIds = JSON.stringify((measure.vaccineIds || []).map((uuid: any) => ({uuid})));
       if (typeof measure.measurementPlace === "string") measure.measurementPlace = measure.measurementPlace === "doctor" ? 0 : 1;
       if ("length" in measure) {
-        const height = parseFloat(normaliseValue(measure.length));
-        const weight = parseFloat(normaliseValue(measure.weight));
+        const height = legacyNumber(measure.length);
+        const weight = legacyNumber(measure.weight);
         measure.isChildMeasured = Number.isFinite(height) && Number.isFinite(weight);
         measure.height = Number.isFinite(height) ? height.toFixed(2) : "";
         measure.weight = Number.isFinite(weight) ? (weight / 1000).toFixed(2) : "";

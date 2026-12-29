@@ -23,7 +23,7 @@ jest.mock('../../services/commonApiService', () => ({
 }));
 jest.mock('../../services/contentReplacement', () => ({
   readContentReplacement: jest.fn(async () => null), saveContentReplacement: jest.fn(),
-  clearContentReplacement: jest.fn(), resetContentCursors: jest.fn(), canUseSelectedCatalogue: jest.fn(async () => false),
+  clearContentReplacement: jest.fn(), finishContentReplacement: jest.fn(), resetContentCursors: jest.fn(), canUseSelectedCatalogue: jest.fn(async () => false),
 }));
 jest.mock('../../services/bundledCatalogue', () => ({installBundledCatalogue: jest.fn(), getBundledContentResponse: jest.fn()}));
 jest.mock('../../services/Utils', () => ({addApiDataInRealm: jest.fn(), replaceApiDataInRealm: jest.fn()}));
@@ -530,3 +530,19 @@ test('a failed retry keeps an already matching catalogue rather than reinstallin
   expect(installBundledCatalogue).not.toHaveBeenCalled();
   expect(actions.filter(action=>action.type==='failure').at(-1).payload.errorArr).toContainEqual({...request,replaceContent:true});
 });
+
+ test.each(['200',200])('replacement includes every accepted endpoint when body status is %s',async status=>{
+  jest.mocked(commonApiService).mockImplementation(async(apiEndpoint)=>({...response,apiEndpoint,data:{...response.data,status}} as any));
+  await start({prevPage:'CountryLangChange',replaceContent:true}).toPromise();
+  expect(retryAlert).not.toHaveBeenCalled();
+  expect(jest.mocked(replaceApiDataInRealm).mock.calls[0][0]).toHaveLength(1);
+  expect(jest.mocked(replaceApiDataInRealm).mock.calls[0][0][0].data.status).toBe(200);
+ });
+ test('replacement completion waits until handlers refresh Redux and apply timestamps',async()=>{
+  const {finishContentReplacement}=require('../../services/contentReplacement');
+  const events:string[]=[];
+  jest.mocked(onHomeapiSuccess).mockImplementationOnce(async()=>{events.push('refresh');});
+  finishContentReplacement.mockImplementationOnce(async()=>{events.push('persist-and-clear');});
+  await start({prevPage:'CountryLangChange',replaceContent:true}).toPromise();
+  expect(events).toEqual(['refresh','persist-and-clear']);
+ });

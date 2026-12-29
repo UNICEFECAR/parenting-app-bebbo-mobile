@@ -1,4 +1,4 @@
-import {createRealmPersistStorage, fragmentString} from '../../redux/reducers/realmPersistor';
+import {createRealmPersistStorage, fragmentString, flushRealmPersistence} from '../../redux/reducers/realmPersistor';
 import {getRealmLib, safeOpenRealm} from '../../redux/reducers/realmSafe';
 jest.mock('../../redux/reducers/realmSafe', () => ({getRealmLib:jest.fn(),safeOpenRealm:jest.fn()}));
 beforeEach(() => {
@@ -38,4 +38,69 @@ test('a surrogate pair crossing a fragment boundary remains valid after native U
 test('empty persisted strings remain empty and non-string values fail explicitly', () => {
   expect(fragmentString('')).toEqual([]);
   expect(()=>fragmentString(undefined as any)).toThrow('must be a string');
+});
+
+ test('a flush cannot acknowledge a storage rejection swallowed by redux-persist',async()=>{
+  let failed=true;
+  jest.mocked(safeOpenRealm).mockResolvedValue({write:(fn:any)=>{if(failed)throw new Error('disk full');fn();},create:jest.fn()} as any);
+  const storage=createRealmPersistStorage({path:'failure-probe.realm'});
+  const persistor={flush:()=>storage.setItem('persist:utilsData','{}').catch(()=>undefined)};
+  try {
+    await expect(flushRealmPersistence(persistor)).rejects.toThrow('persistence incomplete');
+  } finally {
+    failed=false;
+    await expect(flushRealmPersistence(persistor)).resolves.toBeUndefined();
+  }
+ });
+
+test('a later flush retries a failed save even when Redux has no new changes to write', async () => {
+  let failed = true;
+  const create = jest.fn();
+  jest.mocked(safeOpenRealm).mockResolvedValue({
+    write: (work: () => void) => {if (failed) throw new Error('disk full'); work();}, create,
+  } as any);
+  const storage = createRealmPersistStorage({path: 'retry-unchanged.realm'});
+  // redux-persist catches a write rejection and can have no queued work on Retry.
+  await storage.setItem('persist:notificationData', 'restored preferences').catch(() => undefined);
+  const persistor = {flush: jest.fn(async () => undefined)};
+  try {
+    await expect(flushRealmPersistence(persistor)).rejects.toThrow('persistence incomplete');
+    failed = false;
+    await expect(flushRealmPersistence(persistor)).resolves.toBeUndefined();
+    expect(create).toHaveBeenCalledWith(expect.anything(), expect.objectContaining({fragments: ['restored preferences']}), expect.anything());
+  } finally {
+    failed = false;
+    await storage.setItem('persist:notificationData', 'restored preferences');
+  }
+});
+
+test('a newer successful save supersedes an earlier failed value', async () => {
+  let failed = true;
+  const create = jest.fn();
+  jest.mocked(safeOpenRealm).mockResolvedValue({
+    write: (work: () => void) => {if (failed) throw new Error('disk full'); work();}, create,
+  } as any);
+  const storage = createRealmPersistStorage({path: 'latest-save.realm'});
+  await storage.setItem('persist:utilsData', 'old').catch(() => undefined);
+  failed = false;
+  await storage.setItem('persist:utilsData', 'new');
+  create.mockClear();
+  await flushRealmPersistence({flush: async () => undefined});
+  expect(create).not.toHaveBeenCalled();
+});
+
+test('successfully removing a failed key does not recreate it on a later flush', async () => {
+  let failed = true;
+  const create = jest.fn();
+  jest.mocked(safeOpenRealm).mockResolvedValue({
+    objects: () => ({filtered: () => []}), delete: jest.fn(), create,
+    write: (work: () => void) => {if (failed) throw new Error('disk full'); work();},
+  } as any);
+  const storage = createRealmPersistStorage({path: 'removed-save.realm'});
+  await storage.setItem('persist:utilsData', 'removed').catch(() => undefined);
+  failed = false;
+  await storage.removeItem('persist:utilsData');
+  create.mockClear();
+  await flushRealmPersistence({flush: async () => undefined});
+  expect(create).not.toHaveBeenCalled();
 });

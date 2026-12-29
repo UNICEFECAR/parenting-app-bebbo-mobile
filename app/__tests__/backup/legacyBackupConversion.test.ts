@@ -10,6 +10,7 @@ jest.mock('../../services/childCRUD',()=>({isFutureDate:jest.fn(()=>false)}));
 jest.mock('../../services/LocalNotifications',()=>({__esModule:true,default:{}}));
 jest.mock('@app-types/types',()=>({CHILDREN_PATH:'/children/'}));
 import {getChild} from '../../services/Utils';
+import {validateBackupChildren} from '../../services/backupFormat';
 import {isFutureDate} from '../../services/childCRUD';
 const child={uuid:'one',childName:'Synthetic',gender:40,birthDate:'2024-01-01T00:00:00Z',reminders:[],favoriteadvices:[],favoritegames:[]};
 test.each([
@@ -23,10 +24,20 @@ test.each([
   expect(measure.height).toBe(height);expect(measure.weight).toBe(expectedWeight);expect(measure.isChildMeasured).toBe(false);
   expect(measure.vaccineIds).toBe('[{"uuid":5}]');expect(measure.doctorComment).toBe('Synthetic record');expect(measure.measurementPlace).toBe(0);
   expect(measure).not.toHaveProperty('length');
+  expect(() => validateBackupChildren([restored], true)).not.toThrow();
 });
 test('current array-format measurements retain their stored units and fields',async()=>{
   const measures=[{uuid:'current',weight:'12',height:'85',isChildMeasured:true,didChildGetVaccines:false,measurementPlace:0}];
   const restored=await getChild({...child,measures},[]);expect(restored.measures).toEqual(measures);
+  expect(() => validateBackupChildren([restored], true)).not.toThrow();
+});
+
+test('a complete historical measurement passes restore validation after its existing unit conversion', async () => {
+  const restored = await getChild({...child, measures: JSON.stringify([{
+    length: '50.5', weight: '3500', didChildGetVaccines: false, measurementPlace: 'doctor',
+  }])}, []);
+  expect(restored.measures[0]).toMatchObject({height: '50.50', weight: '3.50', isChildMeasured: true, measurementPlace: 0});
+  expect(() => validateBackupChildren([restored], true)).not.toThrow();
 });
 
 test('a past-due pregnancy retains its explicitly stored expected-child flag',async()=>{
@@ -88,3 +99,7 @@ test.each([[3.5, 40, '3.5', '40'], [null, null, '', ''], [0, 0, '0', '0']])(
 test.each([[42], {}, true])('malformed legacy length is rejected rather than coerced (%j)', async length => {
   await expect(getChild({...child, measures: JSON.stringify([{length, weight: 3500, didChildGetVaccines:false}])}, [])).rejects.toThrow('invalid measurement values');
 });
+
+ test.each([['4O','3500'],['40,5','3500'],['40','3500xx']])('malformed legacy measurement %s/%s is rejected without prefix conversion',async(length,weight)=>{
+  await expect(getChild({...child,measures:JSON.stringify([{length,weight,didChildGetVaccines:false,measurementPlace:'doctor'}])},[])).rejects.toThrow('invalid measurement values');
+ });

@@ -4,7 +4,7 @@
  */
 import reducer, {receiveAPIFailure} from '../../redux/sagaMiddleware/sagaSlice';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import {saveContentReplacement, readContentReplacement, clearContentReplacement, canUseSelectedCatalogue, recoverContentReplacement} from '../../services/contentReplacement';
+import {saveContentReplacement, readContentReplacement, clearContentReplacement, canUseSelectedCatalogue, recoverContentReplacement, configureContentPersistence, finishContentReplacement} from '../../services/contentReplacement';
 jest.mock('i18next', () => ({__esModule: true, default: {changeLanguage: jest.fn(async () => {})}}));
 jest.mock('../../instances', () => ({backupFlavor: 'bebbo', appConfig: {apiConfig: {surveys: 'surveys'}}}));
 let mockSavedReplacement: string | null = null;
@@ -17,6 +17,7 @@ jest.mock('@react-native-async-storage/async-storage', () => ({
 }));
 jest.mock('../../assets/translations/appOfflineData/getDataToStore', () => ({getAllDataOnRetryToStore: jest.fn()}));
 jest.mock('../../services/bundledCatalogue', () => ({installBundledCatalogue: jest.fn()}));
+beforeEach(() => configureContentPersistence(async () => undefined));
 const request = (apiEndpoint: string, postdata = {}) => ({apiEndpoint, postdata, method: 'get', saveinDB: true});
 const apply = (state: any, errorArr: any[], attempted: any[] = [], fromPage = 'Terms') =>
   reducer(state, receiveAPIFailure({errorArr, attempted, fromPage}));
@@ -164,4 +165,64 @@ describe('committed catalogue recovery', () => {
     await clearContentReplacement(old);
     expect((await readContentReplacement())?.operationId).toBe(newer.operationId);
   });
+});
+
+ test('committed country recovery resets old cursors, reloads Redux, then persists before clearing its journal', async () => {
+  mockSavedReplacement = null; mockInstalledCatalogue = null;
+  const saved = await saveContentReplacement({target:{countryId:141,languageCode:'ro-ro',locale:'ro'},requests:[request('vaccinations')],fallbackToBundled:true});
+  mockInstalledCatalogue = {...saved.target, operationId:saved.operationId};
+  const dispatch = jest.fn();
+  const load = require('../../assets/translations/appOfflineData/getDataToStore').getAllDataOnRetryToStore;
+  const flush = jest.fn(async () => {
+    expect(await readContentReplacement()).not.toBeNull();
+    expect(load).toHaveBeenCalledWith('vaccinations','ro-ro',dispatch,'CountryLangChange',undefined,true);
+    expect(dispatch.mock.calls.map(([a])=>a).filter(a=>a.type.endsWith('/setIncrementalSyncDT'))).toHaveLength(7);
+  });
+  configureContentPersistence(flush);
+  await recoverContentReplacement(dispatch);
+  expect(flush).toHaveBeenCalledTimes(1);
+  expect(await readContentReplacement()).toBeNull();
+ });
+ test('a failed Redux persistence flush retains recovery information', async () => {
+  mockSavedReplacement = null;
+  const saved = await saveContentReplacement({target:{countryId:141,languageCode:'ro-ro',locale:'ro'},requests:[request('vaccinations')]});
+  configureContentPersistence(async()=>{throw new Error('Storage full');});
+  await expect(finishContentReplacement(saved)).rejects.toThrow('Storage full');
+  expect((await readContentReplacement())?.operationId).toBe(saved.operationId);
+ });
+ test('a failed committed catalogue read retains recovery information', async () => {
+  mockSavedReplacement = null;
+  const saved = await saveContentReplacement({target:{countryId:141,languageCode:'ro-ro',locale:'ro'},requests:[request('vaccinations')]});
+  const load = require('../../assets/translations/appOfflineData/getDataToStore').getAllDataOnRetryToStore;
+  load.mockRejectedValueOnce(new Error('Realm unavailable'));
+  await expect(finishContentReplacement(saved,jest.fn())).rejects.toThrow('Realm unavailable');
+  expect((await readContentReplacement())?.operationId).toBe(saved.operationId);
+ });
+
+test('ordinary startup without replacement work does not reload content, reset cursors or flush persistence', async () => {
+  mockSavedReplacement = null;
+  jest.clearAllMocks();
+  const dispatch = jest.fn(), flush = jest.fn(async () => undefined);
+  configureContentPersistence(flush);
+  await recoverContentReplacement(dispatch);
+  expect(dispatch).not.toHaveBeenCalled();
+  expect(require('../../assets/translations/appOfflineData/getDataToStore').getAllDataOnRetryToStore).not.toHaveBeenCalled();
+  expect(flush).not.toHaveBeenCalled();
+});
+
+test('committed same-country app-version recovery preserves its existing incremental cursors', async () => {
+  mockSavedReplacement = null;
+  jest.clearAllMocks();
+  const saved = await saveContentReplacement({
+    target: {countryId: 141, languageCode: 'ro-ro', locale: 'ro'},
+    requests: [request('vaccinations')], fallbackToBundled: false,
+  });
+  mockInstalledCatalogue = {...saved.target, operationId: saved.operationId};
+  const dispatch = jest.fn(), flush = jest.fn(async () => undefined);
+  configureContentPersistence(flush);
+  await recoverContentReplacement(dispatch);
+  expect(dispatch.mock.calls.map(([action]) => action).filter(action => action.type.endsWith('/setIncrementalSyncDT'))).toEqual([]);
+  expect(require('../../services/bundledCatalogue').installBundledCatalogue).not.toHaveBeenCalled();
+  expect(flush).toHaveBeenCalledTimes(1);
+  expect(await readContentReplacement()).toBeNull();
 });

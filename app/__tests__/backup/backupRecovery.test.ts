@@ -133,3 +133,16 @@ test('startup reminder regeneration failure also stays outside backup recovery w
   expect(journal()).toBeUndefined();
  } finally {warn.mockRestore();}
 });
+
+ test.each(['measurementPlace','isChildMeasured','didChildGetVaccines'])('missing required normalized measurement %s is rejected before recovery starts',async key=>{
+  const measure:any={uuid:'measure',weight:'',height:'',isChildMeasured:false,didChildGetVaccines:false,measurementPlace:0};
+  delete measure[key];
+  await expect(commitPortableRestore([{...profile('one'),measures:[measure]}],{},newFlags)).rejects.toThrow('invalid measurement records');
+  expect(journal()).toBeUndefined();
+  expect(children.map(c=>c.uuid)).toEqual(['old']);
+ });
+ test('an unmeasured record with empty values remains a valid restore',async()=>{
+  const measure={uuid:'measure',weight:'',height:'',isChildMeasured:false,didChildGetVaccines:false,measurementPlace:0};
+  await commitPortableRestore([{...profile('one'),measures:[measure]}],{},newFlags);
+  expect(children[0].measures).toEqual([measure]);
+ });

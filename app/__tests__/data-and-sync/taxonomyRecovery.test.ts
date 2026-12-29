@@ -1,4 +1,4 @@
-import {normaliseTaxonomyContent, recoverTaxonomySnapshot} from '../../services/taxonomyRecovery';
+import {normaliseTaxonomyContent, recoverTaxonomySnapshot, validateGrowthReferenceContent} from '../../services/taxonomyRecovery';
 const valid = {relationship_to_parent: [{id: 1, unique_name: 'mother'}]};
 test('valid cached taxonomy does not open storage or change metadata', async () => {
   const load = jest.fn();
@@ -31,3 +31,25 @@ test.each(['bebbo', 'bebboDev', 'babuni', 'foleja', 'bebboPacific', 'merhabaBebe
     }
   },
 );
+
+ test('string gender IDs become integers without changing their source objects',()=>{
+  const input={child_gender:[{id:'40',name:'Boy'},{id:'41',name:'Girl'}]};
+  expect(normaliseTaxonomyContent(input,true).child_gender.map((g:any)=>g.id)).toEqual([40,41]);
+  expect(input.child_gender[0].id).toBe('40');
+ });
+ test.each([{}, {child_gender:[]}])('languages requiring gender options reject missing options (%j)',data=>{
+  expect(()=>normaliseTaxonomyContent(data,true)).toThrow('Missing child gender');
+  expect(()=>normaliseTaxonomyContent(data,false)).not.toThrow();
+ });
+ test.each(['bebbo','bebboDev','babuni','foleja','bebboPacific','merhabaBebek','reraiUmntwana','wawamor'])('existing paired growth reference packs remain valid in %s',flavour=>{
+  const {standardDevData}=require(`../../instances/${flavour}/assets/offlinecontent/standardDevData`);
+  for(const rows of Object.values(standardDevData) as any[])for(const row of rows)expect(()=>validateGrowthReferenceContent(row,row)).not.toThrow();
+ });
+
+ test('Romanian reference updates cannot omit guidance required by the existing language pack',()=>{
+  const {standardDevData}=require('../../instances/bebbo/assets/offlinecontent/standardDevData');
+  const reference=standardDevData['ro-ro'][0];const data=JSON.parse(JSON.stringify(reference));
+  delete data.weight_for_height[0].goodText;
+  expect(()=>validateGrowthReferenceContent(data,reference)).toThrow('Incomplete growth reference guidance');
+  expect(()=>validateGrowthReferenceContent({weight_for_height:[],height_for_age:[]},reference)).toThrow('Missing growth reference collections');
+ });

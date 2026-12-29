@@ -211,7 +211,7 @@ test('reads older decrypted JSON with control characters, as before', async () =
 
 const completeChild = {
   ...child, childName: 'Child', gender: 1, photoUri: 'photo.jpg',
-  measures: [{ uuid: 'measurement', weight: '12', height: '85', didChildGetVaccines: true, vaccineIds: '1,2' }],
+  measures: [{ uuid: 'measurement', weight: '12', height: '85', isChildMeasured: true, measurementPlace: 0, didChildGetVaccines: true, vaccineIds: '1,2' }],
   reminders: [{ uuid: 'reminder', reminderType: 'vaccine', reminderDate: 123 }],
   checkedMilestones: [10, 20], favoriteadvices: [100], favoritegames: [200],
   comment: 'Doctor comment', isPremature: 'true', autoChild: 'false',

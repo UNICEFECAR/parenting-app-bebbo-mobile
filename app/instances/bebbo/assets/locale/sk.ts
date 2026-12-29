@@ -535,11 +535,11 @@ const sk = {
     newAppBannerTitle: "Bebbo prechádza do novej aplikácie!",
     newAppBannerMessage:
       "Pred stiahnutím novej aplikácie si uložte údaje o svojom dieťati.",
-    newAppBannerLinkBtn: "Stiahnite si novú aplikáciu",
+    newAppBannerLinkBtn: "Stiahnite si novú aplikáciu.",
     newAppInfoAccessibility: "Prečítať pokyny na prenos uložených údajov.",
-    newAppInfoTitle: "Uložte si údaje o svojom dieťati",
+    newAppInfoTitle: "Uložte si údaje o svojom dieťati.",
     newAppMigrationInstructions:
-      "Túto aplikáciu nahrádza aplikácia [New App Name], ktorú poskytuje [Government Body].\nAk si chcete zachovať výsledky meraní, záznamy o očkovaní, fotografie a poznámky o svojich deťoch, postupujte podľa týchto 3 krokov v uvedenom poradí.\n1. Vytvorte zálohu. V tejto aplikácii otvorte Nastavenia → Zálohujte svoje údaje. Uložte zálohu na Disk Google.\n2. Stiahnite si aplikáciu [New App Name].\n3. Pri nastavovaní novej aplikácie obnovte údaje z Disku Google.\nNa všetky kroky potrebujete internetové pripojenie.",
+      "Túto aplikáciu nahrádza aplikácia [New App Name], ktorú poskytuje [Government Body].\nAk si chcete zachovať výsledky meraní, záznamy o očkovaní, fotografie a poznámky o svojich deťoch, postupujte podľa týchto 3 krokov v uvedenom poradí.\n1. Vytvorte zálohu. V aplikácii otvorte Nastavenia → Zálohujte svoje údaje. Uložte zálohu na Disk Google.\n2. Stiahnite si aplikáciu [New App Name].\n3. Pri nastavovaní novej aplikácie obnovte údaje z Disku Google.\nNa všetky kroky potrebujete internetové pripojenie.",
     newAppStoreUnavailableTitle: 'Obchod s aplikáciami nie je dostupný',
     newAppStoreUnavailableMessage:
       "Odkaz na obchod je momentálne nedostupný. Túto aplikáciu môžete používať aj naďalej.",
@@ -550,7 +550,7 @@ const sk = {
     newAppAlertMessage:
       "Chcete si stiahnuť novú aplikáciu Bebbo alebo zmeniť vybranú krajinu a pokračovať tu?",
     newAppAlertEditBtn: 'Späť',
-    newAppAlertContinueBtn: "Pokračujte",
+    newAppAlertContinueBtn: "Pokračovať",
     newAppAlertDownloadBtn: "Stiahnite si novú aplikáciu",
     backupProtectWithPassphrase: "Chrániť prístupovou frázou (odporúčané)",
     backupWithoutPassphrase: "Pokračovať bez prístupovej frázy",
@@ -590,7 +590,7 @@ const sk = {
     a11yDeleteHealthCheckup: "Odstrániť záznam o preventívnej prehliadke",
     a11yDeleteGrowth: "Odstrániť meranie rastu",
     a11yDeleteReminder: "Odstrániť pripomienku",
-    a11yNotificationSettings: "Nastavenia upozornení",
+    a11yNotificationSettings: "Otvoriť nastavenia upozornení",
     a11ySelectNotifications: "Vybrať upozornenia na odstránenie",
     a11yNotificationMenu: "Možnosti upozornení",
     a11ySelectNotification: "Vybrať upozornenie",
@@ -608,8 +608,8 @@ const sk = {
     articleSpeechPlay: "Prečítať článok nahlas",
     articleSpeechListen: "Počúvať",
     articleSpeechProgress: "Priebeh čítania",
-    articleSpeechBack: "Približne o 15 sekúnd späť",
-    articleSpeechForward: "Približne o 15 sekúnd dopredu",
+    articleSpeechBack: "Vrátiť späť o 15 sekúnd",
+    articleSpeechForward: "Posunúť dopredu o 15 sekúnd",
     articleSpeechTime: "{{elapsed}} / ~{{total}}",
     articleSpeechUnavailable: "Čítanie nahlas sa nepodarilo. V zariadení skontrolujte nastavenia funkcie TalkBack v systéme Android alebo Live Text v systéme iOS a skúste to znova.",
   },

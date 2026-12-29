@@ -29,8 +29,16 @@ export const getDataToStore = async (
     jsonData: any,
     setAllHardcodedData: any,
     sortBy?: any,
-    _currentChildData?: any
+    _currentChildData?: any,
+    requireStoredContent = false
   ): Promise<any> => {
+    if (requireStoredContent) {
+      const realm = await dataRealmCommon.openRealm();
+      if (!realm) throw new Error('Content storage unavailable');
+      const rows = sortBy ? realm.objects(SchemaToUse.name).sorted(sortBy) : realm.objects(SchemaToUse.name);
+      dispatch(setAllHardcodedData(rows));
+      return rows;
+    }
     let offlineData: any;
   
     if (SchemaToUse.name == StandardDevWeightForHeightSchema.name) {
@@ -79,7 +87,13 @@ export const getDataToStore = async (
         ) {
             let updatedOfflineData : any = [];
             updatedOfflineData = jsonData[languageCode] ? jsonData[languageCode][0] : []
-          await dataRealmCommon.createStandardDev(updatedOfflineData);
+          // Fill only the absent collection; retain its downloaded partner.
+          const weight = await dataRealmCommon.getData(StandardDevWeightForHeightSchema);
+          const height = await dataRealmCommon.getData(StandardDevHeightForAgeSchema);
+          await dataRealmCommon.createStandardDev({
+            weight_for_height: weight?.length ? JSON.parse(JSON.stringify(weight)) : updatedOfflineData.weight_for_height,
+            height_for_age: height?.length ? JSON.parse(JSON.stringify(height)) : updatedOfflineData.height_for_age,
+          });
         } 
         else if(SchemaToUse.name == TaxonomySchema.name) {
             let updatedOfflineData : any = [];
@@ -165,14 +179,19 @@ const getAllDataToStore = async (languageCode: string, dispatch: any, prevPage: 
 
 }
 
-export const getAllDataOnRetryToStore = async (apiEndpoint: string, languageCode: string, dispatch: any, _prevPage: string, _activeChild?: any): Promise<any> => {
+export const getAllDataOnRetryToStore = async (apiEndpoint: string, languageCode: string, dispatch: any, _prevPage: string, _activeChild?: any, requireStoredContent = false): Promise<any> => {
     // return new Promise(async (resolve) => {
     console.log("apiEndpoint",apiEndpoint)
     let Entity: any;
+    const load = (...args: Parameters<typeof getDataToStore>) => {
+      args[8] = requireStoredContent;
+      return getDataToStore(...args);
+    };
     if (apiEndpoint == appConfig.apiConfig.basicPages) {
         try {
-            await getDataToStore(languageCode, dispatch, BasicPagesSchema, Entity as BasicPagesEntity, basicPagesData, setAllTermsData);
+            await load(languageCode, dispatch, BasicPagesSchema, Entity as BasicPagesEntity, basicPagesData, setAllTermsData);
         } catch (error) {
+            if (requireStoredContent) throw error;
             console.error('Error fetching basic pages data:', error);
         }
 
@@ -180,8 +199,9 @@ export const getAllDataOnRetryToStore = async (apiEndpoint: string, languageCode
     }
     else if (apiEndpoint === appConfig.apiConfig.taxonomies) {
         try {
-            await getDataToStore(languageCode, dispatch, TaxonomySchema, Entity as TaxonomyEntity, taxonomydata, setAllTaxonomyData);
+            await load(languageCode, dispatch, TaxonomySchema, Entity as TaxonomyEntity, taxonomydata, setAllTaxonomyData);
         } catch (error) {
+            if (requireStoredContent) throw error;
             console.error('Error fetching taxonomies data:', error);
         }
 
@@ -190,8 +210,9 @@ export const getAllDataOnRetryToStore = async (apiEndpoint: string, languageCode
     else if (apiEndpoint === appConfig.apiConfig.countryGroups) {
         console.log(appConfig.apiConfig.countryGroups,"apiEndpoint",apiEndpoint)
         try {
-            await getDataToStore(appConfig.languageCode, dispatch, CountrySchema, Entity as Country, countryData, setCountriesStore);
+            await load(appConfig.languageCode, dispatch, CountrySchema, Entity as Country, countryData, setCountriesStore);
         } catch (error) {
+            if (requireStoredContent) throw error;
             console.error('Error fetching countryGroups data:', error);
         }
 
@@ -199,8 +220,9 @@ export const getAllDataOnRetryToStore = async (apiEndpoint: string, languageCode
     }
     else if (apiEndpoint === appConfig.apiConfig.dailyMessages) {
         try {
-            await getDataToStore(languageCode, dispatch, DailyHomeMessagesSchema, Entity as DailyHomeMessagesEntity, dailyHomeNotificationdata, setDailyMessagesData, 'id');
+            await load(languageCode, dispatch, DailyHomeMessagesSchema, Entity as DailyHomeMessagesEntity, dailyHomeNotificationdata, setDailyMessagesData, 'id');
         } catch (error) {
+            if (requireStoredContent) throw error;
             console.error('Error fetching dailyMessages data:', error);
         }
 
@@ -208,9 +230,10 @@ export const getAllDataOnRetryToStore = async (apiEndpoint: string, languageCode
     }
     else if (apiEndpoint === appConfig.apiConfig.standardDeviation) {
         try {
-            await getDataToStore(languageCode, dispatch, StandardDevWeightForHeightSchema, Entity as StandardDevWeightForHeightEntity, standardDevData, setStandardDevWFHData);
-            await getDataToStore(languageCode, dispatch, StandardDevHeightForAgeSchema, Entity as StandardDevHeightForAgeEntity, standardDevData, setStandardDevHFAData);
+            await load(languageCode, dispatch, StandardDevWeightForHeightSchema, Entity as StandardDevWeightForHeightEntity, standardDevData, setStandardDevWFHData);
+            await load(languageCode, dispatch, StandardDevHeightForAgeSchema, Entity as StandardDevHeightForAgeEntity, standardDevData, setStandardDevHFAData);
         } catch (error) {
+            if (requireStoredContent) throw error;
             console.error('Error fetching standardDeviation data:', error);
         }
 
@@ -218,8 +241,9 @@ export const getAllDataOnRetryToStore = async (apiEndpoint: string, languageCode
     }
     else if (apiEndpoint === appConfig.apiConfig.vaccinations) {
         try {
-            await getDataToStore(languageCode, dispatch, VaccinationSchema, Entity as VaccinationEntity, vaccineData, setAllVaccineData);
+            await load(languageCode, dispatch, VaccinationSchema, Entity as VaccinationEntity, vaccineData, setAllVaccineData);
         } catch (error) {
+            if (requireStoredContent) throw error;
             console.error('Error fetching vaccinations data:', error);
         }
 
@@ -227,8 +251,9 @@ export const getAllDataOnRetryToStore = async (apiEndpoint: string, languageCode
     }
     else if (apiEndpoint === appConfig.apiConfig.healthCheckupData) {
         try {
-            await getDataToStore(languageCode, dispatch, HealthCheckUpsSchema, Entity as HealthCheckUpsEntity, healthCheckupsData, setAllHealthCheckupsData);
+            await load(languageCode, dispatch, HealthCheckUpsSchema, Entity as HealthCheckUpsEntity, healthCheckupsData, setAllHealthCheckupsData);
         } catch (error) {
+            if (requireStoredContent) throw error;
             console.error('Error fetching healthCheckupData data:', error);
         }
 
@@ -236,8 +261,9 @@ export const getAllDataOnRetryToStore = async (apiEndpoint: string, languageCode
     }
     else if (apiEndpoint === appConfig.apiConfig.childDevelopmentData) {
         try {
-            await getDataToStore(languageCode, dispatch, ChildDevelopmentSchema, Entity as ChildDevelopmentEntity, ChildDevelopmentData, setAllChildDevData);
+            await load(languageCode, dispatch, ChildDevelopmentSchema, Entity as ChildDevelopmentEntity, ChildDevelopmentData, setAllChildDevData);
         } catch (error) {
+            if (requireStoredContent) throw error;
             console.error('Error fetching childDevelopmentData data:', error);
         }
 
@@ -245,8 +271,9 @@ export const getAllDataOnRetryToStore = async (apiEndpoint: string, languageCode
     }
     else if (apiEndpoint === appConfig.apiConfig.milestones) {
         try {
-            await getDataToStore(languageCode, dispatch, MilestonesSchema, Entity as MilestonesEntity, MileStonesData, setAllMileStonesData);
+            await load(languageCode, dispatch, MilestonesSchema, Entity as MilestonesEntity, MileStonesData, setAllMileStonesData);
         } catch (error) {
+            if (requireStoredContent) throw error;
             console.error('Error fetching milestones data:', error);
         }
 
@@ -254,8 +281,9 @@ export const getAllDataOnRetryToStore = async (apiEndpoint: string, languageCode
     }
     else if (apiEndpoint === appConfig.apiConfig.videoArticles) {
         try {
-            await getDataToStore(languageCode, dispatch, VideoArticleEntitySchema, Entity as VideoArticleEntity, VideoArticleData, setAllVideoArticlesData);
+            await load(languageCode, dispatch, VideoArticleEntitySchema, Entity as VideoArticleEntity, VideoArticleData, setAllVideoArticlesData);
         } catch (error) {
+            if (requireStoredContent) throw error;
             console.error('Error fetching videoArticles data:', error);
         }
 
@@ -263,8 +291,9 @@ export const getAllDataOnRetryToStore = async (apiEndpoint: string, languageCode
     }
     else if (apiEndpoint === appConfig.apiConfig.activities) {
         try {
-            await getDataToStore(languageCode, dispatch, ActivitiesEntitySchema, Entity as ActivitiesEntity, ActivitiesData, setAllActivitiesData);
+            await load(languageCode, dispatch, ActivitiesEntitySchema, Entity as ActivitiesEntity, ActivitiesData, setAllActivitiesData);
         } catch (error) {
+            if (requireStoredContent) throw error;
             console.error('Error fetching activities data:', error);
         }
 
@@ -272,8 +301,9 @@ export const getAllDataOnRetryToStore = async (apiEndpoint: string, languageCode
     }
     else if (apiEndpoint === appConfig.apiConfig.surveys) {
         try {
-            await getDataToStore(languageCode, dispatch, SurveysSchema, Entity as SurveysEntity, SurveyData, setAllSurveyData);
+            await load(languageCode, dispatch, SurveysSchema, Entity as SurveysEntity, SurveyData, setAllSurveyData);
         } catch (error) {
+            if (requireStoredContent) throw error;
             console.error('Error fetching surveys data:', error);
         }
 
@@ -281,8 +311,9 @@ export const getAllDataOnRetryToStore = async (apiEndpoint: string, languageCode
     }
     else if (apiEndpoint === appConfig.apiConfig.faqs) {
         try {
-            await getDataToStore(languageCode, dispatch, FAQsSchema, Entity as FAQsEntity, FaqsData, setAllFaqsData);
+            await load(languageCode, dispatch, FAQsSchema, Entity as FAQsEntity, FaqsData, setAllFaqsData);
         } catch (error) {
+            if (requireStoredContent) throw error;
             console.error('Error fetching faqs data:', error);
         }
 
@@ -290,8 +321,9 @@ export const getAllDataOnRetryToStore = async (apiEndpoint: string, languageCode
     }
     else if (apiEndpoint === appConfig.apiConfig.articles) {
         try {
-            await getDataToStore(languageCode, dispatch, ArticleEntitySchema, Entity as ArticleEntity, articledata, setAllArticleData, "");
+            await load(languageCode, dispatch, ArticleEntitySchema, Entity as ArticleEntity, articledata, setAllArticleData, "");
         } catch (error) {
+            if (requireStoredContent) throw error;
             console.error('Error fetching articles data:', error);
         }
         return "success";

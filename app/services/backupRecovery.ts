@@ -26,7 +26,7 @@ function writeJournal(realm: any, journal: Journal) {
 }
 export async function commitPortableRestore(children: any[], settings: Record<string,string>, preferences: BackupPreferences): Promise<void> {
   // Reject malformed input before creating durable recovery work.
-  validateBackupChildren(children);
+  validateBackupChildren(children, true);
   validatePreferences(settings, preferences);
   const user = await userRealmCommon.openRealm(), data = await dataRealmCommon.openRealm();
   if (!user || !data) throw new Error('Restore storage unavailable');
@@ -37,7 +37,7 @@ export async function commitPortableRestore(children: any[], settings: Record<st
   catch {backupRuntime().recoveryRequired(); throw new Error('Restore interrupted: retry recovery or keep the previous data');}
 }
 function stateChildren(children: any[]): any[] {
-  if (children.length) validateBackupChildren(children);
+  if (children.length) validateBackupChildren(children, true);
   return children.map(c=>{
     const child = {...c};
     for (const key of ['birthDate','plannedTermDate','createdAt','updatedAt']) if (child[key]!=null) {child[key]=new Date(child[key]); if(!Number.isFinite(child[key].getTime()))throw new Error('Invalid recovery date');}

@@ -18,13 +18,13 @@ function bundledCatalogueResponses(languageCode: string): any[] {
     [api.videoArticles, VideoArticleData[languageCode]], [api.surveys, SurveyData[languageCode]],
     [api.faqs, FaqsData[languageCode]],
   ];
-  const responses = entries.map(([apiEndpoint, records]) => ({
+  const responses: any[] = entries.map(([apiEndpoint, records]) => ({
     apiEndpoint, status: 200, data: {status: 200, data: records ?? []},
   }));
   if (taxonomy?.allData) responses.push({apiEndpoint: api.taxonomies, status: 200,
     data: {status: 200, langcode: taxonomy.langCode, data: {...taxonomy.allData, standard_deviation: taxonomy.standardDevData?.standard_deviation ?? taxonomy.allData.standard_deviation ?? []}}} as any);
   responses.push({apiEndpoint: api.standardDeviation, status: 200,
-    data: {status: 200, data: standardDevData[languageCode]?.[0] ?? {weight_for_height: [], height_for_age: []}}});
+    data: {status: 200, langcode: languageCode, data: standardDevData[languageCode]?.[0] ?? {weight_for_height: [], height_for_age: []}}});
   return responses;
 }
 

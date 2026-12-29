@@ -4,7 +4,7 @@ import {TaxonomySchema} from '../../database/schema/TaxonomySchema';
 
 jest.mock('../../instances', () => ({appConfig: {apiConfig: {articles: 'articles'}}, articledata: {uk: []}}));
 jest.mock('../../database/dbquery/dataRealmCommon', () => ({dataRealmCommon: {
-  getData: jest.fn(), create: jest.fn(),
+  getData: jest.fn(), create: jest.fn(), createStandardDev: jest.fn(), openRealm: jest.fn(),
 }}));
 jest.mock('../../redux/reducers/articlesSlice', () => ({setAllArticleData: (payload: any) => ({type: 'articles', payload})}));
 jest.mock('../../redux/reducers/utilsSlice', () => ({}));
@@ -40,3 +40,29 @@ test('restart recovery refreshes article selectors from Realm without an active 
   await getAllDataOnRetryToStore('articles', 'uk', dispatch, 'CountryLangChange');
   expect(dispatch).toHaveBeenCalledWith({type: 'articles', payload: targetArticles});
 });
+
+ test('filling missing height references preserves downloaded weight guidance',async()=>{
+  const {standardDevData}=require('../../instances/bebbo/assets/offlinecontent/standardDevData');
+  const {StandardDevWeightForHeightSchema:W}=require('../../database/schema/StandardDevWeightForHeightSchema');
+  const {StandardDevHeightForAgeSchema:H}=require('../../database/schema/StandardDevHeightForAgeSchema');
+  let weight=JSON.parse(JSON.stringify(standardDevData['ro-ro'][0].weight_for_height));
+  weight[0].goodText.text='Downloaded guidance';let height:any[]=[];
+  jest.mocked(dataRealmCommon.getData).mockImplementation(async schema=>schema.name===W.name?weight:height);
+  jest.mocked(dataRealmCommon.createStandardDev).mockImplementation(async data=>{weight=data.weight_for_height as any[];height=data.height_for_age as any[];return 'success';});
+  await getDataToStore('ro-ro',jest.fn(),H,{},standardDevData,jest.fn());
+  expect(weight[0].goodText.text).toBe('Downloaded guidance');expect(height.length).toBeGreaterThan(0);
+ });
+ test('committed recovery reads Realm directly, preserving legitimate empty tables without installing a bundle',async()=>{
+  const {ArticleEntitySchema}=require('../../database/schema/ArticleSchema');
+  const objects=jest.fn(()=>[]);
+  jest.mocked(dataRealmCommon.openRealm).mockResolvedValue({objects} as any);
+  const dispatch=jest.fn();const action=(payload:any)=>({type:'articles',payload});
+  jest.mocked(dataRealmCommon.create).mockClear();
+  await expect(getDataToStore('uk',dispatch,ArticleEntitySchema,{}, {uk:[{id:331}]},action,undefined,undefined,true)).resolves.toEqual([]);
+  expect(dispatch).toHaveBeenCalledWith({type:'articles',payload:[]});
+  expect(dataRealmCommon.create).not.toHaveBeenCalled();
+ });
+ test('committed recovery does not acknowledge a failed Realm read',async()=>{
+  jest.mocked(dataRealmCommon.openRealm).mockResolvedValue(null);
+  await expect(getAllDataOnRetryToStore('articles','uk',jest.fn(),'CountryLangChange',undefined,true)).rejects.toThrow('storage unavailable');
+ });
