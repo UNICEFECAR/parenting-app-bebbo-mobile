@@ -78,7 +78,7 @@ const trimwhiteSpace = (str:any):any => {
 // Language previews and offline switches load saved text without any API call.
 i18n.on('languageChanged', locale => { void remoteStrings.hydrate(locale); });
 
-i18n
+export const localizationReady = i18n
   .use(languageDetector)
   .use(initReactI18next) // passes i18n down to react-i18next
   .use({

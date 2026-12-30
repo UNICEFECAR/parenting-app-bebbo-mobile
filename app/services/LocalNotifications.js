@@ -182,6 +182,25 @@ class LocalNotifications {
     return group.promise;
   }
 
+  replaceAutomaticNotificationSchedule(reminders) {
+    return this.enqueue(async () => {
+      const manual = Object.entries(this.reminders).filter(([, item]) => ['vcr', 'hcr'].includes(item.data?.notitype));
+      this.reminders = Object.fromEntries(manual);
+      const selected = new Map();
+      for (const item of [...reminders].sort((a, b) => a.timestamp - b.timestamp)) {
+        const id = normalizeId(item.id);
+        if (selected.size < 55 && item.timestamp > Date.now() && !this.deletedChildren.has(String(item.data?.uuid))) {
+          selected.set(id, {...item, id});
+        }
+      }
+      for (const [id, item] of selected) this.reminders[id] = item;
+      // Propagate failures: callers must not record successful scheduling early.
+      await this.persist();
+      await this.reconcile();
+      return [...selected.values()].map(item => ({notiid: item.id, notiDate: new Date(item.timestamp).toISOString()}));
+    }, true);
+  }
+
   cancelReminderLocalNotification(notiId, childUuid, legacyTimestamp) {
     return this.enqueue(async () => {
       const id = normalizeId(notiId);

@@ -1,4 +1,4 @@
-import {markReminderRepairRequired} from './reminderRepair';
+import {markReminderRepairRequired, markAutomaticRepairRequired} from './reminderRepair';
 import {PROFILE_DELETED} from '../assets/data/firebaseEvents';
 import {userRealmCommon} from '../database/dbquery/userRealmCommon';
 import {ChildEntitySchema} from '../database/schema/ChildDataSchema';
@@ -18,6 +18,7 @@ export async function deleteProfileRecord(schema: string, id: unknown, condition
       if (!rows?.[0]) return false;
       placeholder = rows[0].autoChild === 'true';
       await markReminderRepairRequired();
+      await markAutomaticRepairRequired();
       if (await userRealmCommon.delete(schema, id, condition) !== 'success') return false;
     } catch { return false; }
     void logAnalyticsEvent(PROFILE_DELETED, {

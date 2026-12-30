@@ -26,7 +26,7 @@ jest.mock('../../services/selectors',()=>({
   selectActiveChild:(s:any)=>s.activeChild,selectLocalNotifications:(s:any)=>s.notificationData.localNotifications,selectScheduledLocalNotifications:(s:any)=>s.notificationData.scheduledlocalNotifications,
   selectChildGenders:()=>[],selectChildAge:()=>[],selectTaxonomyIds:()=>({}),selectAllCountries:()=>[],selectLanguageCode:()=> 'en',selectCountryId:()=> '1',selectAllDataDownloadFlag:()=>false,selectMonthlyDownloadDate:()=>'',selectIncrementalSyncDT:()=>({}),selectLowBandwidth:()=>false,
 }));
-jest.mock('../../services/childCRUD',()=>({getAllChildren:jest.fn(async()=>mockChildren),getCurrentChildAgeInDays:()=>100,isFutureDate:(value:any)=>Number(new Date(value))>Date.now(),isFutureDateTime:(value:any)=>Number(new Date(value))>Date.now()}));
+jest.mock('../../services/childCRUD',()=>({getAllChildren:jest.fn(async()=>mockChildren),getCurrentChildAgeInDays:()=>100,isFutureDate:(value:any)=>new Date(value).setHours(0,0,0,0)>new Date().setHours(0,0,0,0),isFutureDateTime:(value:any)=>Number(new Date(value))>Date.now()}));
 jest.mock('../../services/Utils',()=>({formatStringDate:String,formatStringTime:String}));
 jest.mock('../../services/backup',()=>({backup:{}}));
 jest.mock('../../services/confirmBackupReplacement',()=>({confirmBackupReplacement:jest.fn()}));
@@ -117,4 +117,28 @@ test('bulk deletion still applies to the child who selected the message',()=>{
   act(()=>item.props.onItemChecked(item.props.item,true));
   act(()=>control('notifications-selection-delete').props.onPress());
   expect(mockState.notificationData.notifications.map((row:any)=>row.gwcdnotis[0].isDeleted)).toEqual([true,false]);
+});
+
+test.each(['master','growth','development','health-vaccination'])('settings %s handles a manual-only history row during deferred generation',async category=>{
+  mockState.notificationData.notifications=mockState.notificationData.notifications.map((row:any)=>({childuuid:row.childuuid,reminderNotis:row.reminderNotis}));
+  mount('settings');
+  if(category==='master') await act(async()=>{await control('settings-notifications').props.onValueChange(false);});
+  else await press('settings-notifications-'+category);
+  expect(LocalNotifications.cancelReminderNotificationsByType).toHaveBeenCalled();
+  if(category==='master') {
+    expect(mockState.notificationData.notifications.every((row:any)=>row.reminderNotis[0].isDeleted)).toBe(true);
+    expect(LocalNotifications.schduleNotification).not.toHaveBeenCalled();
+  }
+});
+
+test.each(['growth','development','health-vaccination'])('disabling %s suppresses messages later today',async category=>{
+  jest.useFakeTimers().setSystemTime(new Date('2027-01-01T15:00:00'));
+  try {
+    const future=new Date('2027-01-01T16:01:00').toISOString();
+    mockState.notificationData.notifications=[{childuuid:'a',gwcdnotis:[{type:'gw',notificationDate:future},{type:'cd',notificationDate:future}],vcnotis:[{type:'vc',notificationDate:future}],hcnotis:[{type:'hc',notificationDate:future}],reminderNotis:[]}];
+    mount('settings');await press('settings-notifications-'+category);
+    const row=mockState.notificationData.notifications[0];
+    const affected=category==='growth'?[row.gwcdnotis[0]]:category==='development'?[row.gwcdnotis[1]]:[...row.vcnotis,...row.hcnotis];
+    expect(affected.every((item:any)=>item.isDeleted===true)).toBe(true);
+  } finally {jest.useRealTimers();}
 });

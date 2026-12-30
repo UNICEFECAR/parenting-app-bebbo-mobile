@@ -100,7 +100,6 @@ import {
 import { backup } from "../../services/backup";
 import {
   getAllChildren,
-  isFutureDate,
   isFutureDateTime,
 } from "../../services/childCRUD";
 import { formatStringDate, formatStringTime } from "../../services/Utils";
@@ -122,7 +121,6 @@ import {
   selectLocalNotifications,
   selectLowBandwidth,
   selectMonthlyDownloadDate,
-  selectScheduledLocalNotifications,
   selectTaxonomyIds,
   selectVchcEnabledFlag,
 } from "../../services/selectors";
@@ -153,9 +151,6 @@ const SettingScreen = (props: any): any => {
 
   const allDataDownloadFlag = useAppSelector(selectAllDataDownloadFlag);
   const localNotifications = useAppSelector(selectLocalNotifications);
-  const scheduledlocalNotifications = useAppSelector(
-    selectScheduledLocalNotifications
-  );
   const countryId = useAppSelector(selectCountryId);
   const allCountries = useAppSelector(selectAllCountries);
   const monthlyDownloadDate = useAppSelector(selectMonthlyDownloadDate);
@@ -277,7 +272,7 @@ const SettingScreen = (props: any): any => {
   ): Promise<any> => {
     if (!enabled) await LocalNotifications.cancelReminderNotificationsByType(['gw']);
     //toggle isDeleted flag from gwcdnotis where type = 'gw'
-    let currscheduledlocalNotifications = [...scheduledlocalNotifications];
+    let currscheduledlocalNotifications = [...store.getState().notificationData.scheduledlocalNotifications];
     const childList = await getAllChildren(dispatch, childAge, 1);
     const storedata = store.getState();
     const allnotis = [...storedata.notificationData.notifications];
@@ -292,7 +287,7 @@ const SettingScreen = (props: any): any => {
         (item) => String(item.childuuid) == String(child.uuid)
       );
       if (notiExist) {
-        if (currentChildNotis.gwcdnotis.length > 0) {
+        if ((currentChildNotis.gwcdnotis ?? []).length > 0) {
           currentChildNotis.gwcdnotis = [...currentChildNotis.gwcdnotis]?.map(
             (item) => {
               if (item.type == "gw") {
@@ -303,7 +298,7 @@ const SettingScreen = (props: any): any => {
                   ).days
                 );
                 // enabled checked because state update of previousEnabled istaking time
-                if (isFutureDate(item.notificationDate)) {
+                if (isFutureDateTime(item.notificationDate)) {
                   return {
                     ...item,
                     isDeleted: !enabled,
@@ -366,7 +361,7 @@ const SettingScreen = (props: any): any => {
   ): Promise<any> => {
     if (!enabled) await LocalNotifications.cancelReminderNotificationsByType(['cd']);
     //toggle isDeleted flag from gwcdnotis where type = 'cd'
-    let currscheduledlocalNotifications = [...scheduledlocalNotifications];
+    let currscheduledlocalNotifications = [...store.getState().notificationData.scheduledlocalNotifications];
     const childList = await getAllChildren(dispatch, childAge, 1);
     const storedata = store.getState();
     const allnotis = [...storedata.notificationData.notifications];
@@ -381,7 +376,7 @@ const SettingScreen = (props: any): any => {
         (item) => String(item.childuuid) == String(child.uuid)
       );
       if (notiExist) {
-        if (currentChildNotis.gwcdnotis.length > 0) {
+        if ((currentChildNotis.gwcdnotis ?? []).length > 0) {
           currentChildNotis.gwcdnotis = [...currentChildNotis.gwcdnotis]?.map(
             (item) => {
               if (item.type == "cd") {
@@ -392,7 +387,7 @@ const SettingScreen = (props: any): any => {
                   ).days
                 );
                 // enabled checked because state update of previousEnabled istaking time
-                if (isFutureDate(new Date(item.notificationDate))) {
+                if (isFutureDateTime(new Date(item.notificationDate))) {
                   return {
                     ...item,
                     isDeleted: !enabled,
@@ -454,12 +449,12 @@ const SettingScreen = (props: any): any => {
     callCreateLocalNoti: boolean, enabled: boolean
   ): Promise<any> => {
     //toggle isDeleted flag from reminderNotis,hcnotis,vchcnotis
-    let currscheduledlocalNotifications = [...scheduledlocalNotifications];
+    let currscheduledlocalNotifications = [...store.getState().notificationData.scheduledlocalNotifications];
     const childList = await getAllChildren(dispatch, childAge, 1);
     const storedata = store.getState();
     const allnotis = [...storedata.notificationData.notifications];
     if (!enabled) {
-      LocalNotifications.cancelReminderNotificationsByType(['vc', 'hc', 'vcr', 'hcr']);
+      await LocalNotifications.cancelReminderNotificationsByType(['vc', 'hc', 'vcr', 'hcr']);
     }
     childList?.map((child: any) => {
       const currentChildNotis = {
@@ -472,7 +467,7 @@ const SettingScreen = (props: any): any => {
         (item) => String(item.childuuid) == String(child.uuid)
       );
       if (notiExist) {
-        if (currentChildNotis.vcnotis.length > 0) {
+        if ((currentChildNotis.vcnotis ?? []).length > 0) {
           currentChildNotis.vcnotis = [...currentChildNotis.vcnotis]?.map(
             (item) => {
               const difftoToday = Math.round(
@@ -482,7 +477,7 @@ const SettingScreen = (props: any): any => {
                 ).days
               );
               // enabled checked because state update of previousEnabled istaking time
-              if (isFutureDate(new Date(item.notificationDate))) {
+              if (isFutureDateTime(new Date(item.notificationDate))) {
                 return {
                   ...item,
                   isDeleted: !enabled,
@@ -499,7 +494,7 @@ const SettingScreen = (props: any): any => {
             }
           );
         }
-        if (notiExist.hcnotis.length > 0) {
+        if ((notiExist.hcnotis ?? []).length > 0) {
           currentChildNotis.hcnotis = [...currentChildNotis.hcnotis]?.map(
             (item) => {
               const difftoToday = Math.round(
@@ -509,7 +504,7 @@ const SettingScreen = (props: any): any => {
                 ).days
               );
               // enabled checked because state update of previousEnabled istaking time
-              if (isFutureDate(new Date(item.notificationDate))) {
+              if (isFutureDateTime(new Date(item.notificationDate))) {
                 return {
                   ...item,
                   isDeleted: !enabled,
@@ -526,7 +521,7 @@ const SettingScreen = (props: any): any => {
             }
           );
         }
-        if (notiExist.reminderNotis.length > 0) {
+        if ((notiExist.reminderNotis ?? []).length > 0) {
           currentChildNotis.reminderNotis = [
             ...currentChildNotis.reminderNotis,
           ]?.map((item) => {

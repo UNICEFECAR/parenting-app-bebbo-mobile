@@ -1,3 +1,4 @@
+jest.mock('../../services/reminderRepair',()=>({markAutomaticRepairRequired:jest.fn().mockResolvedValue(undefined)}));
 import {addChild, getAllChildren} from '../../services/childCRUD';
 import {userRealmCommon} from '../../database/dbquery/userRealmCommon';
 import {dataRealmCommon} from '../../database/dbquery/dataRealmCommon';

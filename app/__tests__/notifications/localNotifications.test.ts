@@ -1,6 +1,7 @@
 /** @jest-environment-options {"customExportConditions":["node","node-addons"]} */
 /* Scheduling, upgrade migration and tap delivery share one regression suite. */
 export {};
+jest.mock('../../services/reminderRepair',()=>({automaticRepairToken:jest.fn().mockResolvedValue(undefined),markAutomaticRepairRequired:jest.fn().mockResolvedValue(undefined),pendingReminderDeletions:jest.fn().mockResolvedValue([]),completeReminderDeletions:jest.fn().mockResolvedValue(undefined)}));
 jest.mock('../../instances',()=>({appConfig:{}}));
 jest.mock('uuid',()=>({v4:()=>String(Math.random())}));
 jest.mock('react-native-notify-kit', () => ({
@@ -477,4 +478,35 @@ describe('authoritative startup and restore reconciliation',()=>{
       if(operation==='edit')expect(pending.get('manual:first:visit').trigger.timestamp).toBe(Math.floor(first.reminders[0].reminderDateDefined/1000)*1000);
     }finally{warn.mockRestore();}
   });
+});
+
+test.each(['android','ios'])('automatic replacement propagates queue-write failures and repairs from desired records on %s',async platform=>{
+  require('react-native').Platform.OS=platform;
+  await local.getAllScheduledLocalNotifications();
+  const desired=Array.from({length:55},(_,i)=>({id:String(1000+i),timestamp:future()+i*1000,title:'Reminder',body:'Age alert',data:{notitype:'cd',uuid:'a'}}));
+  const asyncStorage=require('@react-native-async-storage/async-storage').default;
+  asyncStorage.setItem.mockImplementationOnce(async()=>{throw new Error('Storage full');});
+  await expect(local.replaceAutomaticNotificationSchedule(desired)).rejects.toThrow('Storage full');
+  expect(Object.keys(JSON.parse(storage.get('local-reminders-v2')!))).toHaveLength(0);
+  await expect(local.replaceAutomaticNotificationSchedule(desired)).resolves.toHaveLength(55);
+  expect(Object.keys(JSON.parse(storage.get('local-reminders-v2')!))).toHaveLength(55);
+  expect(pending.size).toBe(55);
+});
+
+test('automatic replenishment keeps distinct twin IDs at the same timestamp and replaces deleted-child capacity',async()=>{
+  const base=future();
+  const desired=Array.from({length:60},(_,i)=>({id:String(1000+i),timestamp:base+Math.floor(i/2)*1000,title:'Reminder',body:'Twin alert',data:{notitype:'cd',uuid:i%2?'b':'a'}}));
+  await local.replaceAutomaticNotificationSchedule(desired);
+  expect(pending.size).toBe(55);
+  expect(pending.has('1055')).toBe(false);
+  jest.spyOn(Date,'now').mockReturnValue(base+1000);
+  try {
+    await local.replaceAutomaticNotificationSchedule(desired);
+    expect(pending.has('1054')).toBe(true);
+    expect(pending.has('1055')).toBe(true);
+    await local.cancelChildReminderNotifications('a');
+    const more=Array.from({length:60},(_,i)=>({...desired[1],id:String(2000+i),timestamp:base+10000+i*1000}));
+    await expect(local.replaceAutomaticNotificationSchedule([...desired,...more])).resolves.toHaveLength(55);
+    expect([...pending.values()].every((item:any)=>item.notification.data.uuid==='b')).toBe(true);
+  } finally {jest.restoreAllMocks();}
 });

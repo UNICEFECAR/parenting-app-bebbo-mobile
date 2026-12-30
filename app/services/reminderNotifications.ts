@@ -37,7 +37,7 @@ function uniqueMessages(items: any[]): any[] {
   return [...messages.values()];
 }
 
-export function getChildReminderNotifications(child: any, reminderNotis: any[], enabled: boolean): any[] {
+export function getChildReminderNotifications(child: any, reminderNotis: any[], enabled: boolean, restoreVisibility = false): any[] {
   const history = uniqueMessages(reminderNotis ?? []);
   const now = Date.now();
   // Regeneration keeps past history, including automatically expired reminders.
@@ -70,7 +70,7 @@ export function getChildReminderNotifications(child: any, reminderNotis: any[], 
       const previous = existing.find(item => messageKey(item) === messageKey(candidate));
       if (previous) {
         // Keep stable IDs and read/deleted flags across refresh and restart.
-        if (!result.includes(previous)) result.push(!enabled && Number(new Date(previous.notificationDate)) > now ? {...previous, isDeleted: true} : previous);
+        if (!result.includes(previous)) result.push(Number(new Date(previous.notificationDate)) > now && (!enabled || restoreVisibility) ? {...previous, isDeleted: !enabled} : previous);
       } else {
         result.push(candidate);
       }

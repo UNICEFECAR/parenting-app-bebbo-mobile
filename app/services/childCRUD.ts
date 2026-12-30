@@ -1,3 +1,4 @@
+import {markAutomaticRepairRequired} from './reminderRepair';
 import {manualReminderId} from './manualReminderId';
 import {PROFILE_CREATED, PROFILE_UPDATED} from '../assets/data/firebaseEvents';
 import i18n from 'i18next';
@@ -15,7 +16,7 @@ import { userRealmCommon } from '../database/dbquery/userRealmCommon';
 import { ChildEntity, ChildEntitySchema } from '../database/schema/ChildDataSchema';
 import { ConfigSettingsEntity, ConfigSettingsSchema } from '../database/schema/ConfigSettingsSchema';
 import { setActiveChildData, setAllChildData } from '../redux/reducers/childSlice';
-import { setAllLocalNotificationGenerateType, setAllNotificationData } from '../redux/reducers/notificationSlice';
+import { removeChildNotificationData, setAllLocalNotificationGenerateType, setAllNotificationData } from '../redux/reducers/notificationSlice';
 import { setInfoModalOpened } from '../redux/reducers/utilsSlice';
 import { getVariableData } from '../redux/reducers/variableSlice';
 import LocalNotifications from './LocalNotifications';
@@ -383,6 +384,12 @@ export const addChild = async (languageCode: any, editScreen: boolean, param: nu
       oldChild = oldChild.map((item: any) => item)[0];
       oldBirthDate = oldChild.birthDate;
     }
+    try {
+      await markAutomaticRepairRequired(data[0].uuid, !dateTimesAreSameDay(new Date(oldBirthDate), new Date(data[0].birthDate)), new Date(data[0].birthDate).toISOString());
+    } catch {
+      Alert.alert('', i18n.t('generalError'));
+      return;
+    }
     const updated = await userRealmCommon.updateChild<ChildEntity>(ChildEntitySchema, data);
     if (!Array.isArray(updated) || !updated.length) {
       Alert.alert('', i18n.t('generalError'));
@@ -398,6 +405,7 @@ export const addChild = async (languageCode: any, editScreen: boolean, param: nu
       void logEvent({name: EXPECTED_CHILD_ENTERED}, netInfo?.isConnected);
     }
     try {
+      await markAutomaticRepairRequired(data[0].uuid);
       const createdChildren = await userRealmCommon.create<ChildEntity>(ChildEntitySchema, data);
       if (!Array.isArray(createdChildren) || !createdChildren.length) {
         Alert.alert('', i18n.t('generalError'));
@@ -662,6 +670,8 @@ export const getAllChildren = async (dispatch: any, childAge: any, param: any, r
 export const deleteChild = async (navigation: any, languageCode: any, _index: number, dispatch: any, schemaName: string, recordId: any, filterCondition: any, resolve: any, _reject: any, childAge: any, t: any, _childList: any): Promise<boolean> => {
   const deleted = await deleteProfileRecord(schemaName, recordId, filterCondition);
   if (deleted) {
+    dispatch(removeChildNotificationData(String(recordId)));
+    dispatch(setAllLocalNotificationGenerateType({generateFlag: true, generateType: 'add', childuuid: 'all'}));
     if (Platform.OS === 'android') {
       ToastAndroidLocal.showWithGravityAndOffset(
         t('deleteSuccess'),

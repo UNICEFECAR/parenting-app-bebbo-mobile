@@ -45,7 +45,7 @@ import { PersistGate } from "redux-persist/integration/react";
 import persistStore from "redux-persist/lib/persistStore";
 import { ThemeProvider } from "styled-components/native";
 import AppNavigation from "./app/navigation/AppNavigation";
-import "./app/localization/initI18next";
+import {localizationReady} from "./app/localization/initI18next";
 import configureAppStore from "./app/redux/store";
 import { googleAuth } from "./app/services/googleAuth";
 import { EventProvider } from "react-native-outside-press";
@@ -136,7 +136,9 @@ const App = () => {
       context: () => ({flavour: backupFlavor, country: String(store.getState().selectedCountry.countryId), language: store.getState().selectedCountry.languageCode}),
       flags: () => {const n = store.getState().notificationData; return {growthEnabled:n.growthEnabled,developmentEnabled:n.developmentEnabled,vchcEnabled:n.vchcEnabled,lowbandWidth:store.getState().bandWidthData.lowbandWidth};},
       applyFlags: async flags => {for (const [key,value] of Object.entries(flags)) {if(key==='lowbandWidth')store.dispatch(onNetworkStateChange(value));else store.dispatch(toggleNotificationFlags({key,value}));} await flushRealmPersistence(p);},
+      flushNotifications: () => flushRealmPersistence(p),
       regenerateReminders: async () => {
+        await localizationReady;
         const realm = await userRealmCommon.openRealm();
         if (!realm) throw new Error('Reminder restore storage unavailable');
         const state = store.getState();
@@ -148,6 +150,7 @@ const App = () => {
         }, true);
       },
       repairReminders: async () => {
+        await localizationReady;
         const realm = await userRealmCommon.openRealm();
         if (!realm) throw new Error('Reminder restore storage unavailable');
         const state = store.getState();

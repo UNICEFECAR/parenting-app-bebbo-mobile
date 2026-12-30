@@ -1,0 +1,90 @@
+/** @jest-environment-options {"customExportConditions":["node","node-addons"]} */
+import React from 'react';
+import TestRenderer,{act} from 'react-test-renderer';
+import {Provider} from 'react-redux';
+import {configureStore} from '@reduxjs/toolkit';
+import HeaderNotiIcon from '../../components/HeaderNotiIcon';
+import notificationReducer,{requestStartupNotificationGeneration,setAllLocalNotificationGenerateType} from '../../redux/reducers/notificationSlice';
+import LocalNotifications from '../../services/LocalNotifications';
+import {completeAutomaticRepair} from '../../services/reminderRepair';
+
+let mockStore:any, mockToken:string|undefined;
+let mockTasks:Array<{run:()=>void;cancelled:boolean}>;
+const mockFlush=jest.fn(async()=>{});
+const mockT=(key:string)=>key;
+const mockChild={uuid:'a',birthDate:'2024-01-01',reminders:[]};
+const mockAges:any[]=[];
+const mockTaxonomy={growth_period:[]};
+const mockNavigate=jest.fn();
+const mockDesired=[{notiid:101,notiDate:new Date(Date.now()+3600000).toISOString(),notiMsg:'Localized alert',type:'gw',childUuid:'a'}];
+jest.mock('../../../App',()=>({store:{getState:()=>mockStore.getState()},useAppDispatch:()=>require('react-redux').useDispatch(),useAppSelector:(select:any)=>require('react-redux').useSelector(select)}));
+jest.mock('../../services/Utils',()=>({formatStringDate:String,formatStringTime:String}));
+jest.mock('react-native-popup-menu',()=>{const View=require('react-native').View;return {Menu:View,MenuOption:View,MenuOptions:View,MenuTrigger:View,renderers:{Popover:View}};});
+jest.mock('../../instances',()=>({appConfig:{}}));
+jest.mock('react-i18next',()=>({useTranslation:()=>({t:mockT})}));
+jest.mock('@react-navigation/native',()=>({useNavigation:()=>({navigate:mockNavigate}),useFocusEffect:(callback:any)=>require('react').useEffect(callback,[callback])}));
+jest.mock('../../services/selectors',()=>({selectActiveChild:()=>mockChild,selectChildAge:()=>mockAges,selectHealthCheckupsData:()=>mockAges,selectAllTaxonomyData:()=>mockTaxonomy,selectVaccineData:()=>mockAges}));
+jest.mock('../../services/scheduleIdleTask',()=>({scheduleIdleTask:(run:()=>void)=>{const task={run,cancelled:false};mockTasks.push(task);return {cancel:()=>{task.cancelled=true;}};}}));
+jest.mock('../../services/childCRUD',()=>({getAllChildrenDetails:jest.fn(async()=>[mockChild]),isFutureDate:()=>false,isFutureDateTime:(date:any)=>Number(date)>Date.now()}));
+jest.mock('../../services/notificationService',()=>({createAllLocalNotificatoins:jest.fn(async()=>({key:'a',data:mockDesired})),getChildReminderNotifications:()=>[],getChildNotification:()=>({}),getNextChildNotification:()=>({}),getVaccinesForPeriodCount:()=>0,isPeriodsMovedAhead:()=>false}));
+jest.mock('../../database/dbquery/userRealmCommon',()=>({userRealmCommon:{openRealm:jest.fn(async()=>({objects:()=>[mockChild]})),getFilteredData:jest.fn(async()=>[])}}));
+jest.mock('../../services/reminderRepair',()=>({automaticRepairToken:jest.fn(async()=>mockToken),completeAutomaticRepair:jest.fn(async()=>{mockToken=undefined;})}));
+jest.mock('../../services/backupRuntime',()=>({backupRuntime:()=>({flushNotifications:mockFlush})}));
+jest.mock('../../services/LocalNotifications',()=>({__esModule:true,default:{replaceAutomaticNotificationSchedule:jest.fn(),cancelReminderLocalNotification:jest.fn(),removeAllDeliveredLocalNotifications:jest.fn()}}));
+jest.mock('../../customHooks/useDigitConvert',()=>()=>({convertDigits:String}));
+jest.mock('../../components/shared/Icon',()=>()=>null);
+(globalThis as any).IS_REACT_ACT_ENVIRONMENT=true;
+let renderer:TestRenderer.ReactTestRenderer;
+const settle=async()=>{for(let round=0;round<12;round++)await act(async()=>{const tasks=mockTasks.splice(0);for(const task of tasks)if(!task.cancelled)task.run();for(let i=0;i<30;i++)await Promise.resolve();});};
+beforeEach(()=>{
+ jest.clearAllMocks();mockTasks=[];mockToken=undefined;
+ const initial={...notificationReducer(undefined,{type:'init'}),localNotificationGenerateType:{generateFlag:false,generateType:'add',childuuid:'all'},localNotifications:[{key:'a',data:mockDesired}],scheduledlocalNotifications:[]};
+ mockStore=configureStore({reducer:{notificationData:notificationReducer,utilsData:(state={generateNotifications:false})=>state,selectedCountry:(state={pluralShow:false})=>state},preloadedState:{notificationData:initial},middleware:getDefault=>getDefault({serializableCheck:false})});
+ jest.mocked(LocalNotifications.replaceAutomaticNotificationSchedule).mockResolvedValue([{notiid:'101',notiDate:mockDesired[0].notiDate}]);
+});
+afterEach(()=>{if(renderer)act(()=>renderer.unmount());});
+const mount=()=>act(()=>{renderer=TestRenderer.create(<Provider store={mockStore}><HeaderNotiIcon isVisibleIcon={false}/></Provider>);});
+
+test('a failed durable automatic queue write is not recorded as scheduled and the next startup retries it',async()=>{
+ const warn=jest.spyOn(console,'warn').mockImplementation(()=>{});
+ try {
+  jest.mocked(LocalNotifications.replaceAutomaticNotificationSchedule).mockRejectedValueOnce(new Error('queue storage failure'));
+  mount();await settle();
+  expect(mockStore.getState().notificationData.scheduledlocalNotifications).toEqual([]);
+  await act(async()=>{mockStore.dispatch(requestStartupNotificationGeneration());});await settle();
+  expect(mockStore.getState().notificationData.scheduledlocalNotifications).toHaveLength(1);
+  expect(LocalNotifications.replaceAutomaticNotificationSchedule).toHaveBeenLastCalledWith([expect.objectContaining({id:101,data:{notitype:'gw',uuid:'a'}})]);
+ } finally {warn.mockRestore();}
+});
+
+test('startup cannot replace pending restored generation and repair clears only after queue and Redux persistence succeed',async()=>{
+ mockToken='restore-token';
+ mockStore.dispatch(setAllLocalNotificationGenerateType({generateFlag:true,generateType:'add',childuuid:'all'}));
+ mockStore.dispatch(requestStartupNotificationGeneration());
+ expect(mockStore.getState().notificationData.localNotificationGenerateType.generateType).toBe('add');
+ mockFlush.mockImplementationOnce(async()=>{expect(mockStore.getState().notificationData.scheduledlocalNotifications).toHaveLength(1);expect(completeAutomaticRepair).not.toHaveBeenCalled();});
+ mount();await settle();
+ expect(LocalNotifications.replaceAutomaticNotificationSchedule).toHaveBeenCalled();
+ expect(completeAutomaticRepair).toHaveBeenCalledWith('restore-token');
+ expect(mockToken).toBeUndefined();
+});
+
+test('an older collection cannot complete a newly recorded profile-edit repair',async()=>{
+ mockToken='new-profile-edit';
+ mount();await settle();
+ expect(LocalNotifications.replaceAutomaticNotificationSchedule).not.toHaveBeenCalled();
+ expect(completeAutomaticRepair).not.toHaveBeenCalled();
+});
+
+test.each([true,false])('health check-up message opens the existing appointment for editing when present (%s)',async hasReminder=>{
+ const {ThemeProvider}=require('styled-components/native');
+ const {appTheme}=require('../../instances/bebbo/styles/theme');
+ const NotificationItem=require('../../components/NotificationItem').default;
+ const time=Date.now()+3600000;
+ const visit={uuid:'existing',reminderType:'healthCheckup',reminderDate:time,reminderTime:time};
+ const item={type:'hc',days_from:1,days_to:2,title:'hcNoti1',isRead:false,notificationDate:Date.now()-1000,periodName:'1'};
+ await act(async()=>{renderer=TestRenderer.create(<Provider store={mockStore}><ThemeProvider theme={appTheme}><NotificationItem item={item} activeChild={{...mockChild,reminders:hasReminder?[visit]:[]}} onItemReadMarked={jest.fn()} onItemDeleteMarked={jest.fn()} isDeleteEnabled={false}/></ThemeProvider></Provider>);});
+ const action=renderer.root.findAll(node=>node.props.testID==='notification-hc-1-2-open'&&typeof node.props.onPress==='function')[0];
+ act(()=>action.props.onPress());
+ expect(mockNavigate).toHaveBeenCalledWith('AddReminder',expect.objectContaining({reminderType:'healthCheckup',editReminderItem:hasReminder?visit:undefined,headerTitle:hasReminder?'vcEditReminderHeading':'vcReminderHeading'}));
+});

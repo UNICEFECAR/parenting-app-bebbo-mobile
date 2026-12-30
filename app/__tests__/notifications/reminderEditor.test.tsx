@@ -1,5 +1,5 @@
 /** @jest-environment-options {"customExportConditions":["node","node-addons"]} */
-jest.mock('../../services/reminderRepair',()=>({markReminderRepairRequired:jest.fn().mockResolvedValue(undefined)}));
+jest.mock('../../services/reminderRepair',()=>({markReminderRepairRequired:jest.fn().mockResolvedValue(undefined),markAutomaticRepairRequired:jest.fn().mockResolvedValue(undefined),markReminderDeletionRequired:jest.fn().mockResolvedValue(undefined)}));
 import React from 'react';
 import TestRenderer, {act} from 'react-test-renderer';
 import {Platform, Text, Alert} from 'react-native';

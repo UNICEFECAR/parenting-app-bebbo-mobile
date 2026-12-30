@@ -1,3 +1,4 @@
+import {nextFutureReminder} from '../services/reminderDates';
 import {accessibilityLabel} from './shared/accessibilityLabels';
 import UnderlinedText from "@components/shared/UnderlinedText";
 import Icon from "@components/shared/Icon";
@@ -128,7 +129,8 @@ const NotificationItem = (props: any): any => {
       : type == "hc"
       ? navigation.navigate("AddReminder", {
           reminderType: "healthCheckup", // from remiderType
-          headerTitle: t("vcReminderHeading"),
+          headerTitle: t(nextFutureReminder(activeChild?.reminders, "healthCheckup") ? "vcEditReminderHeading" : "vcReminderHeading"),
+          editReminderItem: nextFutureReminder(activeChild?.reminders, "healthCheckup"),
           buttonTitle: t("hcReminderAddBtn"),
           titleTxt: t("hcReminderText"),
           titleTxt2: t("hcDefinedReminderText"),

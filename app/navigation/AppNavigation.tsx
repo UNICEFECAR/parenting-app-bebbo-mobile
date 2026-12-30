@@ -1,3 +1,4 @@
+import {requestStartupNotificationGeneration} from '../redux/reducers/notificationSlice';
 import {useOnboardingBackHandler} from "../customHooks/useOnboardingBackHandler";
 import {useInitialCountrySetup} from "../customHooks/useInitialCountrySetup";
 import {useCommittedRef} from "../customHooks/useCommittedRef";
@@ -51,7 +52,6 @@ import { ThemeContext } from "styled-components";
 import { getMessaging, getInitialNotification, onMessage, onNotificationOpenedApp } from "@react-native-firebase/messaging";
 import {configureAdvertisingConsent} from "../services/advertisingConsent";
 import LocalNotifications from "../services/LocalNotifications";
-import { setAllLocalNotificationGenerateType } from "../redux/reducers/notificationSlice";
 import { trimWhiteSpacePayload } from "../services/Utils";
 import TermsPage from "@screens/TermsPage";
 import {synchronizeEvents} from '../services/EventSyncService';
@@ -846,12 +846,7 @@ export default (): any => {
     if (!userIsOnboarded) return;
     const timeout = setTimeout(() => {
       if (userIsOnboarded == true) {
-        const localnotiFlagObj = {
-          generateFlag: true,
-          generateType: "onAppStart",
-          childuuid: "all",
-        };
-        dispatch(setAllLocalNotificationGenerateType(localnotiFlagObj));
+        dispatch(requestStartupNotificationGeneration());
         const start = Date.now();
         getAllChildren(dispatch, child_age, 0);
         logCrashlyticsMessage(

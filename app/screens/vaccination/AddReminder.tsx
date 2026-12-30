@@ -1,4 +1,4 @@
-import {markReminderRepairRequired} from '../../services/reminderRepair';
+import {markReminderRepairRequired, markReminderDeletionRequired} from '../../services/reminderRepair';
 import {manualReminderId} from '../../services/manualReminderId';
 import {accessibilityLabel} from '../../components/shared/accessibilityLabels';
 import {useNavigationBackHandler} from "../../customHooks/useNavigationBackHandler";
@@ -450,7 +450,7 @@ const AddReminder = ({ route, navigation }: Props): any => {
     if (!editReminderItem?.uuid) return false;
 
     try {
-    await markReminderRepairRequired();
+    await markReminderDeletionRequired(activeChild.uuid, editReminderItem.uuid);
     const result = await userRealmCommon.deleteChildReminders<ChildEntity>(
       ChildEntitySchema,
       editReminderItem,

@@ -1,3 +1,4 @@
+import {automaticRepairToken, markAutomaticRepairRequired, pendingReminderDeletions, completeReminderDeletions} from './reminderRepair';
 import LocalNotifications from './LocalNotifications';
 import {restoreSavedReminders} from './restoreSavedReminders';
 import {getChildReminderNotifications} from './reminderNotifications';
@@ -12,20 +13,28 @@ type Input = {children: any[]; flags: BackupPreferences; history: any[]; dispatc
 /** Reconcile from committed profiles, not a possibly stale notification cache. */
 export async function repairSavedNotifications(input: Input, fullRestore = false): Promise<void> {
   const {children, flags, dispatch} = input;
+  if (fullRestore && !(await automaticRepairToken())) await markAutomaticRepairRequired();
+  const automatic = await automaticRepairToken();
+  const rebuildAutomatic = fullRestore || Boolean(automatic);
+  const resetChildren: Array<{uuid: string; birthDate?: string}> = automatic ? JSON.parse(automatic).resetChildren : [];
+  const deletions = await pendingReminderDeletions();
   const disabledTypes = [...(!flags.growthEnabled ? ['gw'] : []),
     ...(!flags.developmentEnabled ? ['cd'] : []), ...(!flags.vchcEnabled ? ['vc', 'hc', 'vcr', 'hcr'] : [])];
-  await LocalNotifications.prepareChildReminderRestore(children.map(child => child.uuid), [], fullRestore, disabledTypes);
+  await LocalNotifications.prepareChildReminderRestore(children.map(child => child.uuid), [], rebuildAutomatic, disabledTypes);
   dispatch(setAllNotificationData(children.map(child => {
     const previous = input.history.find(row => row.childuuid === child.uuid);
+    const reminderHistory = (previous?.reminderNotis ?? []).filter((item: any) => !deletions.some(deletion =>
+      deletion.childUuid === child.uuid && deletion.reminderUuid === item.uuid &&
+      !(child.reminders ?? []).some((reminder: any) => reminder.uuid === item.uuid)));
     const future = (rows: any[], enabled: boolean) => rows.map(item => !enabled && Number(new Date(item.notificationDate)) > Date.now() ? {...item, isDeleted: true} : item);
-    if (fullRestore) return {childuuid: child.uuid,
-      reminderNotis: getChildReminderNotifications(child, previous?.reminderNotis ?? [], flags.vchcEnabled)};
+    if (fullRestore || resetChildren.some(item => item.uuid === child.uuid && (!item.birthDate || Number(new Date(item.birthDate)) === Number(new Date(child.birthDate))))) return {childuuid: child.uuid,
+      reminderNotis: getChildReminderNotifications(child, reminderHistory, flags.vchcEnabled, fullRestore)};
     return {...previous, childuuid: child.uuid,
       gwcdnotis: (previous?.gwcdnotis ?? []).map((item: any) => future([item], item.type === 'gw' ? flags.growthEnabled : flags.developmentEnabled)[0]),
       vcnotis: future(previous?.vcnotis ?? [], flags.vchcEnabled), hcnotis: future(previous?.hcnotis ?? [], flags.vchcEnabled),
-      reminderNotis: getChildReminderNotifications(child, previous?.reminderNotis ?? [], flags.vchcEnabled)};
+      reminderNotis: getChildReminderNotifications(child, reminderHistory, flags.vchcEnabled, fullRestore)};
   })));
-  if (fullRestore) {
+  if (rebuildAutomatic) {
     // Old automatic identifiers must not survive alongside their replacements.
     dispatch(setAllLocalNotificationData([]));
     dispatch(setAllScheduledLocalNotificationData([]));
@@ -33,6 +42,7 @@ export async function repairSavedNotifications(input: Input, fullRestore = false
     dispatch(setAllLocalNotificationGenerateType({generateFlag: true, generateType: 'add', childuuid: 'all'}));
   }
   await input.flush();
+  await completeReminderDeletions(deletions);
   // Native outages must not prevent committed preferences/history from updating.
   await restoreSavedReminders(children, flags.vchcEnabled, input.t, input.formatDate, input.formatTime);
 }

@@ -1,3 +1,5 @@
+import {automaticRepairToken, completeAutomaticRepair} from '../services/reminderRepair';
+import {backupRuntime} from '../services/backupRuntime';
 import {accessibilityLabel} from './shared/accessibilityLabels';
 import {usePendingLocalNotifications} from "../customHooks/usePendingLocalNotifications";
 import {useCommittedRef} from "../customHooks/useCommittedRef";
@@ -8,7 +10,7 @@ import { DateTime } from "luxon";
 import React, { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Pressable, StyleSheet } from "react-native";
-import { useAppDispatch, useAppSelector } from "../../App";
+import { store, useAppDispatch, useAppSelector } from "../../App";
 import useDigitConverter from "../customHooks/useDigitConvert";
 import { userRealmCommon } from "../database/dbquery/userRealmCommon";
 import {
@@ -29,7 +31,6 @@ import { setInfoModalOpened } from "../redux/reducers/utilsSlice";
 import {
   getAllChildrenDetails,
   isFutureDate,
-  isFutureDateTime,
 } from "../services/childCRUD";
 import LocalNotifications from "../services/LocalNotifications";
 import {
@@ -357,6 +358,7 @@ const HeaderNotiIcon = (props: any): any => {
       return () => task.cancel();
     }, [activeChild.uuid, activeChild.birthDate, allnotis, allVaccineData])
   );
+  const automaticGenerationToken = React.useRef<string | undefined>(undefined);
   const localGenerationInputs = useCommittedRef({allGrowthPeriods, allHealthCheckupsData, allVaccineData, allVaccinePeriods, childAge, developmentEnabledFlag, dispatch, growthEnabledFlag, localNotifications, scheduledlocalNotifications, t, vchcEnabledFlag});
   useFocusEffect(
     React.useCallback(() => {
@@ -377,12 +379,20 @@ const HeaderNotiIcon = (props: any): any => {
             };
             inputDispatch(setAllLocalNotificationGenerateType(localnotiFlagObj));
           } else {
+            const generationToken = await automaticRepairToken();
             const childList = await getAllChildrenDetails(
               inputDispatch,
               inputChildAge,
               1
             );
-            if (childList && childList.length > 0) {
+            if (!childList?.length) {
+              const realm = await userRealmCommon.openRealm();
+              if (!realm || realm.objects('ChildEntity').length) throw new Error('Notification profiles unavailable');
+              automaticGenerationToken.current = generationToken;
+              inputDispatch(setAllLocalNotificationData([]));
+              inputDispatch(setAllScheduledLocalNotificationData([]));
+              inputDispatch(setAllLocalNotificationGenerateType({generateFlag: false, generateType: 'add', childuuid: 'all'}));
+            } else {
               if (localNotificationGenerateType.childuuid == "all") {
                 const allChildNotis: any[] = [];
                 const resolvedPromises = childList.map(async (child: any) => {
@@ -407,6 +417,7 @@ const HeaderNotiIcon = (props: any): any => {
                   LocalNotifications.cancelReminderLocalNotification(m.notiid);
                 });
                 inputDispatch(setAllScheduledLocalNotificationData([]));
+                automaticGenerationToken.current = generationToken;
                 inputDispatch(setAllLocalNotificationData(allChildNotis));
                 const localnotiFlagObj = {
                   generateFlag: false,
@@ -451,6 +462,7 @@ const HeaderNotiIcon = (props: any): any => {
                 currscheduledlocalNotifications.map((m: any) => {
                   LocalNotifications.cancelReminderLocalNotification(m.notiid);
                 });
+                automaticGenerationToken.current = generationToken;
                 setAllChildNotis(allChildNotis);
                 setFlagValue(true);
               }
@@ -460,62 +472,41 @@ const HeaderNotiIcon = (props: any): any => {
         }
       };
       const task = scheduleIdleTask(() => {
-        fetchData();
+        void fetchData().catch(() => console.warn('Automatic notification generation deferred'));
       });
       return () => task.cancel();
     }, [localNotificationGenerateType, localGenerationInputs])
   );
   usePendingLocalNotifications(flagValue, newAllChildNotis, setFlagValue, dispatch);
-  const scheduleInputs = useCommittedRef({dispatch, scheduledlocalNotifications, t});
   useEffect(() => {
-      const {dispatch: inputDispatch, scheduledlocalNotifications: inputScheduledlocalNotifications, t: inputT} = scheduleInputs.current;
-
-    const fetchDataOfScheduled = async (): Promise<any> => {
-      const allnotiobj: any[] = [];
-      localNotifications.map((x: any) => {
-        x.data.map((y: any) => {
-          allnotiobj.push(y);
-        });
-      });
-      const sortedallnotiobj: any = allnotiobj.sort(
-        (a: any, b: any) => new Date(a.notiDate).getTime() - new Date(b.notiDate).getTime()
-      );
-      const filteredschedulednoti = inputScheduledlocalNotifications.filter(
-        (x: any) => isFutureDateTime(new Date(x.notiDate)) == true
-      );
-      sortedallnotiobj.map((x: any) => {
-        if (filteredschedulednoti && filteredschedulednoti.length < 55) {
-          if (isFutureDateTime(new Date(x.notiDate))) {
-            if (
-              inputScheduledlocalNotifications.findIndex(
-                (y: any) => y.notiDate == x.notiDate
-              ) == -1
-            ) {
-              filteredschedulednoti.push({
-                notiid: x.notiid,
-                notiDate: x.notiDate,
-              });
-              LocalNotifications.schduleNotification(
-                new Date(x.notiDate),
-                inputT("remindersAlertTitle"),
-                x.notiMsg,
-                x.notiid,
-                x.type,
-                x.childUuid
-              );
-            }
-          }
-        } else {
-          return;
-        }
-      });
-      inputDispatch(setAllScheduledLocalNotificationData(filteredschedulednoti));
+    let active = true;
+    const fetchDataOfScheduled = async (): Promise<void> => {
+      if (localNotificationGenerateType.generateFlag) return;
+      const token = await automaticRepairToken();
+      if (token && automaticGenerationToken.current !== token) return;
+      const realm = await userRealmCommon.openRealm();
+      if (!realm) throw new Error('Notification profiles unavailable');
+      const childIds = new Set(Array.from(realm.objects<any>('ChildEntity'), child => child.uuid));
+      const desired = localNotifications.filter((row: any) => childIds.has(row.key)).flatMap((row: any) => row.data)
+        .filter((item: any) => item.type === 'gw' ? growthEnabledFlag : item.type === 'cd' ? developmentEnabledFlag : vchcEnabledFlag)
+        .map((item: any) => ({id: item.notiid, timestamp: Number(new Date(item.notiDate)),
+          title: t('remindersAlertTitle'), body: item.notiMsg, data: {notitype: item.type, uuid: item.childUuid}}));
+      if (!active) return;
+      const scheduled = await LocalNotifications.replaceAutomaticNotificationSchedule(desired);
+      // A newer render/edit must own the next update, never an obsolete async job.
+      if (!active || store.getState().notificationData.localNotificationGenerateType.generateFlag ||
+          await automaticRepairToken() !== token) return;
+      dispatch(setAllScheduledLocalNotificationData(scheduled));
+      const flush = backupRuntime().flushNotifications;
+      if (!flush) throw new Error('Notification persistence unavailable');
+      await flush();
+      await completeAutomaticRepair(token);
     };
     const task = scheduleIdleTask(() => {
-      fetchDataOfScheduled();
+      void fetchDataOfScheduled().catch(() => console.warn('Automatic notification scheduling deferred'));
     });
-    return () => task.cancel();
-  }, [localNotifications, scheduleInputs]);
+    return () => {active = false; task.cancel();};
+  }, [localNotifications, localNotificationGenerateType, growthEnabledFlag, developmentEnabledFlag, vchcEnabledFlag, childAge, dispatch, t]);
 
   useEffect(() => {
     // LocalNotifications.getAllScheduledLocalNotifications();
