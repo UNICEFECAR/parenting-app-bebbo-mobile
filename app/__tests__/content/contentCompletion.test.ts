@@ -1,3 +1,4 @@
+/** @jest-environment-options {"customExportConditions":["node","node-addons"]} */
 import axiosService from '../../services/axiosService';
 import {appConfig} from '../../instances';
 import {store} from '../../../App';
@@ -29,6 +30,7 @@ jest.mock('../../redux/reducers/childSlice', () => ({
   setchatBotData: (payload: any) => ({type: 'chat', payload}),
 }));
 jest.mock('../../redux/reducers/notificationSlice', () => ({
+  ...jest.requireActual('../../redux/reducers/notificationSlice'),
   setAllNotificationData: (payload: any) => ({type: 'notifications', payload}),
   setAllLocalNotificationGenerateType: (payload: any) => ({type: 'notificationGeneration', payload}),
 }));
@@ -196,4 +198,17 @@ test.each([true, false])('force refresh preserves manual alarms (download comple
  await finish('ForceUpdate');
  expect(LocalNotifications.cancelAllReminderLocalNotification).not.toHaveBeenCalled();
  expect(LocalNotifications.cancelAutomaticReminderNotifications).toHaveBeenCalledTimes(complete ? 1 : 0);
+});
+
+
+test.each(['ImportScreen','ForceUpdate','AppVersionUpdate','CountryLangChange'])('successful %s preserves dismissed manual history while resetting automatic messages',async prevPage=>{
+ const {default:reducer}=jest.requireActual('../../redux/reducers/notificationSlice');
+ const original=[{uuid:'visit',type:'vcr',subtype:'start',subtypeid:'original',isDeleted:true,isRead:true}];
+ let notifications={...reducer(undefined,{type:'init'}),notifications:[{childuuid:'a',lastgwperiodid:1,gwcdnotis:[{type:'gw'}],reminderNotis:original}]};
+ const state={notificationData:notifications,failedOnloadApiObjReducer:{errorObj:[]},utilsData:{taxonomy:{allTaxonomyData:''}}};
+ (store.getState as jest.Mock).mockImplementation(()=>({...state,notificationData:notifications}));
+ dispatch.mockImplementation(action=>{notifications=reducer(notifications,action);});
+ const alert=jest.spyOn(Alert,'alert').mockImplementation(()=>{});
+ try {await finish(prevPage);} finally {alert.mockRestore();}
+ expect(notifications.notifications).toEqual([{childuuid:'a',reminderNotis:original}]);
 });

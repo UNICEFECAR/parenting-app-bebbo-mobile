@@ -2,9 +2,15 @@
 import notificationReducer, {requestStartupNotificationGeneration, removeChildNotificationData} from '../../redux/reducers/notificationSlice';
 import {repairSavedNotifications} from '../../services/repairSavedNotifications';
 import {AUTOMATIC_REPAIR, automaticRepairToken, markAutomaticRepairRequired, completeAutomaticRepair, markReminderDeletionRequired, pendingReminderDeletions} from '../../services/reminderRepair';
+import {completeReminderDeletions} from '../../services/reminderRepair';
+import {userRealmCommon} from '../../database/dbquery/userRealmCommon';
+import {openUserRealm} from '../../database/config/dbConfig';
+import {ChildEntitySchema} from '../../database/schema/ChildDataSchema';
 import {dataRealmCommon} from '../../database/dbquery/dataRealmCommon';
 import LocalNotifications from '../../services/LocalNotifications';
 
+jest.mock('../../services/childCRUD',()=>({getDiffinDays:jest.fn()}));
+jest.mock('../../database/config/dbConfig',()=>({openUserRealm:jest.fn(),deleteUserRealm:jest.fn()}));
 jest.mock('../../instances',()=>({appConfig:{}}));
 jest.mock('uuid',()=>({v4:()=>String(Math.random())}));
 jest.mock('../../database/dbquery/dataRealmCommon',()=>({dataRealmCommon:{openRealm:jest.fn()}}));
@@ -16,7 +22,7 @@ const child=()=>({uuid:'a',birthDate:'2024-01-01',reminders:[reminder()]});
 const dispatch=(action:any)=>{state=notificationReducer(state,action);};
 const input=(children=[child()])=>({children,flags,history:state.notifications,dispatch,flush:jest.fn(async()=>{}),t:(key:string)=>key,formatDate:String,formatTime:String});
 beforeEach(()=>{
- jest.clearAllMocks();rows=[];state=notificationReducer(undefined,{type:'init'});
+ jest.clearAllMocks();userRealmCommon.realm=null;rows=[];state=notificationReducer(undefined,{type:'init'});
  const realm={objects:()=>({filtered:(_query:string,key:string)=>rows.filter(row=>row.key===key)}),write:(work:()=>void)=>work(),create:(_schema:string,row:any)=>rows.push({...row}),delete:(deleted:any[])=>{rows=rows.filter(row=>!deleted.includes(row));}};
  jest.mocked(dataRealmCommon.openRealm).mockResolvedValue(realm as any);
  jest.mocked(LocalNotifications.prepareChildReminderRestore).mockResolvedValue(undefined);
@@ -102,4 +108,30 @@ test('a failed birth-date write does not discard history for the previously comm
  // The profile write failed, so Realm still contains its original January date.
  await repairSavedNotifications(input());
  expect(state.notifications[0].gwcdnotis).toEqual(history.gwcdnotis);
+});
+
+
+test('a failed explicit deletion cannot later erase naturally expired history',async()=>{
+ await repairSavedNotifications(input());
+ const original=state.notifications[0].reminderNotis;
+ await markReminderDeletionRequired('a','visit');
+ jest.mocked(openUserRealm).mockResolvedValueOnce(undefined);
+ const discard=()=>completeReminderDeletions([{childUuid:'a',reminderUuid:'visit'}]);
+ await expect((userRealmCommon.deleteChildReminders as any)(ChildEntitySchema,{uuid:'visit'},'uuid == "a"',discard)).resolves.toBeNull();
+ expect(await pendingReminderDeletions()).toEqual([]);
+ const clock=jest.spyOn(Date,'now').mockReturnValue(Date.now()+7200000);
+ try {
+  await repairSavedNotifications(input([{...child(),reminders:[]}]));
+  expect(state.notifications[0].reminderNotis.map((item:any)=>item.subtypeid)).toEqual(original.map((item:any)=>item.subtypeid));
+ } finally {clock.mockRestore();}
+});
+
+test.each([false,true])('deletion intent is cleared only when the Realm write did not commit (committed: %s)',async committed=>{
+ await markReminderDeletionRequired('a','visit');
+ const discard=()=>completeReminderDeletions([{childUuid:'a',reminderUuid:'visit'}]);
+ const row={get reminders():any[]{throw new Error('result unavailable');}};
+ const realm={objects:()=>({filtered:()=>[row]}),write:(_work:()=>void)=>{if(!committed)throw new Error('transaction rolled back');}};
+ jest.mocked(openUserRealm).mockResolvedValueOnce(realm as any);
+ await expect(userRealmCommon.deleteChildReminders(ChildEntitySchema,{uuid:'visit'},'uuid == "a"',discard)).resolves.toBeNull();
+ expect(await pendingReminderDeletions()).toHaveLength(committed?1:0);
 });

@@ -29,6 +29,11 @@ export const notificationSlice = createSlice({
   name: 'notificationData',
   initialState,
   reducers: {
+    resetAutomaticNotificationHistory: (state) => {
+      state.notifications = state.notifications.map(row => ({
+        childuuid: row.childuuid, reminderNotis: row.reminderNotis ?? [],
+      }));
+    },
     removeChildNotificationData: (state, action: PayloadAction<string>) => {
       const removed = new Set(state.localNotifications.filter(row => String(row.key) === action.payload).flatMap(row => row.data.map((item: any) => String(item.notiid))));
       state.notifications = state.notifications.filter(row => String(row.childuuid) !== action.payload);
@@ -83,5 +88,5 @@ export const notificationSlice = createSlice({
   },
 });
 
-export const { removeChildNotificationData, requestStartupNotificationGeneration, setAllNotificationData, removeReminderNotifications, toggleNotificationFlags, setAllLocalNotificationData,setAllLocalNotificationGenerateType, setAllScheduledLocalNotificationData } = notificationSlice.actions;
+export const { resetAutomaticNotificationHistory, removeChildNotificationData, requestStartupNotificationGeneration, setAllNotificationData, removeReminderNotifications, toggleNotificationFlags, setAllLocalNotificationData,setAllLocalNotificationGenerateType, setAllScheduledLocalNotificationData } = notificationSlice.actions;
 export default notificationSlice.reducer;

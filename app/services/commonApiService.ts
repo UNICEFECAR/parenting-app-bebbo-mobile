@@ -44,7 +44,7 @@ import {
 import { setCountriesStore } from "../redux/reducers/localizationSlice";
 import {
   setAllLocalNotificationGenerateType,
-  setAllNotificationData,
+  resetAutomaticNotificationHistory,
 } from "../redux/reducers/notificationSlice";
 import {
   setIncrementalSyncDT,
@@ -479,7 +479,7 @@ export const onHomeapiSuccess = async (
     dispatch(setSyncDate({ key: "monthlyDownloadDate", value: currentDate }));
     if (prevPage == "ForceUpdate") {
       LocalNotifications.cancelAutomaticReminderNotifications();
-      dispatch(setAllNotificationData([]));
+      dispatch(resetAutomaticNotificationHistory());
       const notiFlagObj = { key: "generateNotifications", value: true };
       dispatch(setInfoModalOpened(notiFlagObj));
       const localNotiFlagObj = {
@@ -543,7 +543,7 @@ export const onHomeapiSuccess = async (
     if (prevPage === "CountryLangChange" || prevPage === "AppVersionUpdate") LocalNotifications.cancelAutomaticReminderNotifications();
     dispatch(setDailyArticleGamesCategory({}));
     dispatch(setShowedDailyDataCategory({}));
-    dispatch(setAllNotificationData([]));
+    dispatch(resetAutomaticNotificationHistory());
     dispatch(setchatBotData([]));
     dispatch(setInfoModalOpened({ key: "allDataDownloadFlag", value: false }));
     const notiFlagObj = { key: "generateNotifications", value: true };

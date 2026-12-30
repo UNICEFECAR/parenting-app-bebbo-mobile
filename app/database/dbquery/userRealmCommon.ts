@@ -150,9 +150,14 @@ class UserRealmCommon extends Component {
         }
         // });
     }
-    public async deleteChildReminders<Entity>(entitySchema: ObjectSchema, reminder: any, condition: any): Promise<any> {
+    public async deleteChildReminders<Entity>(entitySchema: ObjectSchema, reminder: any, condition: any, onUncommittedFailure?: () => Promise<void>): Promise<any> {
         // return new Promise(async (resolve, reject) => {
         let result: any = '';
+        let committed = false;
+        const failed = async (): Promise<void> => {
+            try { await onUncommittedFailure?.(); }
+            catch { console.warn('Failed reminder deletion intent cleanup deferred'); }
+        };
         try {
             const realm = await this.openRealm();
             if (realm) {
@@ -168,14 +173,19 @@ class UserRealmCommon extends Component {
                         }
                     }
                 });
+                committed = true;
                 result = obj[0].reminders
                 return result;
             }
             else {
+                await failed();
                 result = null
                 return result;
             }
         } catch  {
+            // Realm rolls back a failed write. A failure after a committed write
+            // must retain intent, since the appointment may already be removed.
+            if (!committed) await failed();
             result = null
             return result;
         }

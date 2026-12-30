@@ -6,6 +6,7 @@ import {configureStore} from '@reduxjs/toolkit';
 import HeaderNotiIcon from '../../components/HeaderNotiIcon';
 import notificationReducer,{requestStartupNotificationGeneration,setAllLocalNotificationGenerateType} from '../../redux/reducers/notificationSlice';
 import LocalNotifications from '../../services/LocalNotifications';
+import {createAllLocalNotificatoins} from '../../services/notificationService';
 import {completeAutomaticRepair} from '../../services/reminderRepair';
 
 let mockStore:any, mockToken:string|undefined;
@@ -38,6 +39,7 @@ let renderer:TestRenderer.ReactTestRenderer;
 const settle=async()=>{for(let round=0;round<12;round++)await act(async()=>{const tasks=mockTasks.splice(0);for(const task of tasks)if(!task.cancelled)task.run();for(let i=0;i<30;i++)await Promise.resolve();});};
 beforeEach(()=>{
  jest.clearAllMocks();mockTasks=[];mockToken=undefined;
+ jest.mocked(createAllLocalNotificatoins).mockReset().mockResolvedValue({key:'a',data:mockDesired});
  const initial={...notificationReducer(undefined,{type:'init'}),localNotificationGenerateType:{generateFlag:false,generateType:'add',childuuid:'all'},localNotifications:[{key:'a',data:mockDesired}],scheduledlocalNotifications:[]};
  mockStore=configureStore({reducer:{notificationData:notificationReducer,utilsData:(state={generateNotifications:false})=>state,selectedCountry:(state={pluralShow:false})=>state},preloadedState:{notificationData:initial},middleware:getDefault=>getDefault({serializableCheck:false})});
  jest.mocked(LocalNotifications.replaceAutomaticNotificationSchedule).mockResolvedValue([{notiid:'101',notiDate:mockDesired[0].notiDate}]);
@@ -69,11 +71,17 @@ test('startup cannot replace pending restored generation and repair clears only 
  expect(mockToken).toBeUndefined();
 });
 
-test('an older collection cannot complete a newly recorded profile-edit repair',async()=>{
+test('a replacement header rebuilds an older collection before completing a newly recorded profile-edit repair',async()=>{
+ let release!:(value:any)=>void;
+ jest.mocked(createAllLocalNotificatoins).mockImplementationOnce(()=>new Promise(resolve=>{release=resolve;}));
  mockToken='new-profile-edit';
  mount();await settle();
  expect(LocalNotifications.replaceAutomaticNotificationSchedule).not.toHaveBeenCalled();
  expect(completeAutomaticRepair).not.toHaveBeenCalled();
+ const replacement={key:'a',data:[{...mockDesired[0],notiid:202}]};
+ await act(async()=>{release(replacement);});await settle();
+ expect(LocalNotifications.replaceAutomaticNotificationSchedule).toHaveBeenCalledWith([expect.objectContaining({id:202})]);
+ expect(completeAutomaticRepair).toHaveBeenCalledWith('new-profile-edit');
 });
 
 test.each([true,false])('health check-up message opens the existing appointment for editing when present (%s)',async hasReminder=>{
@@ -87,4 +95,33 @@ test.each([true,false])('health check-up message opens the existing appointment 
  const action=renderer.root.findAll(node=>node.props.testID==='notification-hc-1-2-open'&&typeof node.props.onPress==='function')[0];
  act(()=>action.props.onPress());
  expect(mockNavigate).toHaveBeenCalledWith('AddReminder',expect.objectContaining({reminderType:'healthCheckup',editReminderItem:hasReminder?visit:undefined,headerTitle:hasReminder?'vcEditReminderHeading':'vcReminderHeading'}));
+});
+
+test.each(['profile edit','backup restore'])('a replacement header completes %s scheduling after its originating header unmounts',async source=>{
+ mockToken='pending-generation';
+ mockStore.dispatch(setAllLocalNotificationGenerateType({generateFlag:true,generateType:'add',childuuid:source==='profile edit'?'a':'all'}));
+ mount();
+ // Run generation, but leave the newly queued scheduling callback deferred.
+ for(let round=0;round<4&&mockStore.getState().notificationData.localNotificationGenerateType.generateFlag;round++) await act(async()=>{const first=mockTasks.splice(0);for(const task of first)if(!task.cancelled)task.run();for(let i=0;i<40;i++)await Promise.resolve();});
+ expect(mockStore.getState().notificationData.localNotificationGenerateType.generateFlag).toBe(false);
+ expect(LocalNotifications.replaceAutomaticNotificationSchedule).not.toHaveBeenCalled();
+ act(()=>renderer.unmount());mount();await settle();
+ expect(LocalNotifications.replaceAutomaticNotificationSchedule).toHaveBeenCalled();
+ expect(mockStore.getState().notificationData.scheduledlocalNotifications).toHaveLength(1);
+ expect(completeAutomaticRepair).toHaveBeenCalledWith('pending-generation');
+});
+
+
+test('an unmounted generation job cannot publish over a newer profile-edit repair',async()=>{
+ let release!:(value:any)=>void;
+ jest.mocked(createAllLocalNotificatoins).mockImplementationOnce(()=>new Promise(resolve=>{release=resolve;}));
+ mockToken='first-edit';
+ mockStore.dispatch(setAllLocalNotificationGenerateType({generateFlag:true,generateType:'add',childuuid:'all'}));
+ mount();await settle();
+ act(()=>renderer.unmount());mockToken='second-edit';
+ jest.mocked(createAllLocalNotificatoins).mockResolvedValue({key:'a',data:[{...mockDesired[0],notiid:303}]});
+ mount();await settle();
+ await act(async()=>{release({key:'a',data:[{...mockDesired[0],notiid:202}]});});await settle();
+ expect(mockStore.getState().notificationData.localNotifications[0].data[0].notiid).toBe(303);
+ expect(LocalNotifications.replaceAutomaticNotificationSchedule).not.toHaveBeenCalledWith([expect.objectContaining({id:202})]);
 });

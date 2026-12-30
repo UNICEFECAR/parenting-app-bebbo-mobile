@@ -72,7 +72,7 @@ import {
   VideoArticleEntity,
   VideoArticleEntitySchema,
 } from "../../../database/schema/VideoArticleSchema";
-import { setAllNotificationData } from "../../../redux/reducers/notificationSlice";
+import { resetAutomaticNotificationHistory } from "../../../redux/reducers/notificationSlice";
 import {
   setAllVideoArticlesData,
   setAppVersion,
@@ -539,7 +539,7 @@ const Home = ({ route: _route, navigation }: any): any => {
                 )
               );
               AsyncStorage.setItem("isRelatedVideoArticleUpdateReq", "false");
-              inputDispatch(setAllNotificationData([]));
+              inputDispatch(resetAutomaticNotificationHistory());
               const notiFlagObj = { key: "generateNotifications", value: true };
               inputDispatch(setInfoModalOpened(notiFlagObj));
             } else if (
@@ -559,7 +559,7 @@ const Home = ({ route: _route, navigation }: any): any => {
                 )
               );
               AsyncStorage.setItem("isRelatedVideoArticleUpdateReq", "false");
-              inputDispatch(setAllNotificationData([]));
+              inputDispatch(resetAutomaticNotificationHistory());
               const notiFlagObj = { key: "generateNotifications", value: true };
               inputDispatch(setInfoModalOpened(notiFlagObj));
             } else if (
@@ -579,7 +579,7 @@ const Home = ({ route: _route, navigation }: any): any => {
                 )
               );
               AsyncStorage.setItem("isRelatedVideoArticleUpdateReq", "false");
-              inputDispatch(setAllNotificationData([]));
+              inputDispatch(resetAutomaticNotificationHistory());
               const notiFlagObj = { key: "generateNotifications", value: true };
               inputDispatch(setInfoModalOpened(notiFlagObj));
             } else if (
@@ -599,7 +599,7 @@ const Home = ({ route: _route, navigation }: any): any => {
                 )
               );
               AsyncStorage.setItem("isRelatedVideoArticleUpdateReq", "false");
-              inputDispatch(setAllNotificationData([]));
+              inputDispatch(resetAutomaticNotificationHistory());
               const notiFlagObj = { key: "generateNotifications", value: true };
               inputDispatch(setInfoModalOpened(notiFlagObj));
             }

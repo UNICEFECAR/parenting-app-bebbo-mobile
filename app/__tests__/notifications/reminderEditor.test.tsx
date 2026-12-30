@@ -1,5 +1,5 @@
 /** @jest-environment-options {"customExportConditions":["node","node-addons"]} */
-jest.mock('../../services/reminderRepair',()=>({markReminderRepairRequired:jest.fn().mockResolvedValue(undefined),markAutomaticRepairRequired:jest.fn().mockResolvedValue(undefined),markReminderDeletionRequired:jest.fn().mockResolvedValue(undefined)}));
+jest.mock('../../services/reminderRepair',()=>({markReminderRepairRequired:jest.fn().mockResolvedValue(undefined),markAutomaticRepairRequired:jest.fn().mockResolvedValue(undefined),markReminderDeletionRequired:jest.fn().mockResolvedValue(undefined),completeReminderDeletions:jest.fn().mockResolvedValue(undefined)}));
 import React from 'react';
 import TestRenderer, {act} from 'react-test-renderer';
 import {Platform, Text, Alert} from 'react-native';
@@ -96,6 +96,7 @@ describe.each(['android','ios'])('%s imported reminder editing',os=>{
       const confirm=renderer.root.findAll(node=>node.props.testID==='reminder-delete-confirm'&&typeof node.props.onPress==='function')[0];
       await act(async()=>{await confirm.props.onPress();});
       expect(alert).toHaveBeenCalledTimes(2);expect(mockGoBack).not.toHaveBeenCalled();
+      expect(userRealmCommon.deleteChildReminders).toHaveBeenCalledWith(expect.anything(),expect.anything(),expect.anything(),expect.any(Function));
     }finally{alert.mockRestore();}
   });
   test('missing clocks allow date selection but require a time before saving',()=>{
