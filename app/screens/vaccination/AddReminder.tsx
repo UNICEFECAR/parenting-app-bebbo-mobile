@@ -133,17 +133,10 @@ const AddReminder = ({ route, navigation }: Props): any => {
   const toDateTime = (
     value: number | Date | DateTime | null | undefined
   ): DateTime | null => {
-    if (!value) return null;
-
-    if (DateTime.isDateTime(value)) {
-      return value.setZone(timeZone);
-    }
-
-    if (typeof value === "number") {
-      return DateTime.fromMillis(value).setZone(timeZone);
-    }
-
-    return DateTime.fromJSDate(value).setZone(timeZone);
+    if (value == null) return null;
+    const dateTime = DateTime.isDateTime(value) ? value :
+      typeof value === "number" ? DateTime.fromMillis(value) : DateTime.fromJSDate(value);
+    return dateTime.isValid ? dateTime.setZone(timeZone) : null;
   };
   /**
    * ------------------------------------------------------------------------
@@ -266,13 +259,15 @@ const AddReminder = ({ route, navigation }: Props): any => {
     }
 
     const selected = DateTime.fromJSDate(selectedDate).setZone(timeZone);
+    if (!selected.isValid) return;
+    const clock = measureTime?.isValid ? measureTime : selected.startOf("day");
 
     if (!measureDate || !selected.hasSame(measureDate, "day")) {
       setmeasureDate(
         selected.set({
-          hour: measureTime.hour,
-          minute: measureTime.minute,
-          second: measureTime.second,
+          hour: clock.hour,
+          minute: clock.minute,
+          second: clock.second,
           millisecond: 0,
         })
       );
@@ -309,6 +304,8 @@ const AddReminder = ({ route, navigation }: Props): any => {
     }
 
     const selected = DateTime.fromJSDate(selectedDate).setZone(timeZone);
+    if (!selected.isValid) return;
+    const clock = measureTimeDefined?.isValid ? measureTimeDefined : selected.startOf("day");
 
     if (
       !measureDateDefined ||
@@ -317,9 +314,9 @@ const AddReminder = ({ route, navigation }: Props): any => {
       // setmeasureDateDefined(selected);
       setmeasureDateDefined(
         selected.set({
-          hour: measureTimeDefined.hour,
-          minute: measureTimeDefined.minute,
-          second: measureTimeDefined.second,
+          hour: clock.hour,
+          minute: clock.minute,
+          second: clock.second,
           millisecond: 0,
         })
       );
@@ -459,6 +456,7 @@ const AddReminder = ({ route, navigation }: Props): any => {
   ): DateTime => {
     const date = DateTime.fromMillis(reminderDate);
     const time = DateTime.fromMillis(reminderTime);
+    if (!date.isValid || !time.isValid) return !date.isValid ? date : time;
 
     return date.set({
       hour: time.hour,
@@ -488,7 +486,7 @@ const AddReminder = ({ route, navigation }: Props): any => {
         );
 
       LocalNotifications.cancelReminderLocalNotification(
-        manualReminderId(activeChild.uuid, editReminderItem.uuid), activeChild.uuid, previousReminder.toMillis()
+        manualReminderId(activeChild.uuid, editReminderItem.uuid), activeChild.uuid, previousReminder.isValid ? previousReminder.toMillis() : undefined
       );
     }
 
@@ -604,7 +602,7 @@ const AddReminder = ({ route, navigation }: Props): any => {
           );
 
         LocalNotifications.cancelReminderLocalNotification(
-          manualReminderId(activeChild.uuid, editReminderItem.uuid), activeChild.uuid, previousReminder.toMillis()
+          manualReminderId(activeChild.uuid, editReminderItem.uuid), activeChild.uuid, previousReminder.isValid ? previousReminder.toMillis() : undefined
         );
       }
 

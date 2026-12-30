@@ -1,5 +1,6 @@
 import {DateTime} from 'luxon';
 import LocalNotifications from './LocalNotifications';
+import {isSupportedReminderType} from './backupFormat';
 import {manualReminderId} from './manualReminderId';
 
 // Manual appointments live in the child backup; automatic reminders do not
@@ -12,6 +13,9 @@ export async function restoreSavedReminders(
   if (enabled) {
     for (const child of children) {
       for (const reminder of child.reminders ?? []) {
+        if (!isSupportedReminderType(reminder.reminderType) ||
+          !DateTime.fromMillis(Number(reminder.reminderDate)).isValid ||
+          !DateTime.fromMillis(Number(reminder.reminderTime)).isValid) continue;
         const clock = DateTime.fromMillis(Number(reminder.reminderTimeDefined));
         const day = DateTime.fromMillis(Number(reminder.reminderDateDefined));
         if (!day.isValid || !clock.isValid) continue;

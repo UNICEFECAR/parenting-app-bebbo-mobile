@@ -181,3 +181,11 @@ test('an explicit custom alert on a different day remains unchanged',async()=>{
   const restored=await getChild({...child,measures:[],reminders:[reminder]},[]);
   expect(restored.reminders).toEqual([reminder]);
 });
+
+
+test.each([false,true])('unsupported reminder types are skipped before duplicate-ID checks (same ID: %s)',async sameId=>{
+  const reminder={...validAlarm,uuid:sameId?validAlarm.uuid:'unsupported',reminderType:'check'};
+  const input={...child,measures:[],reminders:[reminder,validAlarm]};
+  expect(()=>validateBackupChildren([input])).not.toThrow();
+  expect((await getChild(input,[])).reminders).toEqual([validAlarm]);
+});

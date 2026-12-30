@@ -1,4 +1,5 @@
 import {DateTime} from 'luxon';
+import {isSupportedReminderType} from './backupFormat';
 import {v4 as uuid} from 'uuid';
 
 // The pickers display a date and a time to the minute. Ignore the unused date
@@ -43,6 +44,7 @@ export function getChildReminderNotifications(child: any, reminderNotis: any[], 
   const result = history.filter(item => Number(new Date(item.notificationDate)) <= now);
 
   for (const reminder of child?.reminders ?? []) {
+    if (!isSupportedReminderType(reminder.reminderType)) continue;
     const type = reminder.reminderType === 'vaccine' ? 'vcr' : 'hcr';
     const appointment = dateAndTime(reminder.reminderDate, reminder.reminderTime);
     const alert = dateAndTime(reminder.reminderDateDefined, reminder.reminderTimeDefined);

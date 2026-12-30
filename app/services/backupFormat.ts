@@ -18,10 +18,14 @@ export function validateBackupMeasurementValue(value: unknown): void {
   throw new Error('Backup contains invalid measurement values');
 }
 
+export function isSupportedReminderType(value: unknown): value is 'vaccine' | 'healthCheckup' {
+  return value === 'vaccine' || value === 'healthCheckup';
+}
+
 function validReminder(record: any): boolean {
   return Boolean(record && typeof record === 'object' && !Array.isArray(record) &&
     typeof record.uuid === 'string' && record.uuid.trim() &&
-    typeof record.reminderType === 'string' && record.reminderType.trim() &&
+    isSupportedReminderType(record.reminderType) &&
     ['reminderDate', 'reminderTime', 'reminderDateDefined', 'reminderTimeDefined'].every(key =>
       Number.isSafeInteger(record[key]) && DateTime.fromMillis(record[key]).isValid));
 }

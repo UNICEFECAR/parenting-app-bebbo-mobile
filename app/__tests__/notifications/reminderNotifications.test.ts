@@ -143,6 +143,13 @@ describe.each(['healthCheckup', 'vaccine'])('%s reminder history', type => {
     expect(() => generate(reminder, history)).not.toThrow();
   });
 
+  test('unsupported stored reminder types do not generate health-check messages',()=>{
+    const valid=makeReminder(type);
+    const rows=getChildReminderNotifications({birthDate:'2023-11-06',reminders:[{...valid,uuid:'unsupported',reminderType:'check'},valid]},[],true);
+    expect(rows).toHaveLength(3);
+    expect(rows.every((row:any)=>row.uuid===valid.uuid)).toBe(true);
+  });
+
   test('an invalid stored reminder or history clock does not block usable messages', () => {
     const valid=makeReminder(type);
     const invalid={...valid,uuid:'invalid',reminderTimeDefined:Number.MAX_SAFE_INTEGER};

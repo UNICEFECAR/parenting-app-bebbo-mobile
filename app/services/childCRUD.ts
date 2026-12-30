@@ -483,17 +483,24 @@ export const addChild = async (languageCode: any, editScreen: boolean, param: nu
       if (oldChild?.length > 0) {
         oldChild = oldChild.map((item: any) => item)[0];
       }
-      oldChild.reminders.map((x: any) => {
+      const reminderCutoff = Date.now();
+      for (const x of oldChild.reminders) {
+        const appointment = new Date(x.reminderDate);
+        const clock = new Date(x.reminderTime);
+        appointment.setHours(clock.getHours(), clock.getMinutes());
+        // Future appointments stay in Realm, so retain their existing alarms too.
+        if (!Number.isFinite(appointment.getTime()) || appointment.getTime() >= reminderCutoff) continue;
         let previousDTDefined;
         const onlyDateDefined = new Date(x.reminderDateDefined);
         previousDTDefined = onlyDateDefined.setHours(new Date(x.reminderTimeDefined).getHours());
         previousDTDefined = new Date(onlyDateDefined.setMinutes(new Date(x.reminderTimeDefined).getMinutes()));
-        LocalNotifications.cancelReminderLocalNotification(manualReminderId(data[0].uuid, x.uuid), data[0].uuid, DateTime.fromJSDate(new Date(previousDTDefined)).toMillis());
-      })
+        await LocalNotifications.cancelReminderLocalNotification(manualReminderId(data[0].uuid, x.uuid), data[0].uuid, DateTime.fromJSDate(new Date(previousDTDefined)).toMillis())
+          .catch(() => console.warn('Expired reminder cancellation deferred'));
+      }
 
       await userRealmCommon.deleteNestedReminders<ChildEntity>(
         ChildEntitySchema,
-        DateTime.fromJSDate(new Date()).toMillis(),
+        reminderCutoff,
         'uuid ="' + data[0].uuid + '"',
       );
       ageLimit.push(getCurrentChildAgeInDays(DateTime.fromJSDate(new Date(data[0].birthDate)).toMillis()));

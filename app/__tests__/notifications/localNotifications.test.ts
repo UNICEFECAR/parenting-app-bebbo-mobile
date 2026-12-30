@@ -299,6 +299,16 @@ describe.each(['android', 'ios'])('%s restored manual reminders', os => {
     expect([...pending.keys()]).toEqual(['manual:valid:valid-appointment']);
   });
 
+  test.each(['reminderDate','reminderTime','reminderType'])('invalid stored appointment %s is skipped while valid alarms are rebuilt',async key=>{
+    const {restoreSavedReminders}=require('../../services/restoreSavedReminders');
+    const timestamp=future();
+    const bad:any=savedChild('bad',timestamp);
+    bad.reminders[0][key]=key==='reminderType'?'check':Number.MAX_SAFE_INTEGER;
+    await restoreSavedReminders([bad,savedChild('valid',timestamp)],true,translate,format,format);
+    expect([...pending.keys()]).toEqual(['manual:valid:valid-appointment']);
+    expect(pending.get('manual:valid:valid-appointment').notification.body).not.toContain('Invalid');
+  });
+
   test('a midnight appointment without explicit alert fields schedules on the preceding day', async () => {
     const {DateTime,Settings}=require('luxon');
     const zone=Settings.defaultZone;Settings.defaultZone='Africa/Nairobi';
