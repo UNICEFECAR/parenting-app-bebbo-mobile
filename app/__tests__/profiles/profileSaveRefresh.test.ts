@@ -7,7 +7,8 @@ import {returnToScreen} from '../../navigation/returnToScreen';
 
 jest.mock('uuid', () => ({v4: () => 'new-id'}));
 jest.mock('../../instances', () => ({appConfig: {apiConfig:{articles:'/articles'}}}));
-jest.mock('../../../App', () => ({store: {getState: () => ({selectedCountry: {languageCode: 'en'}, notificationData: {notifications: []}})}}));
+let mockNotificationRows:any[]=[];
+jest.mock('../../../App', () => ({store: {getState: () => ({selectedCountry: {languageCode: 'en'}, notificationData: {notifications: mockNotificationRows}})}}));
 jest.mock('../../assets/translations/appOfflineData/getDataToStore', () => ({__esModule: true, default: jest.fn()}));
 jest.mock('../../database/dbquery/userRealmCommon', () => ({userRealmCommon: {getData: jest.fn(), getFilteredData: jest.fn(), updateChild: jest.fn(), deleteNestedMeasures: jest.fn(), deleteNestedReminders: jest.fn()}}));
 jest.mock('../../database/dbquery/dataRealmCommon', () => ({dataRealmCommon: {getFilteredData: jest.fn(), updateSettings: jest.fn()}}));
@@ -27,7 +28,7 @@ const ages = [{id: 1, name: 'Child', days_from: 0, days_to: 10000, age_bracket:[
 let actions: any[];
 const dispatch = (action: any) => actions.push(action);
 beforeEach(() => {
-  jest.clearAllMocks(); jest.mocked(returnToScreen).mockReset(); actions = [];
+  jest.clearAllMocks(); jest.mocked(returnToScreen).mockReset(); actions = []; mockNotificationRows=[];
   jest.mocked(userRealmCommon.getData).mockResolvedValue([{...child}] as any);
   jest.mocked(userRealmCommon.getFilteredData).mockResolvedValue([{...child}] as any);
   jest.mocked(userRealmCommon.updateChild).mockResolvedValue([{...child}] as any);
@@ -70,6 +71,8 @@ test('failed writes do not publish an edited profile or navigate away', async ()
 test.each([true,false])('birth-date editing cancels only expired appointments and preserves future sibling alarms (DOB changed: %s)',async changed=>{
   const now=Date.now();
   const alarm=(uuid:string,offset:number)=>({uuid,reminderType:'vaccine',reminderDate:now+offset,reminderTime:now+offset,reminderDateDefined:now+offset-60000,reminderTimeDefined:now+offset-60000});
+  const history=[{uuid:'future',type:'vcr',subtype:'start',subtypeid:'original',isDeleted:true,isRead:true}];
+  mockNotificationRows=[{childuuid:'active',reminderNotis:history,lastgwperiodid:1,gwcdnotis:[{type:'gw'}]}];
   const old={...child,reminders:[alarm('past',-86400000),alarm('future',86400000)]};
   const sibling={...child,uuid:'sibling',reminders:[alarm('sibling-future',172800000)]};
   const alarms=new Set(['manual:active:past','manual:active:future','manual:sibling:sibling-future']);
@@ -84,6 +87,7 @@ test.each([true,false])('birth-date editing cancels only expired appointments an
   expect(alarms.has('manual:sibling:sibling-future')).toBe(true);
   expect(LocalNotifications.cancelReminderLocalNotification).toHaveBeenCalledTimes(changed?1:0);
   if(changed){
+    expect(actions.find(action=>action.type==='notificationData').payload[0]).toEqual({childuuid:'active',reminderNotis:history});
     expect(alarms.has('manual:active:past')).toBe(false);
     expect(old.reminders.map(r=>r.uuid)).toEqual(['future']);
     expect(navigation.navigate).toHaveBeenCalledWith('LoadingScreen',expect.objectContaining({prevPage:'AddEditChild'}));

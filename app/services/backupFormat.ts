@@ -1,3 +1,4 @@
+import {reminderSchedule} from './reminderDates';
 import {DateTime} from 'luxon';
 
 /** Read both historical Android JSON-string exports and raw iOS/Drive bytes. */
@@ -27,7 +28,7 @@ function validReminder(record: any): boolean {
     typeof record.uuid === 'string' && record.uuid.trim() &&
     isSupportedReminderType(record.reminderType) &&
     ['reminderDate', 'reminderTime', 'reminderDateDefined', 'reminderTimeDefined'].every(key =>
-      Number.isSafeInteger(record[key]) && DateTime.fromMillis(record[key]).isValid));
+      Number.isSafeInteger(record[key]) && DateTime.fromMillis(record[key]).isValid) && reminderSchedule(record));
 }
 
 /** Unusable alarms must not prevent restoring usable child profiles. */
@@ -71,6 +72,13 @@ export function validateBackupChildren(data: unknown, normalizedMeasurements = f
       typeof child.autoChild !== 'string' || ['createdAt', 'updatedAt'].some(key => child[key] == null ||
         !Number.isFinite(new Date(child[key]).getTime())))) {
       throw new Error('Backup contains invalid child data');
+    }
+    if (normalizedMeasurements && (
+      ['photoUri', 'comment', 'measurementPlace', 'isPremature', 'isExpected'].some(key => child[key] != null && typeof child[key] !== 'string') ||
+      child.babyRating != null && !Number.isSafeInteger(child.babyRating) ||
+      child.isMigrated != null && typeof child.isMigrated !== 'boolean' ||
+      child.plannedTermDate != null && !Number.isFinite(new Date(child.plannedTermDate).getTime()))) {
+      throw new Error('Backup contains invalid optional child properties');
     }
     for (const field of ['measures', 'reminders']) {
       const source = child[field];

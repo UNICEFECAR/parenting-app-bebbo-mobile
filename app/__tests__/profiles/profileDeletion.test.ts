@@ -1,3 +1,4 @@
+jest.mock('../../services/reminderRepair',()=>({markReminderRepairRequired:jest.fn().mockResolvedValue(undefined)}));
 jest.mock('../../database/dbquery/userRealmCommon',()=>({userRealmCommon:{getFilteredData:jest.fn(),delete:jest.fn()}}));
 jest.mock('../../services/LocalNotifications',()=>({__esModule:true,default:{cancelChildReminderNotifications:jest.fn()}}));
 jest.mock('../../services/firebaseAnalytics',()=>({logAnalyticsEvent:jest.fn().mockResolvedValue(undefined),recordError:jest.fn().mockResolvedValue(undefined)}));

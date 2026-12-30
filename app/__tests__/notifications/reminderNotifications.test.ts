@@ -159,6 +159,16 @@ describe.each(['healthCheckup', 'vaccine'])('%s reminder history', type => {
     expect(next).toEqual(history);
   });
 
+  test('recovered disabled preferences suppress existing future messages without reviving historical dismissals',()=>{
+    const reminder=makeReminder(type);
+    const history=generate(reminder).map((item:any)=>item.subtype==='start'?{...item,isDeleted:true,isRead:true}:item);
+    const restored=generate(reminder,JSON.parse(JSON.stringify(history)),false);
+    expect(restored.every((item:any)=>item.isDeleted)).toBe(true);
+    expect(restored.find((item:any)=>item.subtype==='start')).toMatchObject({isRead:true,isDeleted:true,subtypeid:history[0].subtypeid});
+    jest.setSystemTime(time(12,30));
+    expect(visible(restored)).toEqual([]);
+  });
+
   test('disabled reminders stay hidden', () => {
     const reminder = makeReminder(type);
     expect(visible(generate(reminder, [], false))).toHaveLength(0);

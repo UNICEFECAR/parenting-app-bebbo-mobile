@@ -1,3 +1,4 @@
+import {reminderSchedule} from './reminderDates';
 import {DateTime} from 'luxon';
 import {isSupportedReminderType} from './backupFormat';
 import {v4 as uuid} from 'uuid';
@@ -46,9 +47,9 @@ export function getChildReminderNotifications(child: any, reminderNotis: any[], 
   for (const reminder of child?.reminders ?? []) {
     if (!isSupportedReminderType(reminder.reminderType)) continue;
     const type = reminder.reminderType === 'vaccine' ? 'vcr' : 'hcr';
-    const appointment = dateAndTime(reminder.reminderDate, reminder.reminderTime);
-    const alert = dateAndTime(reminder.reminderDateDefined, reminder.reminderTimeDefined);
-    if (!appointment.isValid || !alert.isValid) continue;
+    const schedule = reminderSchedule(reminder);
+    if (!schedule) continue;
+    const {appointment, alert} = schedule;
     const birth = DateTime.fromJSDate(new Date(child.birthDate));
     const existing = history.filter(item => item.uuid === reminder.uuid && item.type === type);
 
@@ -69,7 +70,7 @@ export function getChildReminderNotifications(child: any, reminderNotis: any[], 
       const previous = existing.find(item => messageKey(item) === messageKey(candidate));
       if (previous) {
         // Keep stable IDs and read/deleted flags across refresh and restart.
-        if (!result.includes(previous)) result.push(previous);
+        if (!result.includes(previous)) result.push(!enabled && Number(new Date(previous.notificationDate)) > now ? {...previous, isDeleted: true} : previous);
       } else {
         result.push(candidate);
       }

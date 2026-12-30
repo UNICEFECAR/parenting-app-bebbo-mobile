@@ -1,3 +1,4 @@
+import {nextFutureReminder} from '../../services/reminderDates';
 
 import { Component } from 'react';
 import type RealmType from 'realm';
@@ -187,6 +188,11 @@ class UserRealmCommon extends Component {
             const realm = await this.openRealm();
             if (realm) {
                 const obj: any = realm?.objects<Entity>(entitySchema.name).filtered(condition);
+                const existing = Array.from(obj[0].reminders);
+                // A stale Add screen must not create a second future appointment.
+                // Editing an existing/imported record remains supported.
+                if (!existing.some((item: any) => item.uuid === reminder.uuid) &&
+                    nextFutureReminder(existing, reminder.reminderType)) return [];
                 realm?.write(() => {
                     console.log("write")
                     if (obj[0].reminders.length > 0) {

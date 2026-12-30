@@ -1,3 +1,4 @@
+import {nextFutureReminder} from '../../services/reminderDates';
 import {accessibilityLabel} from '../shared/accessibilityLabels';
 import ProfileEditIcon from "@components/shared/ProfileEditIcon";
 import UnderlinedText from "@components/shared/UnderlinedText";
@@ -27,7 +28,6 @@ import {
   ShiftFromTop5,
   ShiftFromTopBottom10,
 } from "@styles/typography";
-import { DateTime } from "luxon";
 import React, { useContext, useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Pressable, StyleSheet, Text, View } from "react-native";
@@ -71,26 +71,7 @@ const UpcomingHealthCheckup = (props: any): any => {
   const artBackgroundColor = themeContext?.colors.ARTICLES_TINTCOLOR;
   const activeChild = useAppSelector(selectActiveChild);
   const reminders = activeChild.reminders;
-  let hcReminder: any;
-  const healthCheckupReminders = reminders.filter(
-    (item: any) => item?.reminderType == "healthCheckup"
-  );
-  if (healthCheckupReminders.length > 0) {
-    healthCheckupReminders.forEach((healthCheckupReminder: any) => {
-      const today = DateTime.fromJSDate(new Date());
-      const reminderDate = (DateTime.fromMillis(healthCheckupReminder?.reminderDate)).toJSDate();
-      const hours = new Date(healthCheckupReminder?.reminderTime).getHours();
-      const mins = new Date(healthCheckupReminder?.reminderTime).getMinutes();
-      reminderDate.setHours(hours);
-      reminderDate.setMinutes(mins);
-      if (
-        today.toMillis() <
-        DateTime.fromJSDate(new Date(reminderDate)).toMillis()
-      ) {
-        hcReminder = healthCheckupReminder;
-      }
-    });
-  }
+  const hcReminder = nextFutureReminder(reminders, 'healthCheckup');
   const gotoArticle = (pinnedArticleId: any): any => {
     if (pinnedArticleId != 0) {
       navigation.navigate("DetailsScreen", {

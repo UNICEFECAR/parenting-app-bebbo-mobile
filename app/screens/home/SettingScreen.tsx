@@ -273,8 +273,9 @@ const SettingScreen = (props: any): any => {
   }, [vchcEnabledFlag, growthEnabledFlag, developmentEnabledFlag]);
 
   const toggleGrowthFutureNotiData = async (
-    callCreateLocalNoti: boolean
+    callCreateLocalNoti: boolean, enabled: boolean
   ): Promise<any> => {
+    if (!enabled) await LocalNotifications.cancelReminderNotificationsByType(['gw']);
     //toggle isDeleted flag from gwcdnotis where type = 'gw'
     let currscheduledlocalNotifications = [...scheduledlocalNotifications];
     const childList = await getAllChildren(dispatch, childAge, 1);
@@ -301,14 +302,14 @@ const SettingScreen = (props: any): any => {
                     "days"
                   ).days
                 );
-                // growthEnabledFlag == false checked because state update of growthEnabledFlag istaking time
+                // enabled checked because state update of previousEnabled istaking time
                 if (isFutureDate(item.notificationDate)) {
                   return {
                     ...item,
-                    isDeleted: growthEnabledFlag == false ? false : true,
+                    isDeleted: !enabled,
                   };
                 } else if (difftoToday == 0) {
-                  if (growthEnabledFlag == false) {
+                  if (enabled) {
                     return { ...item, isDeleted: false };
                   } else {
                     return { ...item };
@@ -324,8 +325,8 @@ const SettingScreen = (props: any): any => {
         }
       }
       localNotifications.map((y: any) => {
-        // growthEnabledFlag == true checked because state update of growthEnabledFlag istaking time
-        if (growthEnabledFlag == true) {
+        // !enabled checked because state update of previousEnabled istaking time
+        if (!enabled) {
           const notiToDelete = y.data.filter((o: any) => o.type == "gw");
           notiToDelete.map((n: any) => {
             if (
@@ -359,9 +360,11 @@ const SettingScreen = (props: any): any => {
       dispatch(setAllLocalNotificationGenerateType(localnotiFlagObj));
     }
   };
+
   const togglecdFutureNotiData = async (
-    callCreateLocalNoti: boolean
+    callCreateLocalNoti: boolean, enabled: boolean
   ): Promise<any> => {
+    if (!enabled) await LocalNotifications.cancelReminderNotificationsByType(['cd']);
     //toggle isDeleted flag from gwcdnotis where type = 'cd'
     let currscheduledlocalNotifications = [...scheduledlocalNotifications];
     const childList = await getAllChildren(dispatch, childAge, 1);
@@ -388,14 +391,14 @@ const SettingScreen = (props: any): any => {
                     "days"
                   ).days
                 );
-                // developmentEnabledFlag == false checked because state update of developmentEnabledFlag istaking time
+                // enabled checked because state update of previousEnabled istaking time
                 if (isFutureDate(new Date(item.notificationDate))) {
                   return {
                     ...item,
-                    isDeleted: developmentEnabledFlag == false ? false : true,
+                    isDeleted: !enabled,
                   };
                 } else if (difftoToday == 0) {
-                  if (developmentEnabledFlag == false) {
+                  if (enabled) {
                     return { ...item, isDeleted: false };
                   } else {
                     return { ...item };
@@ -411,8 +414,8 @@ const SettingScreen = (props: any): any => {
         }
       }
       localNotifications.map((y: any) => {
-        // developmentEnabledFlag == true checked because state update of developmentEnabledFlag istaking time
-        if (developmentEnabledFlag == true) {
+        // !enabled checked because state update of previousEnabled istaking time
+        if (!enabled) {
           const notiToDelete = y.data.filter((o: any) => o.type == "cd");
           notiToDelete.map((n: any) => {
             if (
@@ -446,15 +449,16 @@ const SettingScreen = (props: any): any => {
       dispatch(setAllLocalNotificationGenerateType(localnotiFlagObj));
     }
   };
+
   const toggleVCHCVCRHCRFutureNotiData = async (
-    callCreateLocalNoti: boolean
+    callCreateLocalNoti: boolean, enabled: boolean
   ): Promise<any> => {
     //toggle isDeleted flag from reminderNotis,hcnotis,vchcnotis
     let currscheduledlocalNotifications = [...scheduledlocalNotifications];
     const childList = await getAllChildren(dispatch, childAge, 1);
     const storedata = store.getState();
     const allnotis = [...storedata.notificationData.notifications];
-    if (vchcEnabledFlag) {
+    if (!enabled) {
       LocalNotifications.cancelReminderNotificationsByType(['vc', 'hc', 'vcr', 'hcr']);
     }
     childList?.map((child: any) => {
@@ -477,14 +481,14 @@ const SettingScreen = (props: any): any => {
                   "days"
                 ).days
               );
-              // vchcEnabledFlag == false checked because state update of vchcEnabledFlag istaking time
+              // enabled checked because state update of previousEnabled istaking time
               if (isFutureDate(new Date(item.notificationDate))) {
                 return {
                   ...item,
-                  isDeleted: vchcEnabledFlag == false ? false : true,
+                  isDeleted: !enabled,
                 };
               } else if (difftoToday == 0) {
-                if (vchcEnabledFlag == false) {
+                if (enabled) {
                   return { ...item, isDeleted: false };
                 } else {
                   return { ...item };
@@ -504,14 +508,14 @@ const SettingScreen = (props: any): any => {
                   "days"
                 ).days
               );
-              // vchcEnabledFlag == false checked because state update of vchcEnabledFlag istaking time
+              // enabled checked because state update of previousEnabled istaking time
               if (isFutureDate(new Date(item.notificationDate))) {
                 return {
                   ...item,
-                  isDeleted: vchcEnabledFlag == false ? false : true,
+                  isDeleted: !enabled,
                 };
               } else if (difftoToday == 0) {
-                if (vchcEnabledFlag == false) {
+                if (enabled) {
                   return { ...item, isDeleted: false };
                 } else {
                   return { ...item };
@@ -526,9 +530,9 @@ const SettingScreen = (props: any): any => {
           currentChildNotis.reminderNotis = [
             ...currentChildNotis.reminderNotis,
           ]?.map((item) => {
-            console.log(vchcEnabledFlag, "----vchcEnabledFlag");
-            // vchcEnabledFlag == false checked because state update of vchcEnabledFlag istaking time
-            if (vchcEnabledFlag == false) {
+
+            // enabled checked because state update of previousEnabled istaking time
+            if (enabled) {
               //enable future notifications
               console.log(
                 item,
@@ -565,7 +569,7 @@ const SettingScreen = (props: any): any => {
             if (isFutureDateTime(new Date(item.notificationDate))) {
               return {
                 ...item,
-                isDeleted: vchcEnabledFlag == false ? false : true,
+                isDeleted: !enabled,
               };
             } else {
               return { ...item };
@@ -573,8 +577,8 @@ const SettingScreen = (props: any): any => {
           });
         }
         localNotifications.map((y: any) => {
-          // vchcEnabledFlag == true checked because state update of vchcEnabledFlag istaking time
-          if (vchcEnabledFlag == true) {
+          // !enabled checked because state update of previousEnabled istaking time
+          if (!enabled) {
             const notiToDelete = y.data.filter(
               (o: any) => o.type == "vc" || o.type == "hc"
             );
@@ -612,6 +616,7 @@ const SettingScreen = (props: any): any => {
   };
 
   // Request the catalogue for this settings mount, not on child-profile edits.
+
   const settingsBootstrapInputs = useCommittedRef(() => ({activeChild, languageCode, netInfo}));
   useEffect(() => {
     const {activeChild: inputActiveChild, languageCode: inputLanguageCode, netInfo: inputNetInfo} = settingsBootstrapInputs.current();
@@ -637,7 +642,8 @@ const SettingScreen = (props: any): any => {
       )
     );
   }, [dispatch, navigation, settingsBootstrapInputs]);
-  const toggleAllNotis = (): any => {
+  const toggleAllNotis = async (): Promise<void> => {
+    const enabled = !isEnabled;
     if (isEnabled == true) {
       const obj = { key: "growthEnabled", value: false };
       dispatch(toggleNotificationFlags(obj));
@@ -667,9 +673,9 @@ const SettingScreen = (props: any): any => {
         netInfo.isConnected
       );
     }
-    toggleGrowthFutureNotiData(false);
-    togglecdFutureNotiData(false);
-    toggleVCHCVCRHCRFutureNotiData(false);
+    if (growthEnabledFlag !== enabled) await toggleGrowthFutureNotiData(false, enabled);
+    if (developmentEnabledFlag !== enabled) await togglecdFutureNotiData(false, enabled);
+    if (vchcEnabledFlag !== enabled) await toggleVCHCVCRHCRFutureNotiData(false, enabled);
     const localnotiFlagObj = {
       generateFlag: true,
       generateType: "add",
@@ -829,7 +835,7 @@ const SettingScreen = (props: any): any => {
                         value: growthEnabledFlag == true ? false : true,
                       };
                       dispatch(toggleNotificationFlags(obj));
-                      toggleGrowthFutureNotiData(true);
+                      toggleGrowthFutureNotiData(true, obj.value);
                       if (
                         vchcEnabledFlag == false &&
                         growthEnabledFlag == true &&
@@ -883,7 +889,7 @@ const SettingScreen = (props: any): any => {
                         value: developmentEnabledFlag == true ? false : true,
                       };
                       dispatch(toggleNotificationFlags(obj));
-                      togglecdFutureNotiData(true);
+                      togglecdFutureNotiData(true, obj.value);
                       if (
                         vchcEnabledFlag == false &&
                         growthEnabledFlag == false &&
@@ -937,7 +943,7 @@ const SettingScreen = (props: any): any => {
                         value: vchcEnabledFlag == true ? false : true,
                       };
                       dispatch(toggleNotificationFlags(obj));
-                      toggleVCHCVCRHCRFutureNotiData(true);
+                      toggleVCHCVCRHCRFutureNotiData(true, obj.value);
                       if (
                         vchcEnabledFlag == true &&
                         growthEnabledFlag == false &&

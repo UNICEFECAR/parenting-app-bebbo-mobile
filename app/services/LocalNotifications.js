@@ -73,7 +73,8 @@ class LocalNotifications {
     const legacy = migrated ? [] : JSON.parse(await legacyNotifications.getPendingNotifications());
     for (const reminder of legacy) {
       const id = normalizeId(reminder.id);
-      if (reminder.timestamp > Date.now() && reminder.data?.notitype && !this.reminders[id]) {
+      if (reminder.timestamp > Date.now() && reminder.data?.notitype && !this.reminders[id] &&
+          (!this.authoritativeChildren || !this.replaceAutomaticReminders && this.authoritativeChildren.has(String(reminder.data?.uuid)) && !['vcr', 'hcr'].includes(reminder.data?.notitype))) {
         this.reminders[id] = { ...reminder, id };
       }
     }
@@ -220,9 +221,9 @@ class LocalNotifications {
   }
 
   // Restore safety must not depend on creating an OS notification channel.
-  // Persist eligibility and remove stale/manual alarms before the profile
+  // Persist eligibility and retire the desired queue before the profile
   // recovery journal is cleared. Scheduling fresh alarms is retried separately.
-  prepareChildReminderRestore(childIds, removedChildIds = []) {
+  prepareChildReminderRestore(childIds, removedChildIds = [], resetAutomatic = true, disabledTypes = []) {
     return this.enqueue(async () => {
       const allowed = new Set(childIds.map(String));
       const rawDeleted = await AsyncStorage.getItem(DELETED_CHILDREN_KEY);
@@ -249,15 +250,14 @@ class LocalNotifications {
         await AsyncStorage.setItem(`${REMINDERS_KEY}-damaged`, rawReminders);
         reminders = {};
       }
-      const pending = await notifications.getTriggerNotifications();
-      const legacy = await AsyncStorage.getItem(MIGRATION_KEY) ? [] :
-        JSON.parse(await legacyNotifications.getPendingNotifications());
-      const stale = item => !allowed.has(String(item.data?.uuid)) || ['vcr', 'hcr'].includes(item.data?.notitype);
-      const known = [...Object.values(reminders), ...pending.filter(item =>
-        item.notification?.data?.bebboReminder === '1').map(item => item.notification), ...legacy];
-      for (const item of known) if (item.data?.uuid != null && !allowed.has(String(item.data.uuid))) {
+      // Persist desired ownership/cleanup without querying the native service.
+      const stale = item => resetAutomatic || !allowed.has(String(item.data?.uuid)) ||
+        ['vcr', 'hcr'].includes(item.data?.notitype) || disabledTypes.includes(item.data?.notitype);
+      for (const item of Object.values(reminders)) if (item.data?.uuid != null && !allowed.has(String(item.data.uuid))) {
         deleted.add(String(item.data.uuid));
       }
+      this.authoritativeChildren = allowed;
+      this.replaceAutomaticReminders = resetAutomatic;
       for (const id of removedChildIds) deleted.add(String(id));
       for (const id of allowed) deleted.delete(id);
       await AsyncStorage.setItem(DELETED_CHILDREN_KEY, JSON.stringify([...deleted]));
@@ -266,11 +266,6 @@ class LocalNotifications {
       this.manualReminderRepairRequired = true;
       this.reminders = Object.fromEntries(Object.entries(reminders).filter(([, item]) => !stale(item)));
       await this.persist();
-      for (const item of pending) if (item.notification?.data?.bebboReminder === '1' && stale(item.notification)) {
-        await notifications.cancelNotification(item.notification.id);
-      }
-      const staleLegacyIds = legacy.filter(stale).map(item => item.id);
-      if (staleLegacyIds.length) await legacyNotifications.completeMigration(JSON.stringify(staleLegacyIds));
     }, true, false);
   }
 

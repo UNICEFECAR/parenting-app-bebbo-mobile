@@ -469,7 +469,8 @@ export const addChild = async (languageCode: any, editScreen: boolean, param: nu
       if (findIfNotisExistForChild(data[0].uuid)) {
         //remove object of current child's notifications from array
         if (allchildNotis.length > 0) {
-          allchildNotis = [...allchildNotis].filter(item => String(item.childuuid) != String(data[0].uuid));
+          allchildNotis = allchildNotis.map((item: any) => String(item.childuuid) === String(data[0].uuid) ?
+            {childuuid: item.childuuid, reminderNotis: item.reminderNotis ?? []} : item);
           dispatch(setAllNotificationData(allchildNotis));
         }
       }

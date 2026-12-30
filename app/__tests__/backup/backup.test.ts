@@ -1,6 +1,7 @@
+const mockRegenerateReminders=jest.fn().mockResolvedValue(undefined);
 import {validateBackupChildren} from '../../services/backupFormat';
 jest.mock('../../services/backupPassword',()=>({requestBackupPassword:jest.fn().mockResolvedValue({protection:'passphrase',passphrase:'a long backup passphrase'}),setBackupOperationBusy:jest.fn()}));
-jest.mock('../../services/backupRuntime',()=>({backupRuntime:()=>({context:()=>({flavour:'bebbo',country:'1',language:'en'}),flags:()=>({growthEnabled:true,developmentEnabled:true,vchcEnabled:true}),regenerateReminders:jest.fn().mockResolvedValue(undefined),applyFlags:jest.fn().mockResolvedValue(undefined),recoveryRequired:jest.fn()})}));
+jest.mock('../../services/backupRuntime',()=>({backupRuntime:()=>({context:()=>({flavour:'bebbo',country:'1',language:'en'}),flags:()=>({growthEnabled:true,developmentEnabled:true,vchcEnabled:true}),regenerateReminders:mockRegenerateReminders,applyFlags:jest.fn().mockResolvedValue(undefined),recoveryRequired:jest.fn()})}));
 jest.mock('../../services/firebaseAnalytics', () => ({logAnalyticsEvent: jest.fn().mockResolvedValue(undefined)}));
 jest.mock('../../services/LocalNotifications',()=>({__esModule:true,default:{restoreChildReminderNotifications:jest.fn().mockResolvedValue(undefined),prepareChildReminderRestore:jest.fn().mockResolvedValue(undefined)}}));
 import {Platform} from 'react-native';
@@ -56,7 +57,7 @@ let navigation: any;
 const restore = () => backup.import(navigation, 'en', jest.fn(), [], [], {});
 
 beforeEach(() => {
-  jest.clearAllMocks();
+  jest.clearAllMocks(); mockRegenerateReminders.mockReset().mockResolvedValue(undefined);
   Object.defineProperty(Platform, "OS", {value: "android", configurable: true});
   realm = { objects: () => [child], write: jest.fn((callback: () => void) => callback()), deleteAll: jest.fn(), create: jest.fn() };
   let settings: any[] = [{key: 'userName', value: 'Current caregiver'}];
@@ -212,7 +213,7 @@ test('reads older decrypted JSON with control characters, as before', async () =
 const completeChild = {
   ...child, childName: 'Child', gender: 1, photoUri: 'photo.jpg',
   measures: [{ uuid: 'measurement', weight: '12', height: '85', isChildMeasured: true, measurementPlace: 0, didChildGetVaccines: true, vaccineIds: '1,2' }],
-  reminders: [{ uuid: 'reminder', reminderType: 'vaccine', reminderDate: 123, reminderTime: 456, reminderDateDefined: 123, reminderTimeDefined: 456 }],
+  reminders: [{ uuid: 'reminder', reminderType: 'vaccine', reminderDate: 1700000000000, reminderTime: 1700000060000, reminderDateDefined: 1700000000000, reminderTimeDefined: 1700000000000 }],
   checkedMilestones: [10, 20], favoriteadvices: [100], favoritegames: [200],
   comment: 'Doctor comment', isPremature: 'true', autoChild: 'false',
 };
@@ -493,13 +494,13 @@ test('a failed restore never reports imported records', async () => {
 });
 
 test('legacy restore allows reminders only after the profile replacement commits', async () => {
-  jest.mocked(LocalNotifications.restoreChildReminderNotifications).mockImplementationOnce(async ids => {
-    expect(ids).toEqual(['child']);
-    expect(realm.create).toHaveBeenCalledWith('ChildEntity', expect.objectContaining({uuid:'child'}), 'modified');
-    return true;
+  let committedBeforeGeneration=false;
+  mockRegenerateReminders.mockImplementationOnce(async () => {
+    committedBeforeGeneration=realm.create.mock.calls.some(([schema,value]:any[])=>schema==='ChildEntity'&&value.uuid==='child');
   });
   await backup.restoreChildren([child], []);
-  expect(LocalNotifications.restoreChildReminderNotifications).toHaveBeenCalledWith(['child'], []);
+  expect(mockRegenerateReminders).toHaveBeenCalledTimes(1);
+  expect(committedBeforeGeneration).toBe(true);
 });
 
 
@@ -664,7 +665,7 @@ test.each(['local','drive'])('encryption failure never saves plaintext for a %s 
 
 
 test('legacy Settings imports succeed after profile commit when notification scheduling fails', async () => {
-  jest.mocked(LocalNotifications.restoreChildReminderNotifications).mockRejectedValueOnce(new Error('Channel unavailable'));
+  mockRegenerateReminders.mockRejectedValueOnce(new Error('Channel unavailable'));
   await expect(backup.importFromFile([child], navigation, [], jest.fn(), [], 'en')).resolves.toBe('Imported');
   expect(realm.create).toHaveBeenCalledWith('ChildEntity', expect.objectContaining({uuid: 'child'}), 'modified');
   const data = await dataRealmCommon.openRealm();

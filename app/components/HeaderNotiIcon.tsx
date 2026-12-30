@@ -109,7 +109,7 @@ const HeaderNotiIcon = (props: any): any => {
             const notiExist = inputAllnotis.find(
               (item: any) => String(item.childuuid) == String(child.uuid)
             );
-            if (notiExist != undefined) {
+            if (notiExist != undefined && ['lastgwperiodid', 'lastvcperiodid', 'lasthcperiodid'].some(key => Object.prototype.hasOwnProperty.call(notiExist, key))) {
               //remove reminder notis
               if (isFutureDate(child?.birthDate)) {
                 // do not calculate for expecting child
@@ -240,7 +240,7 @@ const HeaderNotiIcon = (props: any): any => {
                 );
                 const reminderNotis = getChildReminderNotifications(
                   child,
-                  [],
+                  notiExist?.reminderNotis ?? [],
                   inputVchcEnabledFlag
                 );
                 allchildNotis.push({

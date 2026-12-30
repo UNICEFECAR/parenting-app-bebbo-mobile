@@ -1,3 +1,4 @@
+import {markReminderRepairRequired} from '../../services/reminderRepair';
 import {manualReminderId} from '../../services/manualReminderId';
 import {accessibilityLabel} from '../../components/shared/accessibilityLabels';
 import {useNavigationBackHandler} from "../../customHooks/useNavigationBackHandler";
@@ -273,17 +274,7 @@ const AddReminder = ({ route, navigation }: Props): any => {
       );
       setDateTouched(true);
 
-      if (selected.hasSame(DateTime.local(), "day")) {
-        setminmeasureTime(new Date());
-
-        setmeasureTime(
-          selected.set({
-            minute: selected.minute < 59 ? selected.minute + 1 : 0,
-          })
-        );
-      } else {
-        setminmeasureTime(selected.startOf("day").toJSDate());
-      }
+      setminmeasureTime(selected.hasSame(DateTime.local(), "day") ? new Date() : selected.startOf("day").toJSDate());
     }
   };
 
@@ -322,17 +313,7 @@ const AddReminder = ({ route, navigation }: Props): any => {
       );
       setDateTouchedDefined(true);
 
-      if (selected.hasSame(DateTime.local(), "day")) {
-        setmeasureTimeDefined(
-          selected.set({
-            minute: selected.minute < 59 ? selected.minute + 1 : 0,
-          })
-        );
-
-        setminmeasureTimeDefined(new Date());
-      } else {
-        setminmeasureTimeDefined(selected.startOf("day").toJSDate());
-      }
+      setminmeasureTimeDefined(selected.hasSame(DateTime.local(), "day") ? new Date() : selected.startOf("day").toJSDate());
     }
   };
 
@@ -465,18 +446,18 @@ const AddReminder = ({ route, navigation }: Props): any => {
       millisecond: 0,
     });
   };
-  const deleteReminder = async (): Promise<void> => {
-    if (!editReminderItem?.uuid) return;
+  const deleteReminder = async (): Promise<boolean> => {
+    if (!editReminderItem?.uuid) return false;
 
+    try {
+    await markReminderRepairRequired();
     const result = await userRealmCommon.deleteChildReminders<ChildEntity>(
       ChildEntitySchema,
       editReminderItem,
       `uuid ="${activeChild.uuid}"`
     );
 
-    if (!result) {
-      return;
-    }
+    if (!result) throw new Error("Reminder deletion failed");
 
     if (editReminderItem) {
       const previousReminder =
@@ -504,6 +485,11 @@ const AddReminder = ({ route, navigation }: Props): any => {
     );
 
     dispatch(setActiveChildData(activeChild));
+    return true;
+    } catch {
+      Alert.alert("", t("generalError"));
+      return false;
+    }
   };
   const saveReminder = async (): Promise<void> => {
     if (saveInProgress.current) return;
@@ -566,6 +552,7 @@ const AddReminder = ({ route, navigation }: Props): any => {
     saveInProgress.current = true;
     let saved = false;
     try {
+      await markReminderRepairRequired();
       const result =
         await userRealmCommon.updateChildReminders<ChildEntity>(
           ChildEntitySchema,
@@ -573,10 +560,7 @@ const AddReminder = ({ route, navigation }: Props): any => {
           `uuid ="${activeChild.uuid}"`
         );
 
-      if (!result?.length) {
-        setClicked(false);
-        return;
-      }
+      if (!result?.length) throw new Error("Reminder save failed");
 
       activeChild.reminders = result;
 
@@ -638,6 +622,8 @@ const AddReminder = ({ route, navigation }: Props): any => {
         },
         netInfo.isConnected
       );
+    } catch {
+      Alert.alert("", t("generalError"));
     } finally {
       if (!saved) {
         saveInProgress.current = false;
@@ -894,9 +880,8 @@ const AddReminder = ({ route, navigation }: Props): any => {
                 <ButtonColTwo>
                   <ButtonSecondary testID="reminder-delete-confirm"
                     onPress={async () => {
-                      await deleteReminder();
                       setModalVisible(false);
-                      navigation.goBack();
+                      if (await deleteReminder()) navigation.goBack();
                     }}
                   >
                     <ButtonText numberOfLines={2}>

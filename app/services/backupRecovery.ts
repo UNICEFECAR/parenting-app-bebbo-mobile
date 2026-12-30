@@ -5,8 +5,8 @@ import {cleanupRestorePhotos, photoPath, preferenceKeys, validatePreferences} fr
 import {normaliseBackupReminders, validateBackupChildren} from './backupFormat';
 import * as RNFS from '@dr.pogodin/react-native-fs';
 import LocalNotifications from './LocalNotifications';
+import {REMINDER_REPAIR} from './reminderRepair';
 const JOURNAL = '__backup_restore_v1';
-const REMINDER_REPAIR = '__backup_reminder_repair_v1';
 type State = {children: any[]; settings: Record<string,string>; preferences: BackupPreferences};
 type Journal = {version: 1; direction: 'forward' | 'rollback'; before: State; after: State};
 let recovering: Promise<void> | undefined;
@@ -60,11 +60,17 @@ export async function recoverPendingBackup(rollback = false): Promise<void> {
         // Also repair profiles restored by an earlier app run/version.
         try {
           const pendingRepair = data.objects<{key: string}>('ConfigSettings').filtered('key == $0', REMINDER_REPAIR).length > 0;
-          const repairRequired = await LocalNotifications.restoreChildReminderNotifications(children.map((child: any) => child.uuid));
-          if (pendingRepair || repairRequired) {
+          const repairRequired = backupRuntime().repairReminders ? false :
+            await LocalNotifications.restoreChildReminderNotifications(children.map((child: any) => child.uuid));
+          const repair = data.objects<{value: string}>('ConfigSettings').filtered('key == $0', REMINDER_REPAIR)[0];
+          if (repair?.value === '1' || !backupRuntime().repairReminders && (pendingRepair || repairRequired)) {
             await backupRuntime().regenerateReminders();
-            data.write(() => data.delete(data.objects('ConfigSettings').filtered('key == $0', REMINDER_REPAIR)));
+          } else if (backupRuntime().repairReminders) {
+            // Realm is authoritative on every startup, even if an old queue write
+            // failed before a repair indicator could be updated.
+            await backupRuntime().repairReminders!();
           }
+          data.write(() => data.delete(data.objects('ConfigSettings').filtered('key == $0', REMINDER_REPAIR)));
         } catch {
           // Without a restore journal the saved profiles are already committed.
           // Retry reminder repair next launch; it must not lock users in recovery.
@@ -105,11 +111,10 @@ export async function recoverPendingBackup(rollback = false): Promise<void> {
       data.delete(data.objects('ConfigSettings').filtered('key == $0',JOURNAL));
     });
     try {
-      await LocalNotifications.restoreChildReminderNotifications(childIds, removedIds);
       await backupRuntime().regenerateReminders();
       data.write(() => data.delete(data.objects('ConfigSettings').filtered('key == $0', REMINDER_REPAIR)));
     } catch {
-      // Profiles, settings, deletion protection and stale-alarm cancellation are
+      // Profiles, settings, deletion protection and desired alarm cleanup are
       // committed. A channel/scheduling failure must not lock the restored app.
       console.warn('Restored profiles available; reminder scheduling deferred');
     }

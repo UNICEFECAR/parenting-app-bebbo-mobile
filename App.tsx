@@ -3,12 +3,12 @@ import BackupPasswordPrompt from './app/components/BackupPasswordPrompt';
 import BackupRecoveryScreen from './app/components/BackupRecoveryScreen';
 import {installBackupRuntime} from './app/services/backupRuntime';
 import {recoverPendingBackup} from './app/services/backupRecovery';
-import {restoreSavedReminders} from './app/services/restoreSavedReminders';
+import {repairSavedNotifications} from './app/services/repairSavedNotifications';
 import {userRealmCommon} from './app/database/dbquery/userRealmCommon';
 import {formatStringDate, formatStringTime} from './app/services/Utils';
 import {appConfig, backupFlavor, countryData} from './app/instances';
 import {seedStartupCountries} from './app/services/startupCountries';
-import {toggleNotificationFlags, setAllScheduledLocalNotificationData, setAllLocalNotificationGenerateType} from './app/redux/reducers/notificationSlice';
+import {toggleNotificationFlags} from './app/redux/reducers/notificationSlice';
 import {cleanupAbandonedBackupFiles} from './app/services/backupCacheCleanup';
 import {recoverTaxonomySnapshot} from './app/services/taxonomyRecovery';
 /**
@@ -139,14 +139,24 @@ const App = () => {
       regenerateReminders: async () => {
         const realm = await userRealmCommon.openRealm();
         if (!realm) throw new Error('Reminder restore storage unavailable');
-        await restoreSavedReminders(
-          JSON.parse(JSON.stringify(realm.objects('ChildEntity'))),
-          store.getState().notificationData.vchcEnabled,
-          (key, values) => i18n.t(key, values), formatStringDate, formatStringTime,
-        );
-        store.dispatch(setAllScheduledLocalNotificationData([]));
-        store.dispatch(setAllLocalNotificationGenerateType({generateFlag:true,generateType:'add',childuuid:'all'}));
-        await flushRealmPersistence(p);
+        const state = store.getState();
+        await repairSavedNotifications({
+          children: JSON.parse(JSON.stringify(realm.objects('ChildEntity'))),
+          flags: state.notificationData, history: state.notificationData.notifications,
+          dispatch: store.dispatch, flush: () => flushRealmPersistence(p),
+          t: (key, values) => i18n.t(key, values), formatDate: formatStringDate, formatTime: formatStringTime,
+        }, true);
+      },
+      repairReminders: async () => {
+        const realm = await userRealmCommon.openRealm();
+        if (!realm) throw new Error('Reminder restore storage unavailable');
+        const state = store.getState();
+        await repairSavedNotifications({
+          children: JSON.parse(JSON.stringify(realm.objects('ChildEntity'))),
+          flags: state.notificationData, history: state.notificationData.notifications,
+          dispatch: store.dispatch, flush: () => flushRealmPersistence(p),
+          t: (key, values) => i18n.t(key, values), formatDate: formatStringDate, formatTime: formatStringTime,
+        }, false);
       },
       recoveryRequired: () => setBackupRecoveryRequired(true),
     });

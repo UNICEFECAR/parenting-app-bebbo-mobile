@@ -52,7 +52,8 @@ test('corrupt recovery metadata is rejected without altering live data',async()=
 });
 
 test('restore only permits reminders after the restored profiles and flags are committed',async()=>{
- jest.mocked(LocalNotifications.restoreChildReminderNotifications).mockImplementation(async ids=>{
+ runtime.regenerateReminders.mockImplementation(async()=>{
+  const ids=['one','two'];
   expect(children.map(c=>c.uuid)).toEqual(ids);
   expect(runtime.applyFlags).toHaveBeenCalledWith(newFlags);
   expect(journal()).toBeUndefined();
@@ -61,7 +62,8 @@ test('restore only permits reminders after the restored profiles and flags are c
   return true;
  });
  await commitPortableRestore([profile('one'),profile('two')],{},newFlags);
- expect(LocalNotifications.restoreChildReminderNotifications).toHaveBeenCalledWith(['one','two'],['old']);
+ expect(runtime.regenerateReminders).toHaveBeenCalledTimes(1);
+ expect(settings.some(row=>row.key==='__backup_reminder_repair_v1')).toBe(false);
 });
 
 test('failed profile insertion never removes reminder deletion protection',async()=>{
@@ -76,7 +78,7 @@ test('reminder eligibility failure retains the journal for retry and rollback re
  expect(journal()).toBeDefined();
  expect(runtime.recoveryRequired).toHaveBeenCalled();
  await recoverPendingBackup(true);
- expect(LocalNotifications.restoreChildReminderNotifications).toHaveBeenLastCalledWith(['old'],['one']);
+ expect(LocalNotifications.prepareChildReminderRestore).toHaveBeenLastCalledWith(['old'],['one']);
  expect(children.map(c=>c.uuid)).toEqual(['old']);
  expect(journal()).toBeUndefined();
 });
@@ -148,7 +150,7 @@ test('startup reminder regeneration failure also stays outside backup recovery w
  });
 
 test.each(['reminderTime','reminderDate','reminderType','uuid'])('unusable reminder missing %s does not block profiles or discard valid reminders',async key=>{
-  const valid={uuid:'valid',reminderType:'healthCheckup',reminderDate:123,reminderTime:456,reminderDateDefined:123,reminderTimeDefined:456};
+  const valid={uuid:'valid',reminderType:'healthCheckup',reminderDate:1700000000000,reminderTime:1700000060000,reminderDateDefined:1700000000000,reminderTimeDefined:1700000000000};
   const invalid:any={...valid,uuid:'invalid'};delete invalid[key];
   const input={...profile('one'),reminders:[valid,invalid]};
   await commitPortableRestore([input],{},newFlags);
@@ -196,4 +198,18 @@ test('an interrupted first import can roll back to an empty previous dataset',as
   expect(children).toEqual([]);expect(journal()).toBeUndefined();
   expect(settings).toEqual([{key:'otherCountrySetting',value:'untouched'}]);
   expect(runtime.applyFlags).toHaveBeenLastCalledWith(oldFlags);
+});
+
+
+test.each([{babyRating:'good'},{measurementPlace:1},{comment:42},{isMigrated:'true'},{photoUri:1},{plannedTermDate:'invalid date'}])('invalid optional properties are rejected before the restore journal (%j)',async properties=>{
+  await expect(commitPortableRestore([{...profile('new'),...properties}],{},newFlags)).rejects.toThrow('invalid optional child properties');
+  expect(journal()).toBeUndefined();expect(children[0].uuid).toBe('old');
+});
+
+test('ordinary startup repairs from committed profiles even when the old queue reports no repair needed',async()=>{
+  runtime.repairReminders=jest.fn().mockResolvedValue(undefined);
+  await recoverPendingBackup();
+  expect(runtime.repairReminders).toHaveBeenCalledTimes(1);
+  expect(LocalNotifications.restoreChildReminderNotifications).not.toHaveBeenCalled();
+  expect(runtime.regenerateReminders).not.toHaveBeenCalled();
 });

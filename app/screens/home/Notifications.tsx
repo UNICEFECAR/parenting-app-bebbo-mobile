@@ -82,6 +82,12 @@ const Notifications = (): any => {
   const [checkedNotifications, setCheckedNotifications] = useState<any[]>([]);
   const flatListRefNoti = useRef(null);
   const activeChild = useAppSelector(selectActiveChild);
+  const selectionOwner = useRef<string | undefined>(undefined);
+  useEffect(() => {
+    selectionOwner.current = undefined;
+    setCheckedNotifications([]);
+    setIsDeleteEnabled(false);
+  }, [activeChild.uuid]);
   const { convertDigits } = useDigitConverter();
   const onBackPress = (): any => {
     navigation.reset({
@@ -221,11 +227,13 @@ const Notifications = (): any => {
     // on vc hc reminder check add reminder category to list, and remove vica versa
   };
   const onNotiItemChecked = (item: any, isChecked: boolean): any => {
+    const previous = selectionOwner.current === activeChild.uuid ? checkedNotifications : [];
+    selectionOwner.current = activeChild.uuid;
     if (isChecked == true) {
-      const allCheckedNotis = [...checkedNotifications, item];
+      const allCheckedNotis = [...previous, item];
       setCheckedNotifications(allCheckedNotis);
     } else {
-      const allCheckedNotis = [...checkedNotifications].filter(
+      const allCheckedNotis = [...previous].filter(
         (element) => element !== item
       );
       setCheckedNotifications(allCheckedNotis);
@@ -385,6 +393,7 @@ const Notifications = (): any => {
     }
   };
   const deleteSelectedNotifications = async (): Promise<any> => {
+    if (selectionOwner.current !== activeChild.uuid) return;
     const allNotifications = [...allChildnotification];
     const currentChildNotis = {
       ...allNotifications.find((item) => item.childuuid == activeChild.uuid),
@@ -392,7 +401,8 @@ const Notifications = (): any => {
     const currentChildIndex = allNotifications.findIndex(
       (item) => item.childuuid == activeChild.uuid
     );
-    checkedNotifications.map(async (notiItem: any) => {
+    if (currentChildIndex < 0) return;
+    checkedNotifications.forEach((notiItem: any) => {
       if (notiItem.type == "gw" || notiItem.type == "cd") {
         const notitoUpdateIndex = currentChildNotis.gwcdnotis.findIndex(
           (item: any) =>
@@ -400,6 +410,7 @@ const Notifications = (): any => {
             item.days_to == notiItem.days_to &&
             item.type == notiItem.type
         );
+        if (notitoUpdateIndex < 0) return;
         const newItem: any = { ...notiItem };
         newItem.isDeleted = newItem.isDeleted == true ? false : true;
         delete newItem.isChecked;
@@ -413,6 +424,7 @@ const Notifications = (): any => {
             item.days_to == notiItem.days_to &&
             item.type == notiItem.type
         );
+        if (notitoUpdateIndex < 0) return;
         const newItem: any = { ...notiItem };
         newItem.isDeleted = newItem.isDeleted == true ? false : true;
         delete newItem.isChecked;
@@ -426,6 +438,7 @@ const Notifications = (): any => {
             item.days_to == notiItem.days_to &&
             item.type == notiItem.type
         );
+        if (notitoUpdateIndex < 0) return;
         const newItem: any = { ...notiItem };
         newItem.isDeleted = newItem.isDeleted == true ? false : true;
         delete newItem.isChecked;
@@ -441,7 +454,8 @@ const Notifications = (): any => {
               item.subtype == notiItem.subtype &&
               item.subtypeid == notiItem.subtypeid
           );
-          const newItem: any = { ...notiItem };
+          if (notitoUpdateIndex < 0) return;
+        const newItem: any = { ...notiItem };
           newItem.isDeleted = newItem.isDeleted == true ? false : true;
           delete newItem.isChecked;
           const allremindenotis = [...currentChildNotis.reminderNotis];

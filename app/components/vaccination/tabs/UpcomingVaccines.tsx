@@ -1,3 +1,4 @@
+import {nextFutureReminder} from '../../../services/reminderDates';
 import {accessibilityLabel} from '../../shared/accessibilityLabels';
 import ProfileEditIcon from "@components/shared/ProfileEditIcon";
 import { MainContainer } from "@components/shared/Container";
@@ -20,7 +21,6 @@ import {
   Heading4Regular,
   Heading5,
 } from "@styles/typography";
-import { DateTime } from "luxon";
 import React, { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Pressable, StyleSheet, View } from "react-native";
@@ -54,26 +54,7 @@ const UpcomingVaccines = (props: any): any => {
   const activeChild = useAppSelector(selectActiveChild);
   const { convertDigits } = useDigitConverter();
   const reminders = activeChild.reminders;
-  let vcReminder: any;
-  const vaccineReminders = reminders.filter(
-    (item: any) => item?.reminderType == "vaccine"
-  );
-  if (vaccineReminders.length > 0) {
-    vaccineReminders.forEach((vaccineReminder: any) => {
-      const today = DateTime.fromJSDate(new Date());
-      const reminderDate = (DateTime.fromMillis(vaccineReminder?.reminderDate)).toJSDate();
-      const hours = new Date(vaccineReminder?.reminderTime).getHours();
-      const mins = new Date(vaccineReminder?.reminderTime).getMinutes();
-      reminderDate.setHours(hours);
-      reminderDate.setMinutes(mins);
-      if (
-        today.toMillis() <
-        DateTime.fromJSDate(new Date(reminderDate)).toMillis()
-      ) {
-        vcReminder = vaccineReminder;
-      }
-    });
-  }
+  const vcReminder = nextFutureReminder(reminders, 'vaccine');
   useEffect(() => {
     currentPeriodId == item?.periodID ? setIsOpen(true) : setIsOpen(false);
     // open first collapsible in upcoming vaccine period

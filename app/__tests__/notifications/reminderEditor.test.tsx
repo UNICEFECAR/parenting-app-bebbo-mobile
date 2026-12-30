@@ -1,7 +1,8 @@
 /** @jest-environment-options {"customExportConditions":["node","node-addons"]} */
+jest.mock('../../services/reminderRepair',()=>({markReminderRepairRequired:jest.fn().mockResolvedValue(undefined)}));
 import React from 'react';
 import TestRenderer, {act} from 'react-test-renderer';
-import {Platform, Text} from 'react-native';
+import {Platform, Text, Alert} from 'react-native';
 import {ThemeProvider} from 'styled-components/native';
 import {DateTime} from 'luxon';
 import AddReminder from '../../screens/vaccination/AddReminder';
@@ -23,7 +24,7 @@ jest.mock('../../components/shared/Icon',()=>({__esModule:true,default:()=>null,
 jest.mock('@react-native-community/datetimepicker',()=>()=>null);
 jest.mock('react-native-modal-datetime-picker',()=>()=>null);
 jest.mock('react-native-gesture-handler',()=>({ScrollView:require('react-native').ScrollView}));
-jest.mock('../../database/dbquery/userRealmCommon',()=>({userRealmCommon:{updateChildReminders:jest.fn()}}));
+jest.mock('../../database/dbquery/userRealmCommon',()=>({userRealmCommon:{updateChildReminders:jest.fn(),deleteChildReminders:jest.fn()}}));
 jest.mock('../../services/LocalNotifications',()=>({__esModule:true,default:{cancelReminderLocalNotification:jest.fn(),schduleNotification:jest.fn()}}));
 jest.mock('../../services/Utils',()=>({getDatePickerLocale:()=> 'en',formatStringDate:(value:any)=>require('luxon').DateTime.fromMillis(Number(value)).toISODate(),formatStringTime:(value:any)=>require('luxon').DateTime.fromMillis(Number(value),{zone:'UTC'}).toFormat('HH:mm')}));
 (globalThis as any).IS_REACT_ACT_ENVIRONMENT=true;
@@ -31,9 +32,10 @@ let renderer:TestRenderer.ReactTestRenderer;
 beforeEach(()=>{jest.useFakeTimers();jest.setSystemTime(new Date('2027-01-01T00:00:00Z'));jest.clearAllMocks();});
 afterEach(()=>{if(renderer)act(()=>renderer.unmount());jest.useRealTimers();});
 const date=(day:number)=>DateTime.utc(2027,1,day).toMillis();
-const mount=(clock:any)=>{
-  const reminder={uuid:'imported',reminderType:'healthCheckup',reminderDate:date(15),reminderTime:clock,reminderDateDefined:date(14),reminderTimeDefined:clock};
-  act(()=>{renderer=TestRenderer.create(<ThemeProvider theme={appTheme}><AddReminder navigation={{goBack:jest.fn()} as any} route={{params:{reminderType:'healthCheckup',editReminderItem:reminder}}}/></ThemeProvider>);});
+const mockGoBack=jest.fn();
+const mount=(clock:any, changes:any={})=>{
+  const reminder={uuid:'imported',reminderType:'healthCheckup',reminderDate:date(15),reminderTime:clock,reminderDateDefined:date(14),reminderTimeDefined:clock,...changes};
+  act(()=>{renderer=TestRenderer.create(<ThemeProvider theme={appTheme}><AddReminder navigation={{goBack:mockGoBack} as any} route={{params:{reminderType:'healthCheckup',editReminderItem:reminder}}}/></ThemeProvider>);});
 };
 const field=(id:string)=>renderer.root.findAll(node=>node.props.testID===id&&typeof node.props.onAndroidChange==='function')[0];
 const change=(id:string,os:string,day:number)=>act(()=>{
@@ -70,6 +72,31 @@ describe.each(['android','ios'])('%s imported reminder editing',os=>{
     await act(async()=>{await save().props.onPress();});
     expect(userRealmCommon.updateChildReminders).toHaveBeenCalledTimes(1);
     expect(LocalNotifications.cancelReminderLocalNotification).toHaveBeenCalledWith('manual:child:imported','child',undefined);
+  });
+  test.each([30,59])('changing only dates to today preserves selected future clocks at 10:%s',async minute=>{
+    jest.setSystemTime(new Date(DateTime.utc(2027,1,1,10,minute).toMillis()));
+    mount(DateTime.utc(2027,1,15,16).toMillis(),{reminderTimeDefined:DateTime.utc(2027,1,14,15).toMillis()});
+    change('reminder-date',os,1);change('reminder-followup-date',os,1);
+    expect(field('reminder-time').props.value.hour).toBe(16);
+    expect(field('reminder-followup-time').props.value.hour).toBe(15);
+    jest.mocked(userRealmCommon.updateChildReminders).mockImplementation(async(_schema:any,reminder:any)=>[reminder] as any);
+    await act(async()=>{await save().props.onPress();});
+    expect(userRealmCommon.updateChildReminders).toHaveBeenCalledTimes(1);
+    expect(LocalNotifications.schduleNotification).toHaveBeenCalledWith(new Date(DateTime.utc(2027,1,1,15).toMillis()),expect.anything(),expect.anything(),expect.anything(),expect.anything(),expect.anything());
+  });
+  test('failed writes show the existing error and keep the editor open',async()=>{
+    const alert=jest.spyOn(Alert,'alert').mockImplementation(()=>{});
+    try{
+      mount(0);
+      jest.mocked(userRealmCommon.updateChildReminders).mockResolvedValue([] as any);
+      await act(async()=>{await save().props.onPress();});
+      expect(alert).toHaveBeenLastCalledWith('','generalError');expect(mockGoBack).not.toHaveBeenCalled();
+      jest.mocked(userRealmCommon.deleteChildReminders).mockResolvedValue(null);
+      act(()=>renderer.root.findAll(node=>node.props.testID==='reminder-delete-open'&&typeof node.props.onPress==='function')[0].props.onPress());
+      const confirm=renderer.root.findAll(node=>node.props.testID==='reminder-delete-confirm'&&typeof node.props.onPress==='function')[0];
+      await act(async()=>{await confirm.props.onPress();});
+      expect(alert).toHaveBeenCalledTimes(2);expect(mockGoBack).not.toHaveBeenCalled();
+    }finally{alert.mockRestore();}
   });
   test('missing clocks allow date selection but require a time before saving',()=>{
     mount(null);

@@ -189,3 +189,11 @@ test.each([false,true])('unsupported reminder types are skipped before duplicate
   expect(()=>validateBackupChildren([input])).not.toThrow();
   expect((await getChild(input,[])).reminders).toEqual([validAlarm]);
 });
+
+
+test.each([true,false])('chronologically invalid reminders are skipped before duplicate checks (same ID: %s)',async sameId=>{
+  const invalid={...validAlarm,uuid:sameId?validAlarm.uuid:'bad-order',reminderDateDefined:validAlarm.reminderDate+86400000,reminderTimeDefined:validAlarm.reminderTime};
+  const input={...child,measures:[],reminders:[invalid,validAlarm]};
+  expect(()=>validateBackupChildren([input])).not.toThrow();
+  expect((await getChild(input,[])).reminders).toEqual([validAlarm]);
+});

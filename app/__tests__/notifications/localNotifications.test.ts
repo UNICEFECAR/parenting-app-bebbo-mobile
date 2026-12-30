@@ -1,5 +1,8 @@
+/** @jest-environment-options {"customExportConditions":["node","node-addons"]} */
 /* Scheduling, upgrade migration and tap delivery share one regression suite. */
 export {};
+jest.mock('../../instances',()=>({appConfig:{}}));
+jest.mock('uuid',()=>({v4:()=>String(Math.random())}));
 jest.mock('react-native-notify-kit', () => ({
   __esModule: true,
   default: Object.fromEntries([
@@ -389,5 +392,89 @@ describe.each(['android', 'ios'])('%s reminder regression safety', os => {
     expect(pending.size).toBe(1);
     await local.cancelReminderLocalNotification('manual:b:visit', 'b', timestamp);
     expect(pending.size).toBe(0);
+  });
+});
+
+
+describe('authoritative startup and restore reconciliation',()=>{
+  const flags={growthEnabled:true,developmentEnabled:true,vchcEnabled:true};
+  const alarm=(uuid:string,child:string)=>({uuid:child,birthDate:'2024-01-01',reminders:[{uuid,reminderType:'vaccine',
+    reminderDate:future()+3600000,reminderTime:future()+3600000,reminderDateDefined:future(),reminderTimeDefined:future()}]});
+  const repair=async(children:any[],fullRestore=false,preferences=flags)=>{
+    const {repairSavedNotifications}=require('../../services/repairSavedNotifications');
+    const actions:any[]=[];
+    await repairSavedNotifications({children,flags:preferences,history:[],dispatch:(action:any)=>actions.push(action),flush:async()=>{},t:(key:string)=>key,formatDate:String,formatTime:String},fullRestore);
+    return actions;
+  };
+  test('a native enumeration outage does not prevent durable restore preparation',async()=>{
+    await local.schduleNotification(new Date(future()),'','',1,'gw','old');
+    api.getTriggerNotifications.mockClear().mockRejectedValue(new Error('native unavailable'));
+    await expect(local.prepareChildReminderRestore(['restored'],['old'])).resolves.toBeUndefined();
+    expect(api.getTriggerNotifications).not.toHaveBeenCalled();
+    expect(JSON.parse(storage.get('local-reminders-v2')!)).toEqual({});
+    expect(JSON.parse(storage.get('local-reminders-deleted-children-v2')!)).toContain('old');
+  });
+  test('native failure leaves the durable desired queue retired and still applies restored preferences/history',async()=>{
+    await local.schduleNotification(new Date(future()),'','',123,'cd','restored');
+    api.getTriggerNotifications.mockRejectedValue(new Error('native unavailable'));
+    const {repairSavedNotifications}=require('../../services/repairSavedNotifications');
+    const actions:any[]=[];
+    await expect(repairSavedNotifications({children:[alarm('visit','restored')],flags:{growthEnabled:false,developmentEnabled:false,vchcEnabled:false},history:[],dispatch:(action:any)=>actions.push(action),flush:async()=>{},t:(key:string)=>key,formatDate:String,formatTime:String},true)).rejects.toThrow('native unavailable');
+    expect(JSON.parse(storage.get('local-reminders-v2')!)).toEqual({});
+    expect(actions).toEqual(expect.arrayContaining([expect.objectContaining({type:'notificationData/setAllLocalNotificationData',payload:[]})]));
+    const inbox=actions.find(action=>action.type==='notificationData/setAllNotificationData').payload;
+    expect(inbox[0].reminderNotis.every((row:any)=>row.isDeleted)).toBe(true);
+  });
+  test.each([true,false])('full restoration retires old automatic IDs and respects restored enabled=%s',async enabled=>{
+    await Promise.all(Array.from({length:55},(_,i)=>local.schduleNotification(new Date(future()+i*1000),'','',10000000+i,'cd','restored')));
+    const actions=await repair([alarm('visit','restored')],true,{growthEnabled:enabled,developmentEnabled:enabled,vchcEnabled:enabled});
+    expect([...pending.values()].every(row=>row.notification.data.notitype==='vcr')).toBe(true);
+    expect(pending.size).toBe(enabled?1:0);
+    expect(actions).toEqual(expect.arrayContaining([
+      expect.objectContaining({type:'notificationData/setAllLocalNotificationData',payload:[]}),
+      expect.objectContaining({type:'notificationData/setAllScheduledLocalNotificationData',payload:[]})]));
+    if(enabled) await Promise.all(Array.from({length:55},(_,i)=>local.schduleNotification(new Date(future()+i*1000),'','',20000000+i,'cd','restored')));
+    // Reload persisted desired state, as a subsequent startup does.
+    local.initializing=null;
+    await local.getAllScheduledLocalNotifications();
+    expect(Object.keys(JSON.parse(storage.get('local-reminders-v2')!))).toHaveLength(enabled?56:0);
+    expect([...pending.values()].filter(row=>row.notification.data.notitype==='cd')).toHaveLength(enabled?55:0);
+  });
+  test.each(['create','edit','delete-reminder','delete-child'])('startup repairs a failed queue write after %s from the committed profiles',async operation=>{
+    const first=alarm('visit','first'),sibling=alarm('sibling-visit','sibling');
+    await repair([first,sibling]);
+    const asyncStorage=require('@react-native-async-storage/async-storage').default;
+    let fail=true;
+    asyncStorage.setItem.mockImplementation(async(key:string,value:string)=>{
+      if(fail&&key===(operation==='delete-child'?'local-reminders-deleted-children-v2':'local-reminders-v2')){fail=false;throw new Error('temporary write failure');}
+      storage.set(key,value);
+    });
+    const warn=jest.spyOn(console,'warn').mockImplementation(()=>{});
+    let committed=[first,sibling];
+    try{
+      if(operation==='create'){
+        const extra=alarm('new','first').reminders[0];first.reminders=[extra];
+        await local.schduleNotification(new Date(extra.reminderDateDefined),'','new','manual:first:new','vcr','first');
+      }else if(operation==='edit'){
+        fail=false;
+        await local.cancelReminderLocalNotification('manual:first:visit');
+        fail=true;
+        first.reminders[0].reminderDateDefined+=60000;first.reminders[0].reminderTimeDefined+=60000;
+        await local.schduleNotification(new Date(first.reminders[0].reminderDateDefined),'','edited','manual:first:visit','vcr','first');
+      }else if(operation==='delete-reminder'){
+        first.reminders=[];
+        await local.cancelReminderLocalNotification('manual:first:visit');
+      }else{
+        committed=[sibling];
+        await expect(local.cancelChildReminderNotifications('first')).rejects.toThrow('temporary write failure');
+      }
+      fail=false;
+      local.initializing=null;
+      await repair(committed);
+      const ids=[...pending.keys()].sort();
+      expect(ids).toEqual((operation==='delete-child'||operation==='delete-reminder'?['manual:sibling:sibling-visit']:
+        [operation==='create'?'manual:first:new':'manual:first:visit','manual:sibling:sibling-visit']).sort());
+      if(operation==='edit')expect(pending.get('manual:first:visit').trigger.timestamp).toBe(Math.floor(first.reminders[0].reminderDateDefined/1000)*1000);
+    }finally{warn.mockRestore();}
   });
 });
