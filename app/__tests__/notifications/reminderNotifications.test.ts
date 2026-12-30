@@ -2,6 +2,7 @@
 import {DateTime} from 'luxon';
 import {getChildReminderNotifications} from '../../services/notificationService';
 import notificationReducer, {removeReminderNotifications, setAllNotificationData} from '../../redux/reducers/notificationSlice';
+import {normaliseBackupReminders} from '../../services/backupFormat';
 
 jest.mock('../../instances', () => ({appConfig: {}}));
 jest.mock('uuid', () => ({v4: jest.fn(() => String(Math.random()))}));
@@ -23,6 +24,13 @@ beforeEach(() => {jest.useFakeTimers(); jest.setSystemTime(time(10));});
 afterEach(() => jest.useRealTimers());
 
 describe.each(['healthCheckup', 'vaccine'])('%s reminder history', type => {
+  test('a midnight fallback alert appears in history on the preceding day',()=>{
+    const appointment=DateTime.local(2026,11,25,0,0);
+    const reminder=normaliseBackupReminders([{uuid:'midnight',reminderType:type,
+      reminderDate:appointment.toMillis(),reminderTime:appointment.toMillis()}])[0];
+    const row=generate(reminder).find((item:any)=>item.subtype==='reminder');
+    expect(Number(new Date(row.notificationDate))).toBe(appointment.minus({minutes:1}).toMillis());
+  });
   test('keeps the three main-branch messages and their original timing', () => {
     const rows = generate(makeReminder(type));
     expect(rows.map((row: any) => row.subtype)).toEqual(['start', 'reminder', 'scheduled']);
@@ -133,6 +141,15 @@ describe.each(['healthCheckup', 'vaccine'])('%s reminder history', type => {
     const reminder = makeReminder(type);
     const history = generate(reminder).filter((row: any) => row.subtype === 'reminder');
     expect(() => generate(reminder, history)).not.toThrow();
+  });
+
+  test('an invalid stored reminder or history clock does not block usable messages', () => {
+    const valid=makeReminder(type);
+    const invalid={...valid,uuid:'invalid',reminderTimeDefined:Number.MAX_SAFE_INTEGER};
+    const history=generate(valid);
+    const invalidHistory={...history[0],uuid:'invalid-history',growth_period:Number.MAX_SAFE_INTEGER};
+    const next=getChildReminderNotifications({birthDate:'2023-11-06',reminders:[invalid,valid]},[invalidHistory,...history],true);
+    expect(next).toEqual(history);
   });
 
   test('disabled reminders stay hidden', () => {

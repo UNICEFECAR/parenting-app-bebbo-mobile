@@ -507,7 +507,7 @@ test.each([
   {...child, uuid: "child' OR TRUEPREDICATE"},
   {...child, measures: {bad: true}},
   {...child, reminders: 'not JSON'},
-  {...child, reminders: [{uuid: 'same'}, {uuid: 'same'}]},
+  {...child, reminders: [{...completeChild.reminders[0],uuid:'same'}, {...completeChild.reminders[0],uuid:'same'}]},
   {...child, favoritegames: ['12']},
 ])('rejects malformed nested records or unsafe profile identifiers before live writes', async value => {
   await expect(backup.restoreChildren([value], [])).rejects.toThrow();

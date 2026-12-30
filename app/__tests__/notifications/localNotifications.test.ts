@@ -288,6 +288,30 @@ describe.each(['android', 'ios'])('%s restored manual reminders', os => {
     expect(pending.size).toBe(0);
   });
 
+  test('an unusable stored date or clock does not block valid saved alarms', async () => {
+    const {restoreSavedReminders} = require('../../services/restoreSavedReminders');
+    const timestamp=future();
+    const invalidDate=savedChild('bad-date',timestamp);
+    invalidDate.reminders[0].reminderDateDefined=Number.MAX_SAFE_INTEGER;
+    const invalidClock=savedChild('bad-clock',timestamp);
+    invalidClock.reminders[0].reminderTimeDefined=Number.MAX_SAFE_INTEGER;
+    await expect(restoreSavedReminders([invalidDate,invalidClock,savedChild('valid',timestamp)],true,translate,format,format)).resolves.toBeUndefined();
+    expect([...pending.keys()]).toEqual(['manual:valid:valid-appointment']);
+  });
+
+  test('a midnight appointment without explicit alert fields schedules on the preceding day', async () => {
+    const {DateTime,Settings}=require('luxon');
+    const zone=Settings.defaultZone;Settings.defaultZone='Africa/Nairobi';
+    try {
+      const date=DateTime.now().plus({days:10}).startOf('day');
+      const {normaliseBackupReminders}=require('../../services/backupFormat');
+      const reminders=normaliseBackupReminders([{uuid:'midnight',date:date.toMillis(),time:date.toMillis()}]);
+      const {restoreSavedReminders}=require('../../services/restoreSavedReminders');
+      await restoreSavedReminders([{uuid:'restored',reminders}],true,translate,format,format);
+      expect(pending.get('manual:restored:midnight').trigger.timestamp).toBe(date.minus({minutes:1}).toMillis());
+    } finally {Settings.defaultZone=zone;}
+  });
+
   test('a native scheduling failure rejects restore and can retry from the saved appointments', async () => {
     const {restoreSavedReminders} = require('../../services/restoreSavedReminders');
     const children = [savedChild('restored', future())];

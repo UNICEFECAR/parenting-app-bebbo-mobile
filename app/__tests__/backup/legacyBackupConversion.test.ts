@@ -12,6 +12,7 @@ jest.mock('@app-types/types',()=>({CHILDREN_PATH:'/children/'}));
 import {getChild} from '../../services/Utils';
 import {validateBackupChildren} from '../../services/backupFormat';
 import {isFutureDate} from '../../services/childCRUD';
+import {DateTime, Settings} from 'luxon';
 const child={uuid:'one',childName:'Synthetic',gender:40,birthDate:'2024-01-01T00:00:00Z',createdAt:'2024-01-01T00:00:00Z',updatedAt:'2024-01-01T00:00:00Z',reminders:[],favoriteadvices:[],favoritegames:[]};
 test.each([
   ['', '', '', ''],
@@ -123,4 +124,60 @@ test.each([
   const restored=await getChild({...child,measures:[],reminders},[]);
   expect(restored.reminders).toEqual([validAlarm]);
   expect(()=>validateBackupChildren([restored],true)).not.toThrow();
+});
+
+test.each(['historical JSON','current JSON','current array'])('midnight fallback alert uses the preceding day (%s)',async format=>{
+  const zone=Settings.defaultZone;Settings.defaultZone='Africa/Nairobi';
+  try {
+    const date=DateTime.fromISO('2027-01-15T00:00:00').toMillis();
+    const time=DateTime.fromISO('2000-01-01T00:00:00').toMillis();
+    const reminder={uuid:'midnight',reminderType:'healthCheckup',reminderDate:date,reminderTime:time};
+    const reminders=format==='historical JSON'?JSON.stringify([{uuid:'midnight',date,time}]):format==='current JSON'?JSON.stringify([reminder]):[reminder];
+    const restored=await getChild({...child,measures:[],reminders},[]);
+    const expected=DateTime.fromISO('2027-01-14T23:59:00').toMillis();
+    expect(restored.reminders[0]).toMatchObject({reminderDate:date,reminderTime:time,reminderDateDefined:expected,reminderTimeDefined:expected});
+  } finally {Settings.defaultZone=zone;}
+});
+
+test.each(['', ' ', null, undefined])('blank historical reminder time %j is skipped while a valid alarm is retained',async time=>{
+  const input={...child,measures:[],reminders:JSON.stringify([validAlarm,{uuid:'bad',date:1700000000000,time}])};
+  expect(()=>validateBackupChildren([input])).not.toThrow();
+  const restored=await getChild(input,[]);
+  expect(restored.reminders).toEqual([validAlarm]);
+});
+test('an empty reminder ID is filtered before duplicate checks without rejecting the profile',async()=>{
+  const input={...child,measures:[],reminders:JSON.stringify([validAlarm,{...validAlarm,uuid:''}])};
+  expect(()=>validateBackupChildren([input])).not.toThrow();
+  expect((await getChild(input,[])).reminders).toEqual([validAlarm]);
+});
+test('an explicitly stored zero clock timestamp is not treated as a blank value',async()=>{
+  const restored=await getChild({...child,measures:[],reminders:JSON.stringify([{uuid:'zero-clock',date:1700000000000,time:0}])},[]);
+  expect(restored.reminders).toHaveLength(1);expect(restored.reminders[0].reminderTime).toBe(0);
+});
+test.each(['reminderDateDefined','reminderTimeDefined'])('an incomplete alert pair derives both fallback fields together (missing %s)',async key=>{
+  const date=DateTime.local(2027,1,15,0,0).toMillis();
+  const reminder:any={...validAlarm,reminderDate:date,reminderTime:date,reminderDateDefined:date,reminderTimeDefined:date};delete reminder[key];
+  const restored=await getChild({...child,measures:[],reminders:[reminder]},[]);
+  const expected=DateTime.fromMillis(date).minus({minutes:1}).toMillis();
+  expect(restored.reminders[0]).toMatchObject({reminderDateDefined:expected,reminderTimeDefined:expected});
+});
+
+test.each(['reminderDate','reminderTime','reminderDateDefined','reminderTimeDefined'])(
+  'out-of-range %s is skipped without rejecting the child or a usable alarm', async key => {
+    for (const value of [Number.MAX_SAFE_INTEGER, -Number.MAX_SAFE_INTEGER]) {
+      const input={...child,measures:[],reminders:[validAlarm,{...validAlarm,uuid:'invalid-date',[key]:value}]};
+      expect(()=>validateBackupChildren([input])).not.toThrow();
+      const restored=await getChild(input,[]);
+      expect(restored.reminders).toEqual([validAlarm]);
+      expect(()=>validateBackupChildren([restored],true)).not.toThrow();
+    }
+  },
+);
+
+test('an explicit custom alert on a different day remains unchanged',async()=>{
+  const appointment=DateTime.local(2027,1,15,0,0).toMillis();
+  const alert=DateTime.local(2027,1,12,9,30).toMillis();
+  const reminder={...validAlarm,reminderDate:appointment,reminderTime:appointment,reminderDateDefined:alert,reminderTimeDefined:alert};
+  const restored=await getChild({...child,measures:[],reminders:[reminder]},[]);
+  expect(restored.reminders).toEqual([reminder]);
 });

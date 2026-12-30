@@ -1,4 +1,4 @@
-import {validateBackupMeasurementValue} from './backupFormat';
+import {normaliseBackupReminders, validateBackupMeasurementValue} from './backupFormat';
 import {normaliseTaxonomyContent, validateGrowthReferenceContent} from './taxonomyRecovery';
 import type {CatalogueIdentity} from './catalogueIdentity';
 import {diagnosticError} from './diagnostics';
@@ -543,62 +543,9 @@ const formatImportedMeasures = async (source: any): Promise<any> => {
     return {...measure, weight: normaliseValue(measure.weight), height: normaliseValue(measure.height)};
   });
 };
-const callAsyncOperationdatetime = async (rem: any): Promise<any> => {
-  const remnew = {
-    reminderDate: rem?.reminderDate,
-    reminderTime: rem?.reminderTime,
-    reminderType: rem?.reminderType,
-    uuid: rem?.uuid,
-    reminderDateDefined:
-      rem.reminderDateDefined && rem.reminderDateDefined > 0
-        ? rem.reminderDateDefined
-        : rem.reminderDate,
-    reminderTimeDefined:
-      rem.reminderTimeDefined && rem.reminderTimeDefined > 0
-        ? rem.reminderTimeDefined
-        : rem.reminderTime - 60000,
-  };
-  return await remnew;
-};
-
 const formatImportedReminders = async (reminders: any): Promise<any> => {
-  console.log("remideer length is", reminders.length);
-  if (reminders.length == 0) {
-    // Both historical empty strings and current empty arrays mean no alarms.
-    return [];
-  } else {
-    if (typeof reminders === "object" && reminders !== null) {
-      //import from new app's exported files
-      const importedReminders: any[] = [...reminders];
-      const results: any[] = await Promise.all(
-        importedReminders.map(async (item: any): Promise<any> => {
-          const item2 = await callAsyncOperationdatetime(item);
-          return item2;
-        })
-      );
-      return results;
-    } else {
-      //import from old app's exported files
-      const importedReminders = JSON.parse(reminders);
-      const results = await Promise.all(importedReminders.map(async (reminder: any) => {
-        // JSON framing alone does not establish which reminder fields were used.
-        if (!("date" in reminder) && !("time" in reminder)) {
-          return callAsyncOperationdatetime(reminder);
-        }
-        const reminderUUID = reminder.uuid;
-        reminder.reminderDate = Number(reminder.date);
-        reminder.reminderTime = Number(reminder.time);
-        reminder.reminderDateDefined = Number(reminder.date);
-        reminder.reminderTimeDefined = Number(reminder.time) - 60000;
-        reminder.reminderType = "healthCheckup";
-        reminder.uuid = reminderUUID;
-        delete reminder.date;
-        delete reminder.time;
-        return reminder;
-      }));
-      return results;
-    }
-  }
+  const records = typeof reminders === "string" ? JSON.parse(reminders || "[]") : reminders;
+  return normaliseBackupReminders(records);
 };
 
 export const getLanguageCode = (languageCode: string): string => {

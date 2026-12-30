@@ -4,6 +4,8 @@ export const countryData: any = {
             "CountryID": "6",
             "name": "Albania (Shqipëria)",
             "country_email": "admin@bebbo.app",
+            "content_toggle": "pregnancy",
+            "app_name": "Bebbo",
             "country_national_partner": {
                 "url": "https://bebbo.app/sites/default/files/styles/content_1200xh_/public/2024-07/IPH_sm.webp?itok=P9or0gxe",
                 "name": "IPH_sm.png",
@@ -19,8 +21,6 @@ export const countryData: any = {
                 "name": "Albanian_white_vertical_RGB_sm.png",
                 "alt": "UNICEF logo in Albanian"
             },
-            "content_toggle": "pregnancy",
-            "app_name": "Bebbo",
             "languages": [
                 {
                     "name": "Albania (Shqipëria)",
@@ -28,7 +28,8 @@ export const countryData: any = {
                     "languageCode": "al-sq",
                     "locale": "ALsq",
                     "luxonLocale": "sq-AL",
-                    "pluralShow": "true"
+                    "pluralShow": "true",
+                    "content_toggle": ""
                 }
             ]
         },
@@ -36,6 +37,8 @@ export const countryData: any = {
             "CountryID": "106",
             "name": "Belarus (Беларусь)",
             "country_email": "admin@bebbo.app",
+            "content_toggle": "pregnancy",
+            "app_name": "Bebbo",
             "country_national_partner": {
                 "url": "https://bebbo.app/sites/default/files/styles/content_1200xh_/public/2024-07/%D0%9C%D0%B8%D0%BD%D0%BE%D0%B1%D1%80_sm.webp?itok=O-wxPRxv",
                 "name": "Минобр_sm.png",
@@ -51,8 +54,6 @@ export const countryData: any = {
                 "name": "Belarusian_white_vertical_RGB_sm.png",
                 "alt": "UNICEF logo in Belarusian"
             },
-            "content_toggle": "pregnancy",
-            "app_name": "Bebbo",
             "languages": [
                 {
                     "name": "Belarus (Беларусь)",
@@ -60,7 +61,8 @@ export const countryData: any = {
                     "languageCode": "by-be",
                     "locale": "BYbe",
                     "luxonLocale": "be-BY",
-                    "pluralShow": "true"
+                    "pluralShow": "true",
+                    "content_toggle": ""
                 },
                 {
                     "name": "Belarus (Беларусь)",
@@ -68,7 +70,8 @@ export const countryData: any = {
                     "languageCode": "by-ru",
                     "locale": "BYru",
                     "luxonLocale": "ru-BY",
-                    "pluralShow": "true"
+                    "pluralShow": "true",
+                    "content_toggle": ""
                 }
             ]
         },
@@ -76,6 +79,8 @@ export const countryData: any = {
             "CountryID": "11",
             "name": "Bulgaria (България)",
             "country_email": "admin@bebbo.app",
+            "content_toggle": "pregnancy",
+            "app_name": "Bebbo",
             "country_national_partner": {
                 "url": "",
                 "name": "",
@@ -91,8 +96,6 @@ export const countryData: any = {
                 "name": "Bulgarian_white_vertical_RGB_sm.png",
                 "alt": "UNICEF logo in Bulgarian"
             },
-            "content_toggle": "pregnancy",
-            "app_name": "Bebbo",
             "languages": [
                 {
                     "name": "Bulgaria (България)",
@@ -100,7 +103,8 @@ export const countryData: any = {
                     "languageCode": "bg-bg",
                     "locale": "BGbg",
                     "luxonLocale": "bg-BG",
-                    "pluralShow": "false"
+                    "pluralShow": "false",
+                    "content_toggle": ""
                 }
             ]
         },
@@ -108,6 +112,8 @@ export const countryData: any = {
             "CountryID": "16",
             "name": "Greece (Ελλάδα)",
             "country_email": "admin@bebbo.app",
+            "content_toggle": "pregnancy",
+            "app_name": "Bebbo",
             "country_national_partner": {
                 "url": "",
                 "name": "",
@@ -123,8 +129,6 @@ export const countryData: any = {
                 "name": "Greek_white_vertical_RGB_sm.png",
                 "alt": "UNICEF logo in Greek"
             },
-            "content_toggle": "pregnancy",
-            "app_name": "Bebbo",
             "languages": [
                 {
                     "name": "Greece (Ελλάδα)",
@@ -132,7 +136,8 @@ export const countryData: any = {
                     "languageCode": "gr-el",
                     "locale": "GRel",
                     "luxonLocale": "el-GR",
-                    "pluralShow": "false"
+                    "pluralShow": "false",
+                    "content_toggle": ""
                 }
             ]
         },
@@ -140,6 +145,8 @@ export const countryData: any = {
             "CountryID": "26",
             "name": "Kyrgyzstan (Кыргызстан)",
             "country_email": "admin@bebbo.app",
+            "content_toggle": "pregnancy",
+            "app_name": "Bebbo",
             "country_national_partner": {
                 "url": "https://bebbo.app/sites/default/files/styles/content_1200xh_/public/2024-07/Logo-MoES-KG-White-Side_sm.webp?itok=9esMZMX0",
                 "name": "Logo-MoES-KG-White-Side_sm.png",
@@ -155,8 +162,6 @@ export const countryData: any = {
                 "name": "Kyrgyzstan_white_vertical_RGB_sm.png",
                 "alt": "UNICEF logo in Kyrgyz"
             },
-            "content_toggle": "pregnancy",
-            "app_name": "Bebbo",
             "languages": [
                 {
                     "name": "Kyrgyzstan (Кыргызстан)",
@@ -164,7 +169,8 @@ export const countryData: any = {
                     "languageCode": "kg-ky",
                     "locale": "KGky",
                     "luxonLocale": "ky-KG",
-                    "pluralShow": "true"
+                    "pluralShow": "true",
+                    "content_toggle": ""
                 },
                 {
                     "name": "Kyrgyzstan (Кыргызстан)",
@@ -172,7 +178,8 @@ export const countryData: any = {
                     "languageCode": "kg-ru",
                     "locale": "KGru",
                     "luxonLocale": "ru-KG",
-                    "pluralShow": "true"
+                    "pluralShow": "true",
+                    "content_toggle": ""
                 }
             ]
         },
@@ -180,6 +187,8 @@ export const countryData: any = {
             "CountryID": "146",
             "name": "Moldova (Moldova)",
             "country_email": "admin@bebbo.app",
+            "content_toggle": "",
+            "app_name": "Bebbo",
             "country_national_partner": {
                 "url": "",
                 "name": "",
@@ -195,8 +204,6 @@ export const countryData: any = {
                 "name": "Romanian_Moldovan_white_vertical_RGB_sm.png",
                 "alt": "UNICEF logo in Romanian"
             },
-            "content_toggle": "",
-            "app_name": "Bebbo",
             "languages": [
                 {
                     "name": "Moldova (Moldova)",
@@ -204,7 +211,8 @@ export const countryData: any = {
                     "languageCode": "md-ro",
                     "locale": "MDro",
                     "luxonLocale": "ro-MD",
-                    "pluralShow": "false"
+                    "pluralShow": "false",
+                    "content_toggle": ""
                 }
             ]
         },
@@ -212,6 +220,8 @@ export const countryData: any = {
             "CountryID": "31",
             "name": "Montenegro (Crna Gora)",
             "country_email": "admin@bebbo.app",
+            "content_toggle": "pregnancy",
+            "app_name": "Bebbo",
             "country_national_partner": {
                 "url": "https://bebbo.app/sites/default/files/styles/content_1200xh_/public/2024-07/MoH-Montenegro-Logo_sm.webp?itok=Tjl1YwBM",
                 "name": "MoH-Montenegro-Logo_sm.png",
@@ -227,8 +237,6 @@ export const countryData: any = {
                 "name": "Montenegrin_white_vertical_RGB_sm.png",
                 "alt": "UNICEF logo in Montenegrin"
             },
-            "content_toggle": "pregnancy",
-            "app_name": "Bebbo",
             "languages": [
                 {
                     "name": "Montenegro (Crna Gora)",
@@ -236,7 +244,8 @@ export const countryData: any = {
                     "languageCode": "me-cnr",
                     "locale": "MEcnr",
                     "luxonLocale": "me-cnr",
-                    "pluralShow": "true"
+                    "pluralShow": "true",
+                    "content_toggle": ""
                 }
             ]
         },
@@ -244,6 +253,8 @@ export const countryData: any = {
             "CountryID": "36",
             "name": "North Macedonia (Северна Македонија)",
             "country_email": "admin@bebbo.app",
+            "content_toggle": "",
+            "app_name": "Bebbo",
             "country_national_partner": {
                 "url": "https://bebbo.app/sites/default/files/styles/content_1200xh_/public/2024-07/1_sm.webp?itok=_p1ulphX",
                 "name": "1_sm.png",
@@ -259,8 +270,6 @@ export const countryData: any = {
                 "name": "Macedonian_white_vertical_RGB_sm.png",
                 "alt": "UNICEF logo in Macedonian"
             },
-            "content_toggle": "",
-            "app_name": "Bebbo",
             "languages": [
                 {
                     "name": "North Macedonia (Северна Македонија)",
@@ -268,7 +277,8 @@ export const countryData: any = {
                     "languageCode": "mk-mk",
                     "locale": "MKmk",
                     "luxonLocale": "mk-MK",
-                    "pluralShow": "true"
+                    "pluralShow": "true",
+                    "content_toggle": ""
                 },
                 {
                     "name": "North Macedonia (Северна Македонија)",
@@ -276,7 +286,8 @@ export const countryData: any = {
                     "languageCode": "mk-sq",
                     "locale": "MKsq",
                     "luxonLocale": "sq-MK",
-                    "pluralShow": "true"
+                    "pluralShow": "true",
+                    "content_toggle": ""
                 }
             ]
         },
@@ -284,6 +295,8 @@ export const countryData: any = {
             "CountryID": "141",
             "name": "Romania (România)",
             "country_email": "admin@bebbo.app",
+            "content_toggle": "pregnancy",
+            "app_name": "Bebbo",
             "country_national_partner": {
                 "url": "",
                 "name": "",
@@ -299,8 +312,6 @@ export const countryData: any = {
                 "name": "Romanian_Moldovan_white_vertical_RGB_sm.png",
                 "alt": "UNICEF logo in Romanian"
             },
-            "content_toggle": "pregnancy",
-            "app_name": "Bebbo",
             "languages": [
                 {
                     "name": "Romania (România)",
@@ -308,7 +319,8 @@ export const countryData: any = {
                     "languageCode": "ro-ro",
                     "locale": "ROro",
                     "luxonLocale": "ro-RO",
-                    "pluralShow": "false"
+                    "pluralShow": "false",
+                    "content_toggle": ""
                 }
             ]
         },
@@ -316,6 +328,8 @@ export const countryData: any = {
             "CountryID": "41",
             "name": "Serbia (Srbija)",
             "country_email": "admin@bebbo.app",
+            "content_toggle": "",
+            "app_name": "Bebbo",
             "country_national_partner": {
                 "url": "https://bebbo.app/sites/default/files/styles/content_1200xh_/public/2024-07/GZZJZ-national-partner-sm.webp?itok=5GjE2142",
                 "name": "GZZJZ-national-partner-sm.png",
@@ -331,8 +345,6 @@ export const countryData: any = {
                 "name": "Serbian_white_vertical_RGB_sm.png",
                 "alt": "UNICEF logo in Serbian"
             },
-            "content_toggle": "",
-            "app_name": "Bebbo",
             "languages": [
                 {
                     "name": "Serbia (Srbija)",
@@ -340,7 +352,8 @@ export const countryData: any = {
                     "languageCode": "rs-sr",
                     "locale": "RSsr",
                     "luxonLocale": "sr-Latn-RS",
-                    "pluralShow": "true"
+                    "pluralShow": "true",
+                    "content_toggle": ""
                 },
                 {
                     "name": "Serbia (Srbija)",
@@ -348,7 +361,8 @@ export const countryData: any = {
                     "languageCode": "rs-en",
                     "locale": "RSen",
                     "luxonLocale": "en-RS",
-                    "pluralShow": "false"
+                    "pluralShow": "false",
+                    "content_toggle": ""
                 }
             ]
         },
@@ -356,6 +370,8 @@ export const countryData: any = {
             "CountryID": "151",
             "name": "Slovakia (Slovensko)",
             "country_email": "admin@bebbo.app",
+            "content_toggle": "pregnancy",
+            "app_name": "Bebbo",
             "country_national_partner": {
                 "url": "https://bebbo.app/sites/default/files/styles/content_1200xh_/public/2024-07/PEDIATRI-logarium_sm.webp?itok=VYMhW-_M",
                 "name": "PEDIATRI-logarium_sm.png",
@@ -371,8 +387,6 @@ export const countryData: any = {
                 "name": "Slovak_white_vertical_RGB_sm.png",
                 "alt": "UNICEF logo in Slovak"
             },
-            "content_toggle": "pregnancy",
-            "app_name": "Bebbo",
             "languages": [
                 {
                     "name": "Slovakia (Slovensko)",
@@ -380,7 +394,8 @@ export const countryData: any = {
                     "languageCode": "sk",
                     "locale": "sk",
                     "luxonLocale": "sk-SK",
-                    "pluralShow": "true"
+                    "pluralShow": "true",
+                    "content_toggle": ""
                 }
             ]
         },
@@ -388,6 +403,8 @@ export const countryData: any = {
             "CountryID": "46",
             "name": "Tajikistan (Тоҷикистон)",
             "country_email": "admin@bebbo.app",
+            "content_toggle": "pregnancy",
+            "app_name": "Bebbo",
             "country_national_partner": {
                 "url": "https://bebbo.app/sites/default/files/styles/content_1200xh_/public/2024-07/MOH_Tajikistan_Logo_TAJ_sm.webp?itok=e-3LRD7e",
                 "name": "MOH_Tajikistan_Logo_TAJ_sm.png",
@@ -403,8 +420,6 @@ export const countryData: any = {
                 "name": "Tajik_white_vertical_RGB_sm.png",
                 "alt": "UNICEF logo in Tajik"
             },
-            "content_toggle": "pregnancy",
-            "app_name": "Bebbo",
             "languages": [
                 {
                     "name": "Tajikistan (Тоҷикистон)",
@@ -412,7 +427,8 @@ export const countryData: any = {
                     "languageCode": "tj-tg",
                     "locale": "TJtg",
                     "luxonLocale": "tg-TJ",
-                    "pluralShow": "true"
+                    "pluralShow": "true",
+                    "content_toggle": ""
                 },
                 {
                     "name": "Tajikistan (Тоҷикистон)",
@@ -420,7 +436,8 @@ export const countryData: any = {
                     "languageCode": "tj-ru",
                     "locale": "TJru",
                     "luxonLocale": "ru-TJ",
-                    "pluralShow": "true"
+                    "pluralShow": "true",
+                    "content_toggle": ""
                 }
             ]
         },
@@ -428,6 +445,8 @@ export const countryData: any = {
             "CountryID": "136",
             "name": "Ukraine (Україна)",
             "country_email": "admin@bebbo.app",
+            "content_toggle": "pregnancy",
+            "app_name": "Bebbo",
             "country_national_partner": {
                 "url": "",
                 "name": "",
@@ -443,8 +462,6 @@ export const countryData: any = {
                 "name": "Ukrainian_white_vertical_RGB_sm.png",
                 "alt": "UNICEF logo in Ukrainian"
             },
-            "content_toggle": "pregnancy",
-            "app_name": "Bebbo",
             "languages": [
                 {
                     "name": "Ukraine (Україна)",
@@ -452,7 +469,8 @@ export const countryData: any = {
                     "languageCode": "uk",
                     "locale": "uk",
                     "luxonLocale": "uk-UA",
-                    "pluralShow": "true"
+                    "pluralShow": "true",
+                    "content_toggle": ""
                 }
             ]
         },
@@ -460,6 +478,8 @@ export const countryData: any = {
             "CountryID": "51",
             "name": "Uzbekistan (Oʻzbekiston)",
             "country_email": "admin@bebbo.app",
+            "content_toggle": "pregnancy",
+            "app_name": "Bebbo",
             "country_national_partner": {
                 "url": "https://bebbo.app/sites/default/files/styles/content_1200xh_/public/2024-07/new-ministry-161121-sm.webp?itok=s0T9VNCi",
                 "name": "new-ministry-161121-sm.png",
@@ -475,8 +495,6 @@ export const countryData: any = {
                 "name": "Cyrillic-(Uzbekistan)_white_vertical_RGB_sm.png",
                 "alt": "UNICEF logo in Uzbek"
             },
-            "content_toggle": "pregnancy",
-            "app_name": "Bebbo",
             "languages": [
                 {
                     "name": "Uzbekistan (Oʻzbekiston)",
@@ -484,7 +502,8 @@ export const countryData: any = {
                     "languageCode": "uz-uz",
                     "locale": "UZuz",
                     "luxonLocale": "uz-Latn-UZ",
-                    "pluralShow": "true"
+                    "pluralShow": "true",
+                    "content_toggle": ""
                 },
                 {
                     "name": "Uzbekistan (Oʻzbekiston)",
@@ -492,7 +511,8 @@ export const countryData: any = {
                     "languageCode": "uz-ru",
                     "locale": "UZru",
                     "luxonLocale": "ru-UZ",
-                    "pluralShow": "true"
+                    "pluralShow": "true",
+                    "content_toggle": ""
                 },
                 {
                     "name": "Uzbekistan (Oʻzbekiston)",
@@ -500,7 +520,8 @@ export const countryData: any = {
                     "languageCode": "uz-kaa",
                     "locale": "UZkaa",
                     "luxonLocale": "uz-Latn-UZ",
-                    "pluralShow": "true"
+                    "pluralShow": "true",
+                    "content_toggle": ""
                 }
             ]
         },
@@ -508,6 +529,8 @@ export const countryData: any = {
             "CountryID": "126",
             "name": "Rest of the world",
             "country_email": "admin@bebbo.app",
+            "content_toggle": "",
+            "app_name": "Bebbo",
             "country_national_partner": {
                 "url": "",
                 "name": "",
@@ -523,8 +546,6 @@ export const countryData: any = {
                 "name": "English_white_vertical_sm.png",
                 "alt": "UNICEF logo"
             },
-            "content_toggle": "",
-            "app_name": "Bebbo",
             "displayName": "Rest of the world",
             "languages": [
                 {

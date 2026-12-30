@@ -164,3 +164,36 @@ test.each(['createdAt','updatedAt','childName','gender','autoChild'])('missing r
   await expect(commitPortableRestore([input],{},newFlags)).rejects.toThrow('invalid child data');
   expect(children[0].uuid).toBe('old');expect(journal()).toBeUndefined();
 });
+
+test('rollback restores previously stored measurement text despite stricter incoming-backup validation',async()=>{
+  const measure={uuid:'older',height:'4O',weight:'3.5xx',isChildMeasured:true,didChildGetVaccines:false,measurementPlace:0};
+  children[0].measures=[measure];
+  failFlags=true;
+  await expect(commitPortableRestore([profile('new')],{},newFlags)).rejects.toThrow('Restore interrupted');
+  await expect(recoverPendingBackup(true)).rejects.toThrow('persistence failed');
+  expect(JSON.parse(journal().value).direction).toBe('rollback');
+  failFlags=false;
+  await recoverPendingBackup();
+  expect(children[0]).toMatchObject({uuid:'old',measures:[measure]});expect(journal()).toBeUndefined();
+});
+test('a rollback target that fails validation does not abandon a usable forward recovery',async()=>{
+  failFlags=true;await expect(commitPortableRestore([profile('new')],{},newFlags)).rejects.toThrow();
+  const saved=JSON.parse(journal().value);saved.before.children[0].createdAt='invalid date';journal().value=JSON.stringify(saved);
+  failFlags=false;
+  await expect(recoverPendingBackup(true)).rejects.toThrow();
+  expect(JSON.parse(journal().value).direction).toBe('forward');
+  await recoverPendingBackup();expect(children[0].uuid).toBe('new');expect(journal()).toBeUndefined();
+});
+
+test('an interrupted first import can roll back to an empty previous dataset',async()=>{
+  children=[];settings=[{key:'otherCountrySetting',value:'untouched'}];
+  failFlags=true;
+  await expect(commitPortableRestore([profile('first')],{userName:'New'},newFlags)).rejects.toThrow('Restore interrupted');
+  await expect(recoverPendingBackup(true)).rejects.toThrow('persistence failed');
+  expect(JSON.parse(journal().value).direction).toBe('rollback');
+  failFlags=false;
+  await recoverPendingBackup();
+  expect(children).toEqual([]);expect(journal()).toBeUndefined();
+  expect(settings).toEqual([{key:'otherCountrySetting',value:'untouched'}]);
+  expect(runtime.applyFlags).toHaveBeenLastCalledWith(oldFlags);
+});

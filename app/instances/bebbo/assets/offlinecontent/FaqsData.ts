@@ -29,7 +29,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EMA'LUMOT YO'Q\u003C/p\u003E",
             "chatbot_subcategory": 110191,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59831,
@@ -41,7 +42,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EVaksinalar bolangizning immun tizimini mustahkamlaydi va uni turli kasalliklardan, masalan, ko'rlik va hatto o'limga olib kelishi mumkin bo'lgan qizamiqdan himoya qiladi.\u003C/p\u003E",
             "chatbot_subcategory": 110191,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59826,
@@ -53,7 +55,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EFarzandingizning emlashi haqida tashvishlansangiz yoki bolangiz oldingi emlashda jiddiy nojo'ya ta'sir kuzatilgan bo'lsa, shifokoringiz bilan maslahatlashing. Esda tutingki, vaksinalar bolangizni uzoq muddatli sog'lig'iga jiddiy zarar etkazishi va hatto o'limga olib kelishi mumkin bo'lgan xavfli kasalliklardan himoya qilishning eng yaxshi usuli hisoblanadi.\u003C/p\u003E",
             "chatbot_subcategory": 110191,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59821,
@@ -65,7 +68,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EIngalyator yoki past dozali steroid kremi bilan davolanayotgan bemor bolalar odatdagidek emlashlarni olishlari kerak. Agar sizda emlash haqida shubhangiz bo'lsa, emlash bo'yicha shifokor bilan maslahatlashing.\u003C/p\u003E",
             "chatbot_subcategory": 110191,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59816,
@@ -77,7 +81,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EAgar siz biron bir kasallik yoki holati tufayli bolangizni emlashdan xavotirda bo'lsangiz, bu haqda shifokoringiz bilan maslahatlashing.\u003C/p\u003E",
             "chatbot_subcategory": 110191,
             "related_article": 5096,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59811,
@@ -86,10 +91,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T16:47:32+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 16:47\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:45:18+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:45\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EQoidaga koʻra, erta tugʻilgan chaqaloqlar odatdagi tarzda emlanishi kerak. Aslida, muddatidan oldin tugʻilgan chaqaloqlarni emlash juda muhim, chunki ular maʼlum infeksiyalar yuqishiga koʻproq moyil boʻladi, vaksinalar esa ularni himoyalashi mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EAgar tug'ilganda chaqalog'ingizning vazni kam bo'lgan bo'lsa, shifokoringiz bilan emlash zarurligini muhokama qiling. Tug'ilgandan keyin sariqligi bor  emizikli chaqaloqlar odatdagidek emlashlarni olishlari kerak.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EAgar tug'ilganda chaqalog'ingizning vazni kam bo'lgan bo'lsa, shifokoringiz bilan emlash zarurligini muhokama qiling. Tug'ilgandan keyin sariqligi bor &nbsp;emizikli chaqaloqlar odatdagidek emlashlarni olishlari kerak.\u003C/p\u003E",
             "chatbot_subcategory": 110191,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59806,
@@ -98,10 +104,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T16:46:30+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 16:46\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:44:54+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:44\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003ETibbiyot nuqtayi nazaridan, emlashni kechiktirish uchun sabablar juda kam. Yengil yoʻtal va shamollash bilan ogʻrigan yoki antibiotiklarni qabul qilayotgan bolalarni sogʻligʻiga zarar yetkazmasdan emlasa boʻladi. Farzandingizning isitmasi yuqori boʻlsa, shifokor emlashni vaqtincha kechiktirishni tavsiya qilishi mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EFarzandim sog'lig'i emlashni ko'tara oladimi yoki yo'qmi, degan xavotirda bo'lsangiz, buni emlash joyidagi shifokor yoki  mutaxassisi bilan muhokama qiling.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EFarzandim sog'lig'i emlashni ko'tara oladimi yoki yo'qmi, degan xavotirda bo'lsangiz, buni emlash joyidagi shifokor yoki &nbsp;mutaxassisi bilan muhokama qiling.\u003C/p\u003E",
             "chatbot_subcategory": 110191,
             "related_article": 5096,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59801,
@@ -113,7 +120,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EIltimos, esda tuting, siz emlashni kechiktirsangiz yoki o'tkazib yuborsangiz, bolangiz uzoq vaqt davomida infeksiyani yuqtirish xavfi ostida bo'ladi, bu uning sog'lig'iga jiddiy zarar yetkazishi va hatto o'limga olib kelishi mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110186,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59796,
@@ -125,7 +133,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EXavfdan ehtiyot bo'ling va farzandingizni hayotiga xavf soladigan kasallikka duchor boʻlishidan oldin, farzandingizni himoya qilish uchun mamlakatingizning milliy emlash taqvimiga amal qiling. Bebbo ilovasining emlashlar bo'limida siz keyingi emlash uchun bildirishnomalarni sozlashingiz, shuningdek,barcha tavsiya etilgan emlashlarni kuzatib borishingiz mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110186,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59791,
@@ -134,10 +143,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T16:43:01+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 16:43\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:43:16+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:43\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EBolalar xavfli kasalliklardan iloji boricha tezroq himoyalanishi uchun emlanadi. Erta yoshda emlash juda muhim, chunki bu immuniteti hali toʻliq shakllanmagan chaqaloqlarni himoya qiladi. Koʻp sonli vaksinalar bolangizning organizmiga zarar yetkazmaydi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EKichkintoylar emlashlarni yaxshi o'tkazadilar, chunki ular tug'ilishdanoq o'z muhitidagi minglab mikroblar (bakteriyalar va viruslar) bilan kurashadilar. Emlash bolangizni hayot uchun xavfli  asoratlardan, kasalxonaga yotishgdan va hatto o'limga olib keladigan og'ir infeksiyalardan himoya qiladi. Vaksinalar bolangizning sog'lom bo'lishiga yordam beradi.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EKichkintoylar emlashlarni yaxshi o'tkazadilar, chunki ular tug'ilishdanoq o'z muhitidagi minglab mikroblar (bakteriyalar va viruslar) bilan kurashadilar. Emlash bolangizni hayot uchun xavfli &nbsp;asoratlardan, kasalxonaga yotishgdan va hatto o'limga olib keladigan og'ir infeksiyalardan himoya qiladi. Vaksinalar bolangizning sog'lom bo'lishiga yordam beradi.\u003C/p\u003E",
             "chatbot_subcategory": 110186,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59786,
@@ -146,10 +156,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T16:41:56+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 16:41\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:42:48+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:42\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EHar bir emlashning vaqti va dozasi yoshga qarab farq qiladi. Baʼzi vaksinalar, masalan, gepatit B vaksinasi chaqaloqlar tugʻilgandan keyin darhol qilinadi (zaif paytda ularning himoyasini iloji boricha ertaroq taʼminlash uchun). Milliy emlash taqvimiga koʻra farzandingiz qaysi vaksinalarni olishi kerakligini haqida “Bebbo” ilovasining emlashlar boʻlimida batafsil maʼlumot topasiz.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EBebbo ilovasi, shuningdek, qilingan emlashlarni  kuzatib borishda yordam beradi va keyingi emlash vaqti kelganida sizni xabardor qiladi. Farzandingiz barcha emlashlarni yashash joyidagi poliklinikada tavsiya etilgan emlash taqvimiga muvofiq olganligiga ishonch hosil qilish muhimdir. Agar siz emlashni kechiktirsangiz, bolangiz jiddiy kasallik xavfi ostida qoladi.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EBebbo ilovasi, shuningdek, qilingan emlashlarni &nbsp;kuzatib borishda yordam beradi va keyingi emlash vaqti kelganida sizni xabardor qiladi. Farzandingiz barcha emlashlarni yashash joyidagi poliklinikada tavsiya etilgan emlash taqvimiga muvofiq olganligiga ishonch hosil qilish muhimdir. Agar siz emlashni kechiktirsangiz, bolangiz jiddiy kasallik xavfi ostida qoladi.\u003C/p\u003E",
             "chatbot_subcategory": 110186,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59781,
@@ -157,11 +168,12 @@ export const FaqsData: any = {
             "question": "Nima uchun emlashlar tugʻilishdan boshlab amalga oshiriladi?",
             "created_at": "\u003Ctime datetime=\"2022-05-03T16:40:37+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 16:40\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-07-22T14:17:29+02:00\" class=\"datetime\"\u003EFri, 07/22/2022 - 14:17\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EBolalar erta yoshida emlanishiga sabab – ularning tanasi hali rivojlanish bosqichida va zaif boʻlgan vaqtda ularni ogʻir kasalliklardan himoyalashdir. \u003Cbr\u003E Farzandingiz himoyasiz qolsa, virus va bakteriyalar keltirib chiqaradigan kasalliklarga chalinish xavfi yuqori boʻladi va bu uning sogʻligʻi va oʻsishiga taʼsir qilishi mumkin. Aynan shuning uchun bolalarni oʻz vaqtida emlash juda muhim ahamiyatga ega. “Bebbo” ilovasining emlashlar boʻlimida farzandingiz aniq bir vaqtda qaysi emlashlarni olishi kerakligi haqida batafsil maʼlumotlarni topasiz.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EEmlashlarni bolalarning erta yoshida qilishga sabab, ularning tanasi hali rivojlanish bosqichida va ayniqsa zaif bo'lgan vaqtda ularni og'ir kasalliklardan himoyasini ta'munlashdir. \u003Cbr\u003EHimoyasiz qolgan farzandingizda viruslar va bakteriyalar keltirib chiqaradigan kasalliklarga chalinish vavfi yuqori bo'ladi va bu uning sog'lig'i va o'sishiga ta'sir qilishi mumkin. Aynan shuning uchun bolalarni o'z vaqtida emlash juda muhimdir. Bebbo ilovasining emlashlar bo'limida siz farzandingiz aniq bir vaqtda qaysi emlashlarni olishi kerakligi haqida batafsil  ma'lumotlarni topasiz.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EBolalar erta yoshida emlanishiga sabab – ularning tanasi hali rivojlanish bosqichida va zaif boʻlgan vaqtda ularni ogʻir kasalliklardan himoyalashdir.&nbsp;\u003Cbr\u003E\n&nbsp;Farzandingiz himoyasiz qolsa, virus va bakteriyalar keltirib chiqaradigan kasalliklarga chalinish xavfi yuqori boʻladi va bu uning sogʻligʻi va oʻsishiga taʼsir qilishi mumkin. Aynan shuning uchun bolalarni oʻz vaqtida emlash juda muhim ahamiyatga ega. “Bebbo” ilovasining emlashlar boʻlimida farzandingiz aniq bir vaqtda qaysi emlashlarni olishi kerakligi haqida batafsil maʼlumotlarni topasiz.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EEmlashlarni bolalarning erta yoshida qilishga sabab, ularning tanasi hali rivojlanish bosqichida va ayniqsa zaif bo'lgan vaqtda ularni og'ir kasalliklardan himoyasini ta'munlashdir.&nbsp;\u003Cbr\u003E\nHimoyasiz qolgan farzandingizda viruslar va bakteriyalar keltirib chiqaradigan kasalliklarga chalinish vavfi yuqori bo'ladi va bu uning sog'lig'i va o'sishiga ta'sir qilishi mumkin. Aynan shuning uchun bolalarni o'z vaqtida emlash juda muhimdir. Bebbo ilovasining emlashlar bo'limida siz farzandingiz aniq bir vaqtda qaysi emlashlarni olishi kerakligi haqida batafsil &nbsp;ma'lumotlarni topasiz.\u003C/p\u003E",
             "chatbot_subcategory": 110186,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59776,
@@ -170,10 +182,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T16:39:19+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 16:39\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:42:25+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:42\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EJSST barcha bolalarni xavfli kasalliklardan himoya qilish uchun emlashni tavsiya etadi. Yurtingizda qanday emlashlar tavsiya etilishini bilish uchun “Bebbo” ilovasining emlashlar haqidagi boʻlimiga qarang va bolangiz uchun milliy emlash taqvimini toping.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EEmlash jadvalini shifokoringiz yoki patronaj hamshira  bilan muhokama qiling. Emlashlar haqida ma'lumotni albatta o'qib chiqing va ularni rejalashtiring. Emlashni o'tkazib yuborish yoki kechiktirish yuqish xavfini oshiradi, bu esa  jiddiy kasalliklarga, shuningdek, kasalxonaga yotqizishga va hatto o'limga olib kelishi mumkin.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EEmlash jadvalini shifokoringiz yoki patronaj hamshira &nbsp;bilan muhokama qiling. Emlashlar haqida ma'lumotni albatta o'qib chiqing va ularni rejalashtiring. Emlashni o'tkazib yuborish yoki kechiktirish yuqish xavfini oshiradi, bu esa &nbsp;jiddiy kasalliklarga, shuningdek, kasalxonaga yotqizishga va hatto o'limga olib kelishi mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110181,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59771,
@@ -185,7 +198,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EMuvaffaqiyatli o'tkazilgan emlash tufayli ko'plab mamlakatlarda poliomielit (shol)kabi ba'zi kasalliklar endi qayd etilmayapdi. Ammo, agar odamlar emlashni to'xtatsalar, bu kasalliklar yana kuzatilishi mumkin, undan himoyalanmagan barcha odamlarni xavf ostiga qo'yishi mumkin. Milliy emlash taqvimiga rioya qiling va bolangizning xavfsizligini va himoyalanganligini ta'minlang.\u003C/p\u003E",
             "chatbot_subcategory": 110181,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59766,
@@ -194,10 +208,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T16:36:49+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 16:36\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:41:44+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:41\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EFarzandlaringiz vaksina yordamida oldini olish mumkin boʻlgan kasalliklar bilan ogʻrigan boʻlsa ham, baribir emlatishingiz kerak. Baʼzi kasalliklar, masalan, qizamiq oʻta xavfli boʻlishi mumkin va bolangizdagi immun tizimining boshqa infeksiyalarga qarshi himoyasini zaiflashtiradi. Shu bois kasallikdan keyin ham tananing himoyasini kuchaytirish uchun vaksina olish juda muhimdir.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Shuningdek, ba'zi vaksinalar bolani bir nechta kasalliklardan himoya qilganligi sababli, bolaning ushbu kasalliklardan bittasi bilan og'rigan bo'lsa, \u003Cbr\u003Euni himoya qilish uchun mo'ljallangan vaksina boshqa kasalliklardan himoya qilmaydi. Misol uchun, QPQ vaksinasi qizamiq, parotit va qizilchadan himoya qiladi, AKDS vaksinasi esa difteriya(bo'g'ma), qoqshol va ko'k yo'taldan himoya qiladi.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Shuningdek, ba'zi vaksinalar bolani bir nechta kasalliklardan himoya qilganligi sababli, bolaning ushbu kasalliklardan bittasi bilan og'rigan bo'lsa,&nbsp;\u003Cbr\u003E\nuni himoya qilish uchun mo'ljallangan vaksina boshqa kasalliklardan himoya qilmaydi. Misol uchun, QPQ vaksinasi qizamiq, parotit va qizilchadan himoya qiladi, AKDS vaksinasi esa difteriya(bo'g'ma), qoqshol va ko'k yo'taldan himoya qiladi.\"\u003C/p\u003E",
             "chatbot_subcategory": 110181,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59761,
@@ -209,7 +224,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EMilliy emlash taqvimiga rioya qiling va bolangiz uchun tavsiya etilgan emlashni o'tkazib yubormang yoki kechiktirmang.\u003C/p\u003E",
             "chatbot_subcategory": 110181,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59756,
@@ -221,7 +237,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EJiddiy nojo'ya ta'sirlar juda kam uchraydi. Vaksina yordamida oldini olish mumkin bo'lgan kasallik bilan bog'liq asoratlar xavfi vaksinalarning o'zi bilan bog'liq xavfdan ancha yuqori. Farzandingizda allergiya bo'lsa yoki oldingi emlashdan keyin kuchli reaksiya kuzatilgan bo'lsa, shifokorga ayting.\u003C/p\u003E",
             "chatbot_subcategory": 110176,
             "related_article": 6196,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59751,
@@ -230,10 +247,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T16:31:47+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 16:31\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:40:34+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:40\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EQoʻllash mumkin boʻlmagan holat – doriga jiddiy salbiy reaksiya ehtimolini oshiradigan tibbiy holat. Vaksinalar uchun qoʻllash mumkin boʻlmagan holatlar juda kam. Shulardan biri – vaksina tarkibiy qismlariga jiddiy va hayot uchun xavfli allergiya. Koʻpincha muayyan holatlar qoʻllash mumkin boʻlmagan holatlar sifatida notoʻgʻri qabul qilinadi. Baʼzi qoʻllash mumkin boʻlmagan holatlar (masalan, yuqori isitma) vaqtinchalik boʻlib, ular oʻtib ketishi bilan emlashni amalga oshirsa boʻladi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Qo'llash mumkin bo'lmagan holatlar vaksinaning o'ziga ham bog'liq. Masalan, viruslarni kuchsizlantirilgan  QPQ(qizamiq,parotit,qizilcha) vaksinasi bilan immun tizimi juda sust odamlarni emlash mumkin emas. Agar siz  bolangizda vaksina qo'llash mumkin bo'lmagan holat bo'lishi mumkin deb xavotirda bo'lsangiz,shifokoringiz bilan muhokama qiling.\u003Cbr\u003EVaksinalar xavfli kasalliklar rivojlanishini oldini olishini unutmang. Agar farzandingizni emlatsangiz, uning sog'lom o'sishi va rivojlanishiga yordam berasiz.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Qo'llash mumkin bo'lmagan holatlar vaksinaning o'ziga ham bog'liq. Masalan, viruslarni kuchsizlantirilgan &nbsp;QPQ(qizamiq,parotit,qizilcha) vaksinasi bilan immun tizimi juda sust odamlarni emlash mumkin emas. Agar siz &nbsp;bolangizda vaksina qo'llash mumkin bo'lmagan holat bo'lishi mumkin deb xavotirda bo'lsangiz,shifokoringiz bilan muhokama qiling.\u003Cbr\u003E\nVaksinalar xavfli kasalliklar rivojlanishini oldini olishini unutmang. Agar farzandingizni emlatsangiz, uning sog'lom o'sishi va rivojlanishiga yordam berasiz.\"\u003C/p\u003E",
             "chatbot_subcategory": 110176,
             "related_article": 5096,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59746,
@@ -242,10 +260,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T15:50:57+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 15:50\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:40:11+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:40\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EVaksinalarning kelib chiqishi haqida tashvishlanishga hojat yoʻq. Qaysi mamlakatda ishlab chiqarilganidan qatʼi nazar, vaksinalar ommaga taqdim etilishidan oldin qatʼiy tasdiqlash va tartibga solish jarayonidan oʻtadi. Vaksinaning xavfsizligi va samaradorligini taʼminlash uchun ular nazoratning bir necha bosqichlaridan, jumladan, puxta tadqiqot va sinovlardan oʻtadi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EEmlashni milliy  taqvimiga muvofiq tasdiqlangan klinikalarda yoki yashash joyidagi poliklinikalar tashkil etadigan emlash tadbirlari vaqtida o'ling.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EEmlashni milliy &nbsp;taqvimiga muvofiq tasdiqlangan klinikalarda yoki yashash joyidagi poliklinikalar tashkil etadigan emlash tadbirlari vaqtida o'ling.\u003C/p\u003E",
             "chatbot_subcategory": 110176,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59741,
@@ -257,7 +276,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EVaksina haqida ma'lumotni o'rganayotganda, ishonchli ma'lumot manbalariga tayanganingizga ishonch hosil qiling. Emlashni o'tkazib yuborish yoki kechiktirish bolangizni xavfli kasallik va hatto o'lim xavfi ostida qoldirishi mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110176,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59736,
@@ -269,7 +289,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EKatta ehtimol bilan bolalarga vaksinaning o'zidan ko'ra kasallik ko'proq zarar keltiradi. Misol uchun, qoqshol kuchli og'riq, mushaklarning qisqarishi (jag' mushaklari qisqarishi) va tromb (qon tomiri ichidagi bo'lak, lahta)hosil qilishi va o'limga olib kelishi mumkin. Qizamiq ensefalit (miya yallig'lanishi) va ko'rlikka olib kelishi mumkin. Vaksina bilan oldini olish mumkin bo'lgan ko'plab kasalliklar hatto o'limga olib kelishi mumkin. Emlashning foydalari xavflardan ancha ustundir, chunki vaksinalarsiz boshqa ko'plab kasalliklarga va o'limlarga duch kelish mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110176,
             "related_article": 6196,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59731,
@@ -281,7 +302,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EShuningdek, ishonchli ma’lumotlarni UNICEF, Jahon sog‘liqni saqlash tashkiloti (JSST), Yevropa Kasalliklarning oldini olish va nazorat qilish markazi (YKOON) yoki O‘zbekiston Respublikasi Sog‘liqni saqlash vazirligi/sog‘liqni saqlash muassasalari veb-saytlarida topishingiz mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110171,
             "related_article": 6196,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59726,
@@ -293,7 +315,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EBoshqa zararsiz moddalar oz miqdorda qo'shiladi. Ular vaksinaning xavfsizligi va samaradorligini ta'minlashda muhim rol o'ynaydi. Masalan, maxsus qo'shimchalar immun javobni oshirishga yordam beradi. Bular vaksinalarning samarali bo'lishiga yordam beradi. Konservantlar (mahsulotlarni uzoq saqlashga yordam beradigan vositalar) vaksinani samarali saqlaydi, stabilizatorlar esa ularni saqlash va tashish vaqtida himoya qiladi.\u003C/p\u003E",
             "chatbot_subcategory": 110171,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59721,
@@ -302,10 +325,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T15:44:05+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 15:44\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:38:48+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:38\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EVaksinalar emlangan insonni, shuningdek, boshqa odamlarni xavfli kasalliklardan himoya qiladi, chunki emlangan odamlarda kasallik yuqishi va uni tarqatish ehtimoli kam. Koʻp sonli odamlar emlanganda, kasallikning yuqishi ehtimoli juda kam boʻladi, bu jamoaviy immunitetni shakllantirishga imkon beradi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EMisol uchun, qizamiq kasalligida, aholining katta qismi, ya'ni 95% ga yaqini emlanganda, jamoaviy immuniteti shakllanadi. Jamoaviy immuniteti tufayli biz hatto emlash mumkin bo'lmaganlarni ham himoya qilamiz (masalan, ba'zi vaksinalar homilador ayollar va immun tizimi zaif odamlarni emlash mumkin emas). Biroq, jamoaviy immunitet shakllanganda, bu ilgari hech qanday kasallikka duchor bo'lmagan va emlanmagan odamlarda immunitet paydo bo'ladi degani emas. Aksincha,  jamoaviy immunitet shakllangan joylardagi  immuniteti bo'lmagan odamlarning jamoaviy immunitet shakllanmagan joylardagi immunitet yo'q insonlarga nisbatan kasallik yuqish ehtimoli kam bo'ladi. O'z shahsiy manfaati va butun jamiyat farovonligi uchun, vaksina olish huquqiga ega bo'lgan barcha shaxslar emlashlarni olishlari kerak.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EMisol uchun, qizamiq kasalligida, aholining katta qismi, ya'ni 95% ga yaqini emlanganda, jamoaviy immuniteti shakllanadi. Jamoaviy immuniteti tufayli biz hatto emlash mumkin bo'lmaganlarni ham himoya qilamiz (masalan, ba'zi vaksinalar homilador ayollar va immun tizimi zaif odamlarni emlash mumkin emas). Biroq, jamoaviy immunitet shakllanganda, bu ilgari hech qanday kasallikka duchor bo'lmagan va emlanmagan odamlarda immunitet paydo bo'ladi degani emas. Aksincha, &nbsp;jamoaviy immunitet shakllangan joylardagi &nbsp;immuniteti bo'lmagan odamlarning jamoaviy immunitet shakllanmagan joylardagi immunitet yo'q insonlarga nisbatan kasallik yuqish ehtimoli kam bo'ladi. O'z shahsiy manfaati va butun jamiyat farovonligi uchun, vaksina olish huquqiga ega bo'lgan barcha shaxslar emlashlarni olishlari kerak.\u003C/p\u003E",
             "chatbot_subcategory": 110171,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59716,
@@ -314,10 +338,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T15:42:41+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 15:42\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:38:24+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:38\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EVaksinalar hayotni saqlab qoladi va bolalarning sogʻlom oʻsishiga yordam beradi. Ular bolalarni jiddiy kasalliklardan, jumladan, immun tizimi rivojlanayotgan yangi tugʻilgan chaqaloqlarni nogironlik yoki hatto oʻlimga olib kelishi mumkin boʻlgan kasalliklardan himoya qiladi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EFarzandingizni emlash juda muhimdir. Aks holda,  yuqumli kasalliklar ko'payganda, bu sizni, bolangizni va boshqalarni xavf ostiga qo'yadi. Emlanmagan bolalar ko'rlikka va hatto o'limga olib kelishi mumkin bo'lgan qizamiq yoki tuzalmaydigan falajlik va o'limga olib keladigan poliomielit (shol) kabi  kasallanishiga olib keladi.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EFarzandingizni emlash juda muhimdir. Aks holda, &nbsp;yuqumli kasalliklar ko'payganda, bu sizni, bolangizni va boshqalarni xavf ostiga qo'yadi. Emlanmagan bolalar ko'rlikka va hatto o'limga olib kelishi mumkin bo'lgan qizamiq yoki tuzalmaydigan falajlik va o'limga olib keladigan poliomielit (shol) kabi &nbsp;kasallanishiga olib keladi.\u003C/p\u003E",
             "chatbot_subcategory": 110171,
             "related_article": 4686,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59711,
@@ -326,10 +351,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T15:41:28+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 15:41\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:38:01+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:38\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EInson tanasiga mikroorganizmlar (odatda virus yoki bakteriya) tushganda, vaksinalar organizmda sodir boʻladigan jarayonlarni xuddi shunday aniqlikda takrorlaydi, lekin bunda odam kasal boʻlmaydi. Vaksinalar mikroorganizmlar oʻldirilgan yoki zaiflashgan shaklda ogʻizga tomchi yoki ukol usulida yuborilganda, tananing immun tizimi tabiiy ravishda kasallik bilan kurashadigan antitanachalarni ishlab chiqara boshlaydi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EKeyin tana bunday mikroorganizmlar bilan qanday kurashish kerakligini \"eslab qoladi\". Agar kelajakda shunga o'xshash, lekin tirik va kuchli mukroorganizmlar bilan kontakt bo'lganda va odam organizmiga haqiqiiy yuqishi natijasida, kasallik  boshlanishidan oldin sizning immun tizimingiz uni \"eslab qoladi\" va tezda bartarf etadi. Shunday qilib, vaksina organizmda kasallikning oldini oladigan immun reaksiyasini shakllanishida eng xavfsiz va eng yaxshi usul hisoblanadi.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EKeyin tana bunday mikroorganizmlar bilan qanday kurashish kerakligini \"eslab qoladi\". Agar kelajakda shunga o'xshash, lekin tirik va kuchli&nbsp;mukroorganizmlar bilan kontakt bo'lganda va odam organizmiga haqiqiiy yuqishi natijasida, kasallik &nbsp;boshlanishidan oldin sizning immun tizimingiz uni \"eslab qoladi\" va tezda bartarf etadi. Shunday qilib, vaksina organizmda kasallikning oldini oladigan immun reaksiyasini shakllanishida eng xavfsiz va eng yaxshi usul hisoblanadi.\u003C/p\u003E",
             "chatbot_subcategory": 110171,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59706,
@@ -338,10 +364,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T15:40:09+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 15:40\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:37:29+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:37\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EVaksinalar – tanamizning tabiiy himoyasini, yaʼni immun tizimini mustahkamlash orqali jiddiy, koʻpincha oʻlimga olib keladigan kasalliklardan himoya qiluvchi dorilar. Koʻpgina vaksinalar bolalik davrida, bolalar infeksiyalarga nisbatan zaifroq boʻlgan, hayotning dastlabki yillarida himoyani taʼminlash uchun yuboriladi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EImmunitet tizimini antitanachalarni ishlab chiqarishni kuchaytirish orqali vaksinalar tanamizni kasal bo'lishgan  oldin ma'lum viruslar yoki bakteriyalarni tanib olish va ularga qarshi kurashishga tayyorlaydi. Vaksinalarda viruslar yoki bakteriyalarning faqat o'ldirilgan yoki zaiflashgan mikroorganizmlarni o'z ichiga olganligi sababli, ular kasallikka olib kelmaydi yoki bolani ulardan asorat qoldirish xavfini tug'dirmaydi. Aksariyat vaksinalar in'ektsiya yo'li bilan beriladi, ammo ba'zilari og'iz orqali yuboriladi.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EImmunitet tizimini antitanachalarni ishlab chiqarishni kuchaytirish orqali vaksinalar tanamizni kasal bo'lishgan &nbsp;oldin ma'lum viruslar yoki bakteriyalarni tanib olish va ularga qarshi kurashishga tayyorlaydi. Vaksinalarda viruslar yoki bakteriyalarning faqat o'ldirilgan yoki zaiflashgan mikroorganizmlarni o'z ichiga olganligi sababli, ular kasallikka olib kelmaydi yoki bolani ulardan asorat qoldirish xavfini tug'dirmaydi. Aksariyat vaksinalar in'ektsiya yo'li bilan beriladi, ammo ba'zilari og'iz orqali yuboriladi.\u003C/p\u003E",
             "chatbot_subcategory": 110171,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59701,
@@ -353,7 +380,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EShuningdek, siz suhbatlashish uchun oilangizning boshqa a'zosiga, do'stingizga, qarindoshingizga qo'ng'iroq qilishingiz mumkin. Siz tinchlanganingizda, nima bo'lganini va bu sizga va bolangizga qanday ta'sir qilishini o'ylab ko'ring. So'ng vaziyatni yaxshilash uchun nima qilish kerakligini o'ylang, o'zgarishlarni amalga oshirishda yordam kerakligini his etsangiz yordam olish yo'llarini toping. Agar siz bolangizga zarar etkazishingiz mumkin deb hisoblasangiz yoki bolangizga allaqachon zarar yetkazgan bo'lsangiz, darhol yordam so'rashingiz kerak. Farzandingiz tibbiy yordamga muhtoj bo'lsa, tez yordam chaqiring.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 2396,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59696,
@@ -365,7 +393,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EAgar siz oiladagi zo'ravonlik qurboni bo'lsangiz va siz yoki farzandlaringiz xavf ostida bo'lsa, miliciyaga (102) qo'ng'iroq qiling. Kutmang va kechiktirmang! Iloji boricha tezroq yordam so'rash oiladagi zo'ravonlikning farzandlaringizga ta'sirini yumshatishga yordam beradi. Siz o'zingiz xohlagan ota-ona bo'lishingiz mumkin va farzandlaringizga muammolarni hal qila oladigan va yaxshi munosabatlar o'rnatadigan kattalar bo'lib ulg'ayishiga yordam bera olasiz. Agar siz oilada zo'ravonlikni boshdan kechirgan bo'lsangiz, oiladagi zo'ravonlik qurbonlariga yordam berish uchun maxsus markazlardan yordam so'rang, ular sizga va farzandlaringizga yordam beradilar.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 2391,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59691,
@@ -377,7 +406,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EUchinchidan, agar siz chaqalog'ingiz bilan uxlasangiz ehtoyot choralarini ko'ring va bolaning yonida u yotgan xonada chekmang. Bunday ehtiyot choralari chaqaloqning to'satdan o'lish sindromi ehtimolini kamaytiradi.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 16,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59686,
@@ -386,10 +416,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T15:35:01+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 15:35\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:35:54+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:35\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EZoʻravonlik jismoniy (urish, kaltaklash), hissiy (uyaltirish, bolaning tashqi koʻrinishi yoki xatti-harakatlarini masxara qilish) yoki jinsiy (tanaga va intim aʼzolarga nomaqbul teginish) boʻlishi mumkin. Bularning barchasi bolaning xavfsizlik tuygʻusiga zarar yetkazadi va uning rivojlanishiga katta salbiy taʼsir koʻrsatadi. Koʻpchilik kattalarga bolani ishonib topshirish mumkin boʻlsa-da, ular jamiyatda enagalar, pedagoglar, oila aʼzolari yoki atrofidagi boshqalar tomonidan zoʻravonlikka duch kelishi mumkin. Farzandingiz bilan yaqin va ishonchli munosabatlarni rivojlantirsangiz, u salbiy his-tuygʻular qoldiradigan biror narsa sodir boʻlsa, sizga aytishi mumkin. Farzandingizga uning tanasi faqat oʻziga tegishli ekanligini, yoqmaydigan boʻlsa, boshqalar unga tegmasligini tushuntiring.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EOilaning boshqa a'zosi bolangizni qattiq jazolaydigan holatlar bo'lishi mumkin. Barcha oila a'zolari bilan tartib-intizomni muhokama qilish va og'ir jismoniy jazo va ruhiy zo'ravonlik  qilmasliklariga  rozi bo'lishlari muhimdir. Bolalarning rivojlanishiga salbiy ta'sir ko'rsatadigan qattiq tartib-intizom, uyaltirishga urinishlar va boshqa zo'ravonlik xatti-harakatlari haqida gaplashing.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EOilaning boshqa a'zosi bolangizni qattiq jazolaydigan holatlar bo'lishi mumkin. Barcha oila a'zolari bilan tartib-intizomni muhokama qilish va og'ir jismoniy jazo va ruhiy zo'ravonlik &nbsp;qilmasliklariga &nbsp;rozi bo'lishlari muhimdir. Bolalarning rivojlanishiga salbiy ta'sir ko'rsatadigan qattiq tartib-intizom, uyaltirishga urinishlar va boshqa zo'ravonlik xatti-harakatlari haqida gaplashing.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 4981,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59681,
@@ -397,11 +428,12 @@ export const FaqsData: any = {
             "question": "Bolalarni begonalardan ehtiyot boʻlishga qanday oʻrgatish kerak?",
             "created_at": "\u003Ctime datetime=\"2022-05-03T15:33:54+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 15:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:35:20+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:35\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E\"Farzandingiz katta boʻlib, MTTga borishni va boshqalar bilan muloqot qilishni boshlashi bilan u notanish odamlarga duch kelganda xavfsizlik qoidalarini bilishi va ularga amal qilishi kerak.\u003Cbr\u003E Buni bolani yangi odamlardan qoʻrqitmasdan turib qanday amalga oshiriladi? Birinchi navbatda, farzandingiz bolaning xavfsizligi uchun ota-onalar javobgar ekanligini bilishiga ishonch hosil qiling. Aynan siz bolani har qanday yomonlikdan himoya qila olasiz. Farzandingizni hech qachon begona odamlar bilan qoldirmang.\"\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E\"Farzandingiz katta boʻlib, MTTga borishni va boshqalar bilan muloqot qilishni boshlashi bilan u notanish odamlarga duch kelganda xavfsizlik qoidalarini bilishi va ularga amal qilishi kerak.\u003Cbr\u003E\n&nbsp;Buni bolani yangi odamlardan qoʻrqitmasdan turib qanday amalga oshiriladi? Birinchi navbatda, farzandingiz bolaning xavfsizligi uchun ota-onalar javobgar ekanligini bilishiga ishonch hosil qiling. Aynan siz bolani har qanday yomonlikdan himoya qila olasiz. Farzandingizni hech qachon begona odamlar bilan qoldirmang.\"\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EMaktabgacha yoshdagi bolangizga \"begona\" nimani anglatishini o'rgating. - bu bola tanimaydigan odam. Farzandingiz bilan oddiy qoidalar haqida gaplashing, masalan, “hech qachon bunday odam bilan yurma, garchi u bizni -ota-onangni bilaman, yoki senga konfet beraman desa ham\". Qoidalarni turli hikoyalar va qo'g'irchoqlar yordamida tushuntirish mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59676,
@@ -409,11 +441,12 @@ export const FaqsData: any = {
             "question": "Bolaning hamma narsani oʻgʻziga solish odatini qanday yoʻqotish mumkin?",
             "created_at": "\u003Ctime datetime=\"2022-05-03T15:32:46+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 15:32\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:34:55+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:34\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EKichkintoylar hamma narsaga tegishni yaxshi koʻradi. Ular nima ekanligini bilish uchun narsalarni olib, ogʻziga soladi. Sizning vazifangiz farzandingiz yeta oladigan narsalar toza va xavfsiz ekanligiga ishonch hosil qilishdir. Farzandingiz yutib yuborishi yoki tiqilib qilishi mumkin boʻlgan kichik narsalarni oʻynashiga yoʻl qoʻymang. Hatto mevalar bilan ham ehtiyot boʻling,  masalan, uzum ham kichikroq boʻlaklarga boʻlinishi kerak. Farzandingiz boʻyoqlari koʻchadigan oʻyinchoqlarni chaynashiga yoʻl qoʻymang, chunki ularning tarkibida zaharli moddalar boʻlishi mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EUyingizni ko`zdan kechiring va  yurishni o`rgangan kichkintoyingiz xavfli kichik narsalarga etib bormasligiga ishonch hosil qiling. Va, albatta, bolangiz og'ziga soladigan narsalar toza ekanligiga ishonch hosil qiling.  Bu bolangiz uchun xavfsiz tarzda \"sinab ko'rish\" va ko'plab qiziqarli buyumlarni o'rganish uchun etarli. Farzandingiz bilan ushbu narsalar haqida gaplashing: “Oh, bu katta qizil krujka! Uning bandini chaynashni yoqtirasanmi? Shunday qilib, siz bolangizga o'rganishga yordam berasiz.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EKichkintoylar hamma narsaga tegishni yaxshi koʻradi. Ular nima ekanligini bilish uchun narsalarni olib, ogʻziga soladi. Sizning vazifangiz farzandingiz yeta oladigan narsalar toza va xavfsiz ekanligiga ishonch hosil qilishdir. Farzandingiz yutib yuborishi yoki tiqilib qilishi mumkin boʻlgan kichik narsalarni oʻynashiga yoʻl qoʻymang. Hatto mevalar bilan ham ehtiyot boʻling, &nbsp;masalan, uzum ham kichikroq boʻlaklarga boʻlinishi kerak. Farzandingiz boʻyoqlari koʻchadigan oʻyinchoqlarni chaynashiga yoʻl qoʻymang, chunki ularning tarkibida zaharli moddalar boʻlishi mumkin.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EUyingizni ko`zdan kechiring va &nbsp;yurishni o`rgangan kichkintoyingiz xavfli kichik narsalarga etib bormasligiga ishonch hosil qiling. Va, albatta, bolangiz og'ziga soladigan narsalar toza ekanligiga ishonch hosil qiling. &nbsp;Bu bolangiz uchun xavfsiz tarzda \"sinab ko'rish\" va ko'plab qiziqarli buyumlarni o'rganish uchun etarli. Farzandingiz bilan ushbu narsalar haqida gaplashing: “Oh, bu katta qizil krujka! Uning bandini chaynashni yoqtirasanmi? Shunday qilib, siz bolangizga o'rganishga yordam berasiz.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 4201,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59671,
@@ -421,11 +454,12 @@ export const FaqsData: any = {
             "question": "Agar boshqa bola farzandingizni tahqirlasa, unga qanday yordam bera olasiz?",
             "created_at": "\u003Ctime datetime=\"2022-05-03T15:31:41+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 15:31\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:34:22+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:34\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E\"Farzandingiz boshqa bola tomonidan jismoniy yoki ruhiy zarar koʻrayotgan boʻlsa, zoʻravonlikni toʻxtatish muhimdir. Boshqa bolalar ularni qabul qilmasa va zarar yetkazsa, bolalarning oʻzini oʻzi baholashi va xavfsizlik hissi juda yomonlashadi. \u003Cbr\u003E Ha, koʻplab maktabgacha yoshdagi bolalar boshqa bolalarga baqiradi va hatto munosabatlarni oʻrnatishni oʻrganayotganda ularni uradi. Bolangizga ziddiyatlarni boshqa yoʻllar bilan hal qilishni oʻrgatishingiz mumkin. \u003Cbr\u003E Biroq turli sabablarga koʻra, baʼzi bolalar boshqa bir bolani yomon koʻrishi, masxara qilishi, uning xatti-harakati, tashqi koʻrinishi, irqi yoki qobiliyati haqida haqoratli gaplar aytishi mumkin. Xuddi shu sabablarga koʻra, baʼzi bolalar farzandingiz bilan oʻynamasligi mumkin.\"\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Agar siz MTTda tahqirlash holatlaridan xabardor bo‘lsangiz, ushbu muammoni birgalikda hal qilish uchun ma’muriyatga xabar bering. Agar tahqirlash maktabgacha ta'lim tashkilotida sodir bo'lmasa, siz bolalarni kuzatasiz va o'yin xo`rlashga aylanmasdan oldin aralashasiz. Ehtimol, sizning farzandingiz va uni haqorat qilayotgan bola birgalikda ikkalasiga ham yoqadigan, ammo janjalni keltirib chiqarmaydigan narsani qilishlari mumkindir? Yoki boshqa bolalar bilan boshqa o'yin maydonchasida o'ynash mumkindir?\u003Cbr\u003EFarzandingizni bunday vaziyatlarni turli yo'llar bilan hal qilishga o'rgatishingiz mumkin - yoshiga qarab bola ketishi, zo'ravonga to'xtashni aytishi, yordam beradigan kattalarni topishi mumkin.\"\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E\"Farzandingiz boshqa bola tomonidan jismoniy yoki ruhiy zarar koʻrayotgan boʻlsa, zoʻravonlikni toʻxtatish muhimdir. Boshqa bolalar ularni qabul qilmasa va zarar yetkazsa, bolalarning oʻzini oʻzi baholashi va xavfsizlik hissi juda yomonlashadi.&nbsp;\u003Cbr\u003E\n&nbsp;Ha, koʻplab maktabgacha yoshdagi bolalar boshqa bolalarga baqiradi va hatto munosabatlarni oʻrnatishni oʻrganayotganda ularni uradi. Bolangizga ziddiyatlarni boshqa yoʻllar bilan hal qilishni oʻrgatishingiz mumkin.&nbsp;\u003Cbr\u003E\n&nbsp;Biroq turli sabablarga koʻra, baʼzi bolalar boshqa bir bolani yomon koʻrishi, masxara qilishi, uning xatti-harakati, tashqi koʻrinishi, irqi yoki qobiliyati haqida haqoratli gaplar aytishi mumkin. Xuddi shu sabablarga koʻra, baʼzi bolalar farzandingiz bilan oʻynamasligi mumkin.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Agar siz MTTda tahqirlash holatlaridan xabardor bo‘lsangiz, ushbu muammoni birgalikda hal qilish uchun ma’muriyatga xabar bering. Agar tahqirlash maktabgacha ta'lim tashkilotida sodir bo'lmasa, siz bolalarni kuzatasiz va o'yin xo`rlashga aylanmasdan oldin aralashasiz. Ehtimol, sizning farzandingiz va uni haqorat qilayotgan bola birgalikda ikkalasiga ham yoqadigan, ammo janjalni keltirib chiqarmaydigan narsani qilishlari mumkindir? Yoki boshqa bolalar bilan boshqa o'yin maydonchasida o'ynash mumkindir?\u003Cbr\u003E\nFarzandingizni bunday vaziyatlarni turli yo'llar bilan hal qilishga o'rgatishingiz mumkin - yoshiga qarab bola ketishi, zo'ravonga to'xtashni aytishi, yordam beradigan kattalarni topishi mumkin.\"\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 851,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59666,
@@ -434,10 +468,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T15:30:30+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 15:30\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:33:51+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:33\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EQoʻrquv koʻplab maktabgacha yoshdagi bolalarga xosdir. Bu ularning tasavvurlari rivojlanayotganidan dalolat berishi mumkin. Baʼzida qoʻrquv ular eshitgan yoki koʻrgan voqealarga asoslanadi (farzandingiz bilan nimanidir birgalikda oʻqish yoki tomosha qilish ularning qoʻrquvini tushuntirishga yordam beradi). Baʼzida qoʻrquv kutilmaganda paydo boʻladiganga oʻxshaydi (“Mening karavotim ostida yirtqich hayvon bor!”). Ayrim vaqtlarda ular bolalar koʻradigan yoki eshitadigan xabarlar bilan izohlanadi, masalan, COVID-19 pandemiyasi paytidagi xavf-xatarlar, hududingizdagi zoʻravonlik holatlari haqida xabarlar.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EQanday bo'lmasin, farzandingiz qo'rquvi ustidan kulmang. Uni xavfsiz saqlash ota-ona sifatida sizning vazifangiz ekanligiga ishontiring. Uyquga ketishdan oldin yoki boshqa tashvishli paytlarda bolangiz bilan oddiy va tinchlantiruvchi kundalik ishlarni bajaring - yuzingizni yuving, yotishdan oldin o'qing, kichkintoyingizni  quchoqlang va unga alla ayting.Ko'pgina xayoliy qo'rquvlar vaqt o'tishi bilan yo'qoladi.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EQanday bo'lmasin, farzandingiz qo'rquvi ustidan kulmang. Uni xavfsiz saqlash ota-ona sifatida sizning vazifangiz ekanligiga ishontiring. Uyquga ketishdan oldin yoki boshqa tashvishli paytlarda bolangiz bilan oddiy va tinchlantiruvchi kundalik ishlarni bajaring - yuzingizni yuving, yotishdan oldin o'qing, kichkintoyingizni &nbsp;quchoqlang va unga alla ayting.Ko'pgina xayoliy qo'rquvlar vaqt o'tishi bilan yo'qoladi.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59661,
@@ -449,7 +484,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EQo'lingizni uyda kamida 20 soniya davomida yuving va boshqalarni ham xuddi shunday qilishga o'rgating (masalan, qo'shiq o'ylab toping). Shuningdek, chaqaloqni emizishdan oldin, ko'chadan uyga qaytganingizdan keyin va chaqalog'ingiz parvarish qilishni rejalashtirganingizda qo'lingizni yuving. Farzandingizda biron bir kasallik belgilarini sezsangiz, uyda qolish, va shifokorga xabar berish tavsiya etiladi.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59656,
@@ -457,11 +493,12 @@ export const FaqsData: any = {
             "question": "Ota-ona ajrashganda bolaga qanday yordam berish mumkin?",
             "created_at": "\u003Ctime datetime=\"2022-05-03T15:27:40+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 15:27\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:32:11+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:32\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E\"Bolalar ajralishga har xil munosabatda boʻladi, chunki ular qiyin vaziyatlarni turli yoʻllar bilan hal qiladi. Birinchi navbatda, ular oʻzlarini ajralishga sabab boʻlgan biror narsa qilgandek sezishi mumkin, ular qattiq xavotirga tushishi yoki gʻalati harakat qilishi mumkin. Bularning barchasi oddiy holat ekanligini bilishingiz kerak. \u003Cbr\u003E Siz bajara oladigan eng yaxshi ish – bolalaringizga bu his-tuygʻular oddiy holat ekanligini va ajralish ularning aybi tufayli emasligini tushuntirishdir. \u003Cbr\u003E Siz uchun oson boʻlmasa ham, ular bilan gaplashing va nimani his qilayotganiga quloq soling. Ularni tinglaganingizda muammolarini hal qilishga urinmang. Buning oʻrniga ularning his-tuygʻularini qabul qilish yaxshiroqdir. Bu munosabatingiz bolalaringizga ular sizni xafa qilmasdan siz bilan gaplasha olishini his qilishga imkon beradi.\"\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Farzandlaringizning farovonligi uchun ularga ota-onalarining ajrashishiga yordam beradigan bir nechta oltin qoidalarga amal qiling:\u003Cbr\u003EFarzandlaringiz o'zlarini xavfsiz his qilishlari uchun imkon qadar xotirjam bo'ling;\u003Cbr\u003ETo'g'risini ayting: ajralish ularning aybi emas;\u003Cbr\u003EBolalar oldida turmish o'rtog'ingiz  haqida yomon gapirmang.\u003Cbr\u003EFarzandlar uchun siz va turmush o'rtog'ingiz bir xil qarashlarga ega ekanligini bilish muhimdir. Va, albatta, bolani yaxshi parvarish qilish uchun o'zingizga ehtiyot qiling.\"\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E\"Bolalar ajralishga har xil munosabatda boʻladi, chunki ular qiyin vaziyatlarni turli yoʻllar bilan hal qiladi. Birinchi navbatda, ular oʻzlarini ajralishga sabab boʻlgan biror narsa qilgandek sezishi mumkin, ular qattiq xavotirga tushishi yoki gʻalati harakat qilishi mumkin. Bularning barchasi oddiy holat ekanligini bilishingiz kerak.&nbsp;\u003Cbr\u003E\n&nbsp;Siz bajara oladigan eng yaxshi ish – bolalaringizga bu his-tuygʻular oddiy holat ekanligini va ajralish ularning aybi tufayli emasligini tushuntirishdir.&nbsp;\u003Cbr\u003E\n&nbsp;Siz uchun oson boʻlmasa ham, ular bilan gaplashing va nimani his qilayotganiga quloq soling. Ularni tinglaganingizda muammolarini hal qilishga urinmang. Buning oʻrniga ularning his-tuygʻularini qabul qilish yaxshiroqdir. Bu munosabatingiz bolalaringizga ular sizni xafa qilmasdan siz bilan gaplasha olishini his qilishga imkon beradi.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Farzandlaringizning farovonligi uchun ularga ota-onalarining ajrashishiga yordam beradigan bir nechta oltin qoidalarga amal qiling:\u003Cbr\u003E\nFarzandlaringiz o'zlarini xavfsiz his qilishlari uchun imkon qadar xotirjam bo'ling;\u003Cbr\u003E\nTo'g'risini ayting: ajralish ularning aybi emas;\u003Cbr\u003E\nBolalar oldida turmish o'rtog'ingiz &nbsp;haqida yomon gapirmang.\u003Cbr\u003E\nFarzandlar uchun siz va turmush o'rtog'ingiz bir xil qarashlarga ega ekanligini bilish muhimdir. Va, albatta, bolani yaxshi parvarish qilish uchun o'zingizga ehtiyot qiling.\"\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 4986,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59651,
@@ -473,7 +510,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EKichkintoyingiz imkon qadar ko'proq narsani o'rganadi, shuning uchun pastki tortmalarni, eshiklarni va zinapoyaga chiqish joylarini yoping. Siz ba'zi ehtiyot choralarini ko'rishingiz kerak, lekin bolangizni xavfsizligini ta'minlash uchun eng muhim narsa uni hech qachon qarovsiz qoldirmaslikdir.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 4181,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59646,
@@ -481,11 +519,12 @@ export const FaqsData: any = {
             "question": "Yigʻlayotgan bolamni qanday tinchlantirishim mumkin?",
             "created_at": "\u003Ctime datetime=\"2022-05-03T15:25:08+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 15:25\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:31:20+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:31\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E\"Yigʻi – kichkintoy nimadir boʻlganini sizga bildirishi uchun yagona yoʻl. Uni eʼtiborsiz qoldirmang! Bolani qoʻlingizga oling va sekin tebrating, tagligi hoʻl emasmi yoki och qolmaganmi, tekshiring. Farzandingizning yigʻlashiga doim javob qaytaring, shunda u sizga tayanish / ishonish mumkinligini bilib oladi. Bu eng muhim saboqlardan biri boʻladi! \u003Cbr\u003E Siz farzandingizni aynan nima tinchlantirishini tezda tushunib olasiz. Baʼzi bolalar, ayniqsa, sal kattaroq boʻlganida bir muddat yolgʻiz qolishi kerak. Bu jazo emas, balki mustaqil tinchlanishni oʻrganish usuli boʻladi.\"\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EKo'pgina maktabgacha yoshdagi bolalarni mustaqil tinchlanishga o'rgatish mumkin, masalan, ularni bir necha marta chuqur nafas olishni iltimos qiling. Bizning ilovamizda siz yosh va vaziyatga qarab nimani sinab ko'rish bo'yicha tavsiyalarni topasiz. Agar farzandingizda ijtimoiy-hissiy rivojlanishning o'ziga xos xususiyatlari masalan, (autizm spektrining buzilishi) bo'lsa, ularga kuchli  his-tuyg'ularini boshqarish qiyin bo'lishi mumkin. Shifokoringiz sizga \"hato\" ning oldini olish va boshqarish bo'yicha maslahat berishi mumkin. Yoki, agar bolangizda rivojlanishning o'ziga xos xususiyatlari bo'lmasa, lekin u ko'p yig'layotganidan juda xavotirda bo'lsangiz, bu muammo bo'yicha shifokor bilan maslahatlashing.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E\"Yigʻi – kichkintoy nimadir boʻlganini sizga bildirishi uchun yagona yoʻl. Uni eʼtiborsiz qoldirmang! Bolani qoʻlingizga oling va sekin tebrating, tagligi hoʻl emasmi yoki och qolmaganmi, tekshiring. Farzandingizning yigʻlashiga doim javob qaytaring, shunda u sizga tayanish / ishonish mumkinligini bilib oladi. Bu eng muhim saboqlardan biri boʻladi!&nbsp;\u003Cbr\u003E\n&nbsp;Siz farzandingizni aynan nima tinchlantirishini tezda tushunib olasiz. Baʼzi bolalar, ayniqsa, sal kattaroq boʻlganida bir muddat yolgʻiz qolishi kerak. Bu jazo emas, balki mustaqil tinchlanishni oʻrganish usuli boʻladi.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EKo'pgina maktabgacha yoshdagi bolalarni mustaqil tinchlanishga o'rgatish mumkin, masalan, ularni bir necha marta chuqur nafas olishni iltimos qiling. Bizning ilovamizda siz yosh va vaziyatga qarab nimani sinab ko'rish bo'yicha tavsiyalarni topasiz. Agar farzandingizda ijtimoiy-hissiy rivojlanishning o'ziga xos xususiyatlari masalan, (autizm spektrining buzilishi) bo'lsa, ularga kuchli &nbsp;his-tuyg'ularini boshqarish qiyin bo'lishi mumkin. Shifokoringiz sizga \"hato\" ning oldini olish va boshqarish bo'yicha maslahat berishi mumkin. Yoki, agar bolangizda rivojlanishning o'ziga xos xususiyatlari bo'lmasa, lekin u ko'p yig'layotganidan juda xavotirda bo'lsangiz, bu muammo bo'yicha shifokor bilan maslahatlashing.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 4601,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59641,
@@ -497,7 +536,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EKo'krak qafasining og'rig'i odatda chaqaloqning ko'kragiga to'g'ri biriktirilmaganligi sababli yuzaga keladi. Agar buni davom ettirsangiz, og'riq yoki noqulaylik kuchayishi mumkin, shuning uchun emizish bo'yicha maslahat uchun imkon qadar tezroq akusher, shifokor, hamshiradan yordam so'rash muhimdir. Ko'krak infektsiyasi ba'zida ko'krak uchlari yorilib yoki shikastlanganda paydo bo'ladi. Iltimos, shifokoringiz bilan maslahatlashing.\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59636,
@@ -509,7 +549,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EFarzandingiz suti yetarli emasligini ko‘rsatadigan ba’zi belgilar mavjud – u emizgandan keyin bezovtalanadi, tez uyg‘onadi, tez-tez va uzoqroq emizishni xohlaydi, kuniga 5 tadan kam ho‘l va 2 ta iflos tagliklar bo‘ladi, tana vazni oshmaydi.\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 5836,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59631,
@@ -521,7 +562,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EOdatdagi oraliq 10 dan 60 daqiqagacha. Ikki ona suti bilan oziqlantirish orasidagi vaqt birinchi ona suti bilan oziqlantirishning boshlanishidan ikkinchisining boshlanishigacha hisoblanadi.\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 5756,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59626,
@@ -533,7 +575,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EMuayyan vaqtda nima kerak bo'lishiga qarab, siz chaqaloqni sog'ilgan sut bilan boqishingiz, keyingi oziqlantirishga qadar muzlatgich yoki muzxonaga qo'yishingiz, chaqaloqqa olib ketishingiz mumkin (agar u kasalxonada bo'lsa yoki boshqa sabablarga ko'ra ajralib qolgan bo'lsangiz). Ona sutini yig'ish va saqlash bo'yicha ko'rsatmalarga rioya qiling!\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 5681,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59621,
@@ -542,10 +585,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T15:18:30+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 15:18\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:29:17+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:29\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EMastit aksariyat emizikli ayollarda uchraydi. Koʻpincha uning belgilari tezda paydo boʻladi va koʻkrak sohasidagi shish, koʻkrak bezi terisining issiqligi, qizarish, doim yoki emizish paytidagi achishish va ogʻriq bilan kuzatiladi. Shuningdek, koʻkrak soʻrgʻichlaridan oq yoki qizgʻish ajralmalar chiqishi mumkin. Sizda grippdagi kabi alomatlar – ogʻriq, isitma, titroq va charchoq yuzaga kelishi mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EShifokorga murojaat qiling va uning tavsiyasi bo'yicha infeksiyaga qarshi, og'riqni qoldiruvchi  va isitmani tushuruvchi  dori-darmonlarni qabul qiling. Agar siz emizayotgan bo'lsangiz, ko'krakdan yiringli ajralma bo'lmasa, chaqaloqqa birinchi bo'lib kasal ko'krakni berishda davom eting. Oziqlantirish oralig'ida sut sog'ing va ko'kraklaringizni massaj qiling, sut yo'llaridagi to'siqlarni olib tashlash va sut oqib chiqishi uchun - muammoli joyni ko'krak so'rg'ichi  tomon silang. Bundan tashqari, dam oling va ko'p suyuqlik iching.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EShifokorga murojaat qiling va uning tavsiyasi bo'yicha infeksiyaga qarshi, og'riqni qoldiruvchi &nbsp;va isitmani tushuruvchi &nbsp;dori-darmonlarni qabul qiling. Agar siz emizayotgan bo'lsangiz, ko'krakdan yiringli ajralma bo'lmasa, chaqaloqqa birinchi bo'lib kasal ko'krakni berishda davom eting. Oziqlantirish oralig'ida sut sog'ing va ko'kraklaringizni massaj qiling, sut yo'llaridagi to'siqlarni olib tashlash va sut oqib chiqishi uchun - muammoli joyni ko'krak so'rg'ichi &nbsp;tomon silang. Bundan tashqari, dam oling va ko'p suyuqlik iching.\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 5771,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59616,
@@ -557,7 +601,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EShifokor dorilarni qabul qilayotganingizda ona suti bilan oziqlantirishingiz mumkinligini tasdiqlashi kerak.\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59611,
@@ -566,10 +611,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T15:16:07+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 15:16\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:28:33+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:28\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EKoʻkrak suti bilan boqishni toʻxtatishni va sunʼiy sut aralashmalariga oʻtishni talab qiluvchi, onaning sogʻligʻi bilan bogʻliq sabablar juda kam. Kasallikda emizishga qarshi koʻrsatma berilganmi yoki u shunchaki emizishni qiyinlashtiradimi, aniqlab olish muhimdir.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EBa'zi onalar har hil sabablarga ko'ra emiza olmaydilar, masalan, sut kamligi, dori ichishi yoki nur bilan davolash kabi.  Agar sizda shunday holat  bo'lsa, emizish imkoni yo'qligidan xafa bo'lmang, bolangizga mehr berish va parvarish  qilishning boshqa usullari mavjud. Masalan, chaqalog'ingizni parvarish  qilayotganingizda, u bilan gaplashing va uning ko'ziga qarang. qiling.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EBa'zi onalar har hil sabablarga ko'ra emiza olmaydilar, masalan, sut kamligi, dori ichishi yoki nur bilan davolash kabi. &nbsp;Agar sizda shunday holat &nbsp;bo'lsa, emizish imkoni yo'qligidan xafa bo'lmang, bolangizga mehr berish va parvarish &nbsp;qilishning boshqa usullari mavjud. Masalan, chaqalog'ingizni parvarish &nbsp;qilayotganingizda, u bilan gaplashing va uning ko'ziga qarang. qiling.\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 5826,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59606,
@@ -581,7 +627,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EShuning uchun, agar ona COVID-19 bilan kasallangan bo’lsa ham, ona sutini sun’iy sut aralashmalari bilan almashtirmaslik kerak. Yangi tug’ilgan chaqaloqlar va chaqaloqlarni sun’iy sut aralashmalari bilan boqishning xavfi har doim mavjud. Bunday xavflar uy-joy va ijtimoiy sharoitlar yomonlashganda kuchayadi, masalan, agar bola kasal bo’lib qolsa, tibbiy yordam olish imkoniyati yo’qligi; toza suvdan foydalanish cheklanganligi; sun’iy sut aralashmalarini sotib olishning cheklanganligi yoki sotib olish qobiliyatining kafolatlanmaganligi; sun’iy sut aralashmalarini sotib olishning iloji yo’qligi. Ona suti bilan oziqlantirishning ko’plab afzalliklari COVID-19 virusi va unga bog’liq kasalliklarni yuqtirish xavfidan ancha ustundir.\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 4481,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59601,
@@ -593,7 +640,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003E“Sutdan ajratish asta-sekin amalga oshirilishi kerak, chunki bola ovqatlanishning tartibiga va taomning o’zgarishiga, sizning tanangiz esa boshqa sut ishlab chiqarmaslikka o’rganadi.\u003C/p\u003E\u003Cp\u003EBolaning yoshiga qarab, uni piyoladan ichishga o’rgatishingiz mumkin. Bundan tashqari, uning yoshiga qarab, siz sun’iy sut aralashmalari bilan boqishga o’tishingiz mumkin. Farzandingizni sutdan ajratishni boshlaganingizda, ona suti bilan oziqlantirish homiladorlikdan kamroq himoya qiladi, shuning uchun homiladorlikdan saqlanish vositalar haqida o’ylash tavsiya etiladi”\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 1526,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59596,
@@ -601,11 +649,12 @@ export const FaqsData: any = {
             "question": "Nega koʻkrak suti bilan boqish chaqaloq uchun muhim?",
             "created_at": "\u003Ctime datetime=\"2022-05-03T15:08:08+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 15:08\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:27:04+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:27\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E\"Ona sutining oʻrnini bosadigan narsa yoʻq va boshqa hech qanday sunʼiy sutli aralashmalar u bilan tenglasha olmaydi! Emizish davrida va keyinchalik koʻkrak suti bilan boqishning bola uchun ham, siz uchun ham koʻp afzalliklari bor. Birinchidan, ona suti chaqaloqning sogʻlom boʻlishiga yordam beradi, chunki u barcha zarur oziq moddalarni toʻgʻri mutanosiblikda taʼminlaydi, allergiya va kasalliklardan himoya qiladi, koʻkrak suti bilan boqilayotgan bolalar esa bolaligida va katta boʻlganda semirishdan kamroq aziyat chekadi.\u003Cbr\u003E Bundan tashqari, u infeksiyalardan va kasalliklardan himoyalaydi, oson hazm boʻladi va bola ulgʻayishi davomida tana vazni meʼyorida boʻladi.\"\u003C/p\u003E\u003Cp\u003E \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E\"Ona sutining oʻrnini bosadigan narsa yoʻq va boshqa hech qanday sunʼiy sutli aralashmalar u bilan tenglasha olmaydi! Emizish davrida va keyinchalik koʻkrak suti bilan boqishning bola uchun ham, siz uchun ham koʻp afzalliklari bor. Birinchidan, ona suti chaqaloqning sogʻlom boʻlishiga yordam beradi, chunki u barcha zarur oziq moddalarni toʻgʻri mutanosiblikda taʼminlaydi, allergiya va kasalliklardan himoya qiladi, koʻkrak suti bilan boqilayotgan bolalar esa bolaligida va katta boʻlganda semirishdan kamroq aziyat chekadi.\u003Cbr\u003E\n&nbsp;Bundan tashqari, u infeksiyalardan va kasalliklardan himoyalaydi, oson hazm boʻladi va bola ulgʻayishi davomida tana vazni meʼyorida boʻladi.\"\u003C/p\u003E\n\n\u003Cp\u003E&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EBundan tashqari, bola o'sib ulg'aygan sayin, ona sutining tarkibi uning ehtiyojlariga qarab o'zgaradi. Sut ovqatlanish soniga va bolaning yoshiga qarab hajmi va tarkibini o'zgartiradi bu esa bolaning sog'lom o'sishiga yordam beradi. Shuning uchun ona suti chaqalog'ingiz uchun eng yaxshi ovqatdir. Emizish, shuningdek, yuqori aqliy vazifalar- fikrlash va xotirani yaxshilaydi va onaning salomatligi uchun ham foydalidir.\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 5811,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59591,
@@ -614,10 +663,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T15:06:31+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 15:06\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:26:37+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:26\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003ENogiron bolalar mustaqil ovqatlanishni oʻrganishi uchun koʻproq vaqt talab qilinishi mumkin, ovqat yeyish esa ayniqsa qiyin boʻlishi mumkin. Bola ovqatlanishga qiynalishining sabablari turlicha boʻlishi mumkin, masalan, yutish, chaynash, soʻrish yoki baʼzi oziq-ovqatlarni hazm qilishda qiyinchiliklarga sabab boʻladigan jismoniy muammolar; harakatning cheklanganligi oʻtirib ovqatlanishni yoki ichishni qiyinlashtirishi mumkin. Kichik motorika koʻnikmalarining rivojlanmaganligi (masalan, qoshiqni ushlashga qiynalish), sezgining cheklanganligi (masalan, falajlik yoki koʻrish qobiliyatining yoʻqolishi) va muvozanatni saqlashdagi muammolar ovqatlanishni qiyinlashtiradigan sabablarning ayrimlaridir. Bu sizni ham, bolangizni ham hafa qilishi mumkin. Bolalar qanday qilib ovqatni toʻkmasdan ogʻizga solishni oʻrganishi uchun koʻp vaqt, mashq va harakatlarni muvofiqlashtirish talab qilinadi, shuning uchun, iltimos, sabrli boʻling!\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Shifokor yoki hamshira sizga ovqatlanishning ko'p jihatlari bo'yicha maslahat beradi. Farzandingiz katta bo'lgan sari, sizga quyidagi mutaxassislarning yordami kerak bo'lishi mumkin:\u003Cbr\u003Elogoped - chaynash va yutish kabi jismoniy muammolarga yordam beradi;\u003Cbr\u003Eergoterapevt - bolangizga yordam beradigan vositalarni tanlashda yordam beradi: maxsus tarelkalar, kosalar, stakanlar, moslashtirilgan ovqatlanish buyumlar va toyiltirmaydigan gilamchalar\u003Cbr\u003Efizioterapevt yoki ergoterapevt - sizga ovqatlanish paytida bolaning to'g'ri holati haqida maslahat beradi.\u003Cbr\u003EDietolog - agar siz bola etarlicha ovqatlanmayapti deb xavotirlansangiz yordam beradi.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Shifokor yoki hamshira sizga ovqatlanishning ko'p jihatlari bo'yicha maslahat beradi. Farzandingiz katta bo'lgan sari, sizga quyidagi mutaxassislarning yordami kerak bo'lishi mumkin:\u003Cbr\u003E\nlogoped - chaynash va yutish kabi jismoniy muammolarga yordam beradi;\u003Cbr\u003E\nergoterapevt - bolangizga yordam beradigan vositalarni tanlashda yordam beradi: maxsus tarelkalar, kosalar, stakanlar, moslashtirilgan ovqatlanish buyumlar va toyiltirmaydigan gilamchalar\u003Cbr\u003E\nfizioterapevt yoki ergoterapevt - sizga ovqatlanish paytida bolaning to'g'ri holati haqida maslahat beradi.\u003Cbr\u003E\nDietolog - agar siz bola etarlicha ovqatlanmayapti deb xavotirlansangiz yordam beradi.\"\u003C/p\u003E",
             "chatbot_subcategory": 110156,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59586,
@@ -625,11 +675,12 @@ export const FaqsData: any = {
             "question": "Kichkintoyim baʼzi ovqatlarni isteʼmol qilishni rad etadi; nima qilishim mumkin?",
             "created_at": "\u003Ctime datetime=\"2022-05-03T15:05:26+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 15:05\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:25:53+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:25\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E\"Bolalarning ovqat tanlashda injiq boʻlishi odatiy hol. Ular ulgʻaygan sari bu holat oʻtib ketishi mumkin. Farzandingizga foydali ovqatlarni taklif qiling va unga nima yeyishni tanlashiga ruxsat bering. \u003Cbr\u003E Ovqatlanish vaqtidagi qulay va tinch muhit boladagi ovqatni tanlash odatini yengishga yordam beradi. Ilk yoshdagi bolalar odatda juda kam ovqatlanadi, nima yeyishni tanlaydi yoki umuman ovqatlanishdan bosh tortadi. Farzandingizga foydali ovqatlarni bering va qancha yeyishni uning oʻzi hal qilsin.\"\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E\"Bolalarning ovqat tanlashda injiq boʻlishi odatiy hol. Ular ulgʻaygan sari bu holat oʻtib ketishi mumkin. Farzandingizga foydali ovqatlarni taklif qiling va unga nima yeyishni tanlashiga ruxsat bering.&nbsp;\u003Cbr\u003E\n&nbsp;Ovqatlanish vaqtidagi qulay va tinch muhit boladagi ovqatni tanlash odatini yengishga yordam beradi. Ilk yoshdagi bolalar odatda juda kam ovqatlanadi, nima yeyishni tanlaydi yoki umuman ovqatlanishdan bosh tortadi. Farzandingizga foydali ovqatlarni bering va qancha yeyishni uning oʻzi hal qilsin.\"\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EFarzandingizning ishtahasini bir kunda emas, balki bir hafta ichida baholang. Ovqatlanish uchun qulay muhit yaratishga harakat qiling, yangi mahsulotlarni taklif qilishni davom eting va bolaning istaklarini tinglang. Taxminan 2 yoshgacha bo'lgan ko'plab bolalar o'zlari yoqtirgan ovqatni rad etishlari mumkin. Ko'pincha bu juda foydali nahsulotlar, masalan, sabzavotlar bo'lishi mumkin. Ovqatlanish bilan bog'liq nizolarni oldini olish muhim, lekin baribir to'g'ri ovqatlanishni qo'llab quvvatlashga harakat qiling.\u003C/p\u003E",
             "chatbot_subcategory": 110156,
             "related_article": 1676,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59581,
@@ -641,7 +692,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EOziq-ovqat allergiyasini to'g'ri aniqlash uchun shifokor bilan maslahatlashing. Bolalar allergiyaga olib keladigan ovqatlarni iste'mol qilmasliklari kerak. Anafilaksiya bo'lsa, darhol tez yordam chaqirish kerak.\u003C/p\u003E",
             "chatbot_subcategory": 110156,
             "related_article": 1141,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59576,
@@ -650,10 +702,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T15:02:05+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 15:02\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:24:58+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EBolalarga beshta sogʻlom oziq-ovqat guruhining barchasidagi mahsulotlar zarur: sabzavotlar, mevalar, don va sut mahsulotlari, oqsillar. Sogʻlom oziq-ovqat mahsulotlari tarkibida oʻsish, rivojlanish va oʻqib oʻrganish uchun kerak boʻlgan ozuqa moddalari bor.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EBolaga  ko'p miqdorda tuz, to'yingan yog', shakar, tola va ozuqa moddalari kam mahsulotlardan, kofein va ko'p shakar bo'lgan ichimliklardan voz kechishi kerak.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EBolaga &nbsp;ko'p miqdorda tuz, to'yingan yog', shakar, tola va ozuqa moddalari kam mahsulotlardan, kofein va ko'p shakar bo'lgan ichimliklardan voz kechishi kerak.\u003C/p\u003E",
             "chatbot_subcategory": 110156,
             "related_article": 1576,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59571,
@@ -665,7 +718,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EOrtiqcha vazn bolaning kelajakdagi ko'plab sog'liqdagi muammolariga olib keladi, shuning uchun muammoni o'z vaqtida aniqlash va uni hal qilish uchun choralar ko'rish kerak. Agar bolaning ortiqcha vaznga ega bo'la boshlaganini ko'rsangiz, uni shifokor bilan maslahatlashish yoki batafsilroq tekshirish uchun olib borishingiz mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110156,
             "related_article": 3381,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59566,
@@ -677,7 +731,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EБЕЗ СОДЕРЖАНИЯ\u003C/p\u003E",
             "chatbot_subcategory": 110156,
             "related_article": 486,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59561,
@@ -686,10 +741,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T14:58:21+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 14:58\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:23:12+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:23\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EDoimo oila bilan birga ovqatlanish bir-biringiz bilan muloqot qilish va sogʻlom taomlardan zavqlanish imkonini beradi. Oilaviy ovqatlanish uchun maʼlum vaqtni belgilang. Oilaviy taomlarni tanlash va tayyorlash jarayoniga barcha oila aʼzolarini jalb qiling. Farzandingiz ovqatlanish odobiga rioya qilsa va yangi taomlarni tatib koʻrsa, uni ragʻbatlantiring.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EShifokor bilan maslahatlashmasdan bolalarni ozdirish uchun parhezga o'tkazmang. Oilada sog‘lom turmush tarzi, jumladan, oziq-ovqat mahsulotlarini tanlash, jismoniy faollik va ekran oldida bo'lish  vaqtini cheklash orqali farzandingizga sog‘lom vaznni saqlashga yordam bering. Farzandingiz vazn bilan bog'liq muammolarga duch kelayotganidan xavotirda bo'lsangiz, shifokor yoki dietologga murojaat qiling.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EShifokor bilan maslahatlashmasdan bolalarni ozdirish uchun parhezga o'tkazmang. Oilada sog‘lom turmush tarzi, jumladan, oziq-ovqat mahsulotlarini tanlash, jismoniy faollik va ekran oldida bo'lish &nbsp;vaqtini cheklash orqali farzandingizga sog‘lom vaznni saqlashga yordam bering. Farzandingiz vazn bilan bog'liq muammolarga duch kelayotganidan xavotirda bo'lsangiz, shifokor yoki dietologga murojaat qiling.\u003C/p\u003E",
             "chatbot_subcategory": 110156,
             "related_article": 1591,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59556,
@@ -698,10 +754,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T14:57:16+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 14:57\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:22:35+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:22\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003ETalabga qarab koʻkrak suti bilan boqish ona bolasining talabiga javob berishini, shuningdek, unda chaqalogʻini boqish istagi borligini bildiradi. Talabga qarab ovqatlanish bu nafaqat ovqat, balki ona va bola bir-biriga beradigan mehr, zavq-shavq va xotirjamlik ekanligini tushunish ayniqsa muhimdir. Masalan, chaqaloq ochlik, xafalik yoki bezovtalik belgilarini koʻrsatsa yoki yolgʻiz qolishni istamasa, ona koʻkragini taklif qilishi mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Ko'krak suti bilan boqish, chaqaloq o'zini yaxshi his qilmaganda, emlashdan keyin yoki uni notanish muhitda uni tinchlantirishda yordam beradi. Talab bo'yicha oziqlantirishning mohiyati shundaki, u oxir-oqibatda emizishni ham, dastlabki bosqichida ota-onaning umumiy rolini ham osonlashtiradi. Agar oziqlantirish bolaning ehtiyojlarini qondirsa, u asosiy va qoida tariqasida eng samarali bo'ladi. Agar bola \"\"ko'p ovqatlantirilsa\"\", uni ortiqcha ovqatlanmasligini yoki \"\"ovqatlanishishi buzilishi\"\" mumkin emasligini va ko'krak suti bilan boqishning o'zi \u003Cbr\u003Eyangi tug'ilgan chaqaloqni oddiy parvarish qilishga nisbatan onalar charchab qolmasliklarini tushunishi muhimdir.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Ko'krak suti bilan boqish, chaqaloq o'zini yaxshi his qilmaganda, emlashdan keyin yoki uni notanish muhitda uni tinchlantirishda yordam beradi. Talab bo'yicha oziqlantirishning mohiyati shundaki, u oxir-oqibatda emizishni ham, dastlabki bosqichida ota-onaning umumiy rolini ham osonlashtiradi. Agar oziqlantirish bolaning ehtiyojlarini qondirsa, u asosiy va qoida tariqasida eng samarali bo'ladi. Agar bola \"\"ko'p ovqatlantirilsa\"\", uni ortiqcha ovqatlanmasligini yoki \"\"ovqatlanishishi buzilishi\"\" mumkin emasligini va ko'krak suti bilan boqishning o'zi&nbsp;\u003Cbr\u003E\nyangi tug'ilgan chaqaloqni oddiy parvarish qilishga nisbatan onalar charchab qolmasliklarini tushunishi muhimdir.\"\u003C/p\u003E",
             "chatbot_subcategory": 110156,
             "related_article": 5686,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59551,
@@ -713,7 +770,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003ESut va boshqa sut mahsulotlarini, jumladan pishloq va yogurtni taomnomaga kiriting. Oqsil manbai sifatida yog'siz go'sht, parranda go'shti, baliq, yasmiq va dukkaklilarni tanlang. Oilangizda ko'p suv ichishni odat qilishga harakat qiling. Shirin ichimliklarni iste'mol qilishni cheklang. Shakar va to'yingan yog'larni iste'mol qilishni kamaytiring.\u003C/p\u003E",
             "chatbot_subcategory": 110156,
             "related_article": 1606,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59546,
@@ -721,11 +779,12 @@ export const FaqsData: any = {
             "question": "Farzandimning kun tartibi qanday boʻlishi kerak?",
             "created_at": "\u003Ctime datetime=\"2022-05-03T14:54:46+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 14:54\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:21:29+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:21\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E\"Aksariyat bolalar, agar ularning hayotidagi voqealar sodir boʻlishi aniq va ular tushunadigan tarzda boʻlsa, yaxshi rivojlanadi.\u003Cbr\u003E Har bir madaniyatda oilalar va bolalarning vaqtni oʻtkazishni tashkillashning oʻziga xos anʼanalari mavjud. Lekin uxlash, ovqatlanish, dam olish vaqti kabi muayyan mashgʻulotlar har kuni bir vaqtda amalga oshirilsa foydalidir. Hatto juda yosh bolalar ham ovqatlanish yoki uxlashlari kerak boʻlganda buni sizga bildiradi. Birinchi hafta va oylarda bolangizning rejimi tushunarliroq boʻladi.\"\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Katta yoshdagi bolalar ham oddiy kunlarda nima bo'lishini bilishlari kerak. \u003Cbr\u003EAlbatta, hayotingizda juda ko'p yangi narsalar sodir bo'lishi mumkin, lekin aynan o'sha paytlarda kattalar nuqtai nazaridan juda oldindan aytib bo'lmaydigan bo'lib tuyulganda, bola uchun hamma narsa oddiy va izchil bo`lib qolishiga harakat qilish muhimdir.\u003Cbr\u003EAgar sizning farzandingizning ijtimoiy, hissiy yoki kognitiv nuqsonlari bo'lsa, unga aniq kun tartibi yordam berishi mumkin. U bilan birga rasmlardan foydalanib, oddiy jadval yaratishingiz mumkin. Bolaga keyin nima qilishni ko'rsatish uchun jadvaldagi tegishli rasmni (masalan, karavotning rasmi) ko'rsating.\"\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E\"Aksariyat bolalar, agar ularning hayotidagi voqealar sodir boʻlishi aniq va ular tushunadigan tarzda boʻlsa, yaxshi rivojlanadi.\u003Cbr\u003E\n&nbsp;Har bir madaniyatda oilalar va bolalarning vaqtni oʻtkazishni tashkillashning oʻziga xos anʼanalari mavjud. Lekin uxlash, ovqatlanish, dam olish vaqti kabi muayyan mashgʻulotlar har kuni bir vaqtda amalga oshirilsa foydalidir. Hatto juda yosh bolalar ham ovqatlanish yoki uxlashlari kerak boʻlganda buni sizga bildiradi. Birinchi hafta va oylarda bolangizning rejimi tushunarliroq boʻladi.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Katta yoshdagi bolalar ham oddiy kunlarda nima bo'lishini bilishlari kerak.&nbsp;\u003Cbr\u003E\nAlbatta, hayotingizda juda ko'p yangi narsalar sodir bo'lishi mumkin, lekin aynan o'sha paytlarda kattalar nuqtai nazaridan juda oldindan aytib bo'lmaydigan bo'lib tuyulganda, bola uchun hamma narsa oddiy va izchil bo`lib qolishiga harakat qilish muhimdir.\u003Cbr\u003E\nAgar sizning farzandingizning ijtimoiy, hissiy yoki kognitiv nuqsonlari bo'lsa, unga aniq kun tartibi yordam berishi mumkin. U bilan birga rasmlardan foydalanib, oddiy jadval yaratishingiz mumkin. Bolaga keyin nima qilishni ko'rsatish uchun jadvaldagi tegishli rasmni (masalan, karavotning rasmi) ko'rsating.\"\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 321,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59541,
@@ -733,11 +792,12 @@ export const FaqsData: any = {
             "question": "Farzandingiz ekran oldida oʻtkazadigan vaqtini qanday muvozanatlash kerak?",
             "created_at": "\u003Ctime datetime=\"2022-05-03T14:53:37+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 14:53\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:21:00+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:21\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EFarzandingizning ekran oldida oʻtirishiga yoʻl qoʻymaslik qiyin. Shunga qaramasdan, mutaxassislar dastlabki 24 oy davomida bolalar hayotida gadjetlar boʻlmasligini tavsiya qiladi. Ulardan ortiqcha foydalanish yosh bolalarda nutq, til, motorika va jismoniy faollik bilan bogʻliq muammolarga olib kelishi mumkin. Kichkintoylar uchun ekran vaqtini kuniga bir soat bilan cheklash tavsiya etiladi va ota-onalar tomosha vaqtida ularning yonida boʻlishi kerak. Uzoq vaqt davomida tarmoqda boʻlish bolaning jismoniy rivojlanishi, oʻyinchoqlari va tengdoshlari bilan oʻynashi uchun ketadigan vaqtni oʻgʻirlaydi, shuningdek, taʼlim olish imkoniyatlarini ham cheklaydi.\u003C/p\u003E\u003Cp\u003E \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EFarzandingizning ekran oldida oʻtirishiga yoʻl qoʻymaslik qiyin. Shunga qaramasdan, mutaxassislar dastlabki 24 oy davomida bolalar hayotida gadjetlar boʻlmasligini tavsiya qiladi. Ulardan ortiqcha foydalanish yosh bolalarda nutq, til, motorika va jismoniy faollik bilan bogʻliq muammolarga olib kelishi mumkin. Kichkintoylar uchun ekran vaqtini kuniga bir soat bilan cheklash tavsiya etiladi va ota-onalar tomosha vaqtida ularning yonida boʻlishi kerak. Uzoq vaqt davomida tarmoqda boʻlish bolaning jismoniy rivojlanishi, oʻyinchoqlari va tengdoshlari bilan oʻynashi uchun ketadigan vaqtni oʻgʻirlaydi, shuningdek, taʼlim olish imkoniyatlarini ham cheklaydi.\u003C/p\u003E\n\n\u003Cp\u003E&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EHatto band bo'lsangiz ham, onlayn o'yin-kulgidan tashqari, bola uchun qiziqarli mashg'ulotlarni o'ylab topishga harakat qiling. Misol uchun, oshxonada bolangiz xavfsiz oshxona anjomlari (kostryulkalar va qoshiqlar) bilan o'ynashi mumkin bo'ladi. Siz yig'ishtirayotganda birga qo'shiq aytishingiz mumkin. U sizga toza kiyimlarni qo'yishga yordam beradi. Bu o'yin va o`rgatuvchi faoliyatlarning barchasi bir vaqtning o'zida sizning munosabatingiz va bog'liqligingizni mustahkamlaydi.\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 2036,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59536,
@@ -746,10 +806,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T14:52:27+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 14:52\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:20:12+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:20\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EBaʼzi bolalar boshqalarga qaraganda serharakat boʻlib tugʻiladi. Lekin barcha bolalar harakatda boʻlishi kerak. Agar oʻyinlarda farzandingizning sevimli sherigi boʻlsangiz, birga qanday qilib faol vaqt oʻtkazishingiz mumkin? Siz oʻralgan paypoqlarni bir-biringizga otib, toʻp oʻynagandek harakat qilishingiz yoki baʼzan yurish oʻrniga koʻchada birga yugurishingiz mumkin. Boʻsh qutilarni olib, bolangiz sudralib oʻtishi uchun koridor qursangiz ham boʻladi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Bebbo\"ning \"O'yinlar\" bo'limida ko'plab boshqa resurslar mavjud. arzandingiz jismoniy nuqsoni bo'lsa, shifokor sizga bolaning mushaklari va tana qismlarini kuchaytiradigan mashqlar va o'yinlarni ko'rsatishi mumkin.  Kichik harakatlarni ham rag'batlantirishni unutmang (masalan, \"Qara, sen qanday pahlavonsan! Sen bu o'yinchoqni olish uchun juda ko'p harakat qilyapsan!\")\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Bebbo\"ning \"O'yinlar\" bo'limida ko'plab boshqa resurslar mavjud. arzandingiz jismoniy nuqsoni bo'lsa, shifokor sizga bolaning mushaklari va tana qismlarini kuchaytiradigan mashqlar va o'yinlarni ko'rsatishi mumkin. &nbsp;Kichik harakatlarni ham rag'batlantirishni unutmang (masalan, \"Qara, sen qanday pahlavonsan! Sen bu o'yinchoqni olish uchun juda ko'p harakat qilyapsan!\")\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 1696,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59531,
@@ -758,10 +819,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T14:51:18+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 14:51\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:19:42+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:19\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EKoʻp oilalarda farzandlarini bogʻlarga, doʻstlarinikiga yoki maktabga olib borish imkoniyati yoʻq. Farzandingiz juda koʻp vaqtini uyda oʻtirib oʻtkazadi. U zerikib qolmasligi uchun harakat qilishi kerak. Bola uchun qandaydir faol oʻyinlarni oʻylab toping. “Bebbo” ilovasining “Oʻyinlar” boʻlimida bolalar bilan birga oʻynashingiz mumkin boʻlgan koʻp oʻyinlar koʻrsatilgan.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EAgar uyingizda kichkina bog'ingiz bo'lsa,  bolangizga aylana bo'ylab yugurish, qandaydir narsalarni  yig'ish yoki xavfsiz joylarga  chiqib-tushish kabi o'yinlarni taklif qilishingiz mumkin. Uy ichkarisida esa, o'ralgan paypoqlarni koptokchaga kabi  qutilarga otib o'ynashi mumkin. “Menga o'xshab bajar” – bu bolangizga ko‘rsatmalarga rioya qilish va mashq qilishga yordam beradigan ajoyib o‘yin (masalan, qo‘llaringizni silkit! Besh marta sakrang!).\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EAgar uyingizda kichkina bog'ingiz bo'lsa, &nbsp;bolangizga aylana bo'ylab yugurish, qandaydir narsalarni &nbsp;yig'ish yoki xavfsiz joylarga &nbsp;chiqib-tushish kabi o'yinlarni taklif qilishingiz mumkin. Uy ichkarisida esa, o'ralgan paypoqlarni koptokchaga kabi &nbsp;qutilarga otib o'ynashi mumkin. “Menga o'xshab bajar” – bu bolangizga ko‘rsatmalarga rioya qilish va mashq qilishga yordam beradigan ajoyib o‘yin (masalan, qo‘llaringizni silkit! Besh marta sakrang!).\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59526,
@@ -770,10 +832,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T14:49:54+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 14:49\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:19:14+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:19\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EBunday holatda uxlash vaqti va undan oldingi odatlar (masalan, choʻmilish, ertak, sokin qoʻshiq – sizni va bolani tinchlantiradigan hamma narsa) belgilangan kun tartibi yordam beradi. Maktabgacha yoshdagi bolalar ajoyib tasavvurga ega va ular baʼzida “yirtqich hayvonlar”, qorongʻilik kabi narsalardan qoʻrqadi. Farzandingizni masxara qilmang, uni asta-sekin tinchlantiring va yaxshi dam olishga koʻmaklashuvchi odatlaringizni davom ettiring.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Uxlashdan oldin dam olish, uxlash va uyqudan uyg`onishning muntazam vaqti belgilangan kun tartibi bolangizga tiniqib uxlashida yordam beradi.\u003Cbr\u003EFarzandingizga jimlikni yaratish va chiroqni pasaytirish orqali tinch muhitda uyquga tayyorlanishiga yordam bering.\u003Cbr\u003EFarzandingiz kun davomida kerak vaqtda etarli miqdorda ovqatlanishi, qiyosh nurida toblanishini, kunduzi va kechqurun kofeinni o'z ichiga olgan mahsulotlarni iste'mol qilmasligini nazorat qiling.Farzandingizda 2-4 haftadan ortiq davom etadigan va uning kundalik hayotiga ta'sir qiladigan uyqu muammolari bo'lsa, terapevtga murojaat qiling.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Uxlashdan oldin dam olish, uxlash va uyqudan uyg`onishning muntazam vaqti belgilangan kun tartibi bolangizga tiniqib uxlashida yordam beradi.\u003Cbr\u003E\nFarzandingizga jimlikni yaratish va chiroqni pasaytirish orqali tinch muhitda uyquga tayyorlanishiga yordam bering.\u003Cbr\u003E\nFarzandingiz kun davomida kerak vaqtda etarli miqdorda ovqatlanishi, qiyosh nurida toblanishini, kunduzi va kechqurun kofeinni o'z ichiga olgan mahsulotlarni iste'mol qilmasligini nazorat qiling.Farzandingizda 2-4 haftadan ortiq davom etadigan va uning kundalik hayotiga ta'sir qiladigan uyqu muammolari bo'lsa, terapevtga murojaat qiling.\"\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 1126,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59521,
@@ -785,7 +848,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003E\"O'z-o'ziga yordam ko'rsatish ko'nikmalari\" sog'lom rivojlanish uchun muhimdir. Hatto kichkintoylar ham shlyapa, ko'ylak va paypoq kiyish yoki ularni yechish istagida bo'lishadi! Buni o'rganishni rag'batlantirishga harakat qiling. Bu mustaqillikni rivojlantiradi va bolangizga undan foydalanishda yaxshi yordam beradi. uning qo'llari - keyingi maktab ko'nikmalari uchun muhim.\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 51,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59516,
@@ -797,7 +861,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EBebbo o'yinlari sizga siz va farzandingiz birgalikda zavqlanadigan oddiy mashg'ulotlar uchun g'oyalarni berishi mumkin. Farzandingizning sog'lom rivojlanishi jismoniy qobiliyatlarni, shuningdek, fikrlash qobiliyatini rivojlantirishni o'z ichiga oladi. Jismoniy mashqlar uchun vaqt - bu juda yaxshi sarflangan vaqt!\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 1696,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59511,
@@ -809,7 +874,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003ESog'liqni saqlash mutaxassislari bolalarni qornida emas, balki orqa tomonida uxlashni tavsiya qiladilar. Kichkintoylar uxlashi uchun eng xavfsiz joy - bu ota-onaning krovati yonidagi bolalar krovatchasi. Birgalikda uxlash - bu ota-onalar o'z chaqaloqlarini o'z to'shaklarida birga olib yotishlari. Birgalikda uxlash chaqaloqlar uchun xavfli bo'lishi mumkin. Agar siz birgalikda uxlashni tanlasangiz, baxtsiz hodisalarni oldini olish yo'llarini ko'rib chiqishingiz kerak.\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 1056,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59506,
@@ -821,7 +887,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EFarzandingiz bilan o'ynash sizning munosabatingizni mustahkamlaydi va bolangizni izlanish, kuzatish, tajriba va muammolarni hal qilishga undaydi.\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 716,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59501,
@@ -830,10 +897,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T12:33:07+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 12:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:16:32+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:16\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EFarzandingiz bilan har qanday munosabat – muloqot va uning rivojlanishini kuchaytirish uchun imkoniyatdir. Siz chaqalogʻingiz bilan kundalik ishlarni bajarish davomida, masalan, taglik almashtirish, uni ovqatlantirish yoki koʻtarib yurish orqali vaqt oʻtkazasiz. Bularning barchasi rivojlanishning hamma sohalarini kuchaytirish uchun ajoyib imkoniyat. Shu tariqa siz bolangiz bilan gaplashishingiz, koʻz aloqasini oʻrnatishingiz, uni qoʻllarini ishlatishga yoki oʻgirilishga undashingiz mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EFarzandingiz turli xil sezgi bilan bog'liq  hid, teginish va tovush hissiyotlarini o'rganib boradi, bu aloqaiar miya rivojlanishiga va muloqotga yordam beradi . Ularni siz va farzandingiz uchun qiziqarli o'yin tajribasiga aylantiring!\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EFarzandingiz turli xil sezgi bilan bog'liq &nbsp;hid, teginish va tovush hissiyotlarini o'rganib boradi, bu aloqaiar miya rivojlanishiga va muloqotga yordam beradi . Ularni siz va farzandingiz uchun qiziqarli o'yin tajribasiga aylantiring!\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 4846,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59496,
@@ -842,10 +910,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T12:31:50+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 12:31\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:16:04+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:16\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EBolalarning uyquga boʻlgan ehtiyoji ulgʻaygan sari oʻzgaradi. Tabiiyki, yangi tugʻilgan chaqaloqlar eng koʻp uxlaydi, ular ovqatlanish oraligʻida 2–3 soat tanaffus bilan sutkada 14–17 soatgacha uxlaydi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EHayotining birinchi yilida  chaqaloqlar odatda 12-15 soat uxlashlari kerak, ikkinchi yilida eng ko'pi 14 soatgacha kamayadi. 3-5 yoshli bolalar uchun 10-13 soat uxlash tavsiya etiladi.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EHayotining birinchi yilida &nbsp;chaqaloqlar odatda 12-15 soat uxlashlari kerak, ikkinchi yilida eng ko'pi 14 soatgacha kamayadi. 3-5 yoshli bolalar uchun 10-13 soat uxlash tavsiya etiladi.\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 11,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59491,
@@ -857,7 +926,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EQo'rqinchli filmlar yoki boshqa kontentdan saqlaning va uyqudan kamida 60 daqiqa oldin ekran vaqtini taqiqlang. Bolalarda hurrak otish, tungi qo'rquvlar va tish g'ijirlatish kabi uyqu muammolari odatda zararsizdir, ammo agar tashvishlansangiz, shifokoringizga murojaat qiling.\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 1121,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59486,
@@ -866,10 +936,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T12:29:23+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 12:29\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:15:16+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:15\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EKun tartibi oilaviy hayotning muammosiz oʻtishiga yordam beradi. Kun tartibi bolalarga oʻzlarini xotirjam va xavfsiz his qilishga koʻmaklashishi bilan muhimdir. Kun tartibiga koʻra kundalik ishlarni oldindan aytish mumkin va bu bolalarga oʻz hayotidagi hodisalarni nazorat qilish hissini beradi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EKun tartibi  bolalarga muntazam mashg'ulotlarini tashkillashtirish va kunning tig'iz vaqtlarini rejalashtirishda ko'maklashishi  mumkin, masalan, ertalab maktabgacha ta'lim tashkilotiga tayyorgarlik ko'rish. Bolalarni kun tartibi muxokamasiga yoki ularni yaratishda jalb qilish   ularga tartiblarni osonlik bilan tushunishga va ularga rioya qilishga yordam beradi.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EKun tartibi &nbsp;bolalarga muntazam mashg'ulotlarini tashkillashtirish va kunning tig'iz vaqtlarini rejalashtirishda ko'maklashishi &nbsp;mumkin, masalan, ertalab maktabgacha ta'lim tashkilotiga tayyorgarlik ko'rish. Bolalarni kun tartibi muxokamasiga yoki ularni yaratishda jalb qilish &nbsp; ularga tartiblarni osonlik bilan tushunishga va ularga rioya qilishga yordam beradi.\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 816,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59481,
@@ -878,10 +949,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T12:27:34+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 12:27\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:14:43+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:14\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EHomiladorlik ayollar uchun ham, erkaklar uchun ham kuchli hayotiy tajribadir. Har 10 erkakdan bittasi perinatal depressiyani boshdan kechiradi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Depressiya belgilariga ikki haftadan ortiq davom etadigan jismoniy, hissiy, fikrlash va xatti-harakatlardagi o'zgarishlarni kiradi. Iloji boricha tezroq yuqori malakali yordam olish muhim.\u003Cbr\u003EShifokorga murojaat eting.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Depressiya belgilariga ikki haftadan ortiq davom etadigan jismoniy, hissiy, fikrlash va xatti-harakatlardagi o'zgarishlarni kiradi. Iloji boricha tezroq yuqori malakali yordam olish muhim.\u003Cbr\u003E\nShifokorga murojaat eting.\"\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 1806,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59476,
@@ -890,10 +962,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T12:26:09+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 12:26\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:14:15+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:14\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003ETurli yoshdagi aksariyat bolalar normal qoʻrquvlarni boshdan kechiradi. Misol uchun, bir yoshli bolalarning koʻpi tanimagan odamlaridan qoʻrqadi. Bu ularning yaxshi rivojlanayotganini koʻrsatadi – tanish va begona odamlarni tanib oladi. Maktabgacha yoshdagi bolalar baʼzida yirtqich hayvonlar / maxluqlardan yoki qoʻrqinchli filmlardan qoʻrqadi. Farzandingiz bilan uning qoʻrquvlari haqida gaplashing, lekin uning ustidan kulmang. Shuningdek, farzandingizning ekran oldida oʻtkazadigan vaqtini cheklashni ham unutmang.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Ha, ba'zida qo'rquvning haqiqiy sabablari bor. Masalan, kuchli qo'rquv yoki boshqa yangi xatti-harakatlar kattalar tomonidan qilingan tajovuskorlik bilan bog'liq bo'lishi mumkin. \u003Cbr\u003EDiqqat e'tiborni qaratadigan belgilarni o'tkazib yubormaslik va muammolarni yechish yo'llarini aniqlash uchun ushbu axborotlar bilan tanishib chiqing.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Ha, ba'zida qo'rquvning haqiqiy sabablari bor. Masalan, kuchli qo'rquv yoki boshqa yangi xatti-harakatlar kattalar tomonidan qilingan tajovuskorlik bilan bog'liq bo'lishi mumkin.&nbsp;\u003Cbr\u003E\nDiqqat e'tiborni qaratadigan belgilarni o'tkazib yubormaslik va muammolarni yechish yo'llarini aniqlash uchun ushbu axborotlar bilan tanishib chiqing.\"\u003C/p\u003E",
             "chatbot_subcategory": 110146,
             "related_article": 346,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59471,
@@ -902,10 +975,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T12:25:00+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 12:25\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:13:50+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:13\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EXavotirlanish insonga xos oddiy hissiyot boʻlib, yashashga va ishlashga xalaqit bergandagina kasallik hisoblanadi. Kuchli ruhiy zarba holatlari (uyqusiz tunlar, uyda birinchi farzandning tugʻilishi, kolika (ichakdagi ogʻriqlar) va (yoki) doimiy yigʻi, pandemiya, suv toshqini kabi xavfli vaziyatlar yuzaga kelganda, xavotirlanish “kurashish yoki qochish” fiziologik reaksiyasini keltirib chiqarishi mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EAgar biz, qochichni  emas, qolishni tanlasak, bizga kurashish uchun ko'proq bilim olishimiz, do'stimiz yoki yaxshi ko'rgan insonimizdan yordam va qo'llab-quvvatlashini so'rashimiz kerak. Ko'chkisi, yong'in yoki jismoniy xavf kabi tahdidlar vaqtida qochish to'g'ri bo'ladi, qachonki  masofa va tezlik  bizga xavfsizlikni ta'minlagandaBa'zida odamlar hech qanday haqiqiy tahdid bo'lmasa ham, lekin ichki qandaydir  bir narsa  xavotirga soladi. Bu har doim ham insonning ishlash qobiliyatiga halaqit bermaydi. Shunday bo'lsa-da, agar  uzoq vaqt terlash, yurak urishining tezlashishi, nafas qisilishi, ko'ngil aynishi, haddan tashqari bezovtalik hissi, doimiy hayajonlanish kabi belgilar bo'lsa buning asosida diqqat e'tiborni talab etadigan xavotirli holatlar bo'lishi mumkin.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EAgar biz, qochichni &nbsp;emas, qolishni tanlasak, bizga kurashish uchun ko'proq bilim olishimiz, do'stimiz yoki yaxshi ko'rgan insonimizdan yordam va qo'llab-quvvatlashini so'rashimiz kerak. Ko'chkisi, yong'in yoki jismoniy xavf kabi tahdidlar vaqtida qochish to'g'ri bo'ladi, qachonki &nbsp;masofa va tezlik &nbsp;bizga xavfsizlikni ta'minlagandaBa'zida odamlar hech qanday haqiqiy tahdid bo'lmasa ham, lekin ichki qandaydir &nbsp;bir narsa &nbsp;xavotirga soladi. Bu har doim ham insonning ishlash qobiliyatiga halaqit bermaydi. Shunday bo'lsa-da, agar &nbsp;uzoq vaqt terlash, yurak urishining tezlashishi, nafas qisilishi, ko'ngil aynishi, haddan tashqari bezovtalik hissi, doimiy hayajonlanish kabi belgilar bo'lsa buning asosida diqqat e'tiborni talab etadigan xavotirli holatlar bo'lishi mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 1881,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59466,
@@ -914,10 +988,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T12:23:41+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 12:23\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:13:28+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:13\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EMuddatidan oldin tugʻilgan koʻpgina chaqaloqlar muddatida tugʻilgan tengdoshlari kabi rivojlanadi. Ammo chaqaloq qanchalik erta tugʻilsa, uning rivojlanishida muammolar paydo boʻlishi ehtimoli shunchalik yuqori boʻladi. Mehr-muhabbatga toʻla, xotirjam va xavfsiz uy muhiti, shuningdek, farzandingiz doʻst orttira oladigan maktab muhiti uning rivojlanishiga koʻmaklashadi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EBunday muhitlar, shuningdek, ba'zi rivojlanishdagi muammolarini engillashtirishga  va orqada qolganlikni  kech bolalik yoki o'smirlik davrida yetkizib olishiga yordam beradi.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EBunday muhitlar, shuningdek, ba'zi rivojlanishdagi muammolarini engillashtirishga &nbsp;va orqada qolganlikni &nbsp;kech bolalik yoki o'smirlik davrida yetkizib olishiga yordam beradi.\u003C/p\u003E",
             "chatbot_subcategory": 110146,
             "related_article": 281,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59461,
@@ -926,10 +1001,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T12:22:33+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 12:22\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:13:07+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:13\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EToʻgʻrilangan yoki moslashtirilgan yosh –chaqalogʻingizning necha hafta yoki oy oldin tugʻilganini ayirib tashlab hisoblangan xronologik yoshi. Misol uchun, muddatidan uch oy oldin tugʻilgan bir yoshli bolaning toʻgʻrilangan yoshi toʻqqiz oylik boʻladi. Toʻgʻrilangan yoshni bilish farzandingizning boshqa bolalar kabi rivojlanishini tushunishda foydali boʻlishi mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Misol uchun, agar kimdir sizning farzandingiz olti oylik bo’lganda va kimdir u hali ham o’tirmayotganini aniqlasa, siz hohlasangiz kichkintoy muddatidan uch oy oldin tug’ilganligini aytishingiz mumkin. Agar siz uning tuzatilgan yoshiga qarasangiz, u haqiqatan ham uch oylik va u odatda uch oylik bola qiladigan hamma narsani qiladi. \u003Cbr\u003EAniq yosh, ayniqsa, kichkintoyning dastlabki yillarida juda muhim, chunki bu rivojlanishda orqada qolayotganligiga o’xshagan holatlarini tushunishga yordam berishi mumkin.\u003Cbr\u003EAgar siz farzandingizning birinchi tug'ilgan kunini nishonlash uchun bayram uyushtirayotgan bo'lsangiz, unda, albatta, uni aniq yoshidan qat'iy nazar tug'ilgandan keyin bir yil o'tgach, nishonlang!\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Misol uchun, agar kimdir sizning farzandingiz olti oylik bo’lganda va kimdir u hali ham o’tirmayotganini aniqlasa, siz hohlasangiz kichkintoy muddatidan uch oy oldin tug’ilganligini aytishingiz mumkin. Agar siz uning tuzatilgan yoshiga qarasangiz, u haqiqatan ham uch oylik va u odatda uch oylik bola qiladigan hamma narsani qiladi.&nbsp;\u003Cbr\u003E\nAniq yosh, ayniqsa, kichkintoyning dastlabki yillarida juda muhim, chunki bu rivojlanishda orqada qolayotganligiga o’xshagan holatlarini tushunishga yordam berishi mumkin.\u003Cbr\u003E\nAgar siz farzandingizning birinchi tug'ilgan kunini nishonlash uchun bayram uyushtirayotgan bo'lsangiz, unda, albatta, uni aniq yoshidan qat'iy nazar tug'ilgandan keyin bir yil o'tgach, nishonlang!\"\u003C/p\u003E",
             "chatbot_subcategory": 110146,
             "related_article": 271,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59456,
@@ -938,10 +1014,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T12:21:22+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 12:21\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:12:31+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:12\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EKoʻpgina bolalar nutq rivojlanishining dastlabki bir necha yillarida gapirishda xatolarga yoʻl qoʻyadi. Taxminan uch yoshga kelib koʻpchilik bolalarning nutqi ularni parvarish qiluvchilarga, aka-opalariga va tengdoshlariga tushunarli boʻlishi mumkin. Agar farzandingizning nutqida nuqson boʻlishi mumkinligidan xavotirda boʻlsangiz, uni tanimaydiganlar uning gapini qanchalik tushuna olishini baholab koʻring. Bola ikki yoshga toʻlganda notanish inson uning gaplarining yarmini yoki undan koʻp qismini tushunishi kerak.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EBola uch yosh  va undan katta bo'lganda, garchi bola hali ham ba'zi tovushlar va so'zlarni kattalar kabi gapira olmasa ham, notanish odam bola gapining ko'p qismini tushunishi kerak. Agar bola o'zining yoshsiga nisbatan  juda yomon gapirsa, uning nutqini tushunushmasa, gapirishga uyalsa yoki eshitishida muammo bo'lsa xavotirlaringizni shifokor bilan muhokama qiling. U bolani chuqurroq tekshirish bo'yicha maslahat berishi yoki bolangizning ko'proq gapirishga yordam beradigan qo'shimcha usullarni taklif qilishi mumkin.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EBola uch yosh &nbsp;va undan katta bo'lganda, garchi bola hali ham ba'zi tovushlar va so'zlarni kattalar kabi gapira olmasa ham, notanish odam bola gapining ko'p qismini tushunishi kerak. Agar bola o'zining yoshsiga nisbatan &nbsp;juda yomon gapirsa, uning nutqini tushunushmasa, gapirishga uyalsa yoki eshitishida muammo bo'lsa xavotirlaringizni shifokor bilan muhokama qiling. U bolani chuqurroq tekshirish bo'yicha maslahat berishi yoki bolangizning ko'proq gapirishga yordam beradigan qo'shimcha usullarni taklif qilishi mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110201,
             "related_article": 691,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59451,
@@ -949,11 +1026,12 @@ export const FaqsData: any = {
             "question": "Xavotirlanishning qanday belgilari bor?",
             "created_at": "\u003Ctime datetime=\"2022-05-03T12:19:32+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 12:19\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:12:06+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:12\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E\"Xavotirlanishning baʼzi umumiy belgilari:\u003Cbr\u003E hayajonni tutib turolmaslik;\u003Cbr\u003E bezovtalik hissi;\u003Cbr\u003E dam olish yoki uyqudagi muammolar;\u003Cbr\u003E diqqatni jamlashga qiynalish;\u003Cbr\u003E yurakning tez urishini his qilish.\"\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EVaqti-vaqti bilan bu belgilardan ba'zilarini  paydo bo'lishi oddiy holat. Ammo agar siz ushbu belgilarni haddan tashqari ko'p his qilsangiz va bu oddiy kundalik hayotingizni davom ettirishni qiyinlashtirsa, xavotirlanish holatini yengish yo'llarini izlash vaqti kelganligini bildiradi.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E\"Xavotirlanishning baʼzi umumiy belgilari:\u003Cbr\u003E\n&nbsp;hayajonni tutib turolmaslik;\u003Cbr\u003E\n&nbsp;bezovtalik hissi;\u003Cbr\u003E\n&nbsp;dam olish yoki uyqudagi muammolar;\u003Cbr\u003E\n&nbsp;diqqatni jamlashga qiynalish;\u003Cbr\u003E\n&nbsp;yurakning tez urishini his qilish.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EVaqti-vaqti bilan bu belgilardan ba'zilarini &nbsp;paydo bo'lishi oddiy holat. Ammo agar siz ushbu belgilarni haddan tashqari ko'p his qilsangiz va bu oddiy kundalik hayotingizni davom ettirishni qiyinlashtirsa, xavotirlanish holatini yengish yo'llarini izlash vaqti kelganligini bildiradi.\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 1881,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59446,
@@ -965,7 +1043,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003ENotinchlik yoki xavotirlanish haddan tashqari b'olganda muammo paydo bo'ladi. Bunday holatda xavotirlanish sizning sog'lig'ingizga va kundalik hayotingizga salbiy ta'sir qilishi mumkin. Bu hatto siz \"o'zingiz xohlagan ota-ona bo'lish\"ingizga to'sqinlik qilishi mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 1881,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59441,
@@ -977,7 +1056,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003ERuhiy kasalligi bo'lgan odamlarga ko'pincha \"yorliqlar ilishadi\" va ayblashadi. Natijada odamlar ko'pincha ruhiy salomatlik bilan bog'liq muammolar borligini tan olishni xohlamaydilar, chunki ular yorliq ilishlaridan va ayblashlaridan qo'rqishadi.\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59436,
@@ -986,10 +1066,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T12:15:49+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 12:15\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:09:51+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:09\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003E\"Odamlarning oʻz his tuygʻulari, oʻy-fikrlari va xatti-harakatlarini qabul qilishga qiynalishi ruhiy salomatlik bilan bogʻliq muammolar belgisi boʻlishi mumkin. Inson muammo borligini anglashi ham, anglamasligi ham mumkin, lekin ruhiy kasallik alomatlarini birinchi boʻlib, aynan uning atrofidagilar payqaydi.\"\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003ERuhiy kasallik odamlarning hayotiga va yaqinlarining hayotiga salbiy ta'sir ko'rsatadi. Ruhiy kasallik belgilari ichidan deperessiya va notinchlik kabi kayfiyatning, real borliqni qabul qilishdagi, ishlash qobiliyatidagi va kundalik  ishlarni bajarishdagi o'zgarishlarini ko'rsatish mumkin.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003ERuhiy kasallik odamlarning hayotiga va yaqinlarining hayotiga salbiy ta'sir ko'rsatadi. Ruhiy kasallik belgilari ichidan deperessiya va notinchlik kabi kayfiyatning, real borliqni qabul qilishdagi, ishlash qobiliyatidagi va kundalik &nbsp;ishlarni bajarishdagi o'zgarishlarini ko'rsatish mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 4996,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59431,
@@ -1001,7 +1082,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EVa agar turmush o'rtog'ingizning kayfiyati past bo'lsa yoki u odatda yoqtiradigan narsalarga qiziqishni yo'qotgan bo'lsa, buni juda jiddiy qabul qilishingiz kerak. Turmush o'rtog'ingizga va oilangizga depressiya holatida yordam beradigan ko'plab mutahassislar va xizmatlar bor, masalan, shifokoringiz va patronaj hamshirangiz.\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 1801,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59426,
@@ -1009,11 +1091,12 @@ export const FaqsData: any = {
             "question": "Depressiya belgilari qanday?",
             "created_at": "\u003Ctime datetime=\"2022-05-03T12:13:36+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 12:13\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:05:28+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:05\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E\"Depressiya belgilari quyidagilarni oʻz ichiga olishi mumkin:\u003Cbr\u003E haddan tashqari gʻamginlik;\u003Cbr\u003E xursandchilikni his qila olmaslik;\u003Cbr\u003E diqqatni jamlashga qiynalish;\u003Cbr\u003E ishtaha va vaznning sezilarli darajada ortishi yoki kamayishi;\u003Cbr\u003E charchoq yoki uxlash davomiyligining sezilarli darajada koʻpayishi yoki kamayishi;\u003Cbr\u003E kuchli aybdorlikni his qilish va oʻzini keraksizdek sezish;\u003Cbr\u003E umidsizlik va nochorlikni his qilish.\"\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E\"Depressiya belgilari quyidagilarni oʻz ichiga olishi mumkin:\u003Cbr\u003E\n&nbsp;haddan tashqari gʻamginlik;\u003Cbr\u003E\n&nbsp;xursandchilikni his qila olmaslik;\u003Cbr\u003E\n&nbsp;diqqatni jamlashga qiynalish;\u003Cbr\u003E\n&nbsp;ishtaha va vaznning sezilarli darajada ortishi yoki kamayishi;\u003Cbr\u003E\n&nbsp;charchoq yoki uxlash davomiyligining sezilarli darajada koʻpayishi yoki kamayishi;\u003Cbr\u003E\n&nbsp;kuchli aybdorlikni his qilish va oʻzini keraksizdek sezish;\u003Cbr\u003E\n&nbsp;umidsizlik va nochorlikni his qilish.\"\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EKeyinchalik og'ir holatlarda, yuqoridagi alomatlar o'z joniga qasd qilish fikrlari yoki o'z joniga qasd qilishga urinish bilan birga bo'lishi mumkin. Depressiya bilan odamning kayfiyati bir necha kundan haftalargacha past bo'ladi. Bu g'amgin kayfiyat odamning kundalik ishlarini bajarish qobiliyatiga ta'sir qiladi.\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 1841,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59421,
@@ -1022,10 +1105,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T12:12:18+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 12:12\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:05:02+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:05\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EOnalarda depressiya 2 xil boʻladi – prenatal (tugʻuruqdan oldin) va postnatal (tugʻuruqdan keyin). Bolaning tugʻilishi koʻpincha katta quvonch bilan kutilsa-da, baʼzi ayollar, erkaklar va umuman oilalar uchun homiladorlik va tugʻuruqdan keyingi davr ruhiy zarba va muammolar davri boʻlishi mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EHomilador yoki yaqinda tugqqan ayollarda  va bo'lajak  \"yosh\" otalarda ruhiy salomatlik muammolari barcha mamlakatlarda uchraydi. Ushbu ruhiy buzilzish odatda \"depressiya\" deb ataladi.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EHomilador yoki yaqinda tugqqan ayollarda &nbsp;va bo'lajak &nbsp;\"yosh\" otalarda ruhiy salomatlik muammolari barcha mamlakatlarda uchraydi. Ushbu ruhiy buzilzish odatda \"depressiya\" deb ataladi.\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 1841,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59416,
@@ -1034,10 +1118,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T12:10:39+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 12:10\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:04:39+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:04\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EKasallik belgilariga kayfiyatdagi oʻzgarish, real borliqni qabul qilishdagi, fikrlarni tartibga solish va jamlash qobiliyatidagi oʻzgarishlar kiradi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Ushbu o'zgarishlar odamlarning  ishlashlariga xalaqit berishi mumkin. Ruhiy kasallikdan aziyat chekadigan odamlar:\u003Cbr\u003Eishda mehnat qilish qobiliyatining past;\u003Cbr\u003Emuammolarni engish qobiliyati sust;\u003Cbr\u003Edo'stlari , qarindoshlari va tanishlari bilan aloqani yo'qotishlari mumkin.\u003Cbr\u003EDepressiya yoki xavotirlik bor yoki yo'qligi haqida shifokor bilan maslahatlashing.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Ushbu o'zgarishlar odamlarning &nbsp;ishlashlariga xalaqit berishi mumkin. Ruhiy kasallikdan aziyat chekadigan odamlar:\u003Cbr\u003E\nishda mehnat qilish qobiliyatining past;\u003Cbr\u003E\nmuammolarni engish qobiliyati sust;\u003Cbr\u003E\ndo'stlari , qarindoshlari va tanishlari bilan aloqani yo'qotishlari mumkin.\u003Cbr\u003E\nDepressiya yoki xavotirlik bor yoki yo'qligi haqida shifokor bilan maslahatlashing.\"\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 1841,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59411,
@@ -1046,10 +1131,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T12:06:51+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 12:06\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:03:57+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:03\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EJahon sogʻliqni saqlash tashkiloti taʼkidlaganidek, “Salomatlik faqat kasallikning yoʻqligi emas, balki toʻliq jismoniy, ruhiy va ijtimoiy farovonlik holatidir”. Ruhiy kasallik odamlarning his-tuygʻulari, fikrlari va xatti-harakatlariga taʼsir qiladi. Ruhiy kasallik odamning yoki oilasining hayotiga salbiy taʼsir koʻrsatishi mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003ERuhiy kasalligi bor odamlar bu haqda bilmasligi yoki ehtimol gapirishdan uyalishlari mumkin. Bu ularga yordam so'rash va davolanishni qiyinlashtiradi. Ruhiy salomatlik jismoniy salomatlikka ta'sir qiladi. Ruhiy tushkunlikni his qilgan kishi -kerakli tibbiy yordamdan foydalana olmasligi, Immun tizimi zaif bo'lgani sababli tez-tez  kasallanishi, kerakli dori-darmonlarni qabul qila olmasligi mumkin.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003ERuhiy kasalligi bor odamlar bu haqda bilmasligi yoki ehtimol gapirishdan uyalishlari mumkin. Bu ularga yordam so'rash va davolanishni qiyinlashtiradi. Ruhiy salomatlik jismoniy salomatlikka ta'sir qiladi. Ruhiy tushkunlikni his qilgan kishi -kerakli tibbiy yordamdan foydalana olmasligi, Immun tizimi zaif bo'lgani sababli tez-tez &nbsp;kasallanishi, kerakli dori-darmonlarni qabul qila olmasligi mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 5036,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59406,
@@ -1058,10 +1144,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T12:05:41+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 12:05\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:03:31+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:03\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EHar bir insonning uygʻongan vaqtidan boshlab “ogʻir” kunlari bor. Agar ogʻir kunlar bir necha kun davom etsa, oʻzingiz nafas rostlab olishga harakat qiling. Kichkintoyning betobligi, chaqalogʻingizning xatti-harakatlari bilan bogʻliq muammolar yoki boshqa vaqtinchalik qiyinchiliklar kayfiyatingizga taʼsir qilishi mumkin. Ogʻir kunda har bir boshlangan ishni tugatishga urinmang va oʻzingizga ortiqcha bosim oʻtkazmang. Biroz qoʻshimcha dam olish, chaqalogʻingizni quchoqlash yoki kichkintoyingiz bilan kitoblar mutoala qilish maqsadga muvofiqdir.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EXatto yaxshi do'stingiz yoki oila a'zolaringiz bilan telefon orqali bog'lanish sizning kayfiyatingizni ko'tarishi va vaziyatni yaxshilash bo'yicha ba'zi yaxshi fikrlarni berishi mumkin. Agar bunday xolat uzoq muddat  sizni bezovta qilsa va sizda ko'p kun va haftalar mobaynida shunday hislar bo'lsa, tibbiy mutaxassisingiz bilan maslaxatlashishingiz kerak, chunki sizda depressiya bo'lishi mumkin. Bu mutlaqo  sizning aybingiz emas; bu kasallik yoki ruhiy salomatlik muammosi. Depressiya qanchalik og'irligi va alomatlariga qarab, dori-darmonlar yoki boshqa yordamlar qiyin davrni qisqartirish va engillashtirishga yordam beradi.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EXatto yaxshi do'stingiz yoki oila a'zolaringiz bilan telefon orqali bog'lanish sizning kayfiyatingizni ko'tarishi va vaziyatni yaxshilash bo'yicha ba'zi yaxshi fikrlarni berishi mumkin. Agar bunday xolat uzoq muddat &nbsp;sizni bezovta qilsa va sizda ko'p kun va haftalar mobaynida shunday hislar bo'lsa, tibbiy mutaxassisingiz bilan maslaxatlashishingiz kerak, chunki sizda depressiya bo'lishi mumkin. Bu mutlaqo &nbsp;sizning aybingiz emas; bu kasallik yoki ruhiy salomatlik muammosi. Depressiya qanchalik og'irligi va alomatlariga qarab, dori-darmonlar yoki boshqa yordamlar qiyin davrni qisqartirish va engillashtirishga yordam beradi.\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 1881,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59401,
@@ -1070,10 +1157,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T12:04:14+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 12:04\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:03:00+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:03\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003ESiz yolgʻiz emassiz. Buni aytish mumkin emasdir, lekin hamma ota-onalar ham oʻz farzandiga boʻlgan muhabbatni his etavermaydi, bu har doim ham “tabiiy” ravishda sodir boʻlmaydi. Ota-ona vazifasini bajarish qiyin, shuning uchun farzandingizga koʻp mehr bersangiz-da, oʻzingizga kamdek tuyulishi mumkin. Lekin taslim boʻlmang.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EQuchoqlar va o'pichlar orqali(hatto bu \"soxta ko'rinsa ham), o'yinlar, qo'shiqlar, mutoala qilish, tabiatni o'rganish orqali bolangiz  \"yonida bo'lishni\" davom eting. Asta-sekin sizning munosabatlaringiz o'zgaradi. Esingizda bo'lsin, bolangizga yaxshi g'amxo'rlik qilish o'zingizga g'amxo'rlik qilishdan boshlanadi: sog'lom ovqat iste'mol qiling, faol hayot tarzini olib boring va sizni baxtli yoki xotirjam his qiladigan mashg'ulotlarga vaqt ajratishga harakat qiling. Ozgina cuch to'plab, nafas rostlab olishingiz uchun yaqinlaringizdan bolangizga ozgina qarab turishlarini so'rang.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EQuchoqlar va o'pichlar orqali(hatto bu \"soxta ko'rinsa ham), o'yinlar, qo'shiqlar, mutoala qilish, tabiatni o'rganish orqali bolangiz &nbsp;\"yonida bo'lishni\" davom eting. Asta-sekin sizning munosabatlaringiz o'zgaradi. Esingizda bo'lsin, bolangizga yaxshi g'amxo'rlik qilish o'zingizga g'amxo'rlik qilishdan boshlanadi: sog'lom ovqat iste'mol qiling, faol hayot tarzini olib boring va sizni baxtli yoki xotirjam his qiladigan mashg'ulotlarga vaqt ajratishga harakat qiling. Ozgina cuch to'plab, nafas rostlab olishingiz uchun yaqinlaringizdan bolangizga ozgina qarab turishlarini so'rang.\u003C/p\u003E",
             "chatbot_subcategory": 110206,
             "related_article": 5036,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59396,
@@ -1082,10 +1170,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T12:00:21+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 12:00\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-07-22T14:07:30+02:00\" class=\"datetime\"\u003EFri, 07/22/2022 - 14:07\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EFarzandingiz injiqlik qilayotganda oʻzingizni xotirjam tutish uchun baʼzi usullarni oʻrganib olish foydali boʻladi. Chuqur nafas olish, past ovozda gaplashish va baʼzan bir necha daqiqaga xonadan chiqish va tinchlanish – bularning barchasi xotirjam boʻlishingiz va bolangizga yordam berish uchun yaxshi usullardir.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EFarzandingizga g'azablanish, tishlash, tajovuskorlik qilish yoki erta yoshdagi boshqa muammolarda qanday yordam berish haqida ko'proq ma'lumot olish uchun maslahat bo'limiga murojaat qiling. Vaziyatni yengishning boshqa yana bir  usuli- do'stingiz bilan muhokama qilish va maslahat olish uchun shifokorga murojaat etish (ayniqsa, bolangizning xatti-harakati sizni juda bezovta qilsa).\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EFarzandingizga g'azablanish, tishlash, tajovuskorlik qilish yoki erta yoshdagi boshqa muammolarda qanday yordam berish haqida ko'proq ma'lumot olish uchun maslahat bo'limiga murojaat qiling. Vaziyatni yengishning boshqa yana bir &nbsp;usuli- do'stingiz bilan muhokama qilish va maslahat olish uchun shifokorga murojaat etish (ayniqsa, bolangizning xatti-harakati sizni juda bezovta qilsa).\u003C/p\u003E",
             "chatbot_subcategory": 110206,
             "related_article": 366,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59391,
@@ -1097,7 +1186,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EBiroq, hatto bu yoshda ham, chaqalog'ingiz vaqti-vaqti bilan do'stingiz yoki boshqa oila a'zosining qaramog'ida qoldirilishi mumkin, shunda siz yolg'iz vaqt o'tkazib, jismoniy va ma`naviy dam olishingiz mumkin: sayr qilish, uxlash yoki shunchaki tinch xonada bo`lish oraqali! Kichkintoyingiz va maktabgacha yoshdagi bolangiz ba'zida yolg'iz o'z-o'zidan dam olishni o'rganishi mumkin (albatta, bolangizni xavfli narsalar bilan qoldirmaslikka e`tibor qarating). Siz bolangizga shunday deyishingiz mumkin: “Men hozir charchadim va dam olishim kerak. Siz bu rangli qalamlardan dadangiz yoki mening rasmlarimizni chizishingiz mumkin.\"\u003C/p\u003E",
             "chatbot_subcategory": 110206,
             "related_article": 4506,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59386,
@@ -1106,10 +1196,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T11:57:10+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 11:57\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:02:11+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:02\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EFarzandingizning nogironligi borligini bilsangiz, tabiiyki, siz uning rivojlanishidan xavotirlanasiz. Boshqacha boʻlishi ham mumkin emas! Lekin esda saqlang, farzandingiz qobiliyatli, uning boshqa bolalarnikidan baʼzi jihatdan farq qiladigan oʻziga xos rivojlanish usuli bor. Ammo u sizning yordamingiz bilan rivojlanadi!\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Sizning shifokoringiz yoki  o'qituvchi (tarbiyachi) sizga kundalik mashg'ulotlar va o'yinlarda bolangizni qanday qo'llab-quvvatlash bo'yicha reja tuzishda yordam berishi mumkin. Siz bolangizning kuchli tomonlarini aniqlashga harakat qilishingiz mumkin (ehtimol, u tezda o'rganmaydi, lekin u qiyinchiliklarga duch kelganda ham harakat qiladi yoki siz unga kitob o'qib berishingiz yoqadi). Ushbu kuchli tomonlarini ko'ring, uni maqtang va ulardan foydalanishning ko'proq imkoniyatlarini yaratib bering! Farzandingizning rivojlanishi sust va kam aniqlangan sohalarida katta muvaffaqiyatlar ega bo'lish uchun siz Bebbo ilovasida tavsiya etilgan oddiy o‘yinlarni sinab ko‘rishingiz mumkin. Misol uchun, agar bolangiz qo'llarini ishlatishda muammolar bo'lsa,  yorqin narsalarni bir - biringizga  berib va qaytarib olish kabi o'yinlarni sinab ko'rishingiz mumkin.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Sizning shifokoringiz yoki &nbsp;o'qituvchi (tarbiyachi) sizga kundalik mashg'ulotlar va o'yinlarda bolangizni qanday qo'llab-quvvatlash bo'yicha reja tuzishda yordam berishi mumkin. Siz bolangizning kuchli tomonlarini aniqlashga harakat qilishingiz mumkin (ehtimol, u tezda o'rganmaydi, lekin u qiyinchiliklarga duch kelganda ham harakat qiladi yoki siz unga kitob o'qib berishingiz yoqadi). Ushbu kuchli tomonlarini ko'ring, uni maqtang va ulardan foydalanishning ko'proq imkoniyatlarini yaratib bering! Farzandingizning rivojlanishi sust va kam aniqlangan sohalarida katta muvaffaqiyatlar ega bo'lish uchun siz Bebbo ilovasida tavsiya etilgan oddiy o‘yinlarni sinab ko‘rishingiz mumkin. Misol uchun, agar bolangiz qo'llarini ishlatishda muammolar bo'lsa, &nbsp;yorqin narsalarni bir - biringizga &nbsp;berib va qaytarib olish kabi o'yinlarni sinab ko'rishingiz mumkin.\"\u003C/p\u003E",
             "chatbot_subcategory": 110146,
             "related_article": 3611,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59381,
@@ -1121,7 +1212,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003E\"Farzandingiz ulg'aygan sari, u boshqa bolalar bilan (ayniqsa, u sizning yagona farzandingiz bo'lsa)maktabgacha ta'lim tashkilotida yoki sizning mahallangizdagi tengdoshlari bilan o'ynash imkoniyatiga ega bo'lishini ta'minlash foydali bo'lishi mumkin. Siz yaqin orada yshaydigan yolg'iz ota-onalarni topishingiz va ular bilan do'stlashib, o'zingizning ota -onalik g'oyalaringizni muhokama qilish, shuningdek bolalarini parvarishi bo'yicha ba'zi vazifalarini bo'lishib olishingiz mumkin. Haqiqatan ham o'zingizga vaqt ajrating.\"\u003C/p\u003E",
             "chatbot_subcategory": 110206,
             "related_article": 1766,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59376,
@@ -1129,11 +1221,12 @@ export const FaqsData: any = {
             "question": "Agar farzandimning rivojlanishi “orqada qolayotgandek” tuyulsa, u boshqa bolalarga yetib oladimi?",
             "created_at": "\u003Ctime datetime=\"2022-05-03T11:54:51+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 11:54\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:01:19+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:01\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E\"Hamma bolalar har xil va koʻnikmalarni turli vaqtlarda oʻrganadi. Bolaning baʼzi sohalarda orqada, boshqalarida esa oldinda boʻlishi odatiy holdir. \u003Cbr\u003E Aksariyat hollarda, agar farzandingiz yurish, gapirish yoki oʻqishni boshqa bolalarga qaraganda kechroq boshlasa, tashvishlanishingizga hojat yoʻq. Farzandingiz qanday boʻlsa shundayligicha qabul qiling va uni qobiliyatlari uchun maqtang! Sizning har kungi muloqotingiz, birga oʻynashingiz va bolangizga boʻlgan muhabbatingiz uning rivojlanishiga va ortda qolgan sohasini yetkazib olishiga yordam beradi.\"\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Ammo, agar sizni tashvishga solayotgan katta farqlarni aniqlasangiz, shifokor yoki boshqa mutaxassis bilan maslahatlashing. Bebbo ilovasining \"\"Bola rivojlanishi\"\", \"\"Shifokorlarning maslahatlari\"\"  bo'limlarida  har bir yosh davrida diqqat-e'tibor talab qiladigan muammolar sanab o'tilgan. Rivojlanishning orqada qolishini erta aniqlanganda ularni tezda bartaraf etish mumkin.Bebbo  ilovasining \"\"O'yinlar\"\" bo'limida bolangizning rivojlanishini qanday rag'batlantirish haqida ko'plab maslahatlarni topish mumkin.\"\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E\"Hamma bolalar har xil va koʻnikmalarni turli vaqtlarda oʻrganadi. Bolaning baʼzi sohalarda orqada, boshqalarida esa oldinda boʻlishi odatiy holdir.&nbsp;\u003Cbr\u003E\n&nbsp;Aksariyat hollarda, agar farzandingiz yurish, gapirish yoki oʻqishni boshqa bolalarga qaraganda kechroq boshlasa, tashvishlanishingizga hojat yoʻq. Farzandingiz qanday boʻlsa shundayligicha qabul qiling va uni qobiliyatlari uchun maqtang! Sizning har kungi muloqotingiz, birga oʻynashingiz va bolangizga boʻlgan muhabbatingiz uning rivojlanishiga va ortda qolgan sohasini yetkazib olishiga yordam beradi.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Ammo, agar sizni tashvishga solayotgan katta farqlarni aniqlasangiz, shifokor yoki boshqa mutaxassis bilan maslahatlashing. Bebbo ilovasining \"\"Bola rivojlanishi\"\", \"\"Shifokorlarning maslahatlari\"\" &nbsp;bo'limlarida &nbsp;har bir yosh davrida diqqat-e'tibor talab qiladigan muammolar sanab o'tilgan. Rivojlanishning orqada qolishini erta aniqlanganda ularni tezda bartaraf etish mumkin.Bebbo &nbsp;ilovasining \"\"O'yinlar\"\" bo'limida bolangizning rivojlanishini qanday rag'batlantirish haqida ko'plab maslahatlarni topish mumkin.\"\u003C/p\u003E",
             "chatbot_subcategory": 110146,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59371,
@@ -1145,7 +1238,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EHar doim o'z sinfdoshlari yoki tengdoshlaridan \"oldinda\" bo'lib tuyuladigan bolalar bor - masalan, juda erta gapirish, o'qish, velosiped haydashni o'rganish va hokazo. Bu bolalar keyingi hayotda aqlliroq yoki o`ta rivojlangan bo'lishi shart emas - va ko'pincha bir sohada bir oz oldinda bo'lgan bola boshqa sohalarda boshqa bolalardan biroz orqada qoladi.\u003C/p\u003E",
             "chatbot_subcategory": 110146,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59366,
@@ -1157,7 +1251,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EBa'zan bolangizga uning xatti-harakatidan norozi ekanligingizni yoki xafa bo'lganingizni aytish foydali bo'ladi. lekin keyin tinchlanishga harakat qiling, xonadan chiqing va baqirish yoki shapatilash o'rniga tinchlaning. Farzandlaringizga o'zlarini qanday tutishlarini, nima bo'lganda ham ularni yaxshi ko'rishingiznini ayting. Charchaganingizda va zo'riqaningizda hissiyotlar to'planadi. O'zingizga g'amhorlik qilish o'zingizni xotirjam his qilishga va muammolarni yaxshiroq hal qilishga yordam beradi.\u003C/p\u003E",
             "chatbot_subcategory": 110206,
             "related_article": 1876,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59361,
@@ -1166,10 +1261,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T11:47:48+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 11:47\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T21:00:04+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 21:00\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EHar bir bola turli xil xususiyatga ega boʻlib, oʻz tezligida rivojlanadi. Yodda saqlang, farzandingizni boshqalardan koʻra siz yaxshiroq bilasiz! Har kuni yangi qiziqarli hodisalar sodir boʻladi. “Bebbo” ilovasi sizga bolaning rivojlanishi va oʻsishini kuzatishda yordam beradi. Unda siz bolaning boʻyi va vazni boʻyicha oʻrtacha koʻrsatkichlarni va odatda bolalar qaysi yoshda qanday koʻnikmalarga ega boʻlishini kuzatishingiz mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EBiroq, har bir bola o'ziga hos, shuning uchun o'sish va rivojlanish ushbu standartdan  chetga chiqishi mumkin. Masalan, bola odatda kattaroq yoshda rivojlanadigan harakatchan ko'nikmalarini ertaroq egallashi, biroq muloqot ko'nikmalari sust rivojlanishi  mumkin. Shunga qaramasdan, ushbu jadvallar sizga keyingi bosqich qandayligi va agar farzandingizning o'sishi va rivojlanishiga diqqat e'tibor qaratishingiz lozim bo'lsa, shifokorga murojaat qilishingiz zarurligi haqida ogohlantiradi.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EBiroq, har bir bola o'ziga hos, shuning uchun o'sish va rivojlanish ushbu standartdan &nbsp;chetga chiqishi mumkin. Masalan, bola odatda kattaroq yoshda rivojlanadigan harakatchan ko'nikmalarini ertaroq egallashi, biroq muloqot ko'nikmalari sust rivojlanishi &nbsp;mumkin. Shunga qaramasdan, ushbu jadvallar sizga keyingi bosqich qandayligi va agar farzandingizning o'sishi va rivojlanishiga diqqat e'tibor qaratishingiz lozim bo'lsa, shifokorga murojaat qilishingiz zarurligi haqida ogohlantiradi.\u003C/p\u003E",
             "chatbot_subcategory": 110146,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59356,
@@ -1178,10 +1274,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T11:45:39+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 11:45\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-07-22T13:55:31+02:00\" class=\"datetime\"\u003EFri, 07/22/2022 - 13:55\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EBaʼzida zoʻravonlik kichik harakatlar bilan boshlanadi, lekin vaqt oʻtishi bilan u tez-tez kuzatiladi va jiddiylashib boradi. Agar bolalar oilada jismoniy, hissiy yoki boshqa turdagi zoʻravonlikka duch kelsa, bu ularning rivojlanishiga jiddiy taʼsir koʻrsatishi mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EO'zingizni va yaqinlaringizni himoya qilish uchun yashash joyingizda qanday tashkilotlar yordam berishini bilib oling va agar siz yoki boshqalar xavf ostida bo'lsalaring huquqni himoya qilish organlariga murojaat eting. Bunday tashkilotlar orasiga \"\"ishonch telefonlari\"\", shafqatsiz munosabatda bo'lganlarga yordam beradigan ijtimoiy hizmat sohasi, \u003Cbr\u003Eshsuningdek tibbiyot hodimlari  bo'lishi mumkin. Ular sizga himoya xizmatlari bilan qanday bog'lanish mumkinligini  to'g'risida axborot berishadi. 102 - Ichki ishlar organlari,  103-Tez tibbiy yordam, 1050-qutqarish hizmati. 112-shoshilinch hizmat.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EO'zingizni va yaqinlaringizni himoya qilish uchun yashash joyingizda qanday tashkilotlar yordam berishini bilib oling va agar siz yoki boshqalar xavf ostida bo'lsalaring huquqni himoya qilish organlariga murojaat eting. Bunday tashkilotlar orasiga \"\"ishonch telefonlari\"\", shafqatsiz munosabatda bo'lganlarga yordam beradigan ijtimoiy hizmat sohasi,&nbsp;\u003Cbr\u003E\nshsuningdek tibbiyot hodimlari &nbsp;bo'lishi mumkin. Ular sizga himoya xizmatlari bilan qanday bog'lanish mumkinligini &nbsp;to'g'risida axborot berishadi. 102 - Ichki ishlar organlari, &nbsp;103-Tez tibbiy yordam, 1050-qutqarish hizmati. 112-shoshilinch hizmat.\u003C/p\u003E",
             "chatbot_subcategory": 110201,
             "related_article": 59281,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59351,
@@ -1190,10 +1287,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T11:44:25+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 11:44\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T20:59:41+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 20:59\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EOta-ona uchun bolaning nogironligini qabul qilish va uni parvarishlash oson emas. Farzandingizning sogʻligʻi toʻgʻrisidagi muammolar va unga qanday yordam bera olishingiz mumkinligi haqida gapirishga va savol berishga uyalmang. Nogironligi boʻlishiga qaramay, farzandingiz boshqa bolalar singari rivojlanishda muvaffaqiyat qozonishi va hayotingizga koʻp xursandchiliklar olib kelishi mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EBebbo ilovasining maslahatlar bo'limida nogironlik nima ekanligini  tushunishga yordam beradigan ko'plab manbalar mavjud. \"O'yinlar\" bo'limida siz har kungi muloqot va o'yin orqali bolangizning rivojlanishini qanday yordam berish mumkinligi haqida ko'plab maslahatlarni topasiz. Sizning shifokoringiz ham sizni qo'llab-quvvatlashi va ko'plab savollaringizga javob berishi mumkin. Nogiron bolasi bo'lgan  boshqa ota-onalar bilan muloqot qilish, muammolarni muhokama qilish va tajriba almashish tashvishlarni kamaytirishga yordam beradi va qanday qo'shimcha manbalardan foydalanish mumkinligini ko'rsatib beradi.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EBebbo ilovasining maslahatlar bo'limida nogironlik nima ekanligini &nbsp;tushunishga yordam beradigan ko'plab manbalar mavjud. \"O'yinlar\" bo'limida siz har kungi muloqot va o'yin orqali bolangizning rivojlanishini qanday yordam berish mumkinligi haqida ko'plab maslahatlarni topasiz. Sizning shifokoringiz ham sizni qo'llab-quvvatlashi va ko'plab savollaringizga javob berishi mumkin. Nogiron bolasi bo'lgan &nbsp;boshqa ota-onalar bilan muloqot qilish, muammolarni muhokama qilish va tajriba almashish tashvishlarni kamaytirishga yordam beradi va qanday qo'shimcha manbalardan foydalanish mumkinligini ko'rsatib beradi.\u003C/p\u003E",
             "chatbot_subcategory": 110201,
             "related_article": 3611,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59346,
@@ -1202,10 +1300,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T11:36:40+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 11:36\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-07-22T13:53:27+02:00\" class=\"datetime\"\u003EFri, 07/22/2022 - 13:53\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EHa, yordam va umid hamisha bor. Agar xayolingizga shunday fikrlar kelsa, sizni qoʻllab-quvvatlaydigan odamga murojaat qiling. Bu oila aʼzosi, yaqin doʻst yoki tibbiyot xodimi boʻlishi mumkin. Hayotingizda roʻy bergan ruhiy tushkunlik yoki kuchli hayajonga berilish tufayli bu vaqtda oʻzingizni umidsiz his qilishingiz mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EAgar siz yoki oilangiz a'zolaridan kimdir bunday his-tuyg'ularni his etsa, yordam borligiga ishonch hosil qiling. Ruhiy jihatdan sog'lom bo'lish siz, farzandlaringiz va oilangiz uchun muhimdir. Agar siz o'zingizni yomon his qilsangiz, bu sizning ota-onalik vazifasini bajarishingizga salbiy ta'sir qiladi. Tinch turmang - yordam so'rang!\u003C/p\u003E\u003Cp\u003E103 - tez yordam ishonch raqami.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EAgar siz yoki oilangiz a'zolaridan kimdir bunday his-tuyg'ularni his etsa, yordam borligiga ishonch hosil qiling. Ruhiy jihatdan sog'lom bo'lish siz, farzandlaringiz va oilangiz uchun muhimdir. Agar siz o'zingizni yomon his qilsangiz, bu sizning ota-onalik vazifasini bajarishingizga salbiy ta'sir qiladi. Tinch turmang - yordam so'rang!\u003C/p\u003E\n\n\u003Cp\u003E103 - tez yordam ishonch raqami.\u003C/p\u003E",
             "chatbot_subcategory": 110201,
             "related_article": 1801,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59341,
@@ -1214,10 +1313,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T11:34:48+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 11:34\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T20:59:16+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 20:59\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EOʻzingizdan soʻrab koʻring: hissiyotlaringizni boshqarish bilan bogʻliq holat oʻta muammoli emasmi? Yaxshi uxlolmayapsizmi? Boshqa biror narsa toʻgʻrisida oʻylashning iloji boʻlmayaptimi? Doim ruhiy bosim ostida va xavotirdamisiz?\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003ERuhiy zarbani boshdan kechirish kabi bunday holatlar o'sizni yaxshi his qilishga jiddiy ta'sir etishini ko'rsatadi. Shunga qaramay, muammo ruhiy zarbali vaziyatlarda emas, balki ularni  qanday bartaraf etishda.Mutaxassisga murojaat eting, ularda sizga yordam berish uchun barcha mos usullar mavjud.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003ERuhiy zarbani boshdan kechirish kabi bunday holatlar o'sizni yaxshi his qilishga jiddiy ta'sir etishini ko'rsatadi. Shunga qaramay, muammo ruhiy zarbali vaziyatlarda emas, balki ularni &nbsp;qanday bartaraf etishda.Mutaxassisga murojaat eting, ularda sizga yordam berish uchun barcha mos usullar mavjud.\u003C/p\u003E",
             "chatbot_subcategory": 110201,
             "related_article": 1801,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59336,
@@ -1225,11 +1325,12 @@ export const FaqsData: any = {
             "question": "Depressiya nima? U bilan qanday kurashish mumkin?",
             "created_at": "\u003Ctime datetime=\"2022-05-03T11:33:32+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 11:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T20:58:48+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 20:58\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E\"Depressiya – ruhiy salomatlik bilan bogʻliq keng tarqalgan muammo. Odatda depressiya qaygʻu, umidsizlik va quvvatsizlik his-tuygʻulari orqali namoyon boʻladi. \u003Cbr\u003E Odam uxlashga qiynaladi va doim tashvishda yuradi. Depressiya shunchaki muvaffaqiyatsiz kun yoki kunlar emas. Bunday holat haftalab, hatto undan ham koʻp davom etishi mumkin.\"\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E\"Depressiya – ruhiy salomatlik bilan bogʻliq keng tarqalgan muammo. Odatda depressiya qaygʻu, umidsizlik va quvvatsizlik his-tuygʻulari orqali namoyon boʻladi.&nbsp;\u003Cbr\u003E\n&nbsp;Odam uxlashga qiynaladi va doim tashvishda yuradi. Depressiya shunchaki muvaffaqiyatsiz kun yoki kunlar emas. Bunday holat haftalab, hatto undan ham koʻp davom etishi mumkin.\"\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EDepressiyani bartaraf etishning eng yaxshi ususli - shifokorga murojaat qilish. U bevosita yordam yordam berishi yoki sizni mutaxassisga yuborishi mumkin. Yordam beriladi - faqat murojaat qiling!\u003C/p\u003E",
             "chatbot_subcategory": 110201,
             "related_article": 1841,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59331,
@@ -1241,7 +1342,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EMisol uchun, agar siz ikki yoshli bolangizning tili rivojlanishidan xavotirda bo'lsangiz, shifokoringiz bilan bu haqda gaplashish va ba'zi fikrlarni olish uchun uchrashuv tashkil qilishingiz mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110201,
             "related_article": 4506,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59326,
@@ -1250,10 +1352,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T11:31:09+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 11:31\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T20:57:03+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 20:57\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EAksariyat yosh ota-onalar qaygʻu, tushkunlik va yengil depressiya (ruhiy siqilish)ni boshdan kechiradi. Bu odatiy gormonal oʻzgarishlar, tugʻuruqdagi ruhiy zarbalar, uyqu yetishmasligi, ota / ona boʻlishdan (yoki oilaga yana bir bola qoʻshilishidan) tashvishlanish kabi omillar bilan bogʻliq.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Agar ruhiy zarba farzand tug'ilishi bilan bog'liq bo'lsa, boshqa omillarning qo'shilishi bunday holatni og'irlashtiradi. Agar depressiya (turg'unlik) uzoq davom etsa va ijobiy o'zgarish kuzatilmasa  bunday og'ir davrni yengish uchun  siz mutahassisga murojaat qiling yoki oila a'zolaringizdan kimdir bu vazifani bajarishini iltimos qiling.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Agar ruhiy zarba farzand tug'ilishi bilan bog'liq bo'lsa, boshqa omillarning qo'shilishi bunday holatni og'irlashtiradi. Agar depressiya (turg'unlik) uzoq davom etsa va ijobiy o'zgarish kuzatilmasa &nbsp;bunday og'ir davrni yengish uchun &nbsp;siz mutahassisga murojaat qiling yoki oila a'zolaringizdan kimdir bu vazifani bajarishini iltimos qiling.\"\u003C/p\u003E",
             "chatbot_subcategory": 110201,
             "related_article": 5101,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59321,
@@ -1262,10 +1365,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T11:29:49+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 11:29\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T20:56:35+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 20:56\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003ECOVID-19 tufayli karantinda qolish kerak boʻlgan ogʻir davrlar yuzaga keldi. Bunday yoqimsiz paytlarni qiziqarliroq oʻtkazish uchun usul oʻylab toping. Masalan, uy yumushlarini bajarayotganda telefoningizda yoqtirgan musiqangizni tinglang. Agar kuch sarflanadigan jismoniy ishlaringiz boʻlsa, oʻtirish va dam olishga imkon beradigan boshqa vazifalar bilan navbatma-navbat bajarishga harakat qiling.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EFarzandlaringizga kelsak, uzoq vaqt televizor tomosha qilish tavsiya etilmadi. Lekin Siz bolangiz uchun bajarishi kerak bo`lgan vazifalarni shunday taqsimlangki, uning uchun televizor ko`rish \"yutuq yoki sovga\" bo`lishi kerak.  Bebbo-ning O'yinlar va maslahatlar bo'limlarida sizga g'oyalar berish uchun ko'plab manbalar mavjud.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EFarzandlaringizga kelsak, uzoq vaqt televizor tomosha qilish tavsiya etilmadi. Lekin Siz bolangiz uchun bajarishi kerak bo`lgan vazifalarni shunday taqsimlangki, uning uchun televizor ko`rish \"yutuq yoki sovga\" bo`lishi kerak. &nbsp;Bebbo-ning O'yinlar va maslahatlar bo'limlarida sizga g'oyalar berish uchun ko'plab manbalar mavjud.\u003C/p\u003E",
             "chatbot_subcategory": 110196,
             "related_article": 2101,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59316,
@@ -1274,10 +1378,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T11:28:09+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 11:28\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T20:56:11+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 20:56\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EFarzandingiz ilgari maktabgacha taʼlim tashkilotiga borgan boʻlsa, tarbiyachi sizga boshqa ota-onalar bilan munosabat oʻrnatishga yordam berishi mumkin, shunda siz telefonda boshqa ota-onalar bilan gaplashishingiz yoki biror joyga birga borishingiz oson boʻladi. Shuningdek, boshqa ota-onalarni oʻyin maydonchasida uchratishingiz va kontakt maʼlumotlarini soʻrashingiz mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003Etengdosh bolalarning ota-onalari odatda umumiy tajribalarni baham ko'rishdan xursand bo`lishadi. Boshqa ota-onalar ham xuddi shunday tashvish yoki qiyinchiliklarga duch kelishlarini bilishsa, ko'pincha o'zlarini hotirjam his qilamiz. Hatto qisqa telefon qo'ng'iroqlari yoki ijtimoiy tarmoq suhbatlari ham o'zingizni kimningdir ko`magidaligingizni his qilishingizga yordam beradi. Shuningdek, yaqin atrofdagi  masjid, jamoat markazlari yoki boshqa tashkilotda oilalarni bir-biri bilan bog'lashga kerakli tavsiyalar beradigan idoralar amaliy yordam berishi mumkin.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003Etengdosh bolalarning ota-onalari odatda umumiy tajribalarni baham ko'rishdan xursand bo`lishadi. Boshqa ota-onalar ham xuddi shunday tashvish yoki qiyinchiliklarga duch kelishlarini bilishsa, ko'pincha o'zlarini hotirjam his qilamiz. Hatto qisqa telefon qo'ng'iroqlari yoki ijtimoiy tarmoq suhbatlari ham o'zingizni kimningdir ko`magidaligingizni his qilishingizga yordam beradi. Shuningdek, yaqin atrofdagi &nbsp;masjid, jamoat markazlari yoki boshqa tashkilotda oilalarni bir-biri bilan bog'lashga kerakli tavsiyalar beradigan idoralar amaliy yordam berishi mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110196,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59311,
@@ -1286,10 +1391,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T11:27:15+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 11:27\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T20:55:41+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 20:55\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003ETelefonda boʻlsa ham sizga kim yordam bera olishi haqida oʻylang. Oʻzingiznikiga oʻxshash holatda boʻlgan boshqa ota-onalarga murojaat qilib koʻring. Balki, umumiy muammolarni muhakama qilib, yashirin yechimlarni toparsiz. Bundan tashqari, tushkunlikka tushganingizda odatda qanday mashgʻulotlar kayfiyatni koʻtarishga yordam berishini eslang.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Siz tabiat qo'ynida vaqt o'tkazsangiz, oilangiz uchun ovqat tayyorlasangiz yoki o'zingizga yoqadigan musiqani eshitib hirgoyi qilsangiz, ehtimol o'zingizni yaxshi his qilasiz. Agar sizning ahvolingiz umuman yaxshilanmasa va shu sababli  boshqalar bilan muloqotda bo'lishni istamasangiz (ayniqsa farzandingiz bilan), his-tuyg'ularingizni do'stlaringiz, qarindoshlaringiz yoki mutahassis  bilan muhakama qiling: ular qanday yordam berishni o'ylab ko'rishadi.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Siz tabiat qo'ynida vaqt o'tkazsangiz, oilangiz uchun ovqat tayyorlasangiz yoki o'zingizga yoqadigan musiqani eshitib hirgoyi qilsangiz, ehtimol o'zingizni yaxshi his qilasiz. Agar sizning ahvolingiz umuman yaxshilanmasa va shu sababli &nbsp;boshqalar bilan muloqotda bo'lishni istamasangiz (ayniqsa farzandingiz bilan), his-tuyg'ularingizni do'stlaringiz, qarindoshlaringiz yoki mutahassis &nbsp;bilan muhakama qiling: ular qanday yordam berishni o'ylab ko'rishadi.\"\u003C/p\u003E",
             "chatbot_subcategory": 110196,
             "related_article": 1886,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59306,
@@ -1298,10 +1404,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T11:25:31+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 11:25\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T20:55:10+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 20:55\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EFarzandingiz ulgʻayayotganda qoʻshnilar bilan muloqotda boʻlish siz uchun ham, farzandingiz ham foydali. Vaqt oʻtishi bilan qaysi qoʻshnilar bilan doʻstona munosabatda boʻlish mumkinligi aniq boʻladi. Baʼzilarining bolalari farzandingiz bilan tengdosh boʻladi, qoʻshnilar bogʻga borib suhbatlashishlaring, bolalar esa birga oʻynashlari mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Agar Covid-19 pandemiya sababli  siz uchrasha olmasangiz,  siz va qo'shnilaringiz ba'zida qandaydir shirinliklarni ulashishlaring mumkin. Bunday aloqalarni boshida o'rnatish qiyin bo'lsa ham, keyinchalik umr bo'yi davom etishi mumkin.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Agar Covid-19 pandemiya sababli &nbsp;siz uchrasha olmasangiz, &nbsp;siz va qo'shnilaringiz ba'zida qandaydir shirinliklarni ulashishlaring mumkin. Bunday aloqalarni boshida o'rnatish qiyin bo'lsa ham, keyinchalik umr bo'yi davom etishi mumkin.\"\u003C/p\u003E",
             "chatbot_subcategory": 110196,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59301,
@@ -1310,10 +1417,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T11:23:49+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 11:23\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T20:54:37+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 20:54\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EAksariyat onalar koʻkrak suti bilan boqish davrida xohlagan oziq-ovqatini isteʼmol qilsa boʻladi. Ular odatdagi ovqatlanish qoidalariga rioya qilishi mumkin. Qizigʻi shundaki, onasi yegan mahsulotlarning taʼmini chaqaloqlar sut orqali his qiladi, bu ularni 6 oylik boʻlganida oddiy ovqatlarni isteʼmol qilishga tayyorlaydi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003ESiz va chaqalog'ingiz sog'lom bo'lishilaringiz uchun ko'krak suti bilan boqish davrida tanangizga har kuni ko'proq kaloriya kerak bo'ladi. Ko'p ovqat iste'mol qilish o'rniga , balki ko'proq to'yimli ovqat, jumladan kalsiy moddasiga boy mahsulotlarni jumladan, sut, pishloq, yashil sabzavotlar va yong'oqlarni (ovqatlanish an'analariga qarab) iste'mol qiling. Bu davrda , ehtimol, siz kuchli chanqoqlikni his qilasiz va chaqalog'ingizni emizayotganingizda sizda  suv, sharbat yoki sut ichish odat yusiga kirishi mumkin.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003ESiz va chaqalog'ingiz sog'lom bo'lishilaringiz uchun ko'krak suti bilan boqish davrida tanangizga har kuni ko'proq kaloriya kerak bo'ladi. Ko'p ovqat iste'mol qilish o'rniga , balki ko'proq to'yimli ovqat, jumladan kalsiy moddasiga boy mahsulotlarni jumladan, sut, pishloq, yashil sabzavotlar va yong'oqlarni (ovqatlanish an'analariga qarab) iste'mol qiling. Bu davrda , ehtimol, siz kuchli chanqoqlikni his qilasiz va chaqalog'ingizni emizayotganingizda sizda &nbsp;suv, sharbat yoki sut ichish odat yusiga kirishi mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110196,
             "related_article": 1836,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59296,
@@ -1325,7 +1433,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EBu vaqtda o'zingiz bir soatga bo'lsa ham yotishga harakat qiling. Agar imkoni bo'lsa, tungi mas'uliyatning bir qismini turmush o'rtog'ingiz yoki oilangizning boshqa a'zolari bilan bo'lishib oling. Agar siz emizayotgan bo'lsangiz, boshqa kimdir taglikni almashtirishi, bezovtalanayotgan chaqaloqni tinchlantirishi yoki siz biroz dam olishingiz uchun boshqa vazifalarni bajarishi mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110196,
             "related_article": 1821,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59291,
@@ -1337,7 +1446,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EEhtimol, farzandlaringiz siz bilan raqsga tushishadi va hamma o'zlarini yaxshi his qilishlariga yordam beradi. Bundan tashqari, iloji bo'lsa, mahallangizda sayr qilishni o'ylab ko'ring. Farzandingiz bilan sayr vaqtida ko'rgan narsalaringiz haqida gaplashib, mashinalarni hisoblab, atrof olam haqida suhbat qurib \"o'yin va o'rganish\" mashg'ulotlarini amalga oshirishingiz mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110196,
             "related_article": 1811,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59286,
@@ -1346,10 +1456,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T11:16:19+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 11:16\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T20:52:49+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 20:52\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EIkki yoshga toʻlmagan bolalarga (videochatdan tashqari) ekran oldida vaqt oʻtkazish tavsiya etilmaydi. Ikki yoshdan oshgan bolalar koʻpi bilan bir soat ekran oldida boʻlishi mumkin, lekin ota-onasi uning nima koʻrayotganini nazorat qilib turishi kerak. Ilk yoshdagi bolalar harakatli oʻyin, koʻchadagi oʻyinlar, kitob oʻqish, ijodiy oʻyin, oila va doʻstlar bilan muloqot qilish kabi hayotiy tajribalardan yaxshi oʻrganadi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003ESiz  kichkintoyingizda, ekran ortidagi vaqtini o`tkazish bilan bog`liq to`gri odatlarini ilk yoshidanoq shakllantirishingiz mumkin. Tushlik paytida telefoningizni chetga qo'ying va bolangiz bilan o'ynaganingizda yoki uni ovqatlantirganda uni tekshirmaslikka odatlaning. Farzandlaringiz ekranda qanday kontent ko`rayotganidan doimiy ravishda xabardor bo`ling, uni qabul qilinishi mumkin bo`lmagan kontentdan himoya qiling.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003ESiz &nbsp;kichkintoyingizda, ekran ortidagi vaqtini o`tkazish bilan bog`liq to`gri odatlarini ilk yoshidanoq shakllantirishingiz mumkin. Tushlik paytida telefoningizni chetga qo'ying va bolangiz bilan o'ynaganingizda yoki uni ovqatlantirganda uni tekshirmaslikka odatlaning. Farzandlaringiz ekranda qanday kontent ko`rayotganidan doimiy ravishda xabardor bo`ling, uni qabul qilinishi mumkin bo`lmagan kontentdan himoya qiling.\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 2026,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60011,
@@ -1361,7 +1472,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EFarzandingizni bolalar bogʻchasiga olib borish yoki olib ketish uchun borganingizda tarbiyachilar ishlar qanday ketayotgani haqida qisqacha gapirishga vaqt topadilarmi? Oʻzlashtirish haqida bilish mumkin boʻlgan jurnallar bormi? Farzandingizning xatti-harakati yoki oʻrganishi haqida savollaringiz yoki muammolaringiz boʻlsa, nima qilish kerakligini tarbiyachidan soʻrang.\u003C/p\u003E",
             "chatbot_subcategory": 110111,
             "related_article": 1921,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60006,
@@ -1369,11 +1481,12 @@ export const FaqsData: any = {
             "question": "Bolalar bogʻchasi yaxshiligini qanday bilsam boʻladi?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T15:30:13+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:30\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-05-01T15:31:15+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:31\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EQuyidagi bir nechta holatlarga eʼtibor bering:\u003Cbr\u003E1. Tarbiyachilar bolalar bilan suhbatlashadilar hamda doʻstona va ragʻbatlantiruvchi yondashuvdan foydalanadilar.\u003Cbr\u003E2. Bolalar koʻp vaqtlarini faqat stol atrofida oʻqish yoki yozishni oʻrganishga emas, balki oʻynashga va atrofdagi haqiqiy voqealarni oʻrganishga sarflaydilar.\u003Cbr\u003E3. Bolalar kichik guruhlarda vaqt oʻtkazadilar, taʼlim har doim ham katta guruhlarda olib borilmaydi.\u003Cbr\u003E4. Bolalarning qoʻl ostida foydalanish, almashish va oʻynash uchun yetarli darajada oʻyinchoqlar va ijodiy materiallar mavjud.\u003Cbr\u003E \u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E5. Xonalar va tasharidagi ochiq oʻyin maydonchalari toza hamda bolalar uchun xavfsiz koʻrinadi.\u003Cbr\u003E6. Tarbiyachilar bolalarning xavfsizligini taʼminlash uchun ularni kuzatib boradilar. Birgalikda oʻynash va oʻrganishni ragʻbatlantiradilar.\u003Cbr\u003EMukammal bolalar bogʻchasining oʻzi yoʻq, lekin endi siz bolalar bogʻchasi yetarli darajada yaxshiligini tushunishga yordam beradigan kamida bir nechta holatlarni bilasiz.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EQuyidagi bir nechta holatlarga eʼtibor bering:\u003Cbr\u003E\n1. Tarbiyachilar bolalar bilan suhbatlashadilar hamda doʻstona va ragʻbatlantiruvchi yondashuvdan foydalanadilar.\u003Cbr\u003E\n2. Bolalar koʻp vaqtlarini faqat stol atrofida oʻqish yoki yozishni oʻrganishga emas, balki oʻynashga va atrofdagi haqiqiy voqealarni oʻrganishga sarflaydilar.\u003Cbr\u003E\n3. Bolalar kichik guruhlarda vaqt oʻtkazadilar, taʼlim har doim ham katta guruhlarda olib borilmaydi.\u003Cbr\u003E\n4. Bolalarning qoʻl ostida foydalanish, almashish va oʻynash uchun yetarli darajada oʻyinchoqlar va ijodiy materiallar mavjud.\u003Cbr\u003E\n&nbsp;\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E5. Xonalar va tasharidagi ochiq oʻyin maydonchalari toza hamda bolalar uchun xavfsiz koʻrinadi.\u003Cbr\u003E\n6. Tarbiyachilar bolalarning xavfsizligini taʼminlash uchun ularni kuzatib boradilar. Birgalikda oʻynash va oʻrganishni ragʻbatlantiradilar.\u003Cbr\u003E\nMukammal bolalar bogʻchasining oʻzi yoʻq, lekin endi siz bolalar bogʻchasi yetarli darajada yaxshiligini tushunishga yordam beradigan kamida bir nechta holatlarni bilasiz.\u003C/p\u003E",
             "chatbot_subcategory": 110111,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60016,
@@ -1385,7 +1498,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EBolalar yangi tillarni kattalarga qaraganda ancha oson oʻrganadilar! Yaxshi maktabgacha taʼlim muassasalari bolalar kun davomida birgalikda oʻynashlari va oʻrganishlarini ragʻbatlantiradilar. Oʻyin davomida bolangiz yangi tilda oddiy soʻz va iboralarni yodlab oladi. Farzandingizning tarbiyachisi bolangizga oʻzini ishonchli his qilishi va asta-sekin yangi tilni yaxshilashi uchun yordam beradigan boshqa yondashuvlarga ega boʻlishi mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110111,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60021,
@@ -1397,7 +1511,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EDastur salomatlik va oʻzini yaxshi his qilish, nutq, ijtimoiy va hissiy koʻnikmalar, fikrlash qobiliyatlari va boshqalarni rivojlantirish boʻyicha mashgʻulotlarni oʻz ichiga olishi kerak. U ijodkorlikni ragʻbatlantirishi va bolalarning birgalikdagi mashgʻulotlarini oʻz ichiga olishi lozim. Masalan, bolalar qushlarni tomosha qilishlari, ularni chizishlari, ular haqida hikoyalar tuzishlari, oʻzlarini qushlardek koʻrsatishlari va boshqalar bilan shugʻullanishi mumkin. Bunday turfa xil mashgʻulotlar bolalarning har tomonlama faol rivojlanishiga va erta taʼlim olishiga yordam beradi.\u003C/p\u003E",
             "chatbot_subcategory": 110111,
             "related_article": 1491,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60001,
@@ -1405,11 +1520,12 @@ export const FaqsData: any = {
             "question": "COVID-19 pandemiyasi tufayli haqiqiy bogʻchalar ishlamasa, uyda bolalar bogʻchasi tashkil qilish kerakmi?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T15:28:29+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:28\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-05-01T15:29:25+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:29\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EKoʻpgina ota-onalar pandemiya tufayli farzandlarining bogʻchasi yopilgan boʻlsa, nima qilish kerakligi haqida tashvishlanadilar.\u003Cbr\u003ESiz oʻqituvchi emassiz, shuningdek, maxsus maʼlumotga ham ega emassiz.\u003Cbr\u003EFarzandingizning mustaqil oʻynashi, uyda nimanidir oʻrganishi va faol boʻlishi uchun sharoit yaratsangiz, uning rivojlanishi va oʻrganishiga yordam bera olasiz.\u003Cbr\u003E \u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EBolalar bilan suhbatlashing, kitoblar va rasmlarni birgalikda tomosha qiling, ularga bajara oladigan uy ishlarini va boshqa vazifalarni topshiring. Bularning barchasi taʼlimdir, lekin “maktab” maʼnosida emas.\u003Cbr\u003EBebbo ilovasining “Oʻyinlar” boʻlimida uyda oʻynash va oʻrganishni tashkil qilish boʻyicha gʻoyalar va maslahatlarni topishingiz mumkin.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EKoʻpgina ota-onalar pandemiya tufayli farzandlarining bogʻchasi yopilgan boʻlsa, nima qilish kerakligi haqida tashvishlanadilar.\u003Cbr\u003E\nSiz oʻqituvchi emassiz, shuningdek, maxsus maʼlumotga ham ega emassiz.\u003Cbr\u003E\nFarzandingizning mustaqil oʻynashi, uyda nimanidir oʻrganishi va faol boʻlishi uchun sharoit yaratsangiz, uning rivojlanishi va oʻrganishiga yordam bera olasiz.\u003Cbr\u003E\n&nbsp;\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EBolalar bilan suhbatlashing, kitoblar va rasmlarni birgalikda tomosha qiling, ularga bajara oladigan uy ishlarini va boshqa vazifalarni topshiring. Bularning barchasi taʼlimdir, lekin “maktab” maʼnosida emas.\u003Cbr\u003E\nBebbo ilovasining “Oʻyinlar” boʻlimida uyda oʻynash va oʻrganishni tashkil qilish boʻyicha gʻoyalar va maslahatlarni topishingiz mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110111,
             "related_article": 861,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60076,
@@ -1421,7 +1537,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EAgar siz yoki tarbiyachi “yodlash” yordamida oʻqitish usulidan foydalansangiz, bolalarning oʻrganishlari samarasiz boʻladi va ularning oʻrganishga qiziqishlari soʻnishi mumkin. Farzandingiz qoʻgʻirchoqlar bilan oʻynab, ular bilan gaplashishi yoki ularga yolgʻondakam dori-darmon berishi mumkin, bu esa ularni tilni oʻrganishga, tasavvurini rivojlantirishga va boshqalarga gʻamxoʻrlik qilishga oʻrgatadi!\u003C/p\u003E",
             "chatbot_subcategory": 110116,
             "related_article": 6766,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60081,
@@ -1433,7 +1550,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EOʻyinning atigi 15 daqiqasi bolangiz koʻp narsalarni oʻrganishiga yordam beradi. Bu orqali siz u bilan yaqinroq munosabatda boʻlasiz. Bolalaringiz bilan oʻynaganingizda unga bor eʼtiboringizni qaratsangiz (boshqa fikrlarni bir chetga surib qoʻying, shuningdek, telefoningizni ham), keyin bolalar uzoq vaqt oʻzlari oʻynaydilar.\u003C/p\u003E",
             "chatbot_subcategory": 110116,
             "related_article": 1906,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59996,
@@ -1441,11 +1559,12 @@ export const FaqsData: any = {
             "question": "Bolalar bogʻchasi alohida ehtiyojli bolaga mos keladimi?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T15:26:43+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:26\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-05-01T15:27:43+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:27\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EAlohida ehtiyojli bolangizga bolalar bogʻchasiga yoki boshqa erta taʼlim muassasasiga borish, albatta, faqat foyda keltiradi.\u003Cbr\u003EAgar bola oʻz tengdoshlari orasida boʻlsa, ayniqsa, guruhlarda alohida ehtiyojga ega boʻlgan va unday ehtiyoji boʻlmagan bolalar boʻlsa, bu uning rivojlanishini yaxshi ragʻbatlantiradi. Aralash guruhda boʻlish barcha bolalar uchun foydalidir.\u003Cbr\u003E\u003Cbr\u003E \u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EFarzandingiz bolalar bogʻchasiga borishga qodir boʻlsa, bolalar bogʻchasi (ayniqsa, farzandingiz tarbiyachisi) va bolangizning rivojlanishini ragʻbatlantirish uchun eng yaxshi yechimlar boʻyicha maslahat beradigan pediatr oʻrtasida aloqa borligiga ishonch hosil qiling.\u003Cbr\u003ESiz, farzandingizning tarbiyachisi va pediatri birgalikda ajoyib jamoa boʻla olasiz!\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EAlohida ehtiyojli bolangizga bolalar bogʻchasiga yoki boshqa erta taʼlim muassasasiga borish, albatta, faqat foyda keltiradi.\u003Cbr\u003E\nAgar bola oʻz tengdoshlari orasida boʻlsa, ayniqsa, guruhlarda alohida ehtiyojga ega boʻlgan va unday ehtiyoji boʻlmagan bolalar boʻlsa, bu uning rivojlanishini yaxshi ragʻbatlantiradi. Aralash guruhda boʻlish barcha bolalar uchun foydalidir.\u003Cbr\u003E\n\u003Cbr\u003E\n&nbsp;\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EFarzandingiz bolalar bogʻchasiga borishga qodir boʻlsa, bolalar bogʻchasi (ayniqsa, farzandingiz tarbiyachisi) va bolangizning rivojlanishini ragʻbatlantirish uchun eng yaxshi yechimlar boʻyicha maslahat beradigan pediatr oʻrtasida aloqa borligiga ishonch hosil qiling.\u003Cbr\u003E\nSiz, farzandingizning tarbiyachisi va pediatri birgalikda ajoyib jamoa boʻla olasiz!\u003C/p\u003E",
             "chatbot_subcategory": 110111,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60086,
@@ -1457,7 +1576,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EBolalar qanday ekanidan qatʼi nazar, borligi uchun (ular qanday boʻlishi kerakligi uchun emas) va ularning uddalay olayotgan yutuqlari uchun qadrlang. Bu ularning ishonchini oshiradi va ular undan ham koʻproq oʻrganishga tayyor boʻladi. Bebbo ilovasining “Oʻyinlar” boʻlimida farzandingizni qiziqtirishi mumkin boʻlgan oddiy mashgʻulotlar boʻyicha koʻplab gʻoyalarni topasiz. U nimaga qiziqayotganini bilib oling va qiziqishlarini qoʻllab-quvvatlang!\u003C/p\u003E",
             "chatbot_subcategory": 110116,
             "related_article": 2226,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60091,
@@ -1469,7 +1589,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EOddiy oʻyinlar oʻrganishga (bilim olishga): jismoniy koʻnikmalardan foydalanishga, gapirishni oʻrganishga va muloqot koʻnikmalarini rivojlantirishga turtki berishi mumkin. Farzandingiz nimaga qiziqayotganini bilib oling va uni oʻyinga aylantirib, bu jarayonni qiziqarli qiling.\u003C/p\u003E",
             "chatbot_subcategory": 110116,
             "related_article": 291,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59991,
@@ -1477,11 +1598,12 @@ export const FaqsData: any = {
             "question": "Bolalar qaysi yoshda maktabgacha taʼlim muassasalariga borishga tayyor boʻladi?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T15:24:42+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:24\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-05-01T15:26:00+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:26\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EAksariyat bolalar maktabgacha taʼlim muassasalariga borishga 3 yoshda tayyor boʻladi. Farzandning bolalar bogʻchasiga borishga tayyorligini quyidagi belgilar bilan baholash mumkin: bola mustaqil ravishda biror narsa qilishni xohlaydi, kattalar va bolalar bilan muloqot qilishni yaxshi koʻradi.\u003Cbr\u003E \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EAksariyat bolalar maktabgacha taʼlim muassasalariga borishga 3 yoshda tayyor boʻladi. Farzandning bolalar bogʻchasiga borishga tayyorligini quyidagi belgilar bilan baholash mumkin: bola mustaqil ravishda biror narsa qilishni xohlaydi, kattalar va bolalar bilan muloqot qilishni yaxshi koʻradi.\u003Cbr\u003E\n&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EFarzandingiz yaqin qarindoshi boʻlmagan odamlar bilan (masalan, doʻstlaringiz bilan) yigʻlamasdan yoki muammolarsiz qolishi ham muhim ahamiyatga ega.\u003C/p\u003E",
             "chatbot_subcategory": 110111,
             "related_article": 6856,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60096,
@@ -1493,7 +1615,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EKeyinchalik siz ularga oʻz istaklarini soʻz bilan ifodalashni oʻrgatishingiz mumkin. Farzandlaringiz juda kichik ekanini unutmang. Ular oʻynashni va oʻrganishni davom ettirishlari uchun ularga oʻzini qanday tutish kerakligini aytishingiz kerak.\u003C/p\u003E",
             "chatbot_subcategory": 110116,
             "related_article": 2331,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60101,
@@ -1505,7 +1628,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EFarzandlaringiz doʻstlari bilan oʻynaganda boshqalar bilan qanday munosabatda boʻlishni va nizolarni hal qilishni oʻrganadilar. Bular oʻyinlarning baʼzilari xolos. Barcha oʻyinlar farzandlaringiz oʻqib-oʻrganishi va muvaffaqiyatli maktab taʼlimiga tayyorgarlik koʻrishi uchun yordam beradi.\u003C/p\u003E",
             "chatbot_subcategory": 110116,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59986,
@@ -1513,11 +1637,12 @@ export const FaqsData: any = {
             "question": "\"Farzandim bolalar bogʻchasida nimani oʻrganadi?\"",
             "created_at": "\u003Ctime datetime=\"2022-05-01T15:22:38+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:22\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-05-01T15:23:55+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:23\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EYaxshi bolalar bogʻchalarida koʻplab yoʻnalishlar boʻyicha rivojlanish va oʻrganish mashgʻulotlari, jumladan, jismoniy rivojlanish uchun ochiq havoda oʻyinlar tashkil qilinadi.\u003Cbr\u003ETarbiyachilar bolangizga ertaklar oʻqib beradi va u bilan gaplashadi. Bu esa nutqni, oʻqish va yozish koʻnikmalarini ragʻbatlantiradi.\u003Cbr\u003EBolalar bogʻchasida bola toʻgʻri ovqatlanishga odatlananadi. Farzandingiz tarbiyachilarning rahbarligi ostida boshqa bolalar bilan oʻzaro hamkorlik qilishni oʻrganadi.\u003Cbr\u003E \u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EFarzandingizning ijodini qoʻshiqlar, chizmalar va qoʻl sanʼatlari orqali rivojlantirish mumkin.\u003Cbr\u003EBolalar bogʻchasi farzandingizga kelajakdagi taʼlim uchun asos yaratadigan bilim va koʻnikmalarni beradi. Bolaning bogʻchaga qatnashi unumli boʻlishi uchun uy taʼlimida faol qatnashishda davom eting – bolalar bogʻchasiga borishga vaqt ajrating, tarbiyachi bilan suhbatlashing va bolang taʼlimida qay tarzda qatnashishingiz yaxshiroq ekani haqida soʻrang.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EYaxshi bolalar bogʻchalarida koʻplab yoʻnalishlar boʻyicha rivojlanish va oʻrganish mashgʻulotlari, jumladan, jismoniy rivojlanish uchun ochiq havoda oʻyinlar tashkil qilinadi.\u003Cbr\u003E\nTarbiyachilar bolangizga ertaklar oʻqib beradi va u bilan gaplashadi. Bu esa nutqni, oʻqish va yozish koʻnikmalarini ragʻbatlantiradi.\u003Cbr\u003E\nBolalar bogʻchasida bola toʻgʻri ovqatlanishga odatlananadi. Farzandingiz tarbiyachilarning rahbarligi ostida boshqa bolalar bilan oʻzaro hamkorlik qilishni oʻrganadi.\u003Cbr\u003E\n&nbsp;\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EFarzandingizning ijodini qoʻshiqlar, chizmalar va qoʻl sanʼatlari orqali rivojlantirish mumkin.\u003Cbr\u003E\nBolalar bogʻchasi farzandingizga kelajakdagi taʼlim uchun asos yaratadigan bilim va koʻnikmalarni beradi. Bolaning bogʻchaga qatnashi unumli boʻlishi uchun uy taʼlimida faol qatnashishda davom eting – bolalar bogʻchasiga borishga vaqt ajrating, tarbiyachi bilan suhbatlashing va bolang taʼlimida qay tarzda qatnashishingiz yaxshiroq ekani haqida soʻrang.\u003C/p\u003E",
             "chatbot_subcategory": 110111,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60106,
@@ -1529,7 +1654,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EFarzandingiz harakatlanishi kerak! Farzandlaringizni jismoniy qobiliyatlarini ochiq havoda, siz bilan yoki mustaqil ravishda rivojlantirishga undang. Ularni rasm chizish, kiyimlarni yigʻish, qoshiqlarni joylashtirish, boshqa kundalik va ijodiy mashgʻulotlarga jalb qiling. Bu ularning motorikasini rivojlantirishga yordam beradi (barmoqlar bilan ekranga teginish bilangina qoʻl harakatlari rivojlanib qolmaydi). Farzandingiz his qilishi, tegishi, oʻrganishi, qurishi va rolga kirib oʻynashi mumkin boʻlgan haqiqiy narsalarni bering! Oʻynasin, oʻrgansin!\u003C/p\u003E",
             "chatbot_subcategory": 110116,
             "related_article": 2046,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60111,
@@ -1537,11 +1663,12 @@ export const FaqsData: any = {
             "question": "Uyda oʻyinchoqlar kam boʻlsa, nima qilish kerak?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T15:20:37+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:20\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-05-01T15:21:35+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:21\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E \u003C/p\u003E\u003Cp\u003EBolalar oʻynashi uchun qimmatbaho oʻyinchoqlar boʻlishi shart emas. Ular oddiy narsa-buyumlar bilan oʻynashni yaxshi koʻradilar va siz bajargan harakatlarni takrorlashni yoqtiradilar. Farzandlaringizga oʻynash uchun oddiy narsalarni bering va ularning tasavvurini kuchaytiring. Oddiy karton qutisi samolyot, mashina, qayiq yoki raketaga aylanishi mumkin.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E&nbsp;\u003C/p\u003E\n\n\u003Cp\u003EBolalar oʻynashi uchun qimmatbaho oʻyinchoqlar boʻlishi shart emas. Ular oddiy narsa-buyumlar bilan oʻynashni yaxshi koʻradilar va siz bajargan harakatlarni takrorlashni yoqtiradilar. Farzandlaringizga oʻynash uchun oddiy narsalarni bering va ularning tasavvurini kuchaytiring. Oddiy karton qutisi samolyot, mashina, qayiq yoki raketaga aylanishi mumkin.\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EOddiy tayoqlarni koʻchada sanash yoki biror moslama qurish uchun ishlatish mumkin. Mehr va eʼtibor berishingiz bolaning rivojlanishi (jumladan, aqliy rivojlanishi) uchun har qanday pul yoki boylikdan koʻra foydalidir.\u003C/p\u003E",
             "chatbot_subcategory": 110116,
             "related_article": 1996,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59981,
@@ -1549,11 +1676,12 @@ export const FaqsData: any = {
             "question": "Nima uchun farzandim bolalar bogʻchasiga borishi kerak?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T15:20:31+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:20\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-05-01T15:21:35+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:21\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EFarzandingizning bolalar bogʻchasiga (maktabgacha taʼlim tashkilotiga) borishi uning rivojlanishiga yordam beradi va maktabga tayyorlaydi. Bolalar bogʻchasida ular sabr-toqatli boʻlishni va oʻz navbatini kutishni, kun tartibiga rioya qilishni va uni eslab qolishni, fikrlash va suhbatlashish orqali savollarga javob topishni oʻrganadilar.\u003Cbr\u003E\u003Cbr\u003E \u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EBolalar bogʻchasiga borish ijtimoiy-hissiy rivojlanishga yordam beradi – farzandingiz murosaga kelishni, hurmat koʻrsatishni va muammolarni hal qilishni oʻrganadi.\u003Cbr\u003EBu kelajakda uning oʻziga ishonchini oshirishiga yordam beradi, chunki u oʻzi mustaqil nimadir qilishni oʻrganadi.\u003Cbr\u003EBogʻcha oqali bolalar ota-onalarisiz yolgʻiz qolish va tengdoshlarining muhitidan zavqlanishni ham oʻrganadilar.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EFarzandingizning bolalar bogʻchasiga (maktabgacha taʼlim tashkilotiga) borishi uning rivojlanishiga yordam beradi va maktabga tayyorlaydi. Bolalar bogʻchasida ular sabr-toqatli boʻlishni va oʻz navbatini kutishni, kun tartibiga rioya qilishni va uni eslab qolishni, fikrlash va suhbatlashish orqali savollarga javob topishni oʻrganadilar.\u003Cbr\u003E\n\u003Cbr\u003E\n&nbsp;\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EBolalar bogʻchasiga borish ijtimoiy-hissiy rivojlanishga yordam beradi – farzandingiz murosaga kelishni, hurmat koʻrsatishni va muammolarni hal qilishni oʻrganadi.\u003Cbr\u003E\nBu kelajakda uning oʻziga ishonchini oshirishiga yordam beradi, chunki u oʻzi mustaqil nimadir qilishni oʻrganadi.\u003Cbr\u003E\nBogʻcha oqali bolalar ota-onalarisiz yolgʻiz qolish va tengdoshlarining muhitidan zavqlanishni ham oʻrganadilar.\u003C/p\u003E",
             "chatbot_subcategory": 110111,
             "related_article": 6731,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59971,
@@ -1561,11 +1689,12 @@ export const FaqsData: any = {
             "question": "Qanday qilib uyimni erta yoshda oʻrganish uchun qulay joyga aylantirish mumkin?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T15:18:33+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:18\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-05-01T15:19:41+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:19\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EUyingiz erta yoshda oʻrganish uchun juda qulay joy va uni maktabga aylantirishga hojat yoʻq.\u003Cbr\u003EFarzandingiz rasm chizishi, oʻyinchoqlar yoki uy-roʻzgʻor buyumlari bilan oʻynashi uchun xavfsiz va toza joy ajrating.\u003Cbr\u003EBu shunchaki xonaning burchagi boʻlishi ham mumkin. Asosiysi, bu aynan “uning joyi” boʻlishi kerak.\u003Cbr\u003E\u003Cbr\u003E \u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EIlk bolalik davridagi taʼlimda asosiy vazifani siz yoki unga gʻamxoʻrlik qiladigan boshqa oila aʼzosi bajaradi.\u003Cbr\u003EOʻrganish paytida farzandingizga nisbatan sabrli va mehrli boʻling.\u003Cbr\u003EQattiqqoʻllik, qichqiriq va qoʻpollik bolada yangi narsalarni oʻrganishdagi qoʻrquvni uygʻotishi mumkin.\u003Cbr\u003EXotirjamlikni saqlang, bolangiz endi oʻrganyapti – tartibsizlik, shovqin va xatolar oʻquv jarayonining ajralmas qismidir.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EUyingiz erta yoshda oʻrganish uchun juda qulay joy va uni maktabga aylantirishga hojat yoʻq.\u003Cbr\u003E\nFarzandingiz rasm chizishi, oʻyinchoqlar yoki uy-roʻzgʻor buyumlari bilan oʻynashi uchun xavfsiz va toza joy ajrating.\u003Cbr\u003E\nBu shunchaki xonaning burchagi boʻlishi ham mumkin. Asosiysi, bu aynan “uning joyi” boʻlishi kerak.\u003Cbr\u003E\n\u003Cbr\u003E\n&nbsp;\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EIlk bolalik davridagi taʼlimda asosiy vazifani siz yoki unga gʻamxoʻrlik qiladigan boshqa oila aʼzosi bajaradi.\u003Cbr\u003E\nOʻrganish paytida farzandingizga nisbatan sabrli va mehrli boʻling.\u003Cbr\u003E\nQattiqqoʻllik, qichqiriq va qoʻpollik bolada yangi narsalarni oʻrganishdagi qoʻrquvni uygʻotishi mumkin.\u003Cbr\u003E\nXotirjamlikni saqlang, bolangiz endi oʻrganyapti – tartibsizlik, shovqin va xatolar oʻquv jarayonining ajralmas qismidir.\u003C/p\u003E",
             "chatbot_subcategory": 110106,
             "related_article": 1491,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59966,
@@ -1573,11 +1702,12 @@ export const FaqsData: any = {
             "question": "Alohida ehtiyojli farzandim uyda oʻqish-oʻrganishiga yordam bera olamanmi?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T15:16:51+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:16\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-05-01T15:17:50+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:17\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EAlbatta! Farzandingiz bolalar bogʻchasiga borsa-da, u bilan uyda muntazam shugʻullanish juda muhim, bu uning rivojlanishiga hissa qoʻshadi.\u003Cbr\u003EPediatringiz yoki tarbiyachingiz bolangizning rivojlanish xususiyatlariga, ehtiyojlariga va qiziqishlarining turiga qarab muvaffaqiyatli taʼlim uchun tayyor takliflarni beradilar.\u003Cbr\u003E\u003Cbr\u003E \u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EMasalan, bolaning zaif qoʻllarini oʻyin oʻynash orqali kuchaytirish mumkin – oddiy kundalik buyumlarni oling, bolaga bering, soʻng bola ularni sizga qaytarsin.\u003Cbr\u003EAgar nutqi sekin rivojlanayotgan boʻlsa, farzandingiz bilan tez-tez gaplashib turing va uni tovushlardan foydalanishga muloyimlik bilan ragʻbatlantiring.\u003Cbr\u003EIstalgan vaqtda mashq qiling, lekin buni darsga aylantirmang, ishlar oraligʻida va kundalik mashgʻulotlaringiz davomida mashq qiling.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EAlbatta! Farzandingiz bolalar bogʻchasiga borsa-da, u bilan uyda muntazam shugʻullanish juda muhim, bu uning rivojlanishiga hissa qoʻshadi.\u003Cbr\u003E\nPediatringiz yoki tarbiyachingiz bolangizning rivojlanish xususiyatlariga, ehtiyojlariga va qiziqishlarining turiga qarab muvaffaqiyatli taʼlim uchun tayyor takliflarni beradilar.\u003Cbr\u003E\n\u003Cbr\u003E\n&nbsp;\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EMasalan, bolaning zaif qoʻllarini oʻyin oʻynash orqali kuchaytirish mumkin – oddiy kundalik buyumlarni oling, bolaga bering, soʻng bola ularni sizga qaytarsin.\u003Cbr\u003E\nAgar nutqi sekin rivojlanayotgan boʻlsa, farzandingiz bilan tez-tez gaplashib turing va uni tovushlardan foydalanishga muloyimlik bilan ragʻbatlantiring.\u003Cbr\u003E\nIstalgan vaqtda mashq qiling, lekin buni darsga aylantirmang, ishlar oraligʻida va kundalik mashgʻulotlaringiz davomida mashq qiling.\u003C/p\u003E",
             "chatbot_subcategory": 110106,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59961,
@@ -1585,11 +1715,12 @@ export const FaqsData: any = {
             "question": "Koʻchada oʻynash bolamning oʻrganishiga yordam beradimi?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T15:14:12+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:14\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-05-01T15:16:00+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:16\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EHa! Yosh bolalar sizning yordamingiz bilan ochiq havoda juda koʻp narsalarni oʻrganadilar. Ular oʻsimliklar va qushlarni tanib oladilar, jismoniy koʻnikmalarni (tepaga koʻtarilish, agʻanash, uloqtirish va tutib olishni) shakllantiradilar.\u003Cbr\u003EDoimiy ravishda ochiq havoda oʻynaydigan bolalar qiziquvchan boʻlib, oʻzlari uchun yangi mashgʻulotlarni oʻylab topishlari va uzoq vaqt davomida bir narsaga eʼtiborlarini qaratishlari mumkin.\u003Cbr\u003EKuniga kamida bir soat tashqarida oʻynang. Ochiq havodagi mashgʻulotlar kitob oʻqish yoki oʻyinchoqlar oʻynash kabi oddiy mashgʻulotlar boʻlishi ham mumkin.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EHa! Yosh bolalar sizning yordamingiz bilan ochiq havoda juda koʻp narsalarni oʻrganadilar. Ular oʻsimliklar va qushlarni tanib oladilar, jismoniy koʻnikmalarni (tepaga koʻtarilish, agʻanash, uloqtirish va tutib olishni) shakllantiradilar.\u003Cbr\u003E\nDoimiy ravishda ochiq havoda oʻynaydigan bolalar qiziquvchan boʻlib, oʻzlari uchun yangi mashgʻulotlarni oʻylab topishlari va uzoq vaqt davomida bir narsaga eʼtiborlarini qaratishlari mumkin.\u003Cbr\u003E\nKuniga kamida bir soat tashqarida oʻynang. Ochiq havodagi mashgʻulotlar kitob oʻqish yoki oʻyinchoqlar oʻynash kabi oddiy mashgʻulotlar boʻlishi ham mumkin.\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EKuniga kamida bir soat tashqarida oʻynang. Ochiq havodagi mashgʻulotlar kitob oʻqish yoki oʻyinchoqlar oʻynash kabi oddiy mashgʻulotlar boʻlishi ham mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110106,
             "related_article": 2101,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59956,
@@ -1597,11 +1728,12 @@ export const FaqsData: any = {
             "question": "Qanday kundalik mashgʻulotlar farzandimning oʻqib-oʻrganishiga yordam beradi?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T15:11:53+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:11\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-05-01T15:13:27+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:13\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EHar kuni u bilan suhbatlashing, qoʻshiq ayting, oʻynang va birgalikda oʻqing. Bolalar hatto eng oddiy ishlarni bajarganlarida ham koʻp narsalarni oʻrganadilar. Masalan, bola siz bilan oziq-ovqat sotib olayotganda juda koʻp yangi soʻzlarni – meva va sabzavotlar, siz odatda sotib oladigan turli xil mahsulotlarning nomlarini eslab qoladi.\u003Cbr\u003EBu jarayonda siz meva va sabzavotlarning rangi va shakli, baliq va goʻsht qanday koʻrinishda boʻlishini, makaron va yormalarni qayerdan olishni aytib oʻtishingiz mumkin.\u003Cbr\u003E\u003Cbr\u003E \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EHar kuni u bilan suhbatlashing, qoʻshiq ayting, oʻynang va birgalikda oʻqing. Bolalar hatto eng oddiy ishlarni bajarganlarida ham koʻp narsalarni oʻrganadilar. Masalan, bola siz bilan oziq-ovqat sotib olayotganda juda koʻp yangi soʻzlarni – meva va sabzavotlar, siz odatda sotib oladigan turli xil mahsulotlarning nomlarini eslab qoladi.\u003Cbr\u003E\nBu jarayonda siz meva va sabzavotlarning rangi va shakli, baliq va goʻsht qanday koʻrinishda boʻlishini, makaron va yormalarni qayerdan olishni aytib oʻtishingiz mumkin.\u003Cbr\u003E\n\u003Cbr\u003E\n&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EFarzandingizning yoshi va qiziqishlariga qarab atrofdagi yangi maʼlumotlarni oʻrganishiga yordam beradigan mashgʻulotlarni oʻylab toping (barglarni yigʻing va ularni rangi boʻyicha ajrating, ajoyib shakldagi toshlarni qidiring, oʻrdaklarni sanang), topishmoqlar topish oʻynang (top-chi, men qaysi hayvonni oʻylayapman?) yoki raqamlarni oʻrganing (stolga qoʻyishdan oldin qoshiqlarni sanang) va hokazo!\u003C/p\u003E",
             "chatbot_subcategory": 110106,
             "related_article": 1996,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59951,
@@ -1609,11 +1741,12 @@ export const FaqsData: any = {
             "question": "Erta va maktabgacha yoshdagi bolalarga qanday oʻyinchoqlar mos keladi?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T15:09:56+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:09\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-05-01T15:11:00+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:11\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EBu yoshda bolalar bemalol yuradilar va ularning qoʻl harakatlari yetarlicha rivojlangan boʻladi. Ularga faollikka boʻlgan ehtiyojlarini qondira oladigan oʻyinlar (masalan, pedalli moslamalar, toʻplar, halqalar), mayda harakatlarni rivojlantiruvchi oʻyinchoqlar (masalan, kubiklar, rangli boshqotirmalar), kiyinish va yolgʻondakam oʻyinlar uchun ishlatilishi mumkin boʻlgan oʻyinchoqlar (kiyimlar, qoʻgʻirchoqlar) yoqadi. Ular, ayniqsa, boʻyoqlar, plastilin, rangli qalamlar, boʻr bilan qilinadigan, bir soʻz bilan aytganda, ijodkorlik va hunarmandchilik mashgʻulotlarini va, albatta, rasmli kitoblarni yaxshi koʻradilar.\u003Cbr\u003E\u003Cbr\u003E \u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EBolalar qogʻozga qalam yoki mumli qalam bilan chizganda keyinchalik harflarga aylanadigan chizmalarni yaratadilar. Yuqorida sanalganlar bir nechta misol xolos. Yodda tuting: yaxshi oʻyinchoq degani qimmat oʻyinchoq degani emas.\u003Cbr\u003EAgar farzandlaringiz oʻz oʻyinchoqlaridan zeriksa, siz oʻyinchoqlarni boshqa bolalar bilan bir muddat almashtirishingiz mumkin (ularning ota-onalari ruxsati bilan, albatta).\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EBu yoshda bolalar bemalol yuradilar va ularning qoʻl harakatlari yetarlicha rivojlangan boʻladi. Ularga faollikka boʻlgan ehtiyojlarini qondira oladigan oʻyinlar (masalan, pedalli moslamalar, toʻplar, halqalar), mayda harakatlarni rivojlantiruvchi oʻyinchoqlar (masalan, kubiklar, rangli boshqotirmalar), kiyinish va yolgʻondakam oʻyinlar uchun ishlatilishi mumkin boʻlgan oʻyinchoqlar (kiyimlar, qoʻgʻirchoqlar) yoqadi. Ular, ayniqsa, boʻyoqlar, plastilin, rangli qalamlar, boʻr bilan qilinadigan, bir soʻz bilan aytganda, ijodkorlik va hunarmandchilik mashgʻulotlarini va, albatta, rasmli kitoblarni yaxshi koʻradilar.\u003Cbr\u003E\n\u003Cbr\u003E\n&nbsp;\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EBolalar qogʻozga qalam yoki mumli qalam bilan chizganda keyinchalik harflarga aylanadigan chizmalarni yaratadilar. Yuqorida sanalganlar bir nechta misol xolos. Yodda tuting: yaxshi oʻyinchoq degani qimmat oʻyinchoq degani emas.\u003Cbr\u003E\nAgar farzandlaringiz oʻz oʻyinchoqlaridan zeriksa, siz oʻyinchoqlarni boshqa bolalar bilan bir muddat almashtirishingiz mumkin (ularning ota-onalari ruxsati bilan, albatta).\u003C/p\u003E",
             "chatbot_subcategory": 110106,
             "related_article": 4491,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59946,
@@ -1621,11 +1754,12 @@ export const FaqsData: any = {
             "question": "Farzandim uchun qanday oʻyinchoqlar muhim?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T15:07:23+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:07\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-05-01T15:09:12+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:09\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EFarzandingiz uchun eng muhim oʻyinchoq nima deb oʻylaysiz? Bu – siz! Ayniqsa, hayotining birinchi oylarida sizning yuzingizga qarash, ovozingizni eshitish, tanangizning iliqligini his qilish va siz bilan birga atrofdagi dunyoni oʻrganish farzandingiz uchun juda qiziqdir.\u003Cbr\u003E\u003Cbr\u003E \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EFarzandingiz uchun eng muhim oʻyinchoq nima deb oʻylaysiz? Bu – siz! Ayniqsa, hayotining birinchi oylarida sizning yuzingizga qarash, ovozingizni eshitish, tanangizning iliqligini his qilish va siz bilan birga atrofdagi dunyoni oʻrganish farzandingiz uchun juda qiziqdir.\u003Cbr\u003E\n\u003Cbr\u003E\n&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EFarzandingiz katta boʻlgach, doʻkondan sotib olgan oʻyinchoqlaringiz boʻlmasa, xavfsiz uy-roʻzgʻor buyumlari bilan oʻynang. Faqat ularni yutib yubormasligiga yoki tiqilib qolmasligiga ishonch hosil qiling. 1 yoshgacha boʻlgan bolalarga ogʻziga solsa, ushlasa va tashlab yuborsa boʻladigan (oʻyinchoqlarni yuvish mumkinligiga ishonch hosil qiling), shuningdek, oldiga solib itarsa yoki orqasidan tortib yursa boʻladigan yorqin rangli va xilma-xil materialdan tayyorlangan oʻyinchoqlar yoqadi.\u003C/p\u003E",
             "chatbot_subcategory": 110106,
             "related_article": 1991,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59941,
@@ -1633,11 +1767,12 @@ export const FaqsData: any = {
             "question": "Farzandim qachon oʻrganishni boshlaydi?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T15:04:44+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:04\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-05-01T15:06:20+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:06\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EBolaning miyasi tez rivojlanishi tugʻilishidan oldin boshlanadi. Homiladorlik davridan to 5 yoshgacha boʻlgan davr bolangiz miyasining eng faol rivojlanishi davri hisoblanadi. Tugʻilgandan boshlab bolangiz har kuni oʻrganadi. \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EBolaning miyasi tez rivojlanishi tugʻilishidan oldin boshlanadi. Homiladorlik davridan to 5 yoshgacha boʻlgan davr bolangiz miyasining eng faol rivojlanishi davri hisoblanadi. Tugʻilgandan boshlab bolangiz har kuni oʻrganadi.&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003ESizning mehringiz va chaqalogʻingizning “ishoralari”ga javob berish qobiliyatingiz uning miyasini rivojlantirishga yordam beradi. Bolalar oʻyinlar orqali oʻrganadilar, shuning uchun Bebbo ilovasining “Oʻyinlar” boʻlimida kerakli maslahatlar va gʻoyalarni topasiz. Ular oʻynash orqali oʻrgatishning har qanday imkoniyatdan foydalanishga koʻmaklashadi.\u003C/p\u003E",
             "chatbot_subcategory": 110106,
             "related_article": 2001,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59936,
@@ -1645,11 +1780,12 @@ export const FaqsData: any = {
             "question": "Uyda kitoblar yetarli boʻlmasa, nima qilishim kerak?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T15:02:49+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:02\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-05-01T15:03:54+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:03\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EAgar kitob sotib olishga imkoniyatingiz boʻlmasa, ularni kutubxonadan olishingiz mumkin. Yoki doʻstlaringiz, qoʻshnilaringiz sizga ulgʻayib qolgan bolalariga kerak boʻlmagan kitoblarini berishlari mumkin. Oʻzingiz oddiy kitoblar yasashga harakat qiling. Oʻzingizning ertagingizni oʻylab toping va unga rasmlar chizing, gazeta yoki jurnallardan rasmlarni kesib oling va ular asosida hikoya yarating. \u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EFarzandingiz 4 yoshga toʻlganda u siz bilan birga rasm chizishi va shu asosda hikoyalar yaratishi, siz esa hikoyani kitobga yozishingiz mumkin.\u003Cbr\u003EBunday “kitob” bolalarning sevimli kitobiga aylanishi mumkin. Bolalar bir xil kitobni qayta-qayta oʻqishni yoqtiradilar, shuning uchun sizga koʻp kitob kerak boʻlmaydi.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EAgar kitob sotib olishga imkoniyatingiz boʻlmasa, ularni kutubxonadan olishingiz mumkin. Yoki doʻstlaringiz, qoʻshnilaringiz sizga ulgʻayib qolgan bolalariga kerak boʻlmagan kitoblarini berishlari mumkin. Oʻzingiz oddiy kitoblar yasashga harakat qiling. Oʻzingizning ertagingizni oʻylab toping va unga rasmlar chizing, gazeta yoki jurnallardan rasmlarni kesib oling va ular asosida hikoya yarating.&nbsp;\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EFarzandingiz 4 yoshga toʻlganda u siz bilan birga rasm chizishi va shu asosda hikoyalar yaratishi, siz esa hikoyani kitobga yozishingiz mumkin.\u003Cbr\u003E\nBunday “kitob” bolalarning sevimli kitobiga aylanishi mumkin. Bolalar bir xil kitobni qayta-qayta oʻqishni yoqtiradilar, shuning uchun sizga koʻp kitob kerak boʻlmaydi.\u003C/p\u003E",
             "chatbot_subcategory": 110101,
             "related_article": 2011,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59931,
@@ -1661,7 +1797,8 @@ export const FaqsData: any = {
             "answer_part_2": "",
             "chatbot_subcategory": 110101,
             "related_article": 6756,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59926,
@@ -1669,11 +1806,12 @@ export const FaqsData: any = {
             "question": "Farzandlarim nogironligi sababli gapira olmasa, meʼyorida rivojlana oladimi?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T14:58:17+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 14:58\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-05-01T15:00:28+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:00\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EHa, farzandingiz sizning va tibbiyot sohasidagi mutaxassislarning yordami bilan meʼyorida rivojlana oladi. Baʼzi bolalar gapirishni sekin oʻrganadilar, lekin agar maʼlum uslub asosida va muntazam ravishda mashq qilsangiz, mutaxassislardan yordam soʻrasangiz, ular muvaffaqiyatga erishadilar. Boshqa bolalar, masalan, kar yoki rivojlanishida shunga oʻxshash nuqsoni boʻlgan bolalar hech qachon gapira olmaydilar. Ammo ular turli usullar bilan muloqot qilishlari mumkin. \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EHa, farzandingiz sizning va tibbiyot sohasidagi mutaxassislarning yordami bilan meʼyorida rivojlana oladi. Baʼzi bolalar gapirishni sekin oʻrganadilar, lekin agar maʼlum uslub asosida va muntazam ravishda mashq qilsangiz, mutaxassislardan yordam soʻrasangiz, ular muvaffaqiyatga erishadilar. Boshqa bolalar, masalan, kar yoki rivojlanishida shunga oʻxshash nuqsoni boʻlgan bolalar hech qachon gapira olmaydilar. Ammo ular turli usullar bilan muloqot qilishlari mumkin.&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EFarzandingiz imo-ishora tilini oʻrganishi mumkin, siz unga odamlar bilan muloqot qilish uchun raqamli qurilmalar yoki jihozlardan qanday foydalanishni oʻrgatishingiz mumkin, bu uning boshqa qobiliyatlarini rivojlantirishga yordam beradi. Tabassum qiling, muloyimlik bilan silang va rasmlardan foydalaning, bu oʻzaro aloqa oʻrnatishning yana bir usuli boʻladi.\u003C/p\u003E",
             "chatbot_subcategory": 110101,
             "related_article": 446,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59921,
@@ -1685,7 +1823,8 @@ export const FaqsData: any = {
             "answer_part_2": "",
             "chatbot_subcategory": 110101,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59916,
@@ -1693,11 +1832,12 @@ export const FaqsData: any = {
             "question": "Farzandim oʻqishni oʻrganishiga qanday yordam berishim mumkin?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T12:37:37+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:37\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-05-01T12:39:51+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:39\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EOta-onalar uchun bu, albatta, juda muhim. Biroq bolangizga atay oʻrgatish kerak emas, chunki u keyinchalik maktabda oʻqishni oʻrganadi. Uyda bajariladigan deyarli barcha harakatlar bola keyinchalik oʻqishni yaxshi oʻrganishiga yordam beradi. \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EOta-onalar uchun bu, albatta, juda muhim. Biroq bolangizga atay oʻrgatish kerak emas, chunki u keyinchalik maktabda oʻqishni oʻrganadi. Uyda bajariladigan deyarli barcha harakatlar bola keyinchalik oʻqishni yaxshi oʻrganishiga yordam beradi.&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EAgar siz bolalar bilan oddiy narsalar haqida gaplashsangiz yoki ularga kitob oʻqib bersangiz, ular oʻqish uchun kerak boʻlgan soʻz boyligini shakllantiradilar. Agar bolalar bilan gaplashayotganda jismlarni koʻrsatsangiz, ular soʻz va koʻrgan jismlari oʻrtasidagi bogʻliqlikni tushunadilar. Biroq eng muhimi – bolangizda oʻqishga, soʻzlarga, tovushlarga, kitoblarga va hikoyalarga qiziqish uygʻotishdir.\u003C/p\u003E",
             "chatbot_subcategory": 110101,
             "related_article": 81,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59911,
@@ -1705,11 +1845,12 @@ export const FaqsData: any = {
             "question": "Bola soʻzlarni notoʻgʻri qoʻllasa, nima qilish kerak?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T12:35:33+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:35\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-05-01T12:36:53+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:36\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EBolalar gapira boshlaganlarida, ular har bir tovushni darhol talaffuz qila olmaydi. Masalan, “jirafa” oʻrniga “iyafa” deyishlari mumkin. Bu oddiy holat, bolaga notoʻgʻri gapirayotganini aytmang, bu uning gapirishni oʻrganishga boʻlgan ishonchini soʻndirishi mumkin. Lekin boladan keyin notoʻgʻri soʻzlarni siz takrorlamang.\u003Cbr\u003E \u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EOta-onaning vazifasi – bolalarga qanday toʻgʻri bajarish kerakligini aytish. Shundagina ular soʻz va grammatikani toʻgʻri eslab qolishlari mumkin boʻladi. Soʻzning toʻgʻri talaffuzini bir necha marta takrorlash ancha foydalidir. Masalan, bunday deng: “Qanday yoqimli jirafa! Jirafani qutiga solib qoʻy, keyinroq yana jirafani qutidan olamiz”.\u003C/p\u003E\u003Cp\u003E \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EBolalar gapira boshlaganlarida, ular har bir tovushni darhol talaffuz qila olmaydi. Masalan, “jirafa” oʻrniga “iyafa” deyishlari mumkin. Bu oddiy holat, bolaga notoʻgʻri gapirayotganini aytmang, bu uning gapirishni oʻrganishga boʻlgan ishonchini soʻndirishi mumkin. Lekin boladan keyin notoʻgʻri soʻzlarni siz takrorlamang.\u003Cbr\u003E\n&nbsp;\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EOta-onaning vazifasi – bolalarga qanday toʻgʻri bajarish kerakligini aytish. Shundagina ular soʻz va grammatikani toʻgʻri eslab qolishlari mumkin boʻladi. Soʻzning toʻgʻri talaffuzini bir necha marta takrorlash ancha foydalidir. Masalan, bunday deng: “Qanday yoqimli jirafa! Jirafani qutiga solib qoʻy, keyinroq yana jirafani qutidan olamiz”.\u003C/p\u003E\n\n\u003Cp\u003E&nbsp;\u003C/p\u003E",
             "chatbot_subcategory": 110101,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59906,
@@ -1717,11 +1858,12 @@ export const FaqsData: any = {
             "question": "Farzandim bilan qanday gaplashishim kerak?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T12:33:36+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-05-01T12:34:42+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:34\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EBaʼzilarning fikricha, bolalarni toʻgʻri gapirishga oʻrgatish kerak. Aslida esa koʻpchilik kattalar kichkintoylar bilan gaplashganda odatda sekinroq gapirishadi, xuddi qoʻshiq aytayotgandek gapirishga, gapirish ohangini baland yoki past qilishga, soddaroq soʻzlardan foydalanishga intiladi. \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EBaʼzilarning fikricha, bolalarni toʻgʻri gapirishga oʻrgatish kerak. Aslida esa koʻpchilik kattalar kichkintoylar bilan gaplashganda odatda sekinroq gapirishadi, xuddi qoʻshiq aytayotgandek gapirishga, gapirish ohangini baland yoki past qilishga, soddaroq soʻzlardan foydalanishga intiladi.&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EKichkintoylar bu oddiy muloqot uslubidan zavqlanadi. Bu ularning eʼtiborini nutqning keyingi rivojlanishi uchun muhim boʻlgan soʻzlar va tovushlarga qaratadi!\u003C/p\u003E",
             "chatbot_subcategory": 110101,
             "related_article": 336,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59901,
@@ -1729,11 +1871,12 @@ export const FaqsData: any = {
             "question": "Agar bolalar biror narsani tushunish uchun juda yosh boʻlsa, ular bilan nima haqida gaplashish kerak?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T12:30:34+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:30\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-05-01T12:32:28+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:32\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EBaʼzi ota-onalarga chaqalogʻi bilan gaplashish gʻalati tuyuladi. Ammo bolalar bilan muloqot ularning har tomonlama rivojlanishiga yordam berishini unutmang. Agar hozircha u sizga javob bermasa, xavotirlanmang. Kichkintoyning tagligini almashtirganingizda, ovqatlantirganingizda, yuvintirayotganingizda, qoʻlingizga olganingizda – umuman, har qanday vaziyatda – goʻyo bolangiz sizni tushungandek har bir qilayotgan harakatingizni gapirib bering. \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EBaʼzi ota-onalarga chaqalogʻi bilan gaplashish gʻalati tuyuladi. Ammo bolalar bilan muloqot ularning har tomonlama rivojlanishiga yordam berishini unutmang. Agar hozircha u sizga javob bermasa, xavotirlanmang. Kichkintoyning tagligini almashtirganingizda, ovqatlantirganingizda, yuvintirayotganingizda, qoʻlingizga olganingizda – umuman, har qanday vaziyatda – goʻyo bolangiz sizni tushungandek har bir qilayotgan harakatingizni gapirib bering.&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003ESoʻzlaringiz uning miyasida toʻplanaib boradi. “Endi maykani kiyaylik! Qara, qanday chiroyli koʻk mayka. Yoqyaptimi? Koʻryapsanmi? Yumshoq ekanmi?”. Bunday oddiy suhbatlar chaqaloq yangi narsalarni oʻrganishiga yordam beradi.\u003C/p\u003E",
             "chatbot_subcategory": 110101,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59896,
@@ -1741,11 +1884,12 @@ export const FaqsData: any = {
             "question": "Farzandim bilan gaplashishni qachon boshlashim kerak?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T12:27:31+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:27\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-05-01T12:29:23+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:29\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EFarzandingiz tugʻilishi bilanoq boshlang! Aslida chaqalogʻingiz sizni hatto tugʻilishdan oldin, homiladorlik vaqtida ham eshitishi, keyinchalik esa ovozingizni tanishi mumkin. Ovozingiz chaqalogʻingizni tinchlantiradi va yangi tugʻilgan chaqaloq aynan ovozingizga talpinadi. \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EFarzandingiz tugʻilishi bilanoq boshlang! Aslida chaqalogʻingiz sizni hatto tugʻilishdan oldin, homiladorlik vaqtida ham eshitishi, keyinchalik esa ovozingizni tanishi mumkin. Ovozingiz chaqalogʻingizni tinchlantiradi va yangi tugʻilgan chaqaloq aynan ovozingizga talpinadi.&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EYangi tugʻilgan chaqalogʻingizga qoʻshiq ayting! Ovozingiz jarangdor boʻlishi u uchun muhim emas. Farzandingiz bu qoʻshiqlarni yaxshi koʻrib qoladi va katta boʻlganda ularni eslaydi.\u003C/p\u003E",
             "chatbot_subcategory": 110101,
             "related_article": 2071,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59891,
@@ -1753,11 +1897,12 @@ export const FaqsData: any = {
             "question": "Zoʻravonlikka uchragan bola uning asoratidan qutulib keta oladimi?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T12:24:16+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:24\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-05-01T12:26:05+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:26\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E \u003C/p\u003E\u003Cp\u003EZoʻravonlik bilan bogʻliq jarohatlar, ayniqsa, bolalarning rivojlanishiga, shu jumladan, miyasining rivojlanishiga taʼsir qiladi. Biroq mehribon kattalar yosh bolalarda qiyinchiliklarni yengish qobiliyatini rivojlantirishga yordam berishlari mimkun. Sizning yordamingiz tufayli bolalar vaqt oʻtishi bilan erta yoshda boshdan kechirgan hodisalarning asoratidan qutulib, tiklanib oladilar.\u003Cbr\u003E \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E&nbsp;\u003C/p\u003E\n\n\u003Cp\u003EZoʻravonlik bilan bogʻliq jarohatlar, ayniqsa, bolalarning rivojlanishiga, shu jumladan, miyasining rivojlanishiga taʼsir qiladi. Biroq mehribon kattalar yosh bolalarda qiyinchiliklarni yengish qobiliyatini rivojlantirishga yordam berishlari mimkun. Sizning yordamingiz tufayli bolalar vaqt oʻtishi bilan erta yoshda boshdan kechirgan hodisalarning asoratidan qutulib, tiklanib oladilar.\u003Cbr\u003E\n&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EUlar oʻzlarini xavfsiz sezishlari va sizga yana ishonch hosil qilishlari uchun yordamingiz muhim. Oldin qoʻpol muomala salbiy taʼsir koʻrsatgan jabhalarda bolalar qayta shakllangan ishonch hissi kuchi bilan oʻqib-oʻrganadilar va rivojlanadilar.\u003C/p\u003E",
             "chatbot_subcategory": 110096,
             "related_article": 4981,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59886,
@@ -1769,7 +1914,8 @@ export const FaqsData: any = {
             "answer_part_2": "",
             "chatbot_subcategory": 110096,
             "related_article": 716,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59881,
@@ -1777,11 +1923,12 @@ export const FaqsData: any = {
             "question": "Agar mablagʻim boʻlmasa, bolani qanday rivojlantirish mumkin?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T12:19:25+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:19\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-05-01T12:20:47+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:20\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EFarzandingizning rivojlanishiga yordam berishni boshlash uchun pul sarflashingiz shart emas. Unga katta mablagʻ talab qilmaydigan koʻp foydali amaliyotni koʻrsatishingiz mumkin. \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EFarzandingizning rivojlanishiga yordam berishni boshlash uchun pul sarflashingiz shart emas. Unga katta mablagʻ talab qilmaydigan koʻp foydali amaliyotni koʻrsatishingiz mumkin.&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EMasalan, ovqat pishirayotganingizda, uy yumushlarini bajarayotganingizda yoki uy tozalayotganingizda bolangiz bilan gaplashish uchun sizga pul kerak emas. Siz bolangizga har daqiqada nimadir oʻrgata olasiz!\u003C/p\u003E",
             "chatbot_subcategory": 110096,
             "related_article": 4846,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59871,
@@ -1789,23 +1936,25 @@ export const FaqsData: any = {
             "question": "Bolamda stress boʻlsa, nima qilishim kerak?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T12:16:30+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:16\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-05-01T12:18:32+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:18\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E \u003C/p\u003E\u003Cp\u003EFarzandingizga nima kerakligini qanchalik tez aniqlasangiz, undagi kuchli ruhiy zoʻriqishning oldini olishingiz mumkin (tinchlantiring, unga eʼtibor qarating, ovqatlantiring, tagligini almashtiring, uxlatishga harakat qiling).\u003Cbr\u003EFarzandlaringiz sizga ehtiyoj sezganida yonida boʻling, chunki kichkina bolalar kuchli ruhiy zoʻriqishni mustaqil ravishda qanday yengishni bilmaydilar. Bolaga yordam bering, har qanday tuygʻuni his qilish meʼyor ekanini tushuntiring, ammo har qanday xulq-atvor meʼyor boʻla olmaydi. \u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EMisol uchun, gʻazablanish odatiy holdir, lekin hech kimni xafa qilmaslik va kaltaklamaslik kerak. Agar salbiy his-tuygʻular bostirilgan boʻlsa (biz bolaga “yigʻlama” desak), ular toʻplanib boradi va keyinchalik qandaydir tarzda chiqish yoʻlini topadi (masalan, bola oʻzini yomon tutadi, hatto urishadi).\u003Cbr\u003ESizning yordamingiz bilan bolalar asta-sekin bunday vaziyatlardan mustaqil va salbiy oqibatlarsiz chiqish yoʻlini topadilar. Masalan, ular oʻzlarini tinchlantirishni oʻrganadilar yoki xafa boʻlsalar, kim bilandir gaplashishni xohlaydilar.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E&nbsp;\u003C/p\u003E\n\n\u003Cp\u003EFarzandingizga nima kerakligini qanchalik tez aniqlasangiz, undagi kuchli ruhiy zoʻriqishning oldini olishingiz mumkin (tinchlantiring, unga eʼtibor qarating, ovqatlantiring, tagligini almashtiring, uxlatishga harakat qiling).\u003Cbr\u003E\nFarzandlaringiz sizga ehtiyoj sezganida yonida boʻling, chunki kichkina bolalar kuchli ruhiy zoʻriqishni mustaqil ravishda qanday yengishni bilmaydilar. Bolaga yordam bering, har qanday tuygʻuni his qilish meʼyor ekanini tushuntiring, ammo har qanday xulq-atvor meʼyor boʻla olmaydi.&nbsp;\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EMisol uchun, gʻazablanish odatiy holdir, lekin hech kimni xafa qilmaslik va kaltaklamaslik kerak. Agar salbiy his-tuygʻular bostirilgan boʻlsa (biz bolaga “yigʻlama” desak), ular toʻplanib boradi va keyinchalik qandaydir tarzda chiqish yoʻlini topadi (masalan, bola oʻzini yomon tutadi, hatto urishadi).\u003Cbr\u003E\nSizning yordamingiz bilan bolalar asta-sekin bunday vaziyatlardan mustaqil va salbiy oqibatlarsiz chiqish yoʻlini topadilar. Masalan, ular oʻzlarini tinchlantirishni oʻrganadilar yoki xafa boʻlsalar, kim bilandir gaplashishni xohlaydilar.\u003C/p\u003E",
             "chatbot_subcategory": 110096,
             "related_article": 331,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59876,
             "type": "FAQ",
-            "question": "What can I do to help my child to become smarter? ",
+            "question": "Farzandim aqlliroq bo‘lishiga yordam berish uchun nima qila olaman?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T12:10:09+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:10\u003C/time\u003E\n",
-            "updated_at": "\u003Ctime datetime=\"2022-05-01T12:14:34+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:14\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2026-08-13T14:51:46+02:00\" class=\"datetime\"\u003EThu, 08/13/2026 - 14:51\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EEng avvalo, “aqlli boʻlish” yagona maqsad emasligini unutmang. Farzandingiz mehribon, boshqalarni hurmat qiladigan va oʻzaro aloqaga kirisha oladigan, qiynalganlarga yordam beradigan inson boʻlishiga yordam bering.\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EBundan tashqari, “aqlli boʻlish” faqat alifboni, hisoblashni bilishi yoki oʻqishni boshqalardan oldinroq oʻrganishi emas. Aqlli boʻlish muhim hayotiy koʻnikmalarni, masalan, muloqot qilish, muammolarni hal qilish va his-tuygʻularni boshqarishni oʻrganishni ham anglatadi.\u003C/p\u003E",
             "chatbot_subcategory": 110096,
             "related_article": 6731,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59866,
@@ -1813,11 +1962,12 @@ export const FaqsData: any = {
             "question": "Hayotimizdagi stress farzandimning rivojlanishiga zarar qiladimi?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T12:06:36+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:06\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-05-01T12:08:46+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:08\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EBugun koʻplab oilalarning hayoti stressga har qachongidan ham koʻproq toʻla.\u003Cbr\u003EUzoq muddatli yoki kuchli stress (baʼzan “toksik stress” deb ataladi) miya rivojlanishiga salbiy taʼsir koʻrsatishi mumkin. Mehribon oilada bolalar himoyalangan boʻladi. \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EBugun koʻplab oilalarning hayoti stressga har qachongidan ham koʻproq toʻla.\u003Cbr\u003E\nUzoq muddatli yoki kuchli stress (baʼzan “toksik stress” deb ataladi) miya rivojlanishiga salbiy taʼsir koʻrsatishi mumkin. Mehribon oilada bolalar himoyalangan boʻladi.&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EOʻz mehringiz va qoʻllab-quvvatlashingiz bilan bolangizni qiyinchiliklarni yengishga oʻrgatasiz (stress, noqulay hodisalar va hatto jarohatlardan keyin tiklanishni oʻrgating). Bu koʻnikmalar bolalarda qiyin vaqtlarda taslim boʻlmaslikni shakllantiradi, mehribon kattalar esa ularga imkoni boricha yordam beradilar. Bolalar hatto qiynalishsa ham, kundalik mashgʻulotlarini davom ettirishlari uchun harakat qiling, ularni qoʻllab-quvvatlang, tinchlantiring va mehr-muhabbat bering.\u003C/p\u003E",
             "chatbot_subcategory": 110096,
             "related_article": 1886,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59861,
@@ -1825,11 +1975,12 @@ export const FaqsData: any = {
             "question": "Farzandimning imkoniyati cheklangan, uning rivojalnishini kuchaytirishim mumkinmi?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T12:01:58+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:01\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-05-01T12:04:51+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:04\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EHa albatta! Har bir bola oʻrganish va rivojlanish qobiliyatiga ega. Farzandingizda rivojlanishning oʻziga hos xususiyatlari borligi sababli u sekin yoki boshqacha rivojlanishi mumkin.\u003Cbr\u003EAlohida ehtiyojga ega bolalarga mehr berish, ulardagi aqliy va jismoniy faollikni kuchaytirish katta yordam beradi. Bunday eʼtibor alohida ehtiyojga ega boʻlmagan bolalarga ham juda foydali. Siz Bebbo ilovasining “Oʻyinlar” boʻlimida foydali maslahatlar va gʻoyalarni topasiz. \u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EAgar aniqroq maslahat kerak boʻlsa,\u003Cbr\u003Emutaxassisga murojaat qiling. U farzandingizning rivojlanishishi boʻyicha batafsil tavsiyalar beradi. Boshidanoq mehr-muhabbat, sabr-toqat koʻrsatsangiz va bolangizni qoʻllab-quvvatlasangiz, tez orada muvaffaqiyat qozonasiz\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EHa albatta! Har bir bola oʻrganish va rivojlanish qobiliyatiga ega. Farzandingizda rivojlanishning oʻziga hos xususiyatlari borligi sababli u sekin yoki boshqacha rivojlanishi mumkin.\u003Cbr\u003E\nAlohida ehtiyojga ega bolalarga mehr berish, ulardagi aqliy va jismoniy faollikni kuchaytirish katta yordam beradi. Bunday eʼtibor alohida ehtiyojga ega boʻlmagan bolalarga ham juda foydali. Siz Bebbo ilovasining “Oʻyinlar” boʻlimida foydali maslahatlar va gʻoyalarni topasiz.&nbsp;\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EAgar aniqroq maslahat kerak boʻlsa,\u003Cbr\u003E\nmutaxassisga murojaat qiling. U farzandingizning rivojlanishishi boʻyicha batafsil tavsiyalar beradi. Boshidanoq mehr-muhabbat, sabr-toqat koʻrsatsangiz va bolangizni qoʻllab-quvvatlasangiz, tez orada muvaffaqiyat qozonasiz\u003C/p\u003E",
             "chatbot_subcategory": 110096,
             "related_article": 331,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59856,
@@ -1841,7 +1992,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EUning rivojlanishini muayyan bosqichlarga mos keltirishga harakat qilsangiz foydadan koʻra koʻproq zarar keltiradi. Farzandingiz nima qilayotgani va nimaga qiziqayotganiga diqqat-eʼtibor bering va oʻrganish istagini oshirish uchun uni maqtang. Bolaning rivojlanishini kuchaytirish uchun u bilan shugʻullaning, masalan, Bebbo ilovasidagi yoʻnalishlarga mos oʻyinlarni oʻynang, lekin hech qachon bolangizni majburlamang yoki unga bosim oʻtkazmang.\u003C/p\u003E",
             "chatbot_subcategory": 110096,
             "related_article": 6731,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60241,
@@ -1853,7 +2005,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EFarzandingizga qarovchi odamga farzandingizning kun tartibi yoki amal qilish zarur boʻlgan qoidalar haqida aytishingiz mumkin. Buni hatto yozma ravishda tayyorlasangiz ham boʻladi. Farzandingiz boshqalar qaramogʻida boʻlgan payt u bilan WhatsApp va shunga oʻxshash ilovalar orqali aloqada boʻlishingiz mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110141,
             "related_article": 1921,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60236,
@@ -1865,7 +2018,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EVaʼdangizni bajarishingiz yoki bajara olmagan taqdiringizda, nima sababdan vaqtida kelolmaganingizni yaxshilab tushuntirishingiz juda muhim. Farzandingiz sizga ishonishi uchun subutli boʻlishingiz juda muhimdir. Farzandingizga birga tanlagan oʻyinchogʻingizni yoki birorta kiyimingizni qoldirishingiz mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110141,
             "related_article": 356,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60231,
@@ -1873,11 +2027,12 @@ export const FaqsData: any = {
             "question": "Qanday qilib sobiq turmush oʻrtogʻim va farzandim oʻrtasidagi munosabatlarni mustahkamlashim mumkin?",
             "created_at": "\u003Ctime datetime=\"2022-04-26T07:21:28+02:00\" class=\"datetime\"\u003ETue, 04/26/2022 - 07:21\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-04-26T07:21:53+02:00\" class=\"datetime\"\u003ETue, 04/26/2022 - 07:21\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003ESobiq turmush oʻrtogʻingiz bilan birga yashamaysiz. Lekin  farzandingiz otasi (onasi) bilan yaxshi munosabatni saqlab qolgani maʼqul. Bolaning rivojlanishi uchun ikkala ota-onaning oʻrni muhim, hatto bolalar ular bilan birga yashamagan taqdirda ham.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003ESobiq turmush oʻrtogʻingiz bilan birga yashamaysiz. Lekin &nbsp;farzandingiz otasi (onasi) bilan yaxshi munosabatni saqlab qolgani maʼqul. Bolaning rivojlanishi uchun ikkala ota-onaning oʻrni muhim, hatto bolalar ular bilan birga yashamagan taqdirda ham.\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EFarzandingizning oldida sobiq turmush oʻrtogʻingiz haqida yomon gapirmang. Bolalar ota yoki onalari haqida biror yomon gap eshitsalar, hatto bu haqiqat boʻlsa ham, ogʻir qabul qiladilar. Unutmang, sobiq turmush oʻrtogʻingiz farzandingiz uchun doim ota yoki ona boʻlib qoladi va shu sababli ham uning hayotida muhim oʻrin egallaydi.\u003C/p\u003E",
             "chatbot_subcategory": 110141,
             "related_article": 4986,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60226,
@@ -1889,7 +2044,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EMasalan, farzandingizda Daun sindromi bor va u biron narsani oʻrganishda qiyinchiliklarga duch keladi, lekin u boshqalar bilan iliq va doʻstona munosabatda boʻladi. Iloji boʻlsa, oila aʼzolaringizni farzandingiz bilan vaqt oʻtkazishga undang. Bu uni nafaqat nogiron, balki kichkina bir toʻliq inson sifatida bilishlarga yordam beradi. Mehringiz va quvonchingizni boshqalar bilan baham koʻring. Iloji boʻlsa, oila aʼzolaringizga siz va shifokoringiz farzandingiz rivojlanishi uchun oddiy kundalik mashgʻulotlar orqali qanday yordam berayotganini koʻrsating.\u003C/p\u003E",
             "chatbot_subcategory": 110141,
             "related_article": 1456,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60221,
@@ -1901,7 +2057,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EAgar bunda til muammo boʻladigan boʻlsa, ona tilingizda soʻzlashadigan boshqa oilalarni topishingiz mumkin. Balki, ular qatnashadigan tadbirlarda siz ham farzandingiz bilan birgalikda ishtirok etarsiz. Yoki bozorga borganda baʼzi sotuvchilar bilan tanishishingiz mumkin. Farzandingiz ularning ismlarini bilib olishi, sizga xarid qilishda yordamlashishi va u yerga muntazam borishingiz oqibatida ular bilan doʻstlashib olishi mumkin. Samimiy, salom-alikli qoʻshnilaringiz bormi? Balki, ularning oilasida farzandingizning tengdoshi bordir va bolalar birga oʻynashlari uchun biror yoʻl toparsiz. Taom odamlarni birlashtiradi. Bir necha oilalar ora-orada birga ovqatlanishingiz yoki barchangizga yoqadigan milliy taomlarni bir-biringizga ulashishingiz mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110141,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60216,
@@ -1913,7 +2070,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EMasalan, farzandingiz bobo-buvisiga oʻzi chizgan rasmlar yoki sevimli oʻyinchogʻini koʻrsatishi mumkin. Aloqada boʻlishning boshqa yoʻllari ham bor. Masalan, birgalikda oilaviy suratlarni tomosha qilish, birgalikda xat yozish (bu xatga bironta suratni ilova qilish ham mumkin), shunchaki oila haqida suhbatlashish.\u003C/p\u003E",
             "chatbot_subcategory": 110141,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60211,
@@ -1925,7 +2083,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EShunchaki u nima qilishni yoqtirishini kuzating va vaqtingiz boʻlganda uning qiziqishlarini oʻzaro baham koʻring. Masalan, balki, u avtomobil va yuk mashinalariga qiziqar. Yoʻldan oʻtayongan mashinlarni birga kuzatishingiz mumkin. Turli mashinalar haqida gaplashishingiz, ularni sanashingiz, yuk mashinalari qayerlarga ketayotgani va qanday yuk olib ketayotgani haqida soʻzlab berishingiz mumkin. Farzandingizning qiziqishlari siz uchun ham qiziqarli ekanini koʻrsatish orqali uni taʼlim olishga yanada ragʻbatlantirishga erishasiz. Bu esa unga berishingiz mumkin boʻlgan eng muhim sovgʻadir.\u003C/p\u003E",
             "chatbot_subcategory": 110136,
             "related_article": 1491,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60206,
@@ -1937,7 +2096,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003ETayyorgarlik jismoniy (salomatlik, jismoniy koʻnikmalar), ijtimoiy-hissiy (hamkorlik, tushunish va his-tuygʻularni boshqarish), til bilish (soʻzlashish va boshqalarni tinglash) va boshqa tayyorgarliklarni oʻz ichiga oladi. Kundalik harakatlaringiz va farzandingiz bilan munosabatlaringiz ana shu “tayyorgarlik”ni taʼminlashga yordam beradi.\u003C/p\u003E",
             "chatbot_subcategory": 110136,
             "related_article": 2226,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60201,
@@ -1949,7 +2109,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EFarzandingiz kubchalarni tartib bilan ustma-ust qoʻyish orqali muvozanat nima ekanini bilib oladi. U kublarning shakli va soniga eʼtibor qaratadi. Ehtimol, u kublarni qator boʻlib ketayotgan odamlar deb tasavvur qilar. Bu – oʻyin orqali oʻrgatishga shunchaki bir misol.\u003C/p\u003E",
             "chatbot_subcategory": 110136,
             "related_article": 1961,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60196,
@@ -1961,7 +2122,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EUning maktabida darslar boshqa tilda oʻtilishiga qaramay, sizning yordamingiz bilan farzandingiz kitob va hikoyalarni bilib oladi, ularni qanday soʻzlab berishni, savollar berish va ularga javob aytishni oʻrganadi. Ona tilidagi bilim poydevori mustahkam boʻlar ekan, farzandingiz maktabga borganidan soʻng yangi tilni oʻrganishda qiyinchilikka duch kelmaydi.\u003C/p\u003E",
             "chatbot_subcategory": 110136,
             "related_article": 31,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60191,
@@ -1973,7 +2135,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EFarzandingiz hech qanday materiallarsiz, shunchaki oilangiz bajarayotgan ishlarda qatnashish orqali ham koʻp narsalarni oʻrganishi mumkin. U sizlar bilan biror ovqat tayyorlashi, bogʻdagi ishlarda sizga yordam berishi yoki otasi bilan bozorlik qilishi mumkin. Siz u bilan shu ishlar haqida gaplashish orqali soʻz boyligini oshirib, maktabga tayyorlanishiga yordam berishingiz mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110136,
             "related_article": 2001,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60186,
@@ -1985,7 +2148,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EShunday boʻlsa-da, farzandingizni birdaniga soatlab ekran qarshisiga oʻtqizib qoʻyishdan saqlaning. Ekran qarshisida kuniga uzogʻi bilan bir soat vaqt oʻtkazishiga (tomosha qilishiga, oʻyinlar oʻynashiga va hokazo) harakat qiling. U real buyumlarni oʻynashi, oʻz uyi va jamoviy muhitni oʻrganishi, jismonan faol boʻlishi va imkoni boʻlganda vaqtini boshqa bolalar bilan oʻtkazishi kerak. Agar farzandingiz onlayn mashgʻulotlarda qatnashsa, bunday mashgʻulotlarni oilaviy mashgʻulotlarga aylantirish va birgalikda muloqot qilish uchun u bilan koʻproq birga boʻling.\u003C/p\u003E",
             "chatbot_subcategory": 110136,
             "related_article": 2046,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60181,
@@ -1997,7 +2161,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EKichik yoshdagi farzandingiz har kuni u bilan suhbatlashganingizda, oddiygina oʻyinlar oʻynaganingizda, birgalikda rasmlar chizganingizda, mahalla boʻylab sayrga chiqqaningizda, kuylab, hikoyalar aytib, yoki kitob oʻqib berganingizda sizdan koʻp narsalarni oʻrganadi. Bular va bu kabi boshqa mashgʻulotlar oʻqituvchi boʻlmay turib taʼlim berishingizdir.\u003C/p\u003E",
             "chatbot_subcategory": 110136,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60171,
@@ -2009,7 +2174,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EMaktab yoshigacha boʻlgan farzandingiz bilan birgalikda nimalar qilishingiz mumkinligi haqida bosh qotirishingiz yoki u oʻzini qanday tutishini istashingizni tasvirlab berishingiz mumkin. Agar farzandingiz siz bilan yaqin boʻlsa, sizga ishonsa va siz bilan birga boʻlishni xohlasa, u oʻzini yaxshi tutib, sizni xursand qilishni istaydi.\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 2331,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60166,
@@ -2021,7 +2187,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EEhtimol, unga oʻzi oʻrgangan ovunish usullarini eslatib qoʻyarsiz. Hech qachon yigʻlayotgan bolani yolgʻiz qoldirmang. Oʻzingizni bosib, farzandingizning yonida boʻlishga harakat qiling. Bu uning hissiyotlarini tushunishingiz va har qanday holatga bardosh bera olishingizni namoyon qiladi. Unga: “Xafa boʻlish, jahl qilish, qoʻrqish – oddiy holat. Men yoningdaman”, deb ayting. Farzandingizning jazavalari yaqinda paydo boʻlgan boʻlib, bunday holat tezlashib ketayotgan va holatni boshqarish qiyinlashayotgan boʻlsa, ayniqsa, bu toʻngʻich farzandingiz boʻlsa, shifokoringizga murojaat qiling.\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 2361,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60161,
@@ -2033,7 +2200,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EEʼtibor va maqtovingiz farzandingiz uchun juda muhim, koʻp hollarda ular farzandingizni ruhlantiradi. Bolalar katta boʻlganlari sari oʻzlarining ijobiy xulq-atvorlari oʻzgalarga taʼsir qilayotganini kuzatish orqali ham motivatsiya olishlari mumkin. Masalan: “Qara, oʻyinchoqni oʻynab boʻlib, singlingga berganing uchun u rosa xursand boʻldi!” deyishingiz mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 1476,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60156,
@@ -2045,7 +2213,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EFarzandingiz sababini oʻzi tushunmagan holda xavotir va tashvishga tushishi mumkin. Farzandingizning yoshidan kelib chiqqan holda unga nega uyda qolayotganingiz, niqob taqayotganingiz, doʻstlaringiz bilan koʻrisha olmayotganingiz va shu kabi cheklovlarga amal qilayotganingizni tushuntiring.\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60151,
@@ -2057,7 +2226,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EMaktabgacha yoshdagi bolalar (3–5 yosh atrofidagi bolalar) sizning yordamingiz bilan oʻzaro baham koʻrishni oʻrganishlari mumkin: “Mashinachani oʻynayapsan-a? Malika oʻyinni tugatishingni kutib turibdi. Ana, ajoyib, endi Malikaning navbati. Yaxshi almashinuv! Malika, oʻyinni tugatganingda mashinachani Azizbekka ber”.\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60146,
@@ -2069,7 +2239,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EKeyin esa farzaningizga undan qanaqa harakatlar kutayotganingizni bildiring. Shu bilan birga, tishlangan bolani ham tinchlantirish muhimdir. Odatda maktabgacha yoshdagi kattaroq bolalar boshqa bolalarni tishlamaydi. Agar farzandingiz juda tez xafa boʻlsa, xulqi va rivojlanishida boshqa muammolari boʻlsa (masalan, ijtimoiy aloqalardan qochish yoki 3–5 yoshida ham nutqidan foydalana olmaslik), bu haqda shifokoringiz bilan gaplashing.\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 366,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60176,
@@ -2081,7 +2252,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EFarzandingiz tinchlanganch, unga shunday desangiz boʻladi: “Sen menga “Hozir oʻyinni toʻxtatishni istamayman”, deyishing mumkin. Lekin mushtlashish yaramaydi. Uqding-a?”\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 4961,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60141,
@@ -2093,7 +2265,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EDavolovchi shifokoringiz kerakli maslahatlar berishi mumkin. Masalan, rasmlarda ifodalangan kun tartibi bolangizga oldindagi voqealar haqida maʼlumot berishi mumkin. Ehtimol, bunday koʻngilsiz vazifani kichik bosqichlarga boʻlib, bolangizni undan oʻtishga yoʻnaltirishingizga toʻgʻri kelar. Farzandlaringizga ularning qiyinchiliklarini tushunayotganingizni, mehr-muhabbat va qoʻllab-quvvatlovingizni koʻrsating.\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60136,
@@ -2105,7 +2278,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EFarzandingizni jarayonga savollar bergan holda jalb qiling, nima qilishni aytib turgandan koʻra bu usul samaraliroqdir. “Bugun menga yordam bera olasanmi?” deb soʻrang. Ayrim holatlarda bolaga tanlash imkoni berilganda “yoʻq” soʻzi bilan bogʻliq bahslarning oldini olsa boʻladi. Masalan: “Bugungi sovuq havoda koʻchaga chiqishimiz uchun palto kiyishimizga toʻgʻri keladi. Sen qizil paltoni kiymoqchimisan yoki mallasinimi?”. Bu yerda asosiy qoida – javob uchun faqat oʻzingiz koʻnadigan variantlarni bering.\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 816,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60131,
@@ -2117,7 +2291,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EBunday hissiyot va stressni har qanday yoʻl bilan “yechish” kerak, u kelgusida salbiy xulq-atvor koʻrinishida namoyon boʻlishi mumkin (masalan, urishlar). Farzandingiz tinchlangach, yomon xulq toʻgʻrisida gaplashib olish zarur. Farzandingiz har qanday xulq-atvor emas, balki har qanday hissiyot odatiy holligini tushunib olishi kerak. Soʻng siz undan kelajakda kutayotgan xulq-atvorni taʼriflang. Bu juda muhim, aks holda farzandingiz baribir nima qilish kerakligini tushunmaydi va oʻzini yomon tutishda davom etaveradi. Undan keyin biror qiziqarli mashgʻulot bilan shugʻullaning va birgalikda zavqlaning, bolangiz oʻzini yomon tutganida ham, siz uni yaxshi koʻrishingizni bilishi kerak.\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 2331,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60126,
@@ -2129,7 +2304,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EBu bola xulqiga nisbatan samarasiz javob usulidir. Bunday usul uning xatti-harakatlari yomonlashuviga olib kelishi ham mumkin. Bundan tashqari, bolaga hech qachon “Sen yomonsan!” yoki “Sen quloqsizsan!” demang. “Sen quloqsiz bolasan!” der ekansiz, bola oʻziga ishonchini yoʻqotishi, oʻzini hech narsaga qodir emasday his qilishi mumkin. Bolalar yomon emas, faqat oʻzlarini yomon tutishadi.\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 846,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60121,
@@ -2141,7 +2317,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EOta-ona sifatidagi vazifangiz bolangiz foydalanadigan buyum va hodisalarni har kuni unga moslashtirish orqali kichkintoyingizni ruhlantirishdir. Baʼzan bolangizning yonida oʻtirib, oʻyinda qatnashishingiz, unga qiziqarli usullarini taklif qilishingiz mumkin. Bu orqali “oʻyinli taʼlim”ni ragʻbatlintirgan boʻlasiz.\u003C/p\u003E",
             "chatbot_subcategory": 110126,
             "related_article": 1491,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60116,
@@ -2149,11 +2326,12 @@ export const FaqsData: any = {
             "question": "Bolam bilan birga videooʻyinlar oʻynashim yaxshimi?",
             "created_at": "\u003Ctime datetime=\"2022-04-19T09:24:18+02:00\" class=\"datetime\"\u003ETue, 04/19/2022 - 09:24\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-04-19T09:27:13+02:00\" class=\"datetime\"\u003ETue, 04/19/2022 - 09:27\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EVideooʻyinlar birgalikdagi oʻyinlarning bir turi boʻlishi mumkin. Lekin bunday oʻyinlarning koʻpayib ketishi harakatli oʻyinlarga ajratilgan vaqtni qisqartiradi. Shuningdek, koʻpgina videooʻyinlar kichik yoshli bolalarga toʻgʻri kelmaydi. Mutaxassislar ikki yoshgacha boʻlgan kichkintoylarning onlayn faoliyatlariga yoʻl qoʻymaslikni maslahat beradi.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EVideooʻyinlar birgalikdagi oʻyinlarning bir turi boʻlishi mumkin. Lekin bunday oʻyinlarning koʻpayib ketishi harakatli oʻyinlarga ajratilgan vaqtni qisqartiradi. Shuningdek, koʻpgina videooʻyinlar kichik yoshli bolalarga toʻgʻri kelmaydi.&nbsp;Mutaxassislar ikki yoshgacha boʻlgan kichkintoylarning onlayn faoliyatlariga yoʻl qoʻymaslikni maslahat beradi.\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EMaktabgacha yoshdagi yillarda ba'zi onlayn tadbirlar ijodkorlik va muhim ko'nikmalarni oʻrganishadi. Shunga qaramay, kuniga bir soatdan kam vaqt ajrating va iloji boʻlsa, farzandlaringiz bilan oʻynang, shunda hissiy aloqangizni kuchaytirasiz va ularning qiziqishini oshira olasiz.\u003C/p\u003E",
             "chatbot_subcategory": 110126,
             "related_article": 2036,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60071,
@@ -2165,7 +2343,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EBolaning yonida oʻtirib yoki yotib uni kuzatishingiz mumkin – ularga sizning yaqinligingiz yoqadi, siz esa dam olasiz. Telefoningizdagi biror sokin musiqani qoʻysangiz ham boʻladi, farzandingiz qoʻshiq aytishi yoki raqsga tushishi, siz esa musiqadan zavqlanib unga joʻr boʻlishingiz mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110126,
             "related_article": 1906,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60066,
@@ -2177,7 +2356,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EBolalaringizni nimalar qiziqtirishni kuzatish muhim. Ular kublardan imorat solishyaptimi? Qoʻgʻirchoqlariga qoʻshiq aytishyaptimi? Ularni kuzating va oʻyinlariga qoʻshiling. Bolangizning rivojlanishiga koʻmaklashish va oʻyinlarga oid koʻplab maʼlumotlarni topish uchun Bebbo ilovasidan foydalaning.\u003C/p\u003E",
             "chatbot_subcategory": 110126,
             "related_article": 1966,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60061,
@@ -2189,7 +2369,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EEhtimol, yangi oʻyinchoqni kuzatishi, soʻng unga choʻzilishi uchun bu oʻyinchoqni unga koʻp marta koʻrsatishga toʻgʻri kelar. Lekin rivojlanish ketyapti, siz esa bu oʻsishning ajralmas bir qismisiz! Shifokoringiz farzandingizga yoqadigan va rivojlanishiga turtki boʻladigan oʻyinlarni maslahat berishi kerak. Masalan, bolangizda qoʻlini qimirlatish bilan bogʻliq muammolar boʻlsa, buyumlarni yashirish va topish (misol uchun, yostiq tagiga) bilan bogʻliq mashgʻulotlar farzandingizni qoʻlini ishlatishga va buyumlarni olishga undaydi.\u003C/p\u003E",
             "chatbot_subcategory": 110126,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60056,
@@ -2201,7 +2382,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EUlar jilmayish yoki luqma tashlash orqali xayrixohlik ifoda etishingiz mumkin (“Oʻh, zoʻr-ku! Katta uy chizayotgan ekansan-da!”). baʼzan farzandingiz bilan birga oʻynash taklifini ayting. Bunday tashabbus unga juda yoqadi: “Topgin-chi, hozir nima qilamiz? Koʻchaga chiqib, koptok oʻynash uchun vaqtimiz bor. Oʻynaysanmi?\u003C/p\u003E",
             "chatbot_subcategory": 110126,
             "related_article": 6771,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60051,
@@ -2213,7 +2395,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EEhtimol, farzandingiz sokin temperament (mijozli)lidir yoki jamiyatga kirishib ketishi qiyinroqdir. Bu – normal holat. Lekin siz uni asta-sekinlik bilan boshqalar bilan oʻynashga daʼvat qilishingiz mumkin. Boshida u shunchaki tomosha qilishni xohlar, keyinroq gaplashmasdan boshqa bolaning yonida oʻynashi ham mumkin, sal kattarib, oʻzini qulay his qila boshlagach esa, hamkorlikdagi oʻyinlarda qatnashishi va bundan zavqlanishi mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110126,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60046,
@@ -2225,7 +2408,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EBolalar ularga muhabbatimizni hatto oʻzimizni yaxshi tomondan koʻrsata olmaganimizda ham his qilishadi. Agar siz ayni damda oʻynay olmasangiz, bolangizni tebratishingiz, unga qoʻshiq aytib berishingiz yoki kichkintoyingiz atrofidagi buyumlar bilan oʻynayotganida uning yonida yotib, biroz dam olishingiz mumkin. Maktabgacha yoshdagi kattaroq bolangizga charchaganingizni, kuningiz ogʻir oʻtganini aytishingiz mumkin. Farzandlaringiz bu holatga sababchi boʻlmaganlarini va yomon odamlar emasliklarini bilishlari kerak.\u003C/p\u003E",
             "chatbot_subcategory": 110121,
             "related_article": 6701,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60041,
@@ -2234,10 +2418,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-04-19T09:10:44+02:00\" class=\"datetime\"\u003ETue, 04/19/2022 - 09:10\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-04-19T09:11:07+02:00\" class=\"datetime\"\u003ETue, 04/19/2022 - 09:11\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EYangi bola yangi oʻzgarishlarni olib kelishi mumkin! Katta bolangiz onam mendan koʻra chaqaloqni yaxshi koʻradi deb oʻylaydi va bundan xavotirga tushadi. Katta bolalaringizni koʻproq quchoqlang, ularga antiqa mashgʻulotlar bering va bu orqali xavotirlardan xalos boʻlishlariga yordam bering. Qoʻshimcha oʻyin obyektlarining boʻlishiga ahamiyat bering (masalan, yumshoq oʻyinchoqlar ikkalasiga ham yetadigan boʻlsin).\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E Bir-birlariga oʻzlari bilmagan holda ziyon yetkazmasliklari uchun bolalaringizni nazoratsiz qoldirmang. Katta farzandlaringiz ulgʻayganlari sari sizga “yordamchi” boʻlishlari mumkin boʻlgan oddiy usullar, choralarni oʻylab toping. Ular ukachasi yoki singilchasi uchun nimadir qilayotganlaridan oʻzlarini baxtiyor his qilishadi va ularning munosabatlari ham ijobiy tarzda rivojlanadi.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E&nbsp;Bir-birlariga oʻzlari bilmagan holda ziyon yetkazmasliklari uchun bolalaringizni nazoratsiz qoldirmang. Katta farzandlaringiz ulgʻayganlari sari sizga “yordamchi” boʻlishlari mumkin boʻlgan oddiy usullar, choralarni oʻylab toping. Ular ukachasi yoki singilchasi uchun nimadir qilayotganlaridan oʻzlarini baxtiyor his qilishadi va ularning munosabatlari ham ijobiy tarzda rivojlanadi.\u003C/p\u003E",
             "chatbot_subcategory": 110121,
             "related_article": 381,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60036,
@@ -2249,7 +2434,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EFarzandlaringiz ulgʻaygani sari ularning ajoyib muloqot usullarini oʻrganib borasiz va ularga qanday faoliyat turlari va oʻyinlar yoqishini bilib borasiz. Bolangiz sizni rad etmaydi, unda mehr va muhabbatingizga oʻziga xos javob munosabati bordir ham. Agar bolamning sezgirligi sust deb hisoblasangiz, shifokoringizga murojaat qiling, u kichkintoyingizning rivojlanishini baholaydi va muammoga yechim topishda amaliy yordam beradi.\u003C/p\u003E",
             "chatbot_subcategory": 110121,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60031,
@@ -2261,7 +2447,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EAsrab olingan bola bilan har kuni gaplashish, oʻyin oʻynash, uni ovuntirish va unga gʻamxoʻrlik qilish orqali munosabatlaringizni mustahkamlaysiz. Ayrim bolalarda noxush xotiralar va taassurotlar qolgan boʻlishi, oʻz xavfsizligi taʼminlashda kattalarga ishonishi qiyin kechishi mumkin. Kundalik mehr va sabringiz unga juda-juda yordam beradi.\u003C/p\u003E",
             "chatbot_subcategory": 110121,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60026,
@@ -2273,7 +2460,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EDadasini koʻrganda bola qanchalik hayajonlanishini turmush oʻrtogʻingizga koʻrsatishingiz va oddiy narsalardan foydalanib farzandingizni oʻynatishingiz mumkin. Farzandingizning oʻsib-ulgʻayayotgani, taʼlim olayotganini birga kuzating. Baʼzan sizning vazifangiz farzandi bilan oʻzi istaganday oʻynashi uchun turmush oʻrtogʻingizni “erkin qoʻyib yuborish”dangina iborat boʻlishi mumkin. Uning tarbiya uslubi siznikidan farq qilishi mumkin, bu ham oddiy holatdir. Farzandlar tarbiyasida otasining oʻziga xos hissasini qadrlang. Bolalaringiz ikkala tarbiya usulidan ham foyda koʻrishadi.\u003C/p\u003E",
             "chatbot_subcategory": 110121,
             "related_article": 4501,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59851,
@@ -2281,11 +2469,12 @@ export const FaqsData: any = {
             "question": "Rivojlanishi uchun bolaga qanday yordam berish kerak?",
             "created_at": "\u003Ctime datetime=\"2021-12-26T11:06:09+01:00\" class=\"datetime\"\u003ESun, 12/26/2021 - 11:06\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-05-01T11:51:56+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 11:51\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EBola hayotining eng erta yillarida rivojlanishiga yordam berish uchun siz juda koʻp oddiy, lekin muhim narsalarni qilishingiz mumkin:\u003Cbr\u003E· chiqarayotgan tovushiga, yigʻisiga, diqqatingizni tortish uchun qilgan harakatlariga javob bering;\u003Cbr\u003E· bola xafa boʻlganda yoki injiqlik qilganda tinchlantiring, uni himoya qilayotganingizni his qilsin;\u003Cbr\u003E· oʻynashi va oʻrganishi uchun oddiy jismlarni bering, bu uning fikrlash qobiliyatini oshiradi;\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E· bola bilan har kuni gaplashing, birga oʻqing, ashula ayting, bu kelajakda gapirishni, oʻqishni, yozishni oʻrganishiga va bunga tayyorgarlik koʻrishiga yordam beradi;\u003Cbr\u003E· bola bilan oʻynang, bu miya rivojlanishi uchun juda foydali.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EBola hayotining eng erta yillarida rivojlanishiga yordam berish uchun siz juda koʻp oddiy, lekin muhim narsalarni qilishingiz mumkin:\u003Cbr\u003E\n· chiqarayotgan tovushiga, yigʻisiga, diqqatingizni tortish uchun qilgan harakatlariga javob bering;\u003Cbr\u003E\n· bola xafa boʻlganda yoki injiqlik qilganda tinchlantiring, uni himoya qilayotganingizni his qilsin;\u003Cbr\u003E\n· oʻynashi va oʻrganishi uchun oddiy jismlarni bering, bu uning fikrlash qobiliyatini oshiradi;\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E· bola bilan har kuni gaplashing, birga oʻqing, ashula ayting, bu kelajakda gapirishni, oʻqishni, yozishni oʻrganishiga va bunga tayyorgarlik koʻrishiga yordam beradi;\u003Cbr\u003E\n· bola bilan oʻynang, bu miya rivojlanishi uchun juda foydali.\u003C/p\u003E",
             "chatbot_subcategory": 110096,
             "related_article": 2001,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59976,
@@ -2297,7 +2486,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EUlar biror yangi narsadan norozi boʻlganlarida yoki hayajonlanganlarida sizga ehtiyoj sezishadi! Bunday erta “bogʻlanish” bolalaringiz har tomonlama yaxshi rivojlanishiga yordam beradigan ajoyib va ishonchli asosdir. Ammo oʻzingiz uchun ham vaqt ajratishingiz kerak! Siz dam olishingiz, sport bilan shugʻullanishingiz yoki yolgʻiz vaqt oʻtkazishingiz zarur boʻlgan paytda bolangizga qarab turadigan oila aʼzolaringiz yoki doʻstlaringiz bormi?\u003C/p\u003E",
             "chatbot_subcategory": 110121,
             "related_article": 6706,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         }
     ],
     "uz-ru": [
@@ -2311,7 +2501,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EПризнаки депрессии включают физические и эмоциональные изменения, а также изменения в мышлении и поведении, которые длятся более двух недель. Важно как можно скорее обратиться за профессиональной помощью. Обратитесь к своему врачу.\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 1806,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59471,
@@ -2323,7 +2514,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EЕсли мы выбираем не бежать, а остаться, нам необходимо бороться — получить больше знаний, попросить помощи и поддержки у любимого человека или друга. В идеале выбор в пользу бегства оправдан только тогда, когда расстояние и поспешность позволяют оказаться в безопасности, как в случае лавины, пожара или физической опасности. Иногда люди испытывают тревогу, когда реальной угрозы нет, но что-то срабатывает внутри. Это не всегда нарушает работоспособность человека. Тем не менее, если симптомы включают продолжительное потоотделение, учащенное сердцебиение, одышку, тошноту, непреодолимое чувство беспокойства, постоянное волнение, в их основе могут лежать тревожные расстройства, требующие внимания.\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 1881,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59451,
@@ -2331,11 +2523,12 @@ export const FaqsData: any = {
             "question": "Каковы симптомы тревоги?",
             "created_at": "\u003Ctime datetime=\"2022-05-03T12:19:17+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 12:19\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-23T11:25:56+02:00\" class=\"datetime\"\u003EThu, 06/23/2022 - 11:25\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E\"Некоторые типичные симптомы тревоги:\u003C/p\u003E\u003Cp\u003Eнеспособность сдерживать волнение;\u003Cbr\u003Eчувство беспокойства;\u003Cbr\u003Eпроблемы с расслаблением или сном;\u003Cbr\u003Eпроблемы с концентрацией внимания;\u003Cbr\u003Eчувство разочарования;\u003Cbr\u003Eощущение сильного сердцебиения.\"\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EЭто нормально, когда некоторые из этих симптомов возникают время от времени. Но если вы чувствуете много этих симптомов и вам трудно справляться с  повседневной жизнью, возможно, пришло время найти способы справиться с тревогой.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E\"Некоторые типичные симптомы тревоги:\u003C/p\u003E\n\n\u003Cp\u003Eнеспособность сдерживать волнение;\u003Cbr\u003E\nчувство беспокойства;\u003Cbr\u003E\nпроблемы с расслаблением или сном;\u003Cbr\u003E\nпроблемы с концентрацией внимания;\u003Cbr\u003E\nчувство разочарования;\u003Cbr\u003E\nощущение сильного сердцебиения.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EЭто нормально, когда некоторые из этих симптомов возникают время от времени. Но если вы чувствуете много этих симптомов и вам трудно справляться с &nbsp;повседневной жизнью, возможно, пришло время найти способы справиться с тревогой.\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 1881,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59446,
@@ -2347,7 +2540,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EПроблема возникает тогда, когда беспокойство или тревога становятся чрезмерными. Тогда это может отрицательно сказываться на вашем здоровье и вашей повседневной жизни. Это может даже помешать вам стать таким родителем, которым вы хотите быть.\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 1881,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59441,
@@ -2359,7 +2553,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EЛюдей с психическим заболеванием часто подвергают навешиванию ярлыков и осуждению. В результате люди упорно не хотят признавать, что у них есть проблемы с психическим здоровьем: боятся, что их заклеймят и осудят.\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59436,
@@ -2371,7 +2566,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EПсихическое заболевание негативно сказывается на жизни людей и их близких. Симптомы включают изменения настроения, такие как депрессия и тревожность, изменения в восприятии реальности или в способности человека выполнять свои функции и справляться с повседневными делами.\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 4996,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59431,
@@ -2383,7 +2579,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EЕсли вам кажется, что ваш/а супруг/а в плохом настроении или потерял/а интерес к вещам, которые ему/ей обычно нравились, следует отнестись к этому очень серьезно. Есть много специалистов и служб, которые могут помочь вашему/й супругу/е и семье в случае депрессии, например, ваш врач и медсестра.\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 1801,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59426,
@@ -2391,11 +2588,12 @@ export const FaqsData: any = {
             "question": "Каковы симптомы депрессии?",
             "created_at": "\u003Ctime datetime=\"2022-05-03T12:13:15+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 12:13\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-23T11:22:46+02:00\" class=\"datetime\"\u003EThu, 06/23/2022 - 11:22\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E\"Симптомы депрессии:\u003Cbr\u003Eчрезмерная подавленность;\u003Cbr\u003Eнеспособность испытывать радость;\u003Cbr\u003Eтрудности с концентрацией внимания;\u003Cbr\u003Eзначительное увеличение или уменьшение аппетита и веса;\u003Cbr\u003Eусталость или значительное увеличение или уменьшение продолжительности сна;\u003Cbr\u003Eсильное чувство вины и никчемности;\u003Cbr\u003Eчувство безнадежности и беспомощности.\"\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E\"Симптомы депрессии:\u003Cbr\u003E\nчрезмерная подавленность;\u003Cbr\u003E\nнеспособность испытывать радость;\u003Cbr\u003E\nтрудности с концентрацией внимания;\u003Cbr\u003E\nзначительное увеличение или уменьшение аппетита и веса;\u003Cbr\u003E\nусталость или значительное увеличение или уменьшение продолжительности сна;\u003Cbr\u003E\nсильное чувство вины и никчемности;\u003Cbr\u003E\nчувство безнадежности и беспомощности.\"\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EВ более тяжелых случаях указанные симптомы могут сопровождаться суицидальными мыслями или попыткой покончить жизнь самоубийством. В случае депрессии настроение может быть подавленным несколько дней или недель. Такое угнетенное состояние влияет на способность человека заниматься повседневными делами.\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 1841,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59421,
@@ -2407,7 +2605,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EПсихические расстройства у беременных или недавно родивших женщин, а также у будущих и молодых отцов встречаются во всех странах и культурах. Это расстройство обычно называют «депрессией‎».\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 1841,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59416,
@@ -2415,11 +2614,12 @@ export const FaqsData: any = {
             "question": "Каковы симптомы психического заболевания?",
             "created_at": "\u003Ctime datetime=\"2022-05-03T12:10:26+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 12:10\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-23T11:21:49+02:00\" class=\"datetime\"\u003EThu, 06/23/2022 - 11:21\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E\"Симптомы болезни могут включать:\u003C/p\u003E\u003Cp\u003Eизменения в настроении;\u003Cbr\u003Eизменения в восприятии реальности; \u003Cbr\u003Eизменения в способности упорядочить или сосредоточить свои мысли.\"\u003C/p\u003E\u003Cp\u003E \u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Эти изменения могут мешать людям функционировать. Люди, страдающие от психических заболеваний:\u003C/p\u003E\u003Cp\u003Eменее продуктивны на работе;\u003Cbr\u003Eменее способны справляться с трудностями;\u003Cbr\u003Eчаще теряют связь с друзьями, знакомыми и родственниками.\u003Cbr\u003EПри принятии решения о том, имеются ли у вас проявления  депрессии или тревожности, проконсультируйтесь с врачом.\"\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E\"Симптомы болезни могут включать:\u003C/p\u003E\n\n\u003Cp\u003Eизменения в настроении;\u003Cbr\u003E\nизменения в восприятии реальности;&nbsp;\u003Cbr\u003E\nизменения в способности упорядочить или сосредоточить свои мысли.\"\u003C/p\u003E\n\n\u003Cp\u003E&nbsp;\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Эти изменения могут мешать людям функционировать. Люди, страдающие от психических заболеваний:\u003C/p\u003E\n\n\u003Cp\u003Eменее продуктивны на работе;\u003Cbr\u003E\nменее способны справляться с трудностями;\u003Cbr\u003E\nчаще теряют связь с друзьями, знакомыми и родственниками.\u003Cbr\u003E\nПри принятии решения о том, имеются ли у вас проявления &nbsp;депрессии или тревожности, проконсультируйтесь с врачом.\"\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 1841,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59411,
@@ -2428,10 +2628,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T12:06:33+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 12:06\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-23T11:21:23+02:00\" class=\"datetime\"\u003EThu, 06/23/2022 - 11:21\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EПо определению Всемирной организации здравоохранения, «Здоровьем является состояние полного физического, душевного и социального благополучия, а не только отсутствие болезней и физических дефектов». Психическое заболевание влияет на чувства, мысли и поведение людей. Психическое заболевание может иметь негативные последствия для жизни человека или его семьи.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Люди, страдающие психическим заболеванием, могут не знать об этом или, возможно, стыдиться говорить о нем. Это мешает им обратиться за помощью и лечением. Психическое здоровье влияет на физическое здоровье. Человек, который чувствует себя подавленным, может не суметь: \u003Cbr\u003E– получить необходимую медицинскую помощь, \u003Cbr\u003E– чаще болеть в силу более слабого иммунитета, \u003Cbr\u003E– оказаться неспособным принимать необходимые лекарства.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Люди, страдающие психическим заболеванием, могут не знать об этом или, возможно, стыдиться говорить о нем. Это мешает им обратиться за помощью и лечением. Психическое здоровье влияет на физическое здоровье. Человек, который чувствует себя подавленным, может не суметь:&nbsp;\u003Cbr\u003E\n– получить необходимую медицинскую помощь,&nbsp;\u003Cbr\u003E\n– чаще болеть в силу более слабого иммунитета,&nbsp;\u003Cbr\u003E\n– оказаться неспособным принимать необходимые лекарства.\"\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 5036,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59406,
@@ -2440,10 +2641,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T12:05:22+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 12:05\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-23T11:20:58+02:00\" class=\"datetime\"\u003EThu, 06/23/2022 - 11:20\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EУ всех бывают неудачные дни, и вы ощущаете их с момента пробуждения. Если подавленное состояние длится несколько дней, постарайтесь дать себе передышку. Легкое недомогание малыша, новые проблемы с поведением ребенка или другие временные трудности могут влиять на ваше настроение. Не пытайтесь закончить все начатые дела в трудный день и излишне напрягаться. Хорошо немного отдохнуть, обнять малыша или посидеть за книгой с ребенком.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EДаже телефонный разговор с хорошим другом или членом семьи может поднять вам настроение и дать идеи, как почувствовать себя лучше. Однако, если такое состояние длится долго — многие дни и недели — вам нужно поговорить со своим врачом, поскольку у вас может быть депрессия. Это ни в коем случае не ваша вина; это болезнь или нарушение психического здоровья. В зависимости от того, насколько серьезна депрессия и ее симптомы, прием препаратов или другая помощь могут сократить и облегчить трудные  времена.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EДаже телефонный разговор с хорошим другом или членом семьи может поднять вам настроение и дать идеи, как почувствовать себя лучше. Однако, если такое состояние длится долго — многие дни и недели — вам нужно поговорить со своим врачом, поскольку у вас может быть депрессия. Это ни в коем случае не ваша вина; это болезнь или нарушение психического здоровья. В зависимости от того, насколько серьезна депрессия и ее симптомы, прием препаратов или другая помощь могут сократить и облегчить трудные &nbsp;времена.\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 1881,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59401,
@@ -2455,7 +2657,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EПродолжайте быть рядом со своим ребенком, проявляя любовь посредством объятий и поцелуев (даже если это кажется фальшью), игры, пения, чтения и изучения природы. Постепенно ваши отношения будут меняться. Помните, что забота о ребенке начинается с заботы о себе: ешьте здоровую пищу, ведите активный образ жизни и старайтесь уделять время занятиям, которые приносят вам радость и позволяют расслабиться. Попросите близких немного позаботиться о вашем ребенке, чтобы вы могли восстановить силы.\u003C/p\u003E",
             "chatbot_subcategory": 110206,
             "related_article": 5036,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59396,
@@ -2467,7 +2670,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EОбратитесь к разделу рекомендаций для получения дополнительной информации о том, как помочь ребенку в случае истерики, кусания, буллинга (травли) или других проблем, которые могут возникать у детей в разном возрасте. Другие действенные способы справиться с ситуацией — поделиться своими переживаниями с другом и обратиться за советом к врачу (особенно если поведение вашего ребенка вас очень беспокоит).\u003C/p\u003E",
             "chatbot_subcategory": 110206,
             "related_article": 366,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59391,
@@ -2479,7 +2683,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EДаже в этом возрасте вашего ребенка можно время от времени оставлять на попечение подруги или члена семьи, чтобы вы могли отдохнуть в одиночестве: прогуляться, поспать или просто побыть в тишине. Ваш малыш и дошкольник могут пробовать развлекать себя самостоятельно (разумеется, следует соблюдать осторожность и не оставлять ребенка рядом с опасными предметами). Ребенку можно сказать примерно следующее: «Я устала, мне нужно отдохнуть. Можешь взять эти мелки и нарисовать картинки для меня и папы».\u003C/p\u003E",
             "chatbot_subcategory": 110206,
             "related_article": 4506,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59381,
@@ -2491,7 +2696,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EПо мере того, как ваш ребенок становится старше, может быть полезно обеспечить ему/ей возможность играть с другими детьми (особенно если это ваш единственный ребенок) в дошкольной образовательной организации или в вашем районе. Вы можете также познакомиться с другими родителями-одиночками по соседству, чтобы делиться идеями по воспитанию, а также разделять некоторые обязанности по уходу за детьми. Вам нужно время и для себя!\u003C/p\u003E",
             "chatbot_subcategory": 110206,
             "related_article": 1766,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59366,
@@ -2500,10 +2706,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T11:49:20+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 11:49\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-23T11:18:02+02:00\" class=\"datetime\"\u003EThu, 06/23/2022 - 11:18\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EСейчас ваша жизнь может быть очень напряженной и полной стресса. Но шлепки или удары не решат проблему. Они нанесут вред развитию ваших детей, испортят ваши отношения, заставят их бояться вас и повысят вероятность их агрессивного поведения по отношению к другим.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EИногда полезно дать  ребенку понять, что вы рассержены или расстроены его/ее поведением, сказав об этом. Но затем постарайтесь успокоиться, выйдите из комнаты и возьмите тайм-аут, вместо того чтобы накричать или отшлепать. Пусть ваши дети знают, что вы подскажете им, как нужно вести себя, и что вы всегда их любите. Эмоции накапливаются, когда вы устали и напряжены. Забота о себе поможет вам чувствовать себя спокойнее и лучше решать проблемы.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EИногда полезно дать &nbsp;ребенку понять, что вы рассержены или расстроены его/ее поведением, сказав об этом. Но затем постарайтесь успокоиться, выйдите из комнаты и возьмите тайм-аут, вместо того чтобы накричать или отшлепать. Пусть ваши дети знают, что вы подскажете им, как нужно вести себя, и что вы всегда их любите. Эмоции накапливаются, когда вы устали и напряжены. Забота о себе поможет вам чувствовать себя спокойнее и лучше решать проблемы.\u003C/p\u003E",
             "chatbot_subcategory": 110206,
             "related_article": 1876,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59356,
@@ -2512,10 +2719,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T11:45:09+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 11:45\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-07-22T11:50:21+02:00\" class=\"datetime\"\u003EFri, 07/22/2022 - 11:50\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EИногда насилие начинается с малого, но со временем обычно становится более частым и интенсивным. Если дети столкнутся с физическим, эмоциональным и другими видами насилия в семье, это может серьезно сказаться на их развитии.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Чтобы защитить себя и своих близких, узнайте, какие учреждения оказывают помощь в вашем районе, и обратитесь в правоохранительные органы, если вам или кому-то другому угрожает опасность. Это могут быть телефонные «горячие линии» и общественные организации, которые помогают людям, подвергшимся жестокому обращению. Медицинские работники могут подсказать вам, как связаться со службами защиты.  \u003Cbr\u003E102 — Полиция. 103 — Скорая медицинская помощь. 1050 — Служба спасения (МЧС). 112 — Экстренная оперативная служба.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Чтобы защитить себя и своих близких, узнайте, какие учреждения оказывают помощь в вашем районе, и обратитесь в правоохранительные органы, если вам или кому-то другому угрожает опасность. Это могут быть телефонные «горячие линии» и общественные организации, которые помогают людям, подвергшимся жестокому обращению. Медицинские работники могут подсказать вам, как связаться со службами защиты. &nbsp;\u003Cbr\u003E\n102 — Полиция. 103 — Скорая медицинская помощь. 1050 — Служба спасения (МЧС). 112 — Экстренная оперативная служба.\"\u003C/p\u003E",
             "chatbot_subcategory": 110201,
             "related_article": 59281,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59351,
@@ -2527,7 +2735,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВ разделе советов приложения Bebbo есть много ресурсов, которые помогут вам понять, что такое инвалидность. В разделе «Игры» вы найдете множество идей о том, как способствовать развитию ребенка посредством повседневного общения и игр. Поддержать вас и ответить на многие вопросы может также врач. Общение, обсуждение проблем и обмен опытом с другими родителями детей с инвалидностью помогут снизить тревогу и подскажут, какие дополнительные ресурсы можно использовать.\u003C/p\u003E",
             "chatbot_subcategory": 110201,
             "related_article": 3611,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59346,
@@ -2535,11 +2744,12 @@ export const FaqsData: any = {
             "question": "Имеется ли помощь для тех, кто считает, что жизнь не стоит того, чтобы жить?",
             "created_at": "\u003Ctime datetime=\"2022-05-03T11:35:56+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 11:35\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-07-22T10:04:14+02:00\" class=\"datetime\"\u003EFri, 07/22/2022 - 10:04\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EДа, всегда есть помощь и всегда есть надежда. Если вас посещают мрачные мысли, пожалуйста, обратитесь к тому, кто может вас поддержать. Это может быть член семьи, хороший друг или медицинский работник. Из-за депрессии или потрясения вы можете чувствовать безысходность прямо сейчас.\u003Cbr\u003E \u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EЕсли вы или кто-то из членов вашей семьи испытывает такие чувства, будьте уверены: помощь есть. Сохранение психического здоровья важно для вас, ваших детей и семьи. Если вы нездоровы, это отрицательно сказывается на выполнении роли родителя. Не молчите — ищите помощь!\u003Cbr\u003E103   – Скорая медицинская помощь.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EДа, всегда есть помощь и всегда есть надежда. Если вас посещают мрачные мысли, пожалуйста, обратитесь к тому, кто может вас поддержать. Это может быть член семьи, хороший друг или медицинский работник. Из-за депрессии или потрясения вы можете чувствовать безысходность прямо сейчас.\u003Cbr\u003E\n&nbsp;\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EЕсли вы или кто-то из членов вашей семьи испытывает такие чувства, будьте уверены: помощь есть. Сохранение психического здоровья важно для вас, ваших детей и семьи. Если вы нездоровы, это отрицательно сказывается на выполнении роли родителя. Не молчите — ищите помощь!\u003Cbr\u003E\n103 &nbsp; – Скорая медицинская помощь.\u003C/p\u003E",
             "chatbot_subcategory": 110201,
             "related_article": 1801,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59341,
@@ -2551,7 +2761,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EРеакции такого рода говорят о том, что стрессовые переживания серьезно влияют на ваше самочувствие. Проблема не столько в стрессовых ситуациях, сколько в том, как вы можете с ними справиться. Обратитесь к специалисту: у него/нее есть способы помочь вам.\u003C/p\u003E",
             "chatbot_subcategory": 110201,
             "related_article": 1801,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59336,
@@ -2563,7 +2774,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EЛучший способ справиться с депрессией — обратиться к врачу. Он/она поможет вам непосредственно или направит к специалисту. Помощь есть — обращайтесь!\u003C/p\u003E",
             "chatbot_subcategory": 110201,
             "related_article": 1841,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59331,
@@ -2575,7 +2787,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EНапример, если вас беспокоит речевое развитие вашего двухлетнего ребенка, вы можете записаться на прием врача и обсудить проблему со специалистом, который подскажет вам некоторые идеи.\u003C/p\u003E",
             "chatbot_subcategory": 110201,
             "related_article": 4506,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59326,
@@ -2587,7 +2800,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EТакое состояние может усугубиться, если стресс, связанный с рождением ребенка, дополняется другими негативными переживаниями. Если депрессия продолжается в течение многих недель и состояние не улучшается, вы должны обратиться к специалисту или попросить сделать это кого-то из членов семьи, чтобы получить помощь и пережить это трудное время.\u003C/p\u003E",
             "chatbot_subcategory": 110201,
             "related_article": 5101,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59321,
@@ -2599,7 +2813,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EЧто касается детей, проводить слишком много времени в Интернете — не выход. Возможно, вы запланируете семейное время у экрана в качестве ожидаемого удовольствия. В разделах Bebbo «Игры» и «Советы» есть множество ресурсов, которые могут подсказать вам нужные идеи.\u003C/p\u003E",
             "chatbot_subcategory": 110196,
             "related_article": 2101,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59316,
@@ -2611,7 +2826,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EРодители детей одного возраста обычно рады поделиться общим опытом. Мы часто чувствуем себя легче, когда узнаем, что похожие проблемы есть и у других родителей. Даже короткие телефонные разговоры или чаты в социальных сетях могут помочь вам почувствовать чью-то поддержку. Возможно, поблизости есть махаллинский комитет или другая организация, которые могут связать семьи друг с другом.\u003C/p\u003E",
             "chatbot_subcategory": 110196,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59311,
@@ -2623,7 +2839,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003E\"Возможно, вы чувствуете себя лучше, когда проводите время на природе, готовите еду для своей семьи или подпеваете мелодии, которая вас воодушевляет. Если ваше состояние не улучшается и из-за этого вы избегаете общения с другими людьми (особенно с ребенком), поделитесь своими чувствами с друзьями, родственниками или специалистом, у которых могут быть идеи, как помочь вам.\"\u003C/p\u003E",
             "chatbot_subcategory": 110196,
             "related_article": 1886,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59306,
@@ -2635,7 +2852,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EЕсли Covid-19 не позволяет вам встречаться, вы и ваши соседи можете отправлять друг другу угощение. Бывает, что такие связи длятся всю жизнь, даже если вначале их трудно установить.\u003C/p\u003E",
             "chatbot_subcategory": 110196,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59301,
@@ -2647,7 +2865,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EЧтобы вы и ребенок оставались здоровыми, во время грудного вскармливания вашему организму ежедневно требуется больше калорий. Не просто ешьте больше, а употребляйте более питательную пищу, включая продукты с кальцием, такие как молоко, сыры, зеленые овощи и орехи (в зависимости от традиций питания вашей семьи). Вероятно, вы также будете испытывать большую жажду и привыкнете пить воду, сок или молоко, пока кормите ребенка.\u003C/p\u003E",
             "chatbot_subcategory": 110196,
             "related_article": 1836,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59296,
@@ -2656,10 +2875,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-03T11:21:18+02:00\" class=\"datetime\"\u003ETue, 05/03/2022 - 11:21\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-23T11:09:03+02:00\" class=\"datetime\"\u003EThu, 06/23/2022 - 11:09\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EМожет пройти несколько месяцев, прежде чем ваш младенец привыкнет к многочасовому сну. Как вы знаете, новорожденных нужно часто кормить и утешать, когда они плачут. Большинство родителей быстро определяют, в какое время их ребенок, вероятно, будет спать.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EПостарайтесь и сами прилечь в это время хотя бы на час. Если возможно, пусть ваш супруг или другие члены семьи разделят с вами некоторые  обязанности ночью. Даже если вы кормите грудью, кто-то другой может сменить подгузник, успокоить ребенка или сделать что-то еще, чтобы дать вам возможность немного отдохнуть.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EПостарайтесь и сами прилечь в это время хотя бы на час. Если возможно, пусть ваш супруг или другие члены семьи разделят с вами некоторые &nbsp;обязанности ночью. Даже если вы кормите грудью, кто-то другой может сменить подгузник, успокоить ребенка или сделать что-то еще, чтобы дать вам возможность немного отдохнуть.\u003C/p\u003E",
             "chatbot_subcategory": 110196,
             "related_article": 1821,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59291,
@@ -2671,7 +2891,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВозможно, ваши дети будут танцевать с вами, что поможет всем почувствовать себя лучше. Кроме того, подумайте о прогулках по вашему району, если это возможно. Гуляя со своим ребенком, вы можете говорить о том, что видите, считать машины или заниматься другими видами деятельности «играй и учись».\u003C/p\u003E",
             "chatbot_subcategory": 110196,
             "related_article": 1811,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60111,
@@ -2683,7 +2904,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EНа улице палки можно использовать, чтобы считать или строить. Если дарить детям любовь и своё внимание, то для их развития (в том числе интеллектуального) это будет значить больше, чем все деньги мира.\u003C/p\u003E",
             "chatbot_subcategory": 110116,
             "related_article": 1996,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60106,
@@ -2695,7 +2917,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВашему ребёнку необходимо двигаться! Стимулируйте своих детей, чтобы они применяли свои физические навыки на улице, вместе с вами или самостоятельно. Вовлекайте своих детей в совместные занятия — рисование, складывание одежды, раскладывание ложек и многие другие бытовые и творческие дела, что поможет им развить моторику (а не просто касаться пальцами экрана). Давайте своему ребёнку играть с реальными вещами, чтобы он мог чувствовать, осязать, изучать, из чего он мог бы строить и с чем бы мог играть понарошку!\u003C/p\u003E",
             "chatbot_subcategory": 110116,
             "related_article": 2046,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60096,
@@ -2707,7 +2930,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EПозже вы сможете научить их выражать свои желания словами. Помните, что ваши дети очень маленькие. Им нужно, чтобы вы подсказали, как вести себя, чтобы они могли продолжать играть и учиться.\u003C/p\u003E",
             "chatbot_subcategory": 110116,
             "related_article": 2331,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60091,
@@ -2719,7 +2943,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EПростые игры могут быть стимулом для того, чтобы учиться: использовать физические навыки, учиться говорить и развивать навыки общения. Узнайте, что интересно вашему ребёнку, и сделайте обучение увлекательным, превратив его в игру.\u003C/p\u003E",
             "chatbot_subcategory": 110116,
             "related_article": 291,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60086,
@@ -2731,7 +2956,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EЦените детей за то, какие они (а не за то, какими они должны быть), и за то, что они уже умеют делать. Это укрепит их уверенность в себе, и они захотят учиться больше. В разделе «Игры» в приложении Bebbo вы найдёте множество идей простых занятий, которые могут заинтересовать вашего ребёнка. Узнайте, что ему интересно, и поддерживайте этот интерес!\u003C/p\u003E",
             "chatbot_subcategory": 110116,
             "related_article": 2226,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60081,
@@ -2743,7 +2969,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВсего 15 минут игры помогут вашему ребёнку многому научиться, и, благодаря этому, вы сможете наладить с ним более тесные взаимоотношения. Когда вы играете со своими детьми, уделяете общению всё своё внимание (отбросьте другие мысли, а также отложите свой телефон в сторону), дети учатся в будущем играть самостоятельно.\u003C/p\u003E",
             "chatbot_subcategory": 110116,
             "related_article": 1906,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60076,
@@ -2755,7 +2982,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EЕсли вы или воспитатель будете использовать «механическое» заучивание, дети будут учиться менее эффективно, и их интерес к обучению, вероятно, угаснет. Во время игры с куклами ваш ребёнок может разговаривать с ними или понарошку давать им лекарство, так он лучше осваивает язык, развивает своё воображение и учится заботиться о других!\u003C/p\u003E",
             "chatbot_subcategory": 110116,
             "related_article": 6766,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60021,
@@ -2767,7 +2995,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EПрограмма должна включать в себя занятия для развития физического здоровья, речи, социальных и эмоциональных навыков, навыков мышления и многого другого. Она должна стимулировать творческий подход и включать совместные занятия для детей. Дети могут наблюдать за птицами, рисовать их, придумывать про них рассказы, притворяться птицами и многое другое. Такие разноплановые занятия способствуют более активному развитию детей во всех направлениях и обучению на раннем этапе.\u003C/p\u003E",
             "chatbot_subcategory": 110111,
             "related_article": 1491,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60016,
@@ -2779,7 +3008,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EДетям намного проще учить новые языки, чем взрослым! В хороших детских садах детей поощряют, чтобы они занимались и играли вместе в течение дня. Играя, ваш ребёнок запоминает простые слова и фразы на новом для него языке. У воспитателя вашего ребёнка могут быть в запасе и другие методы, направленные на то, чтобы ваш ребёнок чувствовал себя уверенно и постепенно всё лучше осваивал новый язык.\u003C/p\u003E",
             "chatbot_subcategory": 110111,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60011,
@@ -2791,7 +3021,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EКогда вы приводите ребёнка в детский сад или забираете его, успевают ли воспитатели кратко рассказать о том, как идут дела? Есть ли какие-то журналы успеваемости, которые вам могли бы показать? Спросите воспитателя, что делать в случае вопросов или проблем, связанных с поведением или обучением вашего ребёнка.\u003C/p\u003E",
             "chatbot_subcategory": 110111,
             "related_article": 1921,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60006,
@@ -2799,11 +3030,12 @@ export const FaqsData: any = {
             "question": "Как я узнаю, хороший ли детский сад?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T15:07:22+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:07\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-05-01T15:08:01+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 15:08\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EОбратите внимание на эти несколько моментов:\u003C/p\u003E\u003Cp\u003E1.Воспитатели разговаривают с детьми и используют доброжелательный и стимулирующий подход;\u003C/p\u003E\u003Cp\u003E2. Дети проводят много времени за играми и изучением реальных вещей вокруг них, а не только за занятиями в рабочих тетрадях или обучением письму;\u003C/p\u003E\u003Cp\u003E3. Дети проводят время в небольших группах, обучение не всегда ведётся для всей группы вместе;\u003C/p\u003E\u003Cp\u003E4. У детей достаточно игрушек и материалов для творчества, чтобы они могли пользоваться, делиться ими и играть с ними;\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E5. Помещения и площадки на улице чистые и кажутся безопасными для детей;\u003C/p\u003E\u003Cp\u003E6. Воспитатели следят за детьми, когда они играют, чтобы обеспечивать их безопасность, а также поощряют их обучение и совместную игру. Идеального детского сада не существует, но теперь вы знаете хотя бы несколько пунктов, которые помогут вам понять, достаточно ли хороший детский сад.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EОбратите внимание на эти несколько моментов:\u003C/p\u003E\n\n\u003Cp\u003E1.Воспитатели разговаривают с детьми и используют доброжелательный и стимулирующий подход;\u003C/p\u003E\n\n\u003Cp\u003E2. Дети проводят много времени за играми и изучением реальных вещей вокруг них, а не только за занятиями в рабочих тетрадях или обучением письму;\u003C/p\u003E\n\n\u003Cp\u003E3. Дети проводят время в небольших группах, обучение не всегда ведётся для всей группы вместе;\u003C/p\u003E\n\n\u003Cp\u003E4. У детей достаточно игрушек и материалов для творчества, чтобы они могли пользоваться, делиться ими и играть с ними;\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E5. Помещения и площадки на улице чистые и кажутся безопасными для детей;\u003C/p\u003E\n\n\u003Cp\u003E6. Воспитатели следят за детьми, когда они играют, чтобы обеспечивать их безопасность, а также поощряют их обучение и совместную игру. Идеального детского сада не существует, но теперь вы знаете хотя бы несколько пунктов, которые помогут вам понять, достаточно ли хороший детский сад.\u003C/p\u003E",
             "chatbot_subcategory": 110111,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60001,
@@ -2815,7 +3047,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EРазговаривайте с детьми, вместе рассматривайте книги и картинки, поручайте им посильные домашние дела и многое другое. Всё это является учёбой, но не в «школьном» понимании. В разделе «Игры» в приложении Bebbo вы сможете найти идеи и советы, как организовать игры и обучение у себя дома.\u003C/p\u003E",
             "chatbot_subcategory": 110111,
             "related_article": 861,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59996,
@@ -2827,7 +3060,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EЕсли ваш ребёнок может посещать детский сад, позаботьтесь о том, чтобы был налажен контакт между детским садом (особенно воспитателем вашего ребёнка) и педиатром, который посоветует наилучшее решение для того, чтобы стимулировать развитие вашего ребёнка. Вы, воспитатель вашего ребёнка и педиатр можете стать отличной командой!\u003C/p\u003E",
             "chatbot_subcategory": 110111,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59991,
@@ -2839,7 +3073,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EОчень важно, если ваш ребёнок не плачет или без проблем остаётся с людьми, которые не являются его ближайшими родственниками (или вашими друзьями).\u003C/p\u003E",
             "chatbot_subcategory": 110111,
             "related_article": 6856,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59986,
@@ -2851,7 +3086,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EТворческие способности вашего ребёнка можно развивать с помощью песен, рисования и поделок. Детский сад даст вашему ребёнку знания и навыки, которые закладывают основу для всего обучения в будущем. Чтобы посещение детского сада было наиболее эффективным для вашего ребёнка, продолжайте активно участвовать в его обучении дома — найдите время, чтобы зайти в детский сад, поговорите с воспитателем и поинтересуйтесь, каким образом вы лучше всего можете участвовать в обучении своего ребёнка.\u003C/p\u003E",
             "chatbot_subcategory": 110111,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59981,
@@ -2863,7 +3099,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EПосещение детского сада способствует социально-эмоциональному развитию — ваш ребёнок научится находить компромисс, проявлять уважение и решать проблемы. В будущем это поможет ему стать более уверенным в себе, поскольку он научится делать что-то самостоятельно. Наконец, это помогает детям учиться оставаться одним без родителей и получать удовольствие от нахождения среди своих сверстников.\u003C/p\u003E",
             "chatbot_subcategory": 110111,
             "related_article": 6731,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59971,
@@ -2875,7 +3112,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EГлавную роль в обучении ребёнка в раннем возрасте играете вы или другой член семьи, который занимается с ним. Будьте терпеливы и с любовью относитесь к своему ребёнку во время обучения. Строгость, крик и «цыканье» скорее поселят в ребёнке страх изучать что-то новое. Сохраняйте спокойствие, ваш ребёнок только учится — беспорядок, шум и ошибки являются неотъемлемой частью процесса обучения.\u003C/p\u003E",
             "chatbot_subcategory": 110106,
             "related_article": 1491,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59966,
@@ -2887,7 +3125,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EНапример, слабые руки ребёнка можно укрепить, играя в игры с простыми предметами — поднимайте их, давайте ребёнку, чтобы он отдавал их вам. Если у вашего ребёнка медленно развивается речь, чаще разговаривайте с ним и ненавязчиво стимулируйте его произносить звуки. Тренируйтесь в любое время — не превращайте это в урок, занимайтесь между делом и во время повседневных занятий.\u003C/p\u003E",
             "chatbot_subcategory": 110106,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59961,
@@ -2899,7 +3138,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EИграйте на улице не меньше часа в день. Занятия на свежем воздухе могут быть самыми простыми — почитайте книгу или поиграйте с игрушками.\u003C/p\u003E",
             "chatbot_subcategory": 110106,
             "related_article": 2101,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59956,
@@ -2911,7 +3151,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВ зависимости от возраста и интересов ребёнка придумывайте занятия, которые помогут ему познавать новое вокруг себя (найдите листья и разложите их по цветам, поищите камешки особых форм, сосчитайте уточек), отгадывайте загадки (угадай, о каком животном я думаю?) или учите числа (считайте ложки, которые нужно положить на стол), и так далее.\u003C/p\u003E",
             "chatbot_subcategory": 110106,
             "related_article": 1996,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59951,
@@ -2923,7 +3164,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EРисуя на бумаге карандашами или восковыми мелками, ребёнок научится рисовать линии и каракули, которые позже превратятся в буквы. И это лишь несколько примеров. Помните, что хорошие игрушки — не обязательно дорогие! Возможно, вы также сможете на время поменяться игрушками с другими детьми (только обсудите с их родителями), если вашим детям наскучили их собственные игрушки.\u003C/p\u003E",
             "chatbot_subcategory": 110106,
             "related_article": 4491,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59946,
@@ -2935,7 +3177,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EКогда малыш подрастёт, играйте любыми безопасными домашними предметами, если у вас нет игрушек из магазина. Только убедитесь, что их нельзя проглотить или подавиться ими. Малышам в возрасте до 1 года понравятся игрушки ярких цветов и разных текстур, которые можно тянуть в рот, держать и ронять (убедитесь, что игрушки хорошо переносят стирку), а также игрушки, которые можно толкать перед собой и тянуть за собой.\u003C/p\u003E",
             "chatbot_subcategory": 110106,
             "related_article": 1991,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59941,
@@ -2947,7 +3190,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВаша любовь и ваше умение реагировать на «подсказки» малыша помогут развитию его мозга. Дети лучше всего учатся через игру, поэтому в разделе «Игры» приложения Bebbo вы сможете найти полезные советы и идеи, чтобы использовать любую возможность учиться, играя.\u003C/p\u003E",
             "chatbot_subcategory": 110106,
             "related_article": 2001,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59936,
@@ -2959,7 +3203,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EКогда вашему ребёнку исполнится 4 года, он сможет вместе с вами рисовать картинки и сочинять рассказ, который вы можете записать. Такая книжка может стать любимой у детей. Детям нравится читать одну и ту же книгу снова и снова, поэтому вам не понадобится много книг.\u003C/p\u003E",
             "chatbot_subcategory": 110101,
             "related_article": 2011,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59931,
@@ -2971,7 +3216,8 @@ export const FaqsData: any = {
             "answer_part_2": "",
             "chatbot_subcategory": 110101,
             "related_article": 6756,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59926,
@@ -2983,7 +3229,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВаш ребёнок может выучить язык жестов, вы можете научить его пользоваться цифровыми устройствами или оборудованием для общения с людьми. Это обязательно поможет развитию у него других способностей. Улыбайтесь, нежно прикасайтесь и используйте картинки, это будет ещё одним способом установить связь между вами.\u003C/p\u003E",
             "chatbot_subcategory": 110101,
             "related_article": 446,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59921,
@@ -2995,7 +3242,8 @@ export const FaqsData: any = {
             "answer_part_2": "",
             "chatbot_subcategory": 110101,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59916,
@@ -3007,7 +3255,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EЕсли разговаривать с детьми об обычных вещах или читать им, то у них будет формироваться словарный запас, который понадобится им для чтения. Если во время разговора с малышами показывать на предметы, они поймут связь между словом и предметом. Однако, самое важное — привить ребёнку любовь к чтению и интерес к книгам.\u003C/p\u003E",
             "chatbot_subcategory": 110101,
             "related_article": 81,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59911,
@@ -3019,7 +3268,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EЗадача родителя заключается в том, чтобы подсказывать детям, как правильно. Только так они смогут правильно запоминать слова и использовать верные грамматические формы. Гораздо полезнее повторить правильное произношение слова более одного раза. Скажите: «Какой милый жираф! Можешь положить своего жирафа в ящик, и мы потом возьмём жирафа опять».\u003C/p\u003E",
             "chatbot_subcategory": 110101,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59906,
@@ -3031,7 +3281,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EМалышам, кажется, нравится такой простой стиль общения. Это обращает их внимание на слова и звуки, из которых слова состоят, что будет важно для последующего развития речи.\u003C/p\u003E",
             "chatbot_subcategory": 110101,
             "related_article": 336,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59901,
@@ -3043,7 +3294,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВаши слова откладываются у них в голове: «А теперь давай наденем маечку! Смотри, какая красивая синяя маечка! Нравится? О, ты смотришь на неё. Как она тебе? Мягкая?» — такие простые разговоры отлично помогают малышу учиться чему-то новому.\u003C/p\u003E",
             "chatbot_subcategory": 110101,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59896,
@@ -3055,7 +3307,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EПойте своим новорождённым детям! Им неважно, что у вас не самый лучший голос для пения или отсутствует слух. Ваши дети полюбят эти песни и будут помнить их, когда подрастут.\u003C/p\u003E",
             "chatbot_subcategory": 110101,
             "related_article": 2071,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59891,
@@ -3067,7 +3320,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EИм важна ваша поддержка, чтобы почувствовать себя защищёнными и снова начать доверять. Эти чувства помогут им учиться и развиваться в тех сферах, на которые прежде оказывало отрицательное влияние жестокое обращение с ними.\u003C/p\u003E",
             "chatbot_subcategory": 110096,
             "related_article": 4981,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59886,
@@ -3079,7 +3333,8 @@ export const FaqsData: any = {
             "answer_part_2": "",
             "chatbot_subcategory": 110096,
             "related_article": 716,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59881,
@@ -3091,7 +3346,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EНапример, вам не нужны деньги, чтобы разговаривать с ребёнком, когда готовите еду, занимаетесь домашними делами или делаете уборку. Вы учите своего ребёнка каждую минуту!\u003C/p\u003E",
             "chatbot_subcategory": 110096,
             "related_article": 4846,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59876,
@@ -3103,7 +3359,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EПрежде всего, помните, что «стать умнее» — это не главная цель. Ваша задача помочь своему ребёнку стать добрым, отзывчивым человеком, который легко взаимодействует с другими и помогает тем, кому трудно. Кроме того, «быть умным» — это не просто академические знания. Справляться с эмоциями, решать проблемы, уметь взаимодействовать — это то, что необходимо ребёнку в его будущей жизни.\u003C/p\u003E",
             "chatbot_subcategory": 110096,
             "related_article": 6731,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59871,
@@ -3115,7 +3372,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EНапример, злиться — это нормально, но нельзя никого обижать и тем более бить. Если подавлять отрицательные эмоции (когда мы говорим детям «не плачь»), они будут накапливаться и так или иначе найдут выход позже (например, ребёнок плохо себя ведёт, даже дерётся). С вашей поддержкой дети постепенно научатся справляться с такими ситуациями самостоятельно и без последствий, например, они научатся успокаивать себя или проявят желание поговорить с кем-то, когда им будет грустно.\u003C/p\u003E",
             "chatbot_subcategory": 110096,
             "related_article": 331,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59866,
@@ -3127,7 +3385,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВашей любовью и поддержкой вы научите своего ребёнка преодолевать трудности (научите восстанавливаться после стресса, неблагоприятных событий и даже травм). Этот навык формируется, если стимулировать детей не сдаваться даже в трудные моменты, при этом любящие взрослые окажут им всевозможную помощь. Старайтесь, чтобы дети продолжали заниматься своими повседневными делами, даже когда им трудно, поддерживайте и успокаивайте их, дарите им свою любовь.\u003C/p\u003E",
             "chatbot_subcategory": 110096,
             "related_article": 1886,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59861,
@@ -3139,7 +3398,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EЕсли вам нужны более конкретные рекомендации, обратитесь к специалисту, он подскажет вам, как наилучшим образом способствовать развитию вашего ребёнка. Благодаря любви, терпению и поддержке с самого начала, прогресс не заставит себя ждать.\u003C/p\u003E",
             "chatbot_subcategory": 110096,
             "related_article": 331,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59791,
@@ -3151,7 +3411,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EМалыши прекрасно переносят прививки, поскольку с момента рождения справляются с тысячами микробов (бактерий и вирусов) в окружающей среде . Вакцинация защитит вашего ребенка от тяжелых инфекций, которые могут привести к опасным осложнениям, госпитализации и даже смерти. Вакцины помогут вашему ребенку вырасти здоровым.\u003C/p\u003E",
             "chatbot_subcategory": 110186,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59781,
@@ -3163,7 +3424,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EПрививки делают в раннем возрасте, чтобы обеспечить детям защиту от тяжелых заболеваний, когда их организм еще находится на стадии развития и особенно уязвим. Без защиты ваш ребенок подвергается риску заболеваний, вызываемых вирусами и бактериями, которые могут повлиять на его здоровье и рост. Поэтому крайне важно детям вовремя делать прививки. В разделе Bebbo о вакцинации вы найдете всю необходимую информацию о том, какие прививки следует делать вашему ребенку в конкретный период.\u003C/p\u003E",
             "chatbot_subcategory": 110186,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59786,
@@ -3175,7 +3437,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EПриложение Bebbo также поможет вам отслеживать уже сделанные прививки и уведомит вас, когда необходимо делать следующую. Важно убедиться, что вашему ребенку делают все прививки в соответствии с календарем профилактических прививок, рекомендованным органами здравоохранения. Если вы отложите вакцинацию, вашему ребенку будет угрожать опасность серьезного заболевания.\u003C/p\u003E",
             "chatbot_subcategory": 110186,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59771,
@@ -3187,7 +3450,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EНекоторые заболевания, например, полиомиелит, больше не регистрируются во многих странах благодаря успешно проведенной вакцинации. Однако, если люди прекратят делать прививки, такие заболевания могут появиться снова, подвергая риску всех незащищенных. Соблюдайте национальный календарь профилактических прививок и обеспечьте безопасность и защиту вашего ребенка.\u003C/p\u003E",
             "chatbot_subcategory": 110181,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59776,
@@ -3199,7 +3463,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EОбсудите график вакцинации со своим врачом или патронажной медсестрой. Обязательно прочтите информацию о прививках и спланируйте их. Если пропустить или отложить прививку, это повысит риск заражения, которое может привести к серьезному заболеванию, госпитализации и даже смерти.\u003C/p\u003E",
             "chatbot_subcategory": 110181,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59761,
@@ -3211,7 +3476,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EСоблюдайте национальный календарь профилактических прививок, не пропускайте и не откладывайте введение вашему ребенку какой-либо рекомендованной прививки.\u003C/p\u003E",
             "chatbot_subcategory": 110181,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59766,
@@ -3223,7 +3489,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EК тому же, поскольку некоторые вакцины защищают ребенка от более чем одного заболевания, то тот факт, что ребенок ранее переболел одним из этих заболеваний, не защитит его от других, против которых направлена эта вакцина. Например, прививка КПК защищает от кори, эпидемического паротита и краснухи, а вакцина АКДС защищает от дифтерии, столбняка и коклюша.\u003C/p\u003E",
             "chatbot_subcategory": 110181,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59751,
@@ -3235,7 +3502,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EПротивопоказания также зависят от вакцины. Например, вакцину КПК, которая подавляет (ослабляет) вирусы, нельзя вводить людям с крайне ослабленной иммунной системой. Если вы обеспокоены тем, что вакцина может быть противопоказана вашему ребенку, обсудите это с врачом. Помните, что вакцины предотвращают возникновение опасных заболеваний. Делая прививки своему ребенку, вы помогаете ему расти здоровым и развиваться.\u003C/p\u003E",
             "chatbot_subcategory": 110176,
             "related_article": 5096,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59756,
@@ -3247,7 +3515,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EСерьезные побочные эффекты возникают крайне редко. Риск возникновения осложнений, связанных с заболеванием, которое можно предотвратить с помощью вакцин, значительно выше, чем риск, связанный с вакцинами. Сообщите врачу вашего ребенка, если у вашего ребенка аллергия или наблюдалась тяжелая реакция после предыдущей прививки.\u003C/p\u003E",
             "chatbot_subcategory": 110176,
             "related_article": 6196,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59741,
@@ -3259,7 +3528,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EПри изучении сведений о вакцинах убедитесь, что вы полагаетесь на надежные источники информации. Пропуская или откладывая вакцинацию, можно подвергнуть вашего ребенка высокому риску опасных заболеваний и даже смерти.\u003C/p\u003E",
             "chatbot_subcategory": 110176,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59746,
@@ -3271,7 +3541,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EДелайте прививки вашим детям в соответствии с национальным календарем профилактических прививок в проверенных клиниках или во время мероприятий по вакцинации, которые проводятся органами здравоохранения по месту вашего жительства.\u003C/p\u003E",
             "chatbot_subcategory": 110176,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59731,
@@ -3280,10 +3551,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-01T12:04:00+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:04\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-07-22T12:34:51+02:00\" class=\"datetime\"\u003EFri, 07/22/2022 - 12:34\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EЕсли вам нужна более подробная информация о вакцинах и заболеваниях, которые они предотвращают, поговорите с врачом вашего ребенка или обратитесь за консультацией в местный или республиканский орган здравоохранения.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EВы можете также найти достоверную информацию на веб-сайтах ЮНИСЕФ, Всемирной организации здравоохранения (ВОЗ), Европейского центра профилактики и контроля заболеваний (ЕЦПКЗ) или министерства здравоохранения / учреждений здравоохранения Республики Узбекистан. \u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EВы можете также найти достоверную информацию на веб-сайтах ЮНИСЕФ, Всемирной организации здравоохранения (ВОЗ), Европейского центра профилактики и контроля заболеваний (ЕЦПКЗ) или министерства здравоохранения / учреждений здравоохранения Республики Узбекистан.&nbsp;\u003C/p\u003E",
             "chatbot_subcategory": 110171,
             "related_article": 6196,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59736,
@@ -3295,7 +3567,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EУ детей гораздо больше шансов серьезно пострадать от заболевания, которое можно предотвратить с помощью вакцин, чем от вакцины. Например, столбняк может вызывать сильную боль, мышечные спазмы (спазм мышц челюсти) и образование тромбов, привести к смерти. Корь может вызывать энцефалит (воспаление головного мозга) и слепоту. Многие заболевания, предотвращаемые с помощью вакцин, могут даже приводить к смерти. Преимущества вакцинации значительно перевешивает риски, так как без вакцин пришлось бы иметь дело со множеством болезней и смертей.\u003C/p\u003E",
             "chatbot_subcategory": 110176,
             "related_article": 6196,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59721,
@@ -3307,7 +3580,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EНапример, в случае кори коллективный иммунитет формируется, когда вакцинируется подавляющее большинство, а именно около 95 % населения. Благодаря коллективному иммунитету мы защищаем даже тех, кому нельзя вакцинироваться (например, некоторые вакцины противопоказаны беременным женщинам и людям с ослабленной иммунной системой). Однако, когда формируется коллективный иммунитет, это не означает, что у непрошедших вакцинацию людей, которые ранее не переболели какой-либо болезнью, будет иммунитет. Напротив, коллективный иммунитет существует, когда люди, у которых отсутствует иммунитет, подвергаются меньшему риску заражения по сравнению с людьми без иммунитета к заболеванию, которые проживают там, где коллективный иммунитет не сформировался. Ради собственного блага и ради блага общества всем лицам, имеющим право на вакцину, следует сделать выбор в пользу вакцинации.\u003C/p\u003E",
             "chatbot_subcategory": 110171,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59726,
@@ -3319,7 +3593,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВ небольших количествах добавляются иные безвредные компоненты. Они играют важную роль в обеспечении безопасности и эффективности вакцины. Например, специальные добавки помогают усиливать иммунную реакцию. Это означает, что они помогают вакцинам работать лучше. Благодаря консервантам вакцина остается эффективной, а стабилизаторы защищают ее во время хранения и транспортировки.\u003C/p\u003E",
             "chatbot_subcategory": 110171,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59706,
@@ -3331,7 +3606,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EСтимулируя иммунную систему за счет выработки антител, вакцины подготавливают наш организм к распознаванию и борьбе с конкретными вирусами или бактериями, прежде чем они смогут вызвать у нас заболевание. Поскольку в вакцинах содержатся только убитые или ослабленные микроорганизмы, такие как вирусы или бактерии, они не вызывают заболевания и не подвергают ребенка риску осложнений от них. Большинство вакцин вводят путем инъекции, но некоторые дают через рот.\u003C/p\u003E",
             "chatbot_subcategory": 110171,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59711,
@@ -3343,7 +3619,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EЗатем организм «запоминает», как бороться с такими микроорганизмами. Если в будущем произойдет контакт с очень похожим, но живым и сильным микроорганизмом, который попадет в организм человека в результате настоящего заражения, то ваша иммунная система «вспомнит» и быстро уничтожит его, прежде чем вы заболеете. Таким образом, вакцина является безопасным и самым лучшим способом формирования иммунного ответа в организме, предотвращающего болезнь.\u003C/p\u003E",
             "chatbot_subcategory": 110171,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59716,
@@ -3355,7 +3632,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВажно вакцинировать своего ребенка. В противном случае, когда происходят вспышки высокозаразных заболеваний, это подвергает риску вас самих, вашего ребенка и других людей. Непривитые дети подвергаются высокому риску заражения опасными заболеваниями, такими как корь, которая может привести к слепоте и даже смерти, или полиомиелит, который может привести к необратимому параличу и смерти.\u003C/p\u003E",
             "chatbot_subcategory": 110171,
             "related_article": 4686,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59651,
@@ -3367,7 +3645,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EМалыш будет исследовать все, что возможно, поэтому закройте нижние ящики шкафов, двери и доступ к лестнице. Вам необходимо принять некоторые меры, но самое важное для обеспечения безопасности вашего ребенка — это никогда не оставлять его/ее без присмотра.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 4181,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59616,
@@ -3379,7 +3658,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВам нужно подтверждение от вашего врача, что вы можете кормить грудью, пока принимаете лекарства.\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59631,
@@ -3391,7 +3671,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EОбычная длительность — от 10 до 60 минут. Время между двумя кормлениями грудью рассчитывается от начала одного кормления до начала следующего.\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 5756,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59546,
@@ -3400,10 +3681,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-01T12:03:55+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:03\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-23T15:33:41+02:00\" class=\"datetime\"\u003EThu, 06/23/2022 - 15:33\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EБольшинство детей хорошо развиваются, если события в их жизни предсказуемы и происходят понятным для них образом. В каждой культуре существуют свои традиции, как семьи и дети проводят время. Но в целом полезно, когда определенные занятия, например сон, прием пищи, игры, происходят каждый день в одно и то же время. Даже очень маленькие дети дадут вам понять, когда им нужно есть, спать и т. д. В первые недели и месяцы распорядок дня вашего ребенка станет более понятным.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EДети постарше также должны знать, чего ожидать в обычные дни. Конечно, в вашей жизни может быть много нового, но когда она выглядит особенно  непредсказуемой с точки зрения взрослого, важно стараться, чтобы день вашего ребенка шел по простому и последовательному образцу. Если у вашего ребенка есть социальные, эмоциональные или познавательные нарушения, ему/ей может помочь четкий распорядок дня. Вы можете вместе с ребенком составить простое расписание с картинками. Чтобы показать, что произойдет дальше, можете указать на соответствующий рисунок в расписании (например, на рисунок с кроватью).\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EДети постарше также должны знать, чего ожидать в обычные дни. Конечно, в вашей жизни может быть много нового, но когда она выглядит особенно &nbsp;непредсказуемой с точки зрения взрослого, важно стараться, чтобы день вашего ребенка шел по простому и последовательному образцу. Если у вашего ребенка есть социальные, эмоциональные или познавательные нарушения, ему/ей может помочь четкий распорядок дня. Вы можете вместе с ребенком составить простое расписание с картинками. Чтобы показать, что произойдет дальше, можете указать на соответствующий рисунок в расписании (например, на рисунок с кроватью).\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 321,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59551,
@@ -3415,7 +3697,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВключите в рацион молоко и другие молочные продукты, в том числе сыр и йогурт. В качестве источника белка выбирайте нежирное мясо, птицу, рыбу, чечевицу и бобы. Поощряйте вашу семью пить много воды. Ограничьте потребление сладких напитков, сахара и насыщенных жиров.\u003C/p\u003E",
             "chatbot_subcategory": 110156,
             "related_article": 1606,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59556,
@@ -3424,10 +3707,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-01T12:03:55+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:03\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-23T15:34:49+02:00\" class=\"datetime\"\u003EThu, 06/23/2022 - 15:34\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EКормление грудью по требованию ребенка подразумевает, что мама реагирует на сигналы своего младенца, а также на собственное желание кормить его/ее. Самое главное, кормление по требованию — это не только еда, но также любовь, утешение и уверенность, которые мать и ребенок дают друг другу. Если мама кормит ребенка по требованию, она может предложить ему грудь, когда малыш проявляет признаки голода, огорчен, капризничает или выглядит одиноким.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EКормление грудью может помочь ребенку успокоиться после вакцинации, если малыш плохо себя чувствует, или успокоить его/ее в незнакомой обстановке. Суть кормления по требованию заключается в том, что именно оно в конечном итоге облегчает как грудное вскармливание, так и в целом выполнение родительских обязанностей непосредственно после рождения ребенка. Кормление становится основным и, как правило, наиболее успешным действием,  когда отвечает потребностям ребенка. Важно, чтобы мамы понимали, что их ребенок не может быть перекормлен или «испорчен», если его/ее много кормят, и что грудное вскармливание само по себе не утомляет больше, чем обычный уход за новорожденным.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EКормление грудью может помочь ребенку успокоиться после вакцинации, если малыш плохо себя чувствует, или успокоить его/ее в незнакомой обстановке. Суть кормления по требованию заключается в том, что именно оно в конечном итоге облегчает как грудное вскармливание, так и в целом выполнение родительских обязанностей непосредственно после рождения ребенка. Кормление становится основным и, как правило, наиболее успешным действием, &nbsp;когда отвечает потребностям ребенка. Важно, чтобы мамы понимали, что их ребенок не может быть перекормлен или «испорчен», если его/ее много кормят, и что грудное вскармливание само по себе не утомляет больше, чем обычный уход за новорожденным.\u003C/p\u003E",
             "chatbot_subcategory": 110156,
             "related_article": 5686,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59541,
@@ -3439,7 +3723,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EДаже когда вы заняты, постарайтесь найти другие занятия, чтобы заинтересовать ребенка помимо онлайн-развлечений. Например, на кухне малыш может поиграть с безопасной кухонной утварью (кастрюлями и ложками). Вы можете петь вместе, пока наводите порядок. Он/она может помочь вам убрать чистую одежду. Все эти игровые и обучающие действия укрепляют также ваши любящие отношения.\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 2036,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59531,
@@ -3451,7 +3736,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EЕсли у вас есть небольшой участок около дома, можно предложить ребенку побегать по кругу, собрать какие-нибудь предметы или полазать в каких-либо безопасных местах. В помещении можно метать в коробку свернутые носки, используя их как мячи. «Делай, как я» — отличная игра, которая поможет ребенку следовать указаниям и выполнять упражнения (например, «Помаши руками!», «Прыгни пять раз!»).\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59536,
@@ -3463,7 +3749,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВ разделе «Игры» Bebbo доступны многие другие ресурсы. Если у вашего ребенка физическая инвалидность, врач может показать вам игры и упражнения, чтобы мотивировать ребенка использовать мышцы и части тела, которые следует укрепить. Не забывайте поощрять даже небольшие усилия (например: «Какой же ты молодец! Ты так стараешься дотянуться до этой игрушки!»).\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 1696,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59521,
@@ -3475,7 +3762,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003E«Навыки самопомощи» важны для здорового развития. Даже малыши пробуют надевать шляпы, рубашки и носки или снимать их! Старайтесь поощрять это обучение. Оно развивает независимость и помогает вашему ребенку лучше владеть руками, что важно для развития последующих школьных навыков.\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 51,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59526,
@@ -3484,10 +3772,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-01T12:03:52+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:03\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-23T15:31:47+02:00\" class=\"datetime\"\u003EThu, 06/23/2022 - 15:31\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EВ этом случае поможет распорядок дня с установленным временем отхода ко сну и ритуалами перед ним (например, купание, сказка, тихая песенка — все, что умиротворяет вас и ребенка). У детей дошкольного возраста отличное воображение, и иногда они боятся «монстров», темноты и других вещей. Не подшучивайте над ребенком, а спокойно подбодрите его/ее и продолжайте свои расслабляющие ритуалы.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EРаспорядок дня, который включает расслабляющее время перед сном, регулярное время отхода ко сну и пробуждения, поможет ребенку лучше настроиться. Обеспечьте малышу  располагающую ко сну атмосферу: тишину и  приглушенный свет. Следите за тем, чтобы в нужное время в течение дня ваш ребенок получал достаточно еды, солнечного света и не употреблял днем и вечером продукты с кофеином. Если у вашего ребенка проблемы со сном, которые продолжаются более 2–4 недель и влияют на его/ее повседневную жизнь, обратитесь к терапевту.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EРаспорядок дня, который включает расслабляющее время перед сном, регулярное время отхода ко сну и пробуждения, поможет ребенку лучше настроиться. Обеспечьте малышу &nbsp;располагающую ко сну атмосферу: тишину и &nbsp;приглушенный свет. Следите за тем, чтобы в нужное время в течение дня ваш ребенок получал достаточно еды, солнечного света и не употреблял днем и вечером продукты с кофеином. Если у вашего ребенка проблемы со сном, которые продолжаются более 2–4 недель и влияют на его/ее повседневную жизнь, обратитесь к терапевту.\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 1126,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59516,
@@ -3496,10 +3785,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-01T12:03:51+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:03\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-23T15:30:55+02:00\" class=\"datetime\"\u003EThu, 06/23/2022 - 15:30\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EВашему ребенку в любом возрасте необходимо двигаться каждый день. Младенцы должны шевелиться, потягиваться, использовать ручки и ножки для исследования (безопасно, в вашем присутствии). Детям постарше нужны безопасные места, чтобы учиться ползать, ходить и бегать.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EВ разделе Bebbo «Игры» вы найдете идеи для простых занятий, которые понравятся вам и ребенку. Здоровое развитие вашего ребенка включает  физические навыки, а также развитие мыслительных способностей. Время для физических упражнений — это время, проведенное  с пользой!\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EВ разделе Bebbo «Игры» вы найдете идеи для простых занятий, которые понравятся вам и ребенку. Здоровое развитие вашего ребенка включает &nbsp;физические навыки, а также развитие мыслительных способностей. Время для физических упражнений — это время, проведенное &nbsp;с пользой!\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 1696,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59506,
@@ -3511,7 +3801,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EИгра с ребенком укрепляет ваши отношения и побуждает его/ее исследовать, наблюдать, экспериментировать и решать проблемы.\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 716,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59511,
@@ -3523,7 +3814,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EЭксперты в области здравоохранения рекомендуют укладывать ребенка спать на спине, а не на животе. Самое безопасное место для сна младенца — детская кроватка рядом с кроватью родителей. Совместный сон — это когда родители укладывают малышей с собой в постель. Такой сон может быть опасен для младенцев. Если вы выбираете совместный сон, вы должны минимизировать риск несчастных случаев.\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 1056,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59496,
@@ -3535,7 +3827,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВ течение первого года младенцам обычно требуется 12–15 часов сна, а на второй год время сна снижается до 14 часов максимум. Детям в возрасте 3–5 лет рекомендуется спать 10–13 часов.\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 11,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59501,
@@ -3547,7 +3840,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВаш ребенок познакомится с разнообразными ощущениями, связанными с обонянием, осязанием и слухом, что способствует общению и развитию мозга. Сделайте этот опыт радостным и увлекательным для вас и вашего ребенка!\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 4846,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59486,
@@ -3559,7 +3853,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВы можете использовать распорядок дня, чтобы помочь детям с регулярными занятиями и спланировать сложные моменты дня, например, сбор в дошкольную образовательную организацию утром. Обсуждение распорядка дня с детьми или их участие в его составлении поможет им понять распорядок и с легкостью ему следовать.\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 816,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59491,
@@ -3567,11 +3862,12 @@ export const FaqsData: any = {
             "question": "Как преодолеть трудности со сном?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T12:03:48+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:03\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-23T11:30:09+02:00\" class=\"datetime\"\u003EThu, 06/23/2022 - 11:30\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EРегулярное и предсказуемое время отхода ко сну и достаточная двигательная активность в течение дня — хорошие привычки, благодаря которым ребенок лучше засыпает. Помогите малышу расслабиться перед сном, слушая  вечернюю  сказку, и постарайтесь сделать так, чтобы ночью ребенок чувствовал себя в безопасности.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EРегулярное и предсказуемое время отхода ко сну и достаточная двигательная активность в течение дня — хорошие привычки, благодаря которым ребенок лучше засыпает. Помогите малышу расслабиться перед сном, слушая &nbsp;вечернюю &nbsp;сказку, и постарайтесь сделать так, чтобы ночью ребенок чувствовал себя в безопасности.\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EИзбегайте просмотр страшных фильмов или другого видеоконтента и запретите ребенку находиться у экрана как минимум за 60 минут до сна. Проблемы со сном у детей, такие как храп, ночные страхи и скрежетание зубами, обычно безвредны, но если вас это беспокоит, обратитесь к врачу.\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 1121,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59286,
@@ -3583,7 +3879,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВы можете сформировать у ребенка правильные привычки, касающиеся экранного времени, в первый год его/её жизни. Откладывайте телефон в сторону во время еды и не проверяйте его, когда играете с ребенком или кормите его/её. Всегда следите за тем, что дети могут увидеть на экранах в вашем доме. Оберегайте их от неприемлемого контента.\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 2026,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59461,
@@ -3595,7 +3892,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EНапример, если кто-то заметит, что вашему ребенку 6 месяцев, но он/она еще не сидит, вы можете объяснить, что он/она родился/лась на 3 месяца раньше срока. Если ориентироваться на скорректированный возраст ребенка, то ему/ей действительно всего 3 месяца, и он/она делает все то, что обычно делают 3-месячные дети. Скорректированный возраст особенно актуален в раннем детстве, потому что может объяснить кажущееся отставание в развитии в эти годы. Если вы устраиваете ребенку первый день рождения, вы должны его отпраздновать через год после рождения, независимо от скорректированного возраста!\u003C/p\u003E",
             "chatbot_subcategory": 110146,
             "related_article": 271,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59466,
@@ -3607,7 +3905,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EПодобная среда может также способствовать уменьшению остроты некоторых проблем в области развития и помочь таким детям наверстать упущенное в более позднем детском или подростковом возрасте.\u003C/p\u003E",
             "chatbot_subcategory": 110146,
             "related_article": 281,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59476,
@@ -3615,11 +3914,12 @@ export const FaqsData: any = {
             "question": "Мой ребенок боится многих вещей. Является ли это проблемой?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T12:03:46+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:03\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-23T11:28:21+02:00\" class=\"datetime\"\u003EThu, 06/23/2022 - 11:28\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EБольшинство детей в разном возрасте испытывают вполне обоснованные страхи. Например, многие годовалые дети внезапно начинают бояться незнакомых людей. Это показывает, что они хорошо развиваются — различают знакомых и незнакомых. Дети дошкольного возраста иногда боятся монстров или страшные фильмы. Говорите с ребенком о том, что его/ее беспокоит, не подшучивая над его/ее страхами. Не забывайте также ограничивать время и типы видео, которые смотрит ваш ребенок.\u003C/p\u003E\u003Cp\u003E \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EБольшинство детей в разном возрасте испытывают вполне обоснованные страхи. Например, многие годовалые дети внезапно начинают бояться незнакомых людей. Это показывает, что они хорошо развиваются — различают знакомых и незнакомых. Дети дошкольного возраста иногда боятся монстров или страшные фильмы. Говорите с ребенком о том, что его/ее беспокоит, не подшучивая над его/ее страхами. Не забывайте также ограничивать время и типы видео, которые смотрит ваш ребенок.\u003C/p\u003E\n\n\u003Cp\u003E&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EДа, иногда для опасений есть реальные причины. Сильный страх или другие новые поведенческие реакции могут быть связаны, например, с неправомерным поведением взрослого. Ознакомьтесь с этой информацией, чтобы не пропустить признаки, на которые следует обратить внимание, и узнать о путях решения проблемы.\u003C/p\u003E",
             "chatbot_subcategory": 110146,
             "related_article": 346,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59386,
@@ -3631,7 +3931,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВаш лечащий врач или воспитатель дошкольной образовательной организации может помочь вам составить план поддержки ребенка в повседневных занятиях и играх. Попытайтесь распознать сильные стороны вашего ребенка (возможно, он/она не быстро учится, но упорно старается, даже если ему/ей трудно, или любит, когда вы ему/ей читаете). Замечайте сильные стороны, хвалите ребенка за них и создавайте больше возможностей их использовать! В тех областях, где прогресс вашего ребенка медленный или менее заметный, вы можете попробовать простые игры, предложенные Bebbo, чтобы добиться большего успеха. Например, если у ребенка проблемы с использованием рук, попробуйте играть, передавая друг другу какой-нибудь яркий предмет.\u003C/p\u003E",
             "chatbot_subcategory": 110146,
             "related_article": 3611,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59456,
@@ -3640,10 +3941,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-01T12:03:45+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:03\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-23T11:26:36+02:00\" class=\"datetime\"\u003EThu, 06/23/2022 - 11:26\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EБольшинство детей делают ошибки в речи в течение первых нескольких лет речевого развития. Примерно к 3 годам речь большинства детей становится понятной тем, кто ухаживает за ними, братьям, сестрам и сверстникам. Если вы беспокоитесь, что у вашего ребенка может быть нарушение речи, попробуйте оценить, как часто люди, которые его/ее не знают, не могут понять, что он/она говорит. Незнакомый человек должен понимать примерно от половины до трех четвертей того, что говорит ребенок в возрасте 2 лет.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EКогда ребенку исполняется 3 года и больше, незнакомый человек должен понимать большую часть того, что говорит малыш, даже если он/она все еще произносит некоторые звуки и слова не так, как взрослые. Если вы беспокоитесь (если ребенок говорит слишком плохо для своего возраста, его/ее речь не понимают, он/она стесняется говорить или страдает нарушением слуха), лучше всего обсудить ваши опасения с врачом. Врач может посоветовать пройти более тщательное обследование или предложить дополнительные способы, чтобы стимулировать вашего  ребенка разговаривать.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EКогда ребенку исполняется 3 года и больше, незнакомый человек должен понимать большую часть того, что говорит малыш, даже если он/она все еще произносит некоторые звуки и слова не так, как взрослые. Если вы беспокоитесь (если ребенок говорит слишком плохо для своего возраста, его/ее речь не понимают, он/она стесняется говорить или страдает нарушением слуха), лучше всего обсудить ваши опасения с врачом. Врач может посоветовать пройти более тщательное обследование или предложить дополнительные способы, чтобы стимулировать вашего &nbsp;ребенка разговаривать.\u003C/p\u003E",
             "chatbot_subcategory": 110201,
             "related_article": 691,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59376,
@@ -3655,7 +3957,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EНо если вы замечаете существенные различия, которые вас беспокоят, поговорите с врачом или другим специалистом. В разделах Bebbo «Развитие ребенка» и «Советы врачей» перечислены проблемы, требующие внимания в каждом возрастном периоде. При раннем выявлении даже задержки в развитии можно быстро устранить. В разделе Bebbo «Игры» можно найти множество идей, как стимулировать развитие вашего ребенка.\u003C/p\u003E",
             "chatbot_subcategory": 110146,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59361,
@@ -3667,7 +3970,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВсе дети разные, поэтому параметры их роста и развития могут отклоняться от этих стандартных величин. Например, ребенок может раньше овладеть моторными навыками, которые обычно развиваются в более старшем возрасте, но быть менее продвинутым в общении. Тем не менее, эти таблицы могут дать вам представление о том, чего ожидать дальше, и предупредить о необходимости проконсультироваться с врачом, если рост или развитие вашего ребенка заслуживают более пристального внимания.\u003C/p\u003E",
             "chatbot_subcategory": 110146,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59371,
@@ -3679,7 +3983,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВсегда есть дети, которые, как кажется, опережают своих сверстников или товарищей по играм — например, очень рано научившись говорить, читать, ездить на велосипеде и т. д. Эти дети не обязательно будут умнее или успешнее в дальнейшей жизни — часто ребенок, который немного впереди в одной области, немного отстает от других детей в иных областях.\u003C/p\u003E",
             "chatbot_subcategory": 110146,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59796,
@@ -3691,7 +3996,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EИзбегайте рисков и обязательно соблюдайте национальный календарь профилактических прививок, чтобы защитить своего ребенка до того, как он/она подвергнется опасности из-за угрожающего жизни заболевания. В разделе Bebbo о вакцинации вы можете настроить уведомления о необходимости сделать следующую прививку, и в нем же вы сможете отслеживать все рекомендуемые прививки.\u003C/p\u003E",
             "chatbot_subcategory": 110186,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59801,
@@ -3699,11 +4005,12 @@ export const FaqsData: any = {
             "question": "Можно ли делать прививку моему ребенку, если она была пропущена в рекомендованное время?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T12:03:42+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:03\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T20:38:45+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 20:38\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EДля большинства вакцин никогда не поздно сделать необходимую прививку. Проконсультируйтесь с врачом  о том, как получить пропущенные дозы вакцины для себя или своего ребенка. Не забудьте отметить свои предыдущие и предстоящие прививки в разделе Bebbo о вакцинации. Настройте напоминания на своем телефоне в приложении Bebbo; вы будете получать уведомления о предстоящих прививках и, скорее всего, не пропустите их.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EДля большинства вакцин никогда не поздно сделать необходимую прививку. Проконсультируйтесь с врачом &nbsp;о том, как получить пропущенные дозы вакцины для себя или своего ребенка. Не забудьте отметить свои предыдущие и предстоящие прививки в разделе Bebbo о вакцинации. Настройте напоминания на своем телефоне в приложении Bebbo; вы будете получать уведомления о предстоящих прививках и, скорее всего, не пропустите их.\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EПожалуйста, помните, что когда вы откладываете вакцинацию или пропускаете ее, ваш ребенок более длительный период подвергается риску заражения инфекциями, которые могут нанести серьезный вред здоровью и даже привести к смерти.\u003C/p\u003E",
             "chatbot_subcategory": 110186,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59806,
@@ -3715,7 +4022,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EЕсли вы беспокоитесь о том, достаточно ли здоров ваш ребенок для вакцинации, обсудите это с врачом или медицинским специалистом в пункте вакцинации.\u003C/p\u003E",
             "chatbot_subcategory": 110191,
             "related_article": 5096,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59811,
@@ -3727,7 +4035,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EЕсли у вашего ребенка был низкий вес при рождении, обсудите необходимость вакцинации с врачом. Младенцев, у которых после рождения была желтуха, и тех, кто находится на грудном вскармливании, следует вакцинировать в обычном порядке.\u003C/p\u003E",
             "chatbot_subcategory": 110191,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59816,
@@ -3739,7 +4048,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EЕсли вы беспокоитесь о вакцинации своего ребенка из-за определенного заболевания или состояния, обсудите это с врачом.\u003C/p\u003E",
             "chatbot_subcategory": 110191,
             "related_article": 5096,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59821,
@@ -3751,7 +4061,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EДетей, принимающих стероиды с помощью ингалятора или в малых дозах в виде стероидного крема, следует вакцинировать как обычно. Если у вас есть какие-либо сомнения по поводу вакцинации, проконсультируйтесь с врачом, проводящим вакцинацию.\u003C/p\u003E",
             "chatbot_subcategory": 110191,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59826,
@@ -3763,7 +4074,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EЕсли у вас есть опасения по поводу вакцинации вашего ребенка или если у вашего ребенка наблюдались серьезные побочные эффекты после предыдущей вакцинации, проконсультируйтесь с врачом. Помните, что вакцины — это лучшее средство защиты вашего ребенка от опасных заболеваний, которые могут нанести серьезный вред здоровью с долгосрочными последствиями и даже привести к смерти.\u003C/p\u003E",
             "chatbot_subcategory": 110191,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59831,
@@ -3775,7 +4087,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВакцины укрепляют иммунную систему вашего ребенка и защищают его от опасных заболеваний, например от кори, которая может привести к слепоте и даже смерти.\u003C/p\u003E",
             "chatbot_subcategory": 110191,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59836,
@@ -3787,7 +4100,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EБЕЗ СОДЕРЖАНИЯ\u003C/p\u003E",
             "chatbot_subcategory": 110191,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60101,
@@ -3799,7 +4113,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EКогда ваши дети рисуют или пишут свои имена, они развивают навыки чтения и письма. Когда ваши дети играют с друзьями, они учатся взаимодействовать с другими людьми и разрешать конфликты. Это лишь некоторые из игр — все они могут помочь вашим детям учиться и подготовиться к дальнейшей успешной учёбе в школе.\u003C/p\u003E",
             "chatbot_subcategory": 110116,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59696,
@@ -3808,10 +4123,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-01T12:02:18+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:02\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T20:22:02+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 20:22\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EДомашнее насилие может по-разному влиять на всех членов семьи. Если вы оказались в ситуации домашнего насилия, вам необходимо знать, что это не ваша вина, и вам может быть трудно дарить любовь и внимание, в которых нуждается ваш ребенок. Зачастую дети знают, что в отношениях между их родителями имеет место семейное насилие. И даже если дети этого не видят, не слышат или не испытывают непосредственно, то оно все равно отражается на них. Кроме того, наблюдение за последствиями насилия травмирует детей. Когда дети растут в семье, в которой имеет место насилие, это может повлиять на них и на их развитие в краткосрочной и долгосрочной перспективе. У детей, столкнувшихся с насилием в семье, могут быть проблемы с поведением, такие как агрессия, неумение управлять эмоциями и непослушание.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EЕсли вы подвергаетесь домашнему насилию и если вам или вашим детям угрожает непосредственная опасность, позвоните в милицию (102). Не ждите и не тяните! Обратившись за помощью, вы можете ограничить воздействие насилия в семье на ваших детей. Вы можете быть таким родителем, каким  хотите, и помочь своим детям вырасти в жизнестойких взрослых, которые будут уметь справляться с проблемами и налаживать хорошие отношения. Если вы столкнулись с  насилием в семье, обратитесь за помощью в специализированные центры помощи жертвам  насилия в семье, там помогут вам и вашим детям.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EЕсли вы подвергаетесь домашнему насилию и если вам или вашим детям угрожает непосредственная опасность, позвоните в милицию (102). Не ждите и не тяните! Обратившись за помощью, вы можете ограничить воздействие насилия в семье на ваших детей. Вы можете быть таким родителем, каким &nbsp;хотите, и помочь своим детям вырасти в жизнестойких взрослых, которые будут уметь справляться с проблемами и налаживать хорошие отношения. Если вы столкнулись с &nbsp;насилием в семье, обратитесь за помощью в специализированные центры помощи жертвам &nbsp;насилия в семье, там помогут вам и вашим детям.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 2391,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59701,
@@ -3823,7 +4139,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВы также можете позвонить кому-нибудь, чтобы поговорить, например, члену семьи, другу или родственнику. Когда вы успокоитесь, подумайте о том, что произошло и как это повлияло на вас и вашего ребенка. Затем подумайте и сделайте что-нибудь, чтобы улучшить ситуацию, и найдите поддержку для осуществления изменений, если вы чувствуете, что она вам нужна. Если вы понимаете, что можете причинить вред своему ребенку или уже причинили его, необходимо немедленно обратиться за помощью. Если вашему ребенку требуется медицинская помощь, вызовите скорую помощь.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 2396,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59686,
@@ -3835,7 +4152,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EМожет случиться так, что другой член семьи применит к вашему ребенку жесткое наказание. Важно обсудить дисциплину со всеми членами семьи и договориться о необходимости избегать строгих физических наказаний и психологического насилия. Поговорите об отрицательном влиянии на развитие детей жесткой дисциплины, порицания и иных подобных видов поведения.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 4981,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59691,
@@ -3844,10 +4162,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-01T12:02:17+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:02\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T20:21:38+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 20:21\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EЧтобы ваш младенец был в безопасности, а вы могли спокойно отдыхать, пока он/она спит, с самого его/ее рождения соблюдайте несколько простых правил. Во-первых, уберите из кроватки подушки и любые игрушки. Во-вторых, всегда укладывайте ребенка спать на спину.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EВ-третьих, будьте осторожны в отношении совместного сна с младенцем и убедитесь, что в помещении с ребенком не курят. Эти меры предосторожности снизят вероятность синдрома внезапной детской смерти.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EВ-третьих, будьте осторожны в отношении совместного сна с младенцем и убедитесь, что в помещении с ребенком не курят. Эти меры предосторожности снизят вероятность синдрома внезапной детской смерти.\u003Cstrong\u003E \u003C/strong\u003E\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 16,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59676,
@@ -3859,7 +4178,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EОсмотрите свой дом и убедитесь, что ваш малыш, который уже умеет ходить, не сможет дотянуться до опасных мелких предметов. И, конечно, проследите, чтобы предметы, которые ваш ребенок может положить себе в рот, были чистыми. В этом случае он/она сможет безопасно «пробовать» и исследовать множество интересных предметов. Разговаривайте с ребенком об этих предметах: «О, это большая красная кружка! Тебе нравится грызть ее ручку?» Таким образом, вы помогаете своему ребенку учиться.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 4201,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59681,
@@ -3871,7 +4191,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EНаучите своего дошкольника, что значит «незнакомый человек» — это тот, кого ребенок не знает. Простые правила, как, например, «никогда не ходить с таким человеком, даже если он говорит, что знает нас, твоих родителей, или дает тебе конфетку», можно объяснить с помощью сказок, кукол или самодельных марионеток.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59661,
@@ -3883,7 +4204,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EДома мойте руки не менее 20 секунд и научите других делать то же самое. Мойте также руки перед тем, как кормить малыша грудью, прежде чем взять ребенка на руки и после возвращения домой с улицы. Если вы заметите у ребенка какие-либо симптомы недомогания, рекомендуется остаться дома и сообщить врачу.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59666,
@@ -3895,7 +4217,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EНе смейтесь над страхами своего ребенка, какими бы они ни были. Заверьте малыша, что ваша задача как родителя — заботиться о его/её безопасности. Перед сном или в другое «трудное» время занимайтесь с ребенком простыми и успокаивающими повседневными ритуалами — купание, сказка перед сном, объятия и колыбельная. Многие из вымышленных страхов со временем исчезнут.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59671,
@@ -3907,7 +4230,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EЕсли буллинг происходит в ДОО, сообщите об этом администрации, чтобы совместно решить эту проблему. Если это случается по соседству, понаблюдайте за группой детей и вмешайтесь, прежде чем игра выйдет из-под контроля. Есть ли занятия, от которых ваш малыш и агрессивный ребенок могли бы вместе получить удовольствие? Есть ли другие дети, с которыми можно поиграть? Вы можете научить ребенка стратегиям преодоления трудностей — в зависимости от возраста он/она может уйти, попытаться остановить обидчика, найти взрослого, который мог бы помочь, и др.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 851,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59646,
@@ -3919,7 +4243,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EМногих детей дошкольного возраста можно научить таким мерам по самостоятельному успокаиванию, как, например, глубокое дыхание. В нашем приложении вы найдете рекомендации, что можно попробовать в зависимости от возраста и ситуации. Если у вашего ребенка особенности развития социально-эмоционального характера (например, расстройство аутистического спектра), ему/ей может быть трудно управлять своими эмоциями. Ваш врач может посоветовать, как предотвращать и устранять «срывы». Или, если у ребенка нет указанных особенностей развития, но вас очень беспокоит то, что он/она много плачет, проконсультируйтесь с врачом по этому вопросу.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 4601,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59656,
@@ -3928,10 +4253,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-01T12:02:14+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:02\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T20:17:57+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 20:17\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EДети по-разному реагируют на развод, так как по-разному справляются с трудными ситуациями. В первую очередь, им может показаться, что они сделали что-то, послужившее причиной развода, могут сильно переживать или вести себя странно. Вы должны знать, что все это — нормальные реакции. Объясните своим детям, что с их эмоциями все нормально и в разводе нет их вины. Поговорите с ними и выслушайте, что они чувствуют, даже если для вас это нелегко. Слушая их, не пытайтесь решить их проблему. Вместо этого лучше признать их чувства. Такая реакция позволит вашим детям почувствовать, что они могут разговаривать с вами, не причиняя вам боли.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Чтобы помочь детям пережить развод родителей, есть несколько золотых правил, которым нужно следовать для благополучия  детей: \u003Cbr\u003Eбудьте как можно более спокойными, чтобы ваши дети чувствовали себя в безопасности;\u003Cbr\u003Eскажите им, что в разводе нет их вины;\u003Cbr\u003Eне говорите ничего плохого о втором родителе в присутствии детей.\u003Cbr\u003EДетям важно знать, что взгляды у вас и второго родителя совпадают. И, конечно, берегите себя, чтобы полноценно заботиться о ребенке.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Чтобы помочь детям пережить развод родителей, есть несколько золотых правил, которым нужно следовать для благополучия &nbsp;детей:&nbsp;\u003Cbr\u003E\nбудьте&nbsp;как можно более спокойными, чтобы ваши дети чувствовали себя в безопасности;\u003Cbr\u003E\nскажите им, что в разводе нет их вины;\u003Cbr\u003E\nне говорите ничего плохого о втором родителе в присутствии детей.\u003Cbr\u003E\nДетям важно знать, что взгляды у вас&nbsp;и второго родителя совпадают. И, конечно, берегите себя, чтобы полноценно заботиться о ребенке.\"\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 4986,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59636,
@@ -3943,7 +4269,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EЕсть некоторые признаки, указывающие на то, что ваш младенец не получает достаточно молока: ребенок беспокоен после кормления грудью, быстро просыпается, хочет сосать чаще и дольше, имеет менее 5 мокрых и 2 испачканных подгузников в день, не набирает вес.\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 5836,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59641,
@@ -3951,11 +4278,12 @@ export const FaqsData: any = {
             "question": "Больно ли кормить грудью?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T12:02:13+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:02\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T20:16:34+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 20:16\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EКормление грудью не должно причинять боль. Если вы чувствуете боль, отнимите ребенка от груди и попробуйте снова. Когда ребенок  правильно приложен к груди, боли и дискомфорта не бывает. Боль может быть кратковременной из-за повышенной чувствительности груди в этот период.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EКормление грудью не должно причинять боль. Если вы чувствуете боль, отнимите ребенка от груди и попробуйте снова. Когда ребенок &nbsp;правильно приложен к груди, боли и дискомфорта не бывает. Боль может быть кратковременной из-за повышенной чувствительности груди в этот период.\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EБолезненность сосков обычно возникает из-за того, что ваш ребенок неправильно приложен к груди. Если пытаться перетерпеть, боль или дискомфорт могут усилиться, поэтому важно как можно скорее обратиться за помощью к акушерке, врачу или медицинской сестре для получения консультации по грудному вскармливанию. Инфекция молочной железы иногда возникает при трещинах или повреждениях сосков. Пожалуйста, проконсультируйтесь с врачом.\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59621,
@@ -3967,7 +4295,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EОбратитесь к врачу и принимайте лекарства от инфекции, боли и жара в соответствии с его/ее рекомендациями. Если вы кормите грудью, продолжайте кормить (при отсутствии гнойных выделений из груди), сначала давая ребенку больную грудь. В перерывах между кормлениями сцеживайте молоко и массируйте грудь, устраняя закупорки — поглаживайте проблемную область по направлению к соску, чтобы способствовать оттоку молока. Кроме того, отдыхайте и пейте много жидкости.\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 5771,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59626,
@@ -3979,7 +4308,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВ зависимости от потребностей, вы можете покормить ребенка сцеженным молоком, поместить его для хранения в холодильник или морозильную камеру до следующего кормления, отвезти его ребенку (если он/она находится в больнице или вы разлучены по другим причинам). Следуйте рекомендациям по сбору и хранению грудного молока!\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 5681,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59601,
@@ -3991,7 +4321,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EОтлучение от груди должно проходить постепенно, чтобы ребенок привык к изменению режима и рациона, а ваш организм — к тому, что вырабатывать молоко больше не нужно. В зависимости от возраста ребенка вы можете приучать его/ее пить из чашки. Также в зависимости от его/ее возраста вы можете переходить на детскую смесь. Когда начинаете отлучать ребенка от груди, грудное вскармливание становится менее надежной защитой от наступления беременности, поэтому рекомендуется подумать о противозачаточных средствах.\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 1526,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59606,
@@ -4003,7 +4334,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EИтак, даже если мать инфицирована Covid-19, детские смеси не должны заменять грудное вскармливание. Всегда есть риски, связанные с кормлением новорожденных и младенцев молочными смесями. Такие риски возрастают при ухудшении жилищных и социальных условий, например, отсутствие доступа к медицинской помощи, если ребенок заболел; ограниченный доступ к чистой воде; ограниченная или негарантированная возможность приобрести детскую смесь, ее недоступность по цене. Многочисленные преимущества грудного вскармливания существенно перевешивают потенциальные риски передачи вируса Covid-19 и связанных с ним заболеваний.\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 4481,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59611,
@@ -4015,7 +4347,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EНекоторые мамы не могут кормить грудью по разным причинам, например, из-за недостатка молока, приема лекарств или лучевой терапии. Если это ваш случай, не расстраивайтесь из-за того, что не можете кормить грудью, есть и другие способы передать свою любовь и заботу ребенку. Например, когда вы нянчите своего малыша, разговаривайте с ним/ней и смотрите ему/ей в глаза.\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 5826,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59591,
@@ -4024,10 +4357,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-05-01T12:02:10+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:02\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T20:11:45+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 20:11\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EДетям с инвалидностью может потребоваться больше времени, чтобы научиться есть самостоятельно, и прием пищи может оказаться особенно сложной задачей. У ребенка могут быть сложности с кормлением и приемом пищи по разным причинам, например, из-за физических проблем, вызывающих затруднения при глотании, жевании, сосании или переваривании определенных продуктов; ограниченной подвижности, из-за которой может быть трудно принять сидячее положение, чтобы поесть или попить. Неразвитость мелкой моторики (например, трудно держать ложку), сенсорные ограничения (например, паралич или неспособность видеть), трудности с координацией — это лишь некоторые причины, затрудняющие прием пищи. Это может расстраивать и вас, и ребенка. Детям требуется много времени, практики и координации движений, чтобы научиться брать пищу в рот, не роняя ее, поэтому, пожалуйста, наберитесь терпения!\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Врач или медсестра проконсультируют вас по многим вопросам кормления. По мере взросления ребенка вам может понадобиться помощь следующих специалистов:\u003C/p\u003E\u003Cp\u003Eлогопед поможет с физическими проблемами, такими как жевание и глотание;\u003Cbr\u003Eэрготерапевт проконсультирует по поводу средств, которые могут помочь вашему ребенку: специальные тарелки, миски, чашки, адаптированные столовые приборы и нескользящие коврики;\u003Cbr\u003Eфизиотерапевт или эрготерапевт проконсультирует вас по вопросам правильной позы ребенка при приеме пищи; \u003Cbr\u003Eдиетолог поможет, если вас беспокоит, что ребенок недостаточно ест.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Врач или медсестра проконсультируют вас по многим вопросам кормления. По мере взросления ребенка вам может понадобиться помощь следующих специалистов:\u003C/p\u003E\n\n\u003Cp\u003Eлогопед поможет с физическими проблемами, такими как жевание и глотание;\u003Cbr\u003E\nэрготерапевт проконсультирует по поводу средств, которые могут помочь вашему ребенку:&nbsp;специальные тарелки, миски, чашки, адаптированные столовые приборы и нескользящие коврики;\u003Cbr\u003E\nфизиотерапевт или эрготерапевт проконсультирует вас по вопросам правильной позы&nbsp;ребенка&nbsp;при приеме пищи;&nbsp;\u003Cbr\u003E\nдиетолог поможет, если вас беспокоит, что ребенок недостаточно ест.\"\u003C/p\u003E",
             "chatbot_subcategory": 110156,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59596,
@@ -4035,11 +4369,12 @@ export const FaqsData: any = {
             "question": "Почему грудное вскармливание важно для моего ребенка?",
             "created_at": "\u003Ctime datetime=\"2022-05-01T12:02:10+02:00\" class=\"datetime\"\u003ESun, 05/01/2022 - 12:02\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-06-25T20:12:11+02:00\" class=\"datetime\"\u003ESat, 06/25/2022 - 20:12\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EЗамены грудному молоку не существует, и никакое другое детское питание не может с ним сравниться! Грудное вскармливание имеет много преимуществ в краткосрочной и долгосрочной перспективе для вас и вашего ребенка. Во-первых, грудное молоко помогает малышу оставаться здоровым, так как обеспечивает все необходимые питательные вещества в правильных пропорциях, защищает от аллергии и болезней, а дети, находящиеся на грудном вскармливании, меньше страдают ожирением в детстве и во взрослом возрасте. Кроме того, оно защищает от инфекций, легко усваивается, и по мере роста ребенка его/ее масса тела имеет нормальные значения.\u003C/p\u003E\u003Cp\u003E \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EЗамены грудному молоку не существует, и никакое другое детское питание не может с ним сравниться! Грудное вскармливание имеет много преимуществ в краткосрочной и долгосрочной перспективе для вас и вашего ребенка. Во-первых, грудное молоко помогает малышу оставаться здоровым, так как обеспечивает все необходимые питательные вещества в правильных пропорциях, защищает от аллергии и болезней, а дети, находящиеся на грудном вскармливании, меньше страдают ожирением в детстве и во взрослом возрасте. Кроме того, оно защищает от инфекций, легко усваивается, и по мере роста ребенка его/ее масса тела имеет нормальные значения.\u003C/p\u003E\n\n\u003Cp\u003E&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EКроме того, по мере роста ребенка состав грудного молока меняется в соответствии с его/ее потребностями. Молоко меняет объем и состав в зависимости от частоты кормлений и возраста ребенка, что способствует здоровому росту. Поэтому грудное молоко — идеальная пища для вашего ребенка. Грудное вскармливание также улучшает высшие психические функции — мышление и память, и полезно для здоровья матери.\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 5811,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59581,
@@ -4051,7 +4386,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EДля того, чтобы правильно установить пищевую аллергию, обратитесь к врачу. Детям не следует употреблять продукты, вызывающие у них аллергию. При анафилаксии необходимо немедленно вызвать скорую помощь.\u003C/p\u003E",
             "chatbot_subcategory": 110156,
             "related_article": 1141,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59586,
@@ -4063,7 +4399,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EПопробуйте оценить аппетит малыша за неделю, а не за один день. Постарайтесь создать благоприятную атмосферу для приема пищи, продолжайте предлагать новые продукты и прислушивайтесь к желаниям ребенка. Многие дети в возрасте около 2 лет могут отказываться от еды, которая раньше им нравилась. Часто это очень полезные продукты, например овощи. Важно избегать конфликтов из-за еды, но все же пытаться поддерживать здоровый рацион.\u003C/p\u003E",
             "chatbot_subcategory": 110156,
             "related_article": 1676,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59571,
@@ -4075,7 +4412,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EИзбыточный вес ребенка приводит к многочисленным проблемам со здоровьем на протяжении всей жизни, поэтому следует своевременно выявлять проблему и предпринимать шаги для ее решения. Если вы видите, что ребенок начал набирать лишний вес, вы можете отвести его/ее к врачу для консультации или более тщательного обследования.\u003C/p\u003E",
             "chatbot_subcategory": 110156,
             "related_article": 3381,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59576,
@@ -4087,7 +4425,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EРебенку не следует употреблять продукты с высоким содержанием соли, насыщенных жиров и сахара, продукты с низким содержанием клетчатки и питательных веществ, а также напитки с кофеином и большим количеством сахара.\u003C/p\u003E",
             "chatbot_subcategory": 110156,
             "related_article": 1576,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59561,
@@ -4099,7 +4438,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EДетей не следует переводить на диету для снижения веса без консультации с врачом. Помогите ребенку поддерживать здоровый вес, выбирая здоровый образ жизни семьи, включая выбор продуктов питания, физическую активность и ограничение экранного времени. Если вы беспокоитесь, что у ребенка проблемы с весом, обратитесь к врачу или диетологу.\u003C/p\u003E",
             "chatbot_subcategory": 110156,
             "related_article": 1591,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59566,
@@ -4111,7 +4451,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EБЕЗ СОДЕРЖАНИЯ\u003C/p\u003E",
             "chatbot_subcategory": 110156,
             "related_article": 486,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59856,
@@ -4123,7 +4464,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EПроявляйте интерес к тому, что делает ваш ребёнок и чем он интересуется, и хвалите его, чтобы ему хотелось узнавать больше. Позанимайтесь с ним для стимулирования его развития, например, поиграйте в игры, идеи для которых можно найти в приложении Bebbo, но никогда не заставляйте и не давите на ребёнка\u003C/p\u003E",
             "chatbot_subcategory": 110096,
             "related_article": 6731,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60241,
@@ -4135,7 +4477,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВы могли бы поделиться распорядком дня вашего ребенка и правилами, которым, по вашему мнению, должен следовать воспитатель. Вы даже можете изложить их письменно. Вы можете согласовать, как быть на связи, когда ребенок находится с воспитателем, например, через WhatsApp.\u003C/p\u003E",
             "chatbot_subcategory": 110141,
             "related_article": 1921,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60236,
@@ -4144,10 +4487,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-04-26T07:22:51+02:00\" class=\"datetime\"\u003ETue, 04/26/2022 - 07:22\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-04-26T07:23:43+02:00\" class=\"datetime\"\u003ETue, 04/26/2022 - 07:23\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EКогда вам придется оставить своих плачущих детей, это может быть душераздирающе. В большинстве случаев ваши дети перестанут плакать, как только вы уйдете. Вы можете успокоить своих детей, заверив их, что вернетесь, чтобы забрать их. Детям постарше постарайтесь указать конкретное время, например,«после ужина» или «когда на улице стемнеет».\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EОчень важно, чтобы вы сдержали свое обещание или, если не можете, объяснили детям, почему не смогли прийти вовремя. Важно быть последовательным и предсказуемым, чтобы дети могли вам доверять. Вы можете дать детям игрушку, которую выберете вместе, или оставить что-то из своей одежды.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EОчень важно, чтобы вы сдержали свое обещание или, если не можете, объяснили детям, почему не смогли прийти вовремя. Важно быть последовательным и предсказуемым, чтобы дети могли вам доверять. Вы можете дать детям игрушку, которую выберете вместе, или оставить&nbsp;что-то из&nbsp;своей одежды.\u003C/p\u003E",
             "chatbot_subcategory": 110141,
             "related_article": 356,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60231,
@@ -4155,11 +4499,12 @@ export const FaqsData: any = {
             "question": "Как можно улучшить отношения моего бывшего/ей супруга/и с моим ребенком?",
             "created_at": "\u003Ctime datetime=\"2022-04-26T07:21:19+02:00\" class=\"datetime\"\u003ETue, 04/26/2022 - 07:21\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-04-26T07:22:11+02:00\" class=\"datetime\"\u003ETue, 04/26/2022 - 07:22\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EДаже если вы сейчас не состоите в браке с бывшим/ей супругом/ой, детям полезно продолжать поддерживать с ним/ней хорошие отношения. Оба родителя важны в развитии ребенка.  Это верно, даже если дети не живут с другим родителем.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EДаже если вы сейчас не состоите в браке с бывшим/ей супругом/ой, детям полезно продолжать поддерживать с ним/ней хорошие отношения.&nbsp;Оба родителя важны в развитии ребенка.&nbsp;&nbsp;Это верно, даже если дети не живут с другим родителем.\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EСтарайтесь не отзываться о бывшем/ей супруге/е негативно при детях. Когда дети слышат что-то отрицательное о родителях — даже если это правда, — они могут принять это лично как что-то плохое или нежелательное о себе. Помните, что ваш/а супруг/а был/а и всегда будет вторым родителем и, следовательно, важным человеком для вашего ребенка.\u003C/p\u003E",
             "chatbot_subcategory": 110141,
             "related_article": 4986,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60226,
@@ -4167,11 +4512,12 @@ export const FaqsData: any = {
             "question": "Как моя семья может лучше понять моего ребенка с инвалидностью?",
             "created_at": "\u003Ctime datetime=\"2022-04-26T07:19:51+02:00\" class=\"datetime\"\u003ETue, 04/26/2022 - 07:19\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-04-26T07:20:53+02:00\" class=\"datetime\"\u003ETue, 04/26/2022 - 07:20\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EИногда другие члены вашей семьи могут не знать об инвалидности. Бабушка или дедушка или другой член семьи могут думать, что ваш ребенок не сможет учиться или делать что-либо в будущем. Некоторые могут думать, что инвалидность — это наказание для родителей. Они могут посоветовать вам не рассказывать людям об инвалидности вашего ребенка. Вы можете помочь членам вашей семьи понять специфику инвалидности ваших детей, включая их сильные стороны и проблемы.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EНапример, возможно, у ваших детей синдром Дауна и трудности с обучением, но они тепло и дружелюбно относятся к другим.  Если возможно, поощряйте членов семьи проводить время с вашими детьми, чтобы они знали их как полноценных маленьких людей, а не просто как детей с инвалидностью.  Поделитесь своей любовью и радостью и, если возможно, покажите им, как вы и ваш врач помогаете вашим детям развиваться с помощью простых повседневных занятий.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EИногда другие члены вашей семьи могут не знать об инвалидности.&nbsp;Бабушка или дедушка или другой член семьи могут думать, что ваш ребенок не сможет учиться или делать что-либо в будущем.&nbsp;Некоторые могут думать, что инвалидность — это наказание для родителей.&nbsp;Они могут посоветовать вам не рассказывать людям об инвалидности вашего ребенка. Вы можете помочь членам вашей семьи понять специфику инвалидности ваших детей, включая их сильные стороны и проблемы.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EНапример, возможно, у ваших детей синдром Дауна и трудности с обучением, но они тепло и дружелюбно относятся к другим.&nbsp;&nbsp;Если возможно,&nbsp;поощряйте членов семьи проводить время с вашими детьми, чтобы они знали их как полноценных маленьких людей, а не просто как детей с инвалидностью.&nbsp;&nbsp;Поделитесь своей любовью и радостью и, если возможно, покажите им, как вы и ваш врач помогаете вашим детям развиваться с помощью простых повседневных занятий.\u003C/p\u003E",
             "chatbot_subcategory": 110141,
             "related_article": 1456,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60221,
@@ -4179,11 +4525,12 @@ export const FaqsData: any = {
             "question": "Как помочь моему ребенку завязать знакомства в новой стране?",
             "created_at": "\u003Ctime datetime=\"2022-04-26T07:16:42+02:00\" class=\"datetime\"\u003ETue, 04/26/2022 - 07:16\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-04-26T07:19:08+02:00\" class=\"datetime\"\u003ETue, 04/26/2022 - 07:19\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EПо мере взросления ваших детей очень важно налаживать связи в вашем новом сообществе, чтобы у них были друзья и взрослые как примеры для подражания, которых они видят каждый день и которые становятся частью их большой «семьи». Если язык является проблемой, возможно, вы найдете другие семьи, которые говорят на вашем родном языке. Возможно, есть общественная организация, которую вы можете посещать со своим ребенком.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EЕсли пойдете на рынок, возможно, вы познакомитесь с некоторыми из торговцев.  Ваш ребенок может узнать их имена, помогать вам делать покупки и регулярно возвращаться к ним с вами, и вы подружитесь. У вас есть соседи, которые кажутся дружелюбными?  Возможно, в их семье есть ребенок того же возраста, что и ваш, и вы можете найти для них способ играть вместе.  Еда объединяет людей. Может быть интересно, чтобы несколько семей время от времени делили трапезу или обменивались традиционными блюдами, которые нравятся вам всем.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EПо мере взросления ваших детей очень важно налаживать связи в вашем новом сообществе, чтобы у них были друзья и взрослые как примеры для подражания, которых они видят каждый день и которые становятся частью их большой «семьи». Если язык является проблемой, возможно, вы найдете другие семьи, которые говорят на вашем родном языке.&nbsp;Возможно, есть общественная организация, которую вы можете посещать со своим ребенком.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EЕсли пойдете на рынок, возможно, вы&nbsp;познакомитесь с некоторыми из торговцев.&nbsp;&nbsp;Ваш ребенок может узнать их имена, помогать вам делать покупки и регулярно возвращаться к ним с вами,&nbsp;и вы подружитесь.&nbsp;У вас есть&nbsp;соседи, которые кажутся дружелюбными?&nbsp;&nbsp;Возможно, в их семье есть ребенок того же возраста, что и ваш,&nbsp;и вы можете найти для них способ играть вместе.&nbsp;&nbsp;Еда объединяет людей.&nbsp;Может быть интересно, чтобы несколько семей время от времени делили трапезу или обменивались традиционными блюдами, которые нравятся вам всем.\u003C/p\u003E",
             "chatbot_subcategory": 110141,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60216,
@@ -4191,11 +4538,12 @@ export const FaqsData: any = {
             "question": "Как я могу поддерживать связь моего ребенка с другими во время COVID?",
             "created_at": "\u003Ctime datetime=\"2022-04-26T06:44:56+02:00\" class=\"datetime\"\u003ETue, 04/26/2022 - 06:44\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-04-26T06:45:50+02:00\" class=\"datetime\"\u003ETue, 04/26/2022 - 06:45\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EЭто замечательно, что вы хотите помочь своему ребенку оставаться на связи, когда не можете быть вместе лично. Многие семьи могут использовать свои мобильные телефоны для видеозвонков с помощью WhatsApp или других приложений. Даже если ваши дети очень маленькие, они могут смотреть на отсутствующих членов семьи, слышать их голоса и наслаждаться впечатлениями.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EВозможно, ваши дети смогут показать бабушке и дедушке свой рисунок или особую игрушку, которая им нравится. Другие способы оставаться на связи — это совместный просмотр семейных фотографий, совместное написание письма, возможно, с приложенной картинкой, и просто разговор о семье.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EЭто замечательно, что вы хотите помочь своему ребенку оставаться на связи, когда не можете быть вместе лично. Многие семьи могут использовать свои мобильные телефоны для видеозвонков с помощью WhatsApp или других приложений.&nbsp;Даже если ваши дети очень маленькие, они могут смотреть на отсутствующих членов семьи, слышать их голоса и наслаждаться впечатлениями.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EВозможно, ваши дети смогут показать бабушке и дедушке свой рисунок или особую игрушку, которая им нравится. Другие способы оставаться на связи — это совместный просмотр&nbsp;семейных фотографий, совместное написание письма, возможно, с приложенной картинкой, и просто разговор о семье.\u003C/p\u003E",
             "chatbot_subcategory": 110141,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60211,
@@ -4203,11 +4551,12 @@ export const FaqsData: any = {
             "question": "Могу ли я помочь своему ребенку учиться?",
             "created_at": "\u003Ctime datetime=\"2022-04-26T06:41:50+02:00\" class=\"datetime\"\u003ETue, 04/26/2022 - 06:41\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-04-26T06:43:21+02:00\" class=\"datetime\"\u003ETue, 04/26/2022 - 06:43\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EДа, можете! Убедитесь, что ваши дети знают: вы считаете их умными и способными на многое. Хвалите их за то, что они пробуют сложные вещи (катаются на велосипеде, пытаются написать свои имена, рисовать вас, помогать готовить еду для семьи). Давая своим детям уверенность, вы даете им основу для успешного обучения. Дома вам не нужно давать детям уроки. Родителям не обязательно быть «учителями».\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EПросто посмотрите, что им нравится делать, и разделите их интересы, когда у вас будет время. Например, возможно, они интересуются легковыми и грузовыми автомобилями. Вы можете наблюдать за ними, когда они проезжают по дороге. Вы можете говорить о разных машинах, пересчитывать их, рассказывать истории о том, куда едут грузовики и что они могут везти. Когда вы показываете своему ребенку, что вам интересно, и поощряете его/её к обучению, вы даете ему/ей самые важные дары, которые у вас есть!\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EДа, можете!&nbsp;Убедитесь, что ваши дети знают: вы считаете их умными и способными на многое. Хвалите их за то, что они пробуют сложные вещи (катаются на велосипеде, пытаются написать свои имена, рисовать вас, помогать готовить еду для семьи).&nbsp;Давая своим детям уверенность, вы даете им основу для успешного обучения. Дома вам не нужно давать детям уроки.&nbsp;Родителям не обязательно быть «учителями».\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EПросто посмотрите, что им нравится делать, и разделите их интересы, когда у вас будет время.&nbsp;Например, возможно, они интересуются легковыми и грузовыми автомобилями. Вы можете наблюдать за ними, когда они проезжают по дороге.&nbsp;Вы можете говорить о разных машинах, пересчитывать их, рассказывать истории о том, куда едут грузовики и что они могут везти.&nbsp;Когда вы показываете своему ребенку, что вам интересно, и поощряете его/её к обучению, вы даете ему/ей самые важные дары, которые у вас есть!\u003C/p\u003E",
             "chatbot_subcategory": 110136,
             "related_article": 1491,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60206,
@@ -4215,11 +4564,12 @@ export const FaqsData: any = {
             "question": "Как я узнаю, учатся ли мои дети тому, что им нужно для успешной учебы в школе?",
             "created_at": "\u003Ctime datetime=\"2022-04-26T06:40:07+02:00\" class=\"datetime\"\u003ETue, 04/26/2022 - 06:40\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-04-26T06:41:26+02:00\" class=\"datetime\"\u003ETue, 04/26/2022 - 06:41\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EВаши дети будут лучше и быстрее приобретать многие навыки, необходимые для учебы в школе, если их поощрять исследовать, играть и творить. Если ваши дети довольны и вовлечены в свою игру, вы знаете, что ваши дети учатся. Помните также, что быть готовым к школе — это не просто знать буквы и цифры (хотя это полезно).\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EВаши дети будут лучше и быстрее приобретать многие навыки, необходимые для учебы в школе, если их поощрять исследовать, играть и творить.&nbsp;Если ваши дети довольны и вовлечены в свою игру, вы знаете, что ваши дети учатся. Помните также, что быть готовым к школе — это не просто знать буквы и цифры (хотя это полезно).\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EПодготовленнность включает также физическую готовность (здоровье, физические навыки), социально-эмоциональную (сотрудничество, понимание и управление чувствами), речевую готовность (говорить и слушать других) и т. д. Ваша повседневная деятельность и отношения с ребенком помогают сформировать эту подготовленность.\u003C/p\u003E",
             "chatbot_subcategory": 110136,
             "related_article": 2226,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60201,
@@ -4227,11 +4577,12 @@ export const FaqsData: any = {
             "question": "Как я могу учить своих детей, если все, что они хотят, — это игра?",
             "created_at": "\u003Ctime datetime=\"2022-04-26T06:38:38+02:00\" class=\"datetime\"\u003ETue, 04/26/2022 - 06:38\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-04-26T06:39:33+02:00\" class=\"datetime\"\u003ETue, 04/26/2022 - 06:39\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EИгра — это способ обучения детей! Вам не нужно останавливать игру ваших детей — вам нужно поощрять их к игре, потому что так маленькие дети узнают о своем мире. Например, ваши дети могут любить играть с деревянными кубиками. Подумайте обо всем, чему они могут с ними научиться.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EКогда дети аккуратно складывают их, они узнают о балансе. Они обращают внимание на формы и количество блоков. Возможно, они фантазируют, что блоки — это маленькие люди, идущие в ряд. Это всего лишь один небольшой пример обучения через игру.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EИгра — это способ обучения детей!&nbsp;Вам не нужно останавливать игру ваших детей — вам нужно поощрять их к игре, потому что так маленькие дети узнают о своем мире.&nbsp;Например, ваши дети могут любить играть с деревянными кубиками.&nbsp;Подумайте обо всем, чему они могут с ними научиться.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EКогда дети аккуратно складывают их, они узнают о балансе.&nbsp;Они обращают внимание на формы и количество блоков.&nbsp;Возможно, они фантазируют, что блоки — это маленькие люди, идущие в ряд.&nbsp;Это всего лишь один небольшой пример обучения через игру.\u003C/p\u003E",
             "chatbot_subcategory": 110136,
             "related_article": 1961,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60196,
@@ -4243,7 +4594,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EНесмотря на то, что в их школе будут преподавать на другом языке, с вашей помощью они узнают о книгах и рассказах, о том, как рассказывать истории, как задавать вопросы и отвечать на них и т. д. Когда ваши дети пойдут в школу, если у них есть хорошие знания родного языка и культуры, им не составит труда выучить новый язык.\u003C/p\u003E",
             "chatbot_subcategory": 110136,
             "related_article": 31,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60191,
@@ -4251,11 +4603,12 @@ export const FaqsData: any = {
             "question": "Какие материалы помогут моему ребенку учиться дома?",
             "created_at": "\u003Ctime datetime=\"2022-04-26T06:36:07+02:00\" class=\"datetime\"\u003ETue, 04/26/2022 - 06:36\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-04-26T06:37:09+02:00\" class=\"datetime\"\u003ETue, 04/26/2022 - 06:37\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EТого, что у вас уже есть дома, достаточно, чтобы стимулировать обучение ваших детей, пока они не посещают дошкольную образовательную организацию. Например, у вас дома есть много мелких предметов (столовые приборы, носки, листья из вашего сада), которые ваш ребенок может использовать для подсчета, организации предметов в группы (сложите отдельно вилки и ложки), используя речь для описания (какой из листьев самый большой, самый красивый, красный и т. д.).\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EВаши дети могут также учиться без материалов, просто участвуя в том, чем занимается семья. Возможно, они могут готовить с вами  еду, помогать в саду или делать покупки с отцом на рынке. Когда вы говорите с ними об этих занятиях, вы пополняете их словарный запас и помогаете им подготовиться к школе.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EТого, что у вас уже есть дома, достаточно, чтобы стимулировать обучение ваших детей, пока они не посещают дошкольную образовательную организацию. Например, у вас дома есть много мелких предметов (столовые приборы, носки, листья из вашего сада), которые ваш ребенок может использовать для подсчета, организации предметов в группы (сложите отдельно вилки и ложки), используя речь для описания (какой из листьев&nbsp;самый большой, самый красивый, красный и т. д.).\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EВаши дети могут также учиться без материалов, просто участвуя в том, чем занимается семья. Возможно, они могут готовить с вами &nbsp;еду, помогать в саду или делать покупки с отцом на рынке. Когда вы говорите с ними об этих занятиях, вы пополняете их словарный запас и помогаете им подготовиться к школе.\u003C/p\u003E",
             "chatbot_subcategory": 110136,
             "related_article": 2001,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60186,
@@ -4264,10 +4617,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-04-26T06:34:42+02:00\" class=\"datetime\"\u003ETue, 04/26/2022 - 06:34\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-04-26T06:35:45+02:00\" class=\"datetime\"\u003ETue, 04/26/2022 - 06:35\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EДля детей старше 2 лет некоторые онлайн-занятия могут быть интересными. Они помогают детям выучить буквы, цифры и простые понятия, такие как «внутри/снаружи, большой/маленький и т. д.» В некоторых странах для детей дошкольного возраста разработаны телевизионные программы. Если вашему ребенку это нравится, они могут стать частью его/её учебного процесса.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EТем не менее, не оставляйте ваших детей перед экраном на несколько часов. Ограничьте время перед экраном (просмотр, игры и т. д.) одним часом в день. Детям необходимо играть с реальными предметами, исследовать свой дом и окружающую среду, быть физически активными и по возможности проводить время с другими детьми. Кроме того, когда ваши дети вовлечены в онлайн-деятельность, старайтесь чаще сидеть с ними, чтобы это стало семейным занятием и вы смогли общаться друг с другом.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EТем не менее, не оставляйте ваших детей перед экраном на несколько часов. Ограничьте время перед экраном (просмотр, игры и т. д.) одним часом в день. Детям необходимо играть с реальными предметами, исследовать свой дом и окружающую среду, быть физически активными и по возможности проводить время с другими детьми. Кроме того, когда ваши дети вовлечены в онлайн-деятельность, старайтесь чаще сидеть с ними, чтобы&nbsp;это стало&nbsp;семейным занятием и вы смогли&nbsp;общаться друг с другом.\u003C/p\u003E",
             "chatbot_subcategory": 110136,
             "related_article": 2046,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60181,
@@ -4279,7 +4633,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВаши маленькие дети учатся у вас каждый день, когда вы разговариваете с ними, играете в простые игры, вместе рисуете картинки, гуляете с ними по своему району, поете, рассказываете или читаете истории — все эти и другие занятия являются «обучающими», даже если вы не учитель.\u003C/p\u003E",
             "chatbot_subcategory": 110136,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60171,
@@ -4291,7 +4646,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВместе со своими дошкольниками вы можете обсудить, что вы можете делать, и/или описать желаемое поведение. Если ваши дети чувствуют с вами связь, доверяют вам и любят быть с вами, они захотят сделать вас счастливым/ой, ведя себя хорошо.\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 2331,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60166,
@@ -4299,11 +4655,12 @@ export const FaqsData: any = {
             "question": "Как мне справиться с истериками моего малыша?",
             "created_at": "\u003Ctime datetime=\"2022-04-26T06:30:32+02:00\" class=\"datetime\"\u003ETue, 04/26/2022 - 06:30\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-04-26T06:31:35+02:00\" class=\"datetime\"\u003ETue, 04/26/2022 - 06:31\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EДети напуганы и теряют контроль, когда у них случается истерика. В этот напряженный момент (крики, вопли, падение на пол и т. д.) разбирательство с ребенком не поможет, а наказание только сделает истерики более частыми и интенсивными. Вы можете заверить своих детей в том, что вы рядом, и помочь им успокоиться.  Вы лучше всех знаете своих детей: возможно, вы посидите с ними или дадите им любимую мягкую игрушку.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EВозможно, вы напомните им о некоторых способах, которыми они научились успокаивать себя. Никогда не оставляйте плачущего ребенка одного. Сохраняйте спокойствие и находитесь рядом со своим ребенком. Это показывает, что вы понимаете его/её эмоции и можете справиться с ними. Скажите: «Это нормально — грустить, злиться, бояться. Я буду здесь рядом с тобой». В конце концов, поговорите со своим врачом, если истерики возникли недавно, стали интенсивными и с ними сложно справиться, особенно у ребенка старшего возраста.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EДети напуганы и теряют контроль, когда у них случается истерика.&nbsp;В этот напряженный момент (крики, вопли, падение на пол и т. д.)&nbsp;разбирательство с ребенком не поможет, а наказание только сделает истерики более частыми и интенсивными.&nbsp;Вы можете заверить своих детей в том, что вы рядом, и помочь им успокоиться.&nbsp;&nbsp;Вы лучше всех знаете своих детей: возможно, вы посидите с ними или&nbsp;дадите им любимую мягкую игрушку.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EВозможно, вы напомните им о некоторых способах, которыми они научились успокаивать себя. Никогда не оставляйте плачущего ребенка одного. Сохраняйте спокойствие и находитесь рядом со своим ребенком. Это показывает, что вы понимаете его/её эмоции и можете справиться с ними. Скажите: «Это нормально — грустить, злиться, бояться. Я буду здесь&nbsp;рядом с тобой». В конце концов, поговорите со своим врачом, если истерики возникли недавно,&nbsp;стали интенсивными и с ними сложно справиться, особенно у ребенка старшего возраста.\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 2361,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60161,
@@ -4311,11 +4668,12 @@ export const FaqsData: any = {
             "question": "Следует ли поощрять ребенка за хорошее поведение?",
             "created_at": "\u003Ctime datetime=\"2022-04-26T06:28:34+02:00\" class=\"datetime\"\u003ETue, 04/26/2022 - 06:28\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-04-26T06:30:05+02:00\" class=\"datetime\"\u003ETue, 04/26/2022 - 06:30\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EЧасто случается так, что дети учатся хорошо себя вести только для того, чтобы получить поощрение! Ваши дети слушаются, потому что они что-то получат, а не потому, что понимают, почему им нужно вести себя хорошо (правило или ограничение). Объясните также, что какие-то действия/задания (например уборка) должны быть для них неприятны, если их нужно за это вознаградить. Лучше избегать чрезмерного использования наград.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EЧасто случается так, что дети учатся хорошо себя вести только для того, чтобы получить поощрение! Ваши дети слушаются, потому что они что-то получат, а не потому, что понимают, почему им нужно вести себя хорошо&nbsp;(правило или ограничение). Объясните также, что какие-то действия/задания (например уборка) должны быть для них неприятны, если их нужно за это вознаградить. Лучше избегать чрезмерного использования наград.\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EВаше внимание и похвала важны для вашего ребенка, и в большинстве случаев они являются достаточной мотивацией. Когда дети становятся старше, они также могут быть мотивированы, наблюдая за влиянием своего хорошего поведения на других. Например, вы можете сказать: «Посмотри, как счастлива твоя младшая сестра. Ты сделал ее счастливой, дав ей эту игрушку, когда закончил с ней играть».\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 1476,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60156,
@@ -4324,10 +4682,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2022-04-26T06:25:52+02:00\" class=\"datetime\"\u003ETue, 04/26/2022 - 06:25\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-04-26T06:26:46+02:00\" class=\"datetime\"\u003ETue, 04/26/2022 - 06:26\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EПриучайте детей к распорядку, который они понимают и ожидают. Режим дня в картинках поможет им увидеть, когда вы и ваша семья выполняете каждый день разные дела. Возможно, ваши дети дошкольного возраста захотят помочь выбрать какие-нибудь занятия («Сегодня днем мы можем прогуляться по магазинам или пойти в парк и поиграть с мячом. Что нам делать сегодня, а что завтра?»\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EВаш ребенок может испытывать беспокойство, даже не понимая причины. В зависимости от возраста вашего ребенка предоставьте простые объяснения, почему вы остаетесь дома, носите маски, не встречаетесь с друзьями или следуете другим ограничениям.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EВаш ребенок может испытывать беспокойство, даже не понимая причины. В зависимости от возраста вашего ребенка предоставьте простые объяснения, почему вы остаетесь дома, носите маски, не встречаетесь с друзьями или следуете&nbsp;другим ограничениям.\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60151,
@@ -4339,7 +4698,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EДети дошкольного возраста (3-5 лет или около того) могут научиться делиться с вашей помощью. «Я знаю, ты сейчас играешь с машинкой. Малика ждет своей очереди, когда ты закончишь. О, замечательно, теперь очередь Малики. Хороший обмен! Малика, когда закончишь играть, пожалуйста, дай машинку Амиру.\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60146,
@@ -4351,7 +4711,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EЗатем вы можете сказать детям, какого поведения вы ожидаете от них в будущем. Важно также успокоить укушенного ребенка. Обычно старшие дошкольники не кусают других. Если ваш ребенок очень легко расстраивается и имеет другие проблемы в поведении или развитии (например, избегание социальных связей или неспособность использовать речь в возрасте 3-5 лет), поговорите с врачом о своих проблемах.\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 366,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60176,
@@ -4359,11 +4720,12 @@ export const FaqsData: any = {
             "question": "Если мои дети дерутся, следует ли проучить их, ударив в ответ?",
             "created_at": "\u003Ctime datetime=\"2022-04-19T09:38:25+02:00\" class=\"datetime\"\u003ETue, 04/19/2022 - 09:38\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-04-19T09:39:09+02:00\" class=\"datetime\"\u003ETue, 04/19/2022 - 09:39\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EВместо того, чтобы ответить ударом на удар, сначала успокойтесь сами, затем успокойте своего ребенка. Сделайте глубокий вдох и вспомните, что вы взрослый. Возможно, вам придется мягко удерживать руку ребенка, пока вы говорите: «В драке можно поранить друг друга. Вот почему мы вежливы. Злиться — это нормально, но нельзя драться и причинять боль. Я вижу, ты злишься на меня».\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EВместо того, чтобы ответить ударом на удар, сначала успокойтесь сами, затем успокойте своего ребенка.&nbsp;Сделайте глубокий вдох и вспомните, что вы взрослый.&nbsp;Возможно, вам придется мягко удерживать руку ребенка, пока вы говорите: «В драке можно поранить друг друга. Вот почему мы вежливы. Злиться — это нормально, но нельзя драться и причинять боль. Я вижу, ты злишься на меня».\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EКогда ваш ребенок успокоится, вы можете предложить: «Ты можешь сказать мне: \"\"Я не хочу прекращать игру сейчас!\"\", но не следует драться. Я помогу тебе это запомнить».\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 4961,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60141,
@@ -4375,7 +4737,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВаш лечащий врач может посоветовать, как помочь. Например, простое расписание в картинках может подсказать вашему ребенку, чего ожидать. Возможно, вам придется разбить затруднительную задачу на маленькие шаги и помочь ребенку выполнить ее. Покажите своим детям, что вы понимаете их трудности и дарите им любовь и поддержку.\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60136,
@@ -4387,7 +4750,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВаш лечащий врач может посоветовать, как помочь. Например, простое расписание в картинках может подсказать вашему ребенку, чего ожидать. Возможно, вам придется разбить затруднительную задачу на маленькие шаги и помочь ребенку выполнить ее. Покажите своим детям, что вы понимаете их трудности и дарите им любовь и поддержку.\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 816,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60131,
@@ -4399,7 +4763,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВовлекайте ребенка, задавая вопросы, что обычно более эффективно, чем указывать ему/ей, что делать. «Ты можешь быть мне сегодня помощником?» Иногда помогает избежать споров из-за «НЕТ», если дать ребенку выбор: «Нам нужно надеть пальто, чтобы выйти на улицу в этот холодный день. Ты хотел бы надеть красное или коричневое пальто?» Главное правило, о котором следует помнить, — давайте только те варианты, на которые можете согласиться.\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 2331,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60126,
@@ -4411,7 +4776,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EЭто неэффективный способ реагировать на поведение вашего ребенка и он даже ухудшит его/её поведение. Кроме того, никогда не говорите своему ребенку: «ты плохой» или «ты непослушный». Ваш ребенок может потерять уверенность в себе, почувствовать себя никчемным, если вы скажете что-то вроде «ты непослушный мальчик». Дети не плохие, но плохо себя ведут.\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 846,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60121,
@@ -4423,7 +4789,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВаша задача как родителей — поощрять эту игру, делая простые предметы и опыты доступными каждый день. Вы также поощряете то, что называется «игровым обучением», иногда участвуя в игре вашего ребенка и предлагая увлекательные способы игры.\u003C/p\u003E",
             "chatbot_subcategory": 110126,
             "related_article": 1491,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60116,
@@ -4435,7 +4802,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВ дошкольном возрасте некоторые занятия в Интернете действительно поощряют творчество и обучение основным навыкам. Ограничьте все «экранное время‎» до менее часа в день и, когда возможно, играйте со своими детьми, чтобы укрепить ваши эмоциональные связи и наблюдать за уровнем их интереса.\u003C/p\u003E",
             "chatbot_subcategory": 110126,
             "related_article": 2036,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60071,
@@ -4447,7 +4815,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВы можете присесть или прилечь рядом и наблюдать — детям нравится ваша близость, а вы отдыхаете. Вы можете включить легкую музыку на своем телефоне, чтобы ваш ребенок мог танцевать и петь, пока вы наслаждаетесь звуками и иногда подпеваете.\u003C/p\u003E",
             "chatbot_subcategory": 110126,
             "related_article": 1906,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60066,
@@ -4459,7 +4828,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EНе менее важно наблюдать за тем, что интересует ваших детей. Строят ли они башню из кубиков? Поют ли своим куклам? Посмотрите, что они делают, и начните делать это вместе с ними. Изучите игры Bebbo, чтобы найти много идей по игре и поддержке развития вашего ребенка.\u003C/p\u003E",
             "chatbot_subcategory": 110126,
             "related_article": 1966,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60061,
@@ -4471,7 +4841,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВозможно, вам придется много раз показывать ему/ей новую игрушку, прежде чем он/она начнет следить за ней глазами и пытаться дотянуться до нее. Но прогресс идет, и вы — неотъемлемая часть его/её роста! Ваш врач должен посоветовать, какие игры могут понравиться вашему ребенку и стимулировать его/её развитие. Например, если ребенок испытывает трудности с использованием рук, тогда занятия, в которых вы прячете предметы и поощряете искать их (например, под подушкой), могут стимулировать его/её брать предметы руками.\u003C/p\u003E",
             "chatbot_subcategory": 110126,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60056,
@@ -4483,7 +4854,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВы можете выразить поддержку улыбкой и комментарием («Я вижу, ты рисуешь большой дом!»). И, конечно, вашему ребенку понравится, если вы предложите отличную идею для совместной игры: «Угадай, что я придумал/а? У нас есть время выйти на улицу и поиграть с мячом. Хочешь?»\u003C/p\u003E",
             "chatbot_subcategory": 110126,
             "related_article": 6771,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60051,
@@ -4495,7 +4867,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВозможно, у вашего ребенка просто спокойный и «медленно разогревающийся‎» темперамент. Это нормально, но вы можете постепенно побуждать его или ее играть с другими детьми. Сначала он/она может захотеть просто посмотреть; позже поиграть рядом с другим ребенком, не говоря ни слова; когда ему/ей станет комфортно и он/она станет немного старше, ребенок может начать участвовать в совместной игре и получать от этого удовольствие!\u003C/p\u003E",
             "chatbot_subcategory": 110126,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60046,
@@ -4507,7 +4880,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EДети чувствуют нашу любовь к ним даже тогда, когда мы не можем проявить себя наилучшим образом. Если вы не можете играть прямо сейчас, возможно, вы можете покачать ребенка, спеть ему/ей или прилечь и немного отдохнуть, пока ваш ребенок играет с находящимися поблизости предметами. Со старшим дошкольником вы можете поделиться тем, что чувствуете себя истощенным/ой или у вас тяжелый день. Вашим детям нужно знать, что они не сделали этот день плохим и они — не плохие.\u003C/p\u003E",
             "chatbot_subcategory": 110121,
             "related_article": 6701,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60041,
@@ -4519,7 +4893,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EОбязательно присматривайте за братьями и сестрами, чтобы они не причиняли друг другу вреда. По мере того, как ваши старшие дети растут, постарайтесь придумать простые способы, как они могут быть вашими помощниками. Они почувствуют себя счастливыми, делая что-то для младшего брата или сестры, и их связь будет продолжать развиваться.\u003C/p\u003E",
             "chatbot_subcategory": 110121,
             "related_article": 381,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60036,
@@ -4531,7 +4906,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EПо мере того, как ваши дети подрастут, вы узнаете об их уникальных способах общения и о том, какие виды деятельности и игры им больше всего нравятся. Ваш ребенок не отвергает вас — у него или нее, вероятно, есть свои способы реакции на ваши выражения любви. Однако, если вас по-прежнему беспокоит отсутствие отзывчивости вашего ребенка, обратитесь к своему врачу, который сможет оценить развитие ребенка и посмотреть, что может помочь в решении вашей проблемы.\u003C/p\u003E",
             "chatbot_subcategory": 110121,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60031,
@@ -4543,7 +4919,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EКаждый день, разговаривая с приемным ребенком, играя с ним/ней, утешая его/её и заботясь о нем/ней, вы укрепляете свои связи. У некоторых детей, возможно, был сложный прежний опыт и им трудно доверять взрослым в обеспечении их безопасности. Ваша повседневная любовь и терпение очень помогут!\u003C/p\u003E",
             "chatbot_subcategory": 110121,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60026,
@@ -4555,7 +4932,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EВы можете показать ему, как взволнован ваш ребенок, увидев его, и начать играть с ним, используя простые предметы. Посмотрите вместе, как растет и учится ваш ребенок! Иногда ваша роль также заключается в том, чтобы «отпустить ситуацию» и дать супругу возможность поиграть с вашим ребенком по-своему. Ваш супруг может воспитывать детей иначе, чем вы, и это нормально. Постарайтесь оценить его уникальный вклад в воспитание детей. Ваши дети выиграют от обоих стилей воспитания.\u003C/p\u003E",
             "chatbot_subcategory": 110121,
             "related_article": 4501,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59851,
@@ -4563,11 +4941,12 @@ export const FaqsData: any = {
             "question": "Как помочь ребёнку развиваться?",
             "created_at": "\u003Ctime datetime=\"2021-12-07T13:19:21+01:00\" class=\"datetime\"\u003ETue, 12/07/2021 - 13:19\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-04-29T07:53:39+02:00\" class=\"datetime\"\u003EFri, 04/29/2022 - 07:53\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EЧтобы помочь развитию ребёнка с самых ранних лет жизни, вы можете делать много простых, но очень важных вещей:\u003C/p\u003E\u003Col\u003E\t\u003Cli\u003EОткликаться на издаваемые им звуки, его плач, его попытки привлечь ваше внимание: он за чем-то тянется, а вы подаёте ему это;\u003C/li\u003E\t\u003Cli\u003EУспокаивать ребёнка, когда он расстроен, чтобы он чувствовал вашу защиту;\u003C/li\u003E\u003C/ol\u003E",
-            "answer_part_2": "\u003Cp\u003E3. Давать малышу простые предметы для игр и изучения, чтобы стимулировать его мышление;\u003C/p\u003E\u003Cp\u003E4. Разговаривать, читать, петь с малышом каждый день, в будущем это поможет ему подготовиться к обучению языку, чтению и письму; \u003C/p\u003E\u003Cp\u003EИграть с малышом, ведь это так полезно для развития его мозга!\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EЧтобы помочь развитию ребёнка с&nbsp;самых&nbsp;ранних&nbsp;лет жизни, вы можете делать много простых, но очень важных вещей:\u003C/p\u003E\n\n\u003Col\u003E\n\t\u003Cli\u003EОткликаться на издаваемые им звуки, его плач, его попытки привлечь ваше внимание: он за чем-то тянется, а вы подаёте ему это;\u003C/li\u003E\n\t\u003Cli\u003EУспокаивать ребёнка, когда он расстроен, чтобы он чувствовал вашу защиту;\u003C/li\u003E\n\u003C/ol\u003E",
+            "answer_part_2": "\u003Cp\u003E3. Давать малышу простые предметы для&nbsp;игр&nbsp;и изучения, чтобы стимулировать&nbsp;его мышление;\u003C/p\u003E\n\n\u003Cp\u003E4. Разговаривать, читать, петь с малышом каждый день, в будущем это поможет&nbsp;ему подготовиться к обучению языку, чтению и письму;&nbsp;\u003C/p\u003E\n\n\u003Cp\u003EИграть с малышом, ведь это так полезно&nbsp;для развития его мозга!\u003C/p\u003E",
             "chatbot_subcategory": 110096,
             "related_article": 2001,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59976,
@@ -4575,11 +4954,12 @@ export const FaqsData: any = {
             "question": "Возможно ли быть слишком привязанным к своему ребенку?",
             "created_at": "\u003Ctime datetime=\"2021-12-04T14:27:36+01:00\" class=\"datetime\"\u003ESat, 12/04/2021 - 14:27\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2022-04-19T09:03:57+02:00\" class=\"datetime\"\u003ETue, 04/19/2022 - 09:03\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E\"Нет!  Вашему ребенку нужны ваша любовь, утешение и защита. Вы не можете «испортить» своих младенцев, беря их на руки, когда они плачут, или показывая, как сильно вы их любите. У ваших детей складываются особые отношения с вами, а также с вашим/ей супругом/ой или любыми другими близкими, ухаживающими за ними.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E\"Нет!&nbsp;&nbsp;Вашему ребенку нужны ваша любовь, утешение и защита.&nbsp;Вы не можете «испортить» своих младенцев, беря их на руки, когда они плачут, или показывая, как сильно вы их любите.&nbsp;У ваших детей складываются особые отношения с вами, а также с вашим/ей супругом/ой или любыми другими близкими, ухаживающими за ними.\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EВы нужны им, когда они огорчены и взволнованы чем-то новым! Эта ранняя привязанность даст вашим детям замечательную, безопасную основу, которая поможет им хорошо расти во всех сферах их развития. Но вам нужно время и для себя! Есть ли члены вашей семьи или друзья, которые иногда могут позаботиться о вашем ребенке, чтобы вы могли отдохнуть, заняться спортом или просто провести время в одиночестве?\"\u003C/p\u003E",
             "chatbot_subcategory": 110121,
             "related_article": 6706,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         }
     ],
     "uz-kaa": [
@@ -4593,7 +4973,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EFarzandingiz bilan o'ynash sizning munosabatingizni mustahkamlaydi va bolangizni izlanish, kuzatish, tajriba va muammolarni hal qilishga undaydi.\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 716,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59511,
@@ -4605,7 +4986,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003ESog'liqni saqlash mutaxassislari bolalarni qornida emas, balki orqa tomonida uxlashni tavsiya qiladilar. Kichkintoylar uxlashi uchun eng xavfsiz joy - bu ota-onaning krovati yonidagi bolalar krovatchasi. Birgalikda uxlash - bu ota-onalar o'z chaqaloqlarini o'z to'shaklarida birga olib yotishlari. Birgalikda uxlash chaqaloqlar uchun xavfli bo'lishi mumkin. Agar siz birgalikda uxlashni tanlasangiz, baxtsiz hodisalarni oldini olish yo'llarini ko'rib chiqishingiz kerak.\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 1056,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59516,
@@ -4617,7 +4999,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EBebbo o'yinlari sizga siz va farzandingiz birgalikda zavqlanadigan oddiy mashg'ulotlar uchun g'oyalarni berishi mumkin. Farzandingizning sog'lom rivojlanishi jismoniy qobiliyatlarni, shuningdek, fikrlash qobiliyatini rivojlantirishni o'z ichiga oladi. Jismoniy mashqlar uchun vaqt - bu juda yaxshi sarflangan vaqt!\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 1696,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59521,
@@ -4629,7 +5012,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003E\"O'z-o'ziga yordam ko'rsatish ko'nikmalari\" sog'lom rivojlanish uchun muhimdir. Hatto kichkintoylar ham shlyapa, ko'ylak va paypoq kiyish yoki ularni yechish istagida bo'lishadi! Buni o'rganishni rag'batlantirishga harakat qiling. Bu mustaqillikni rivojlantiradi va bolangizga undan foydalanishda yaxshi yordam beradi. uning qo'llari - keyingi maktab ko'nikmalari uchun muhim.\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 51,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59526,
@@ -4638,10 +5022,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:41:07+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:41\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:00+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EBunday holatda uxlash vaqti va undan oldingi odatlar (masalan, choʻmilish, ertak, sokin qoʻshiq – sizni va bolani tinchlantiradigan hamma narsa) belgilangan kun tartibi yordam beradi. Maktabgacha yoshdagi bolalar ajoyib tasavvurga ega va ular baʼzida “yirtqich hayvonlar”, qorongʻilik kabi narsalardan qoʻrqadi. Farzandingizni masxara qilmang, uni asta-sekin tinchlantiring va yaxshi dam olishga koʻmaklashuvchi odatlaringizni davom ettiring.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Uxlashdan oldin dam olish, uxlash va uyqudan uyg`onishning muntazam vaqti belgilangan kun tartibi bolangizga tiniqib uxlashida yordam beradi.\u003Cbr\u003EFarzandingizga jimlikni yaratish va chiroqni pasaytirish orqali tinch muhitda uyquga tayyorlanishiga yordam bering.\u003Cbr\u003EFarzandingiz kun davomida kerak vaqtda etarli miqdorda ovqatlanishi, qiyosh nurida toblanishini, kunduzi va kechqurun kofeinni o'z ichiga olgan mahsulotlarni iste'mol qilmasligini nazorat qiling.Farzandingizda 2-4 haftadan ortiq davom etadigan va uning kundalik hayotiga ta'sir qiladigan uyqu muammolari bo'lsa, terapevtga murojaat qiling.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Uxlashdan oldin dam olish, uxlash va uyqudan uyg`onishning muntazam vaqti belgilangan kun tartibi bolangizga tiniqib uxlashida yordam beradi.\u003Cbr\u003E\nFarzandingizga jimlikni yaratish va chiroqni pasaytirish orqali tinch muhitda uyquga tayyorlanishiga yordam bering.\u003Cbr\u003E\nFarzandingiz kun davomida kerak vaqtda etarli miqdorda ovqatlanishi, qiyosh nurida toblanishini, kunduzi va kechqurun kofeinni o'z ichiga olgan mahsulotlarni iste'mol qilmasligini nazorat qiling.Farzandingizda 2-4 haftadan ortiq davom etadigan va uning kundalik hayotiga ta'sir qiladigan uyqu muammolari bo'lsa, terapevtga murojaat qiling.\"\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 1126,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59531,
@@ -4650,10 +5035,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:41:07+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:41\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:00+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EKoʻp oilalarda farzandlarini bogʻlarga, doʻstlarinikiga yoki maktabga olib borish imkoniyati yoʻq. Farzandingiz juda koʻp vaqtini uyda oʻtirib oʻtkazadi. U zerikib qolmasligi uchun harakat qilishi kerak. Bola uchun qandaydir faol oʻyinlarni oʻylab toping. “Bebbo” ilovasining “Oʻyinlar” boʻlimida bolalar bilan birga oʻynashingiz mumkin boʻlgan koʻp oʻyinlar koʻrsatilgan.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EAgar uyingizda kichkina bog'ingiz bo'lsa,  bolangizga aylana bo'ylab yugurish, qandaydir narsalarni  yig'ish yoki xavfsiz joylarga  chiqib-tushish kabi o'yinlarni taklif qilishingiz mumkin. Uy ichkarisida esa, o'ralgan paypoqlarni koptokchaga kabi  qutilarga otib o'ynashi mumkin. “Menga o'xshab bajar” – bu bolangizga ko‘rsatmalarga rioya qilish va mashq qilishga yordam beradigan ajoyib o‘yin (masalan, qo‘llaringizni silkit! Besh marta sakrang!).\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EAgar uyingizda kichkina bog'ingiz bo'lsa, &nbsp;bolangizga aylana bo'ylab yugurish, qandaydir narsalarni &nbsp;yig'ish yoki xavfsiz joylarga &nbsp;chiqib-tushish kabi o'yinlarni taklif qilishingiz mumkin. Uy ichkarisida esa, o'ralgan paypoqlarni koptokchaga kabi &nbsp;qutilarga otib o'ynashi mumkin. “Menga o'xshab bajar” – bu bolangizga ko‘rsatmalarga rioya qilish va mashq qilishga yordam beradigan ajoyib o‘yin (masalan, qo‘llaringizni silkit! Besh marta sakrang!).\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59536,
@@ -4662,10 +5048,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:41:06+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:41\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:00+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EBaʼzi bolalar boshqalarga qaraganda serharakat boʻlib tugʻiladi. Lekin barcha bolalar harakatda boʻlishi kerak. Agar oʻyinlarda farzandingizning sevimli sherigi boʻlsangiz, birga qanday qilib faol vaqt oʻtkazishingiz mumkin? Siz oʻralgan paypoqlarni bir-biringizga otib, toʻp oʻynagandek harakat qilishingiz yoki baʼzan yurish oʻrniga koʻchada birga yugurishingiz mumkin. Boʻsh qutilarni olib, bolangiz sudralib oʻtishi uchun koridor qursangiz ham boʻladi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Bebbo\"ning \"O'yinlar\" bo'limida ko'plab boshqa resurslar mavjud. arzandingiz jismoniy nuqsoni bo'lsa, shifokor sizga bolaning mushaklari va tana qismlarini kuchaytiradigan mashqlar va o'yinlarni ko'rsatishi mumkin.  Kichik harakatlarni ham rag'batlantirishni unutmang (masalan, \"Qara, sen qanday pahlavonsan! Sen bu o'yinchoqni olish uchun juda ko'p harakat qilyapsan!\")\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Bebbo\"ning \"O'yinlar\" bo'limida ko'plab boshqa resurslar mavjud. arzandingiz jismoniy nuqsoni bo'lsa, shifokor sizga bolaning mushaklari va tana qismlarini kuchaytiradigan mashqlar va o'yinlarni ko'rsatishi mumkin. &nbsp;Kichik harakatlarni ham rag'batlantirishni unutmang (masalan, \"Qara, sen qanday pahlavonsan! Sen bu o'yinchoqni olish uchun juda ko'p harakat qilyapsan!\")\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 1696,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59541,
@@ -4673,11 +5060,12 @@ export const FaqsData: any = {
             "question": "Farzandingiz ekran oldida oʻtkazadigan vaqtini qanday muvozanatlash kerak?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:41:06+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:41\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:00+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EFarzandingizning ekran oldida oʻtirishiga yoʻl qoʻymaslik qiyin. Shunga qaramasdan, mutaxassislar dastlabki 24 oy davomida bolalar hayotida gadjetlar boʻlmasligini tavsiya qiladi. Ulardan ortiqcha foydalanish yosh bolalarda nutq, til, motorika va jismoniy faollik bilan bogʻliq muammolarga olib kelishi mumkin. Kichkintoylar uchun ekran vaqtini kuniga bir soat bilan cheklash tavsiya etiladi va ota-onalar tomosha vaqtida ularning yonida boʻlishi kerak. Uzoq vaqt davomida tarmoqda boʻlish bolaning jismoniy rivojlanishi, oʻyinchoqlari va tengdoshlari bilan oʻynashi uchun ketadigan vaqtni oʻgʻirlaydi, shuningdek, taʼlim olish imkoniyatlarini ham cheklaydi.\u003C/p\u003E\u003Cp\u003E \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EFarzandingizning ekran oldida oʻtirishiga yoʻl qoʻymaslik qiyin. Shunga qaramasdan, mutaxassislar dastlabki 24 oy davomida bolalar hayotida gadjetlar boʻlmasligini tavsiya qiladi. Ulardan ortiqcha foydalanish yosh bolalarda nutq, til, motorika va jismoniy faollik bilan bogʻliq muammolarga olib kelishi mumkin. Kichkintoylar uchun ekran vaqtini kuniga bir soat bilan cheklash tavsiya etiladi va ota-onalar tomosha vaqtida ularning yonida boʻlishi kerak. Uzoq vaqt davomida tarmoqda boʻlish bolaning jismoniy rivojlanishi, oʻyinchoqlari va tengdoshlari bilan oʻynashi uchun ketadigan vaqtni oʻgʻirlaydi, shuningdek, taʼlim olish imkoniyatlarini ham cheklaydi.\u003C/p\u003E\n\n\u003Cp\u003E&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EHatto band bo'lsangiz ham, onlayn o'yin-kulgidan tashqari, bola uchun qiziqarli mashg'ulotlarni o'ylab topishga harakat qiling. Misol uchun, oshxonada bolangiz xavfsiz oshxona anjomlari (kostryulkalar va qoshiqlar) bilan o'ynashi mumkin bo'ladi. Siz yig'ishtirayotganda birga qo'shiq aytishingiz mumkin. U sizga toza kiyimlarni qo'yishga yordam beradi. Bu o'yin va o`rgatuvchi faoliyatlarning barchasi bir vaqtning o'zida sizning munosabatingiz va bog'liqligingizni mustahkamlaydi.\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 2036,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59546,
@@ -4685,11 +5073,12 @@ export const FaqsData: any = {
             "question": "Farzandimning kun tartibi qanday boʻlishi kerak?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:41:06+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:41\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:00+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E\"Aksariyat bolalar, agar ularning hayotidagi voqealar sodir boʻlishi aniq va ular tushunadigan tarzda boʻlsa, yaxshi rivojlanadi.\u003Cbr\u003E Har bir madaniyatda oilalar va bolalarning vaqtni oʻtkazishni tashkillashning oʻziga xos anʼanalari mavjud. Lekin uxlash, ovqatlanish, dam olish vaqti kabi muayyan mashgʻulotlar har kuni bir vaqtda amalga oshirilsa foydalidir. Hatto juda yosh bolalar ham ovqatlanish yoki uxlashlari kerak boʻlganda buni sizga bildiradi. Birinchi hafta va oylarda bolangizning rejimi tushunarliroq boʻladi.\"\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Katta yoshdagi bolalar ham oddiy kunlarda nima bo'lishini bilishlari kerak. \u003Cbr\u003EAlbatta, hayotingizda juda ko'p yangi narsalar sodir bo'lishi mumkin, lekin aynan o'sha paytlarda kattalar nuqtai nazaridan juda oldindan aytib bo'lmaydigan bo'lib tuyulganda, bola uchun hamma narsa oddiy va izchil bo`lib qolishiga harakat qilish muhimdir.\u003Cbr\u003EAgar sizning farzandingizning ijtimoiy, hissiy yoki kognitiv nuqsonlari bo'lsa, unga aniq kun tartibi yordam berishi mumkin. U bilan birga rasmlardan foydalanib, oddiy jadval yaratishingiz mumkin. Bolaga keyin nima qilishni ko'rsatish uchun jadvaldagi tegishli rasmni (masalan, karavotning rasmi) ko'rsating.\"\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E\"Aksariyat bolalar, agar ularning hayotidagi voqealar sodir boʻlishi aniq va ular tushunadigan tarzda boʻlsa, yaxshi rivojlanadi.\u003Cbr\u003E\n&nbsp;Har bir madaniyatda oilalar va bolalarning vaqtni oʻtkazishni tashkillashning oʻziga xos anʼanalari mavjud. Lekin uxlash, ovqatlanish, dam olish vaqti kabi muayyan mashgʻulotlar har kuni bir vaqtda amalga oshirilsa foydalidir. Hatto juda yosh bolalar ham ovqatlanish yoki uxlashlari kerak boʻlganda buni sizga bildiradi. Birinchi hafta va oylarda bolangizning rejimi tushunarliroq boʻladi.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Katta yoshdagi bolalar ham oddiy kunlarda nima bo'lishini bilishlari kerak.&nbsp;\u003Cbr\u003E\nAlbatta, hayotingizda juda ko'p yangi narsalar sodir bo'lishi mumkin, lekin aynan o'sha paytlarda kattalar nuqtai nazaridan juda oldindan aytib bo'lmaydigan bo'lib tuyulganda, bola uchun hamma narsa oddiy va izchil bo`lib qolishiga harakat qilish muhimdir.\u003Cbr\u003E\nAgar sizning farzandingizning ijtimoiy, hissiy yoki kognitiv nuqsonlari bo'lsa, unga aniq kun tartibi yordam berishi mumkin. U bilan birga rasmlardan foydalanib, oddiy jadval yaratishingiz mumkin. Bolaga keyin nima qilishni ko'rsatish uchun jadvaldagi tegishli rasmni (masalan, karavotning rasmi) ko'rsating.\"\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 321,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59551,
@@ -4701,7 +5090,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003ESut va boshqa sut mahsulotlarini, jumladan pishloq va yogurtni taomnomaga kiriting. Oqsil manbai sifatida yog'siz go'sht, parranda go'shti, baliq, yasmiq va dukkaklilarni tanlang. Oilangizda ko'p suv ichishni odat qilishga harakat qiling. Shirin ichimliklarni iste'mol qilishni cheklang. Shakar va to'yingan yog'larni iste'mol qilishni kamaytiring.\u003C/p\u003E",
             "chatbot_subcategory": 110156,
             "related_article": 1606,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59556,
@@ -4710,10 +5100,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:41:05+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:41\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:00+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003ETalabga qarab koʻkrak suti bilan boqish ona bolasining talabiga javob berishini, shuningdek, unda chaqalogʻini boqish istagi borligini bildiradi. Talabga qarab ovqatlanish bu nafaqat ovqat, balki ona va bola bir-biriga beradigan mehr, zavq-shavq va xotirjamlik ekanligini tushunish ayniqsa muhimdir. Masalan, chaqaloq ochlik, xafalik yoki bezovtalik belgilarini koʻrsatsa yoki yolgʻiz qolishni istamasa, ona koʻkragini taklif qilishi mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Ko'krak suti bilan boqish, chaqaloq o'zini yaxshi his qilmaganda, emlashdan keyin yoki uni notanish muhitda uni tinchlantirishda yordam beradi. Talab bo'yicha oziqlantirishning mohiyati shundaki, u oxir-oqibatda emizishni ham, dastlabki bosqichida ota-onaning umumiy rolini ham osonlashtiradi. Agar oziqlantirish bolaning ehtiyojlarini qondirsa, u asosiy va qoida tariqasida eng samarali bo'ladi. Agar bola \"\"ko'p ovqatlantirilsa\"\", uni ortiqcha ovqatlanmasligini yoki \"\"ovqatlanishishi buzilishi\"\" mumkin emasligini va ko'krak suti bilan boqishning o'zi \u003Cbr\u003Eyangi tug'ilgan chaqaloqni oddiy parvarish qilishga nisbatan onalar charchab qolmasliklarini tushunishi muhimdir.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Ko'krak suti bilan boqish, chaqaloq o'zini yaxshi his qilmaganda, emlashdan keyin yoki uni notanish muhitda uni tinchlantirishda yordam beradi. Talab bo'yicha oziqlantirishning mohiyati shundaki, u oxir-oqibatda emizishni ham, dastlabki bosqichida ota-onaning umumiy rolini ham osonlashtiradi. Agar oziqlantirish bolaning ehtiyojlarini qondirsa, u asosiy va qoida tariqasida eng samarali bo'ladi. Agar bola \"\"ko'p ovqatlantirilsa\"\", uni ortiqcha ovqatlanmasligini yoki \"\"ovqatlanishishi buzilishi\"\" mumkin emasligini va ko'krak suti bilan boqishning o'zi&nbsp;\u003Cbr\u003E\nyangi tug'ilgan chaqaloqni oddiy parvarish qilishga nisbatan onalar charchab qolmasliklarini tushunishi muhimdir.\"\u003C/p\u003E",
             "chatbot_subcategory": 110156,
             "related_article": 5686,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59561,
@@ -4722,10 +5113,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:41:05+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:41\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:00+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EDoimo oila bilan birga ovqatlanish bir-biringiz bilan muloqot qilish va sogʻlom taomlardan zavqlanish imkonini beradi. Oilaviy ovqatlanish uchun maʼlum vaqtni belgilang. Oilaviy taomlarni tanlash va tayyorlash jarayoniga barcha oila aʼzolarini jalb qiling. Farzandingiz ovqatlanish odobiga rioya qilsa va yangi taomlarni tatib koʻrsa, uni ragʻbatlantiring.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EShifokor bilan maslahatlashmasdan bolalarni ozdirish uchun parhezga o'tkazmang. Oilada sog‘lom turmush tarzi, jumladan, oziq-ovqat mahsulotlarini tanlash, jismoniy faollik va ekran oldida bo'lish  vaqtini cheklash orqali farzandingizga sog‘lom vaznni saqlashga yordam bering. Farzandingiz vazn bilan bog'liq muammolarga duch kelayotganidan xavotirda bo'lsangiz, shifokor yoki dietologga murojaat qiling.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EShifokor bilan maslahatlashmasdan bolalarni ozdirish uchun parhezga o'tkazmang. Oilada sog‘lom turmush tarzi, jumladan, oziq-ovqat mahsulotlarini tanlash, jismoniy faollik va ekran oldida bo'lish &nbsp;vaqtini cheklash orqali farzandingizga sog‘lom vaznni saqlashga yordam bering. Farzandingiz vazn bilan bog'liq muammolarga duch kelayotganidan xavotirda bo'lsangiz, shifokor yoki dietologga murojaat qiling.\u003C/p\u003E",
             "chatbot_subcategory": 110156,
             "related_article": 1591,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59566,
@@ -4737,7 +5129,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EБЕЗ СОДЕРЖАНИЯ\u003C/p\u003E",
             "chatbot_subcategory": 110156,
             "related_article": 486,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59571,
@@ -4749,7 +5142,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EOrtiqcha vazn bolaning kelajakdagi ko'plab sog'liqdagi muammolariga olib keladi, shuning uchun muammoni o'z vaqtida aniqlash va uni hal qilish uchun choralar ko'rish kerak. Agar bolaning ortiqcha vaznga ega bo'la boshlaganini ko'rsangiz, uni shifokor bilan maslahatlashish yoki batafsilroq tekshirish uchun olib borishingiz mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110156,
             "related_article": 3381,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59576,
@@ -4758,10 +5152,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:41:04+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:41\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:00+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EBolalarga beshta sogʻlom oziq-ovqat guruhining barchasidagi mahsulotlar zarur: sabzavotlar, mevalar, don va sut mahsulotlari, oqsillar. Sogʻlom oziq-ovqat mahsulotlari tarkibida oʻsish, rivojlanish va oʻqib oʻrganish uchun kerak boʻlgan ozuqa moddalari bor.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EBolaga  ko'p miqdorda tuz, to'yingan yog', shakar, tola va ozuqa moddalari kam mahsulotlardan, kofein va ko'p shakar bo'lgan ichimliklardan voz kechishi kerak.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EBolaga &nbsp;ko'p miqdorda tuz, to'yingan yog', shakar, tola va ozuqa moddalari kam mahsulotlardan, kofein va ko'p shakar bo'lgan ichimliklardan voz kechishi kerak.\u003C/p\u003E",
             "chatbot_subcategory": 110156,
             "related_article": 1576,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59581,
@@ -4773,7 +5168,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EOziq-ovqat allergiyasini to'g'ri aniqlash uchun shifokor bilan maslahatlashing. Bolalar allergiyaga olib keladigan ovqatlarni iste'mol qilmasliklari kerak. Anafilaksiya bo'lsa, darhol tez yordam chaqirish kerak.\u003C/p\u003E",
             "chatbot_subcategory": 110156,
             "related_article": 1141,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59586,
@@ -4781,11 +5177,12 @@ export const FaqsData: any = {
             "question": "Kichkintoyim baʼzi ovqatlarni isteʼmol qilishni rad etadi; nima qilishim mumkin?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:41:03+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:41\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:00+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E\"Bolalarning ovqat tanlashda injiq boʻlishi odatiy hol. Ular ulgʻaygan sari bu holat oʻtib ketishi mumkin. Farzandingizga foydali ovqatlarni taklif qiling va unga nima yeyishni tanlashiga ruxsat bering. \u003Cbr\u003E Ovqatlanish vaqtidagi qulay va tinch muhit boladagi ovqatni tanlash odatini yengishga yordam beradi. Ilk yoshdagi bolalar odatda juda kam ovqatlanadi, nima yeyishni tanlaydi yoki umuman ovqatlanishdan bosh tortadi. Farzandingizga foydali ovqatlarni bering va qancha yeyishni uning oʻzi hal qilsin.\"\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E\"Bolalarning ovqat tanlashda injiq boʻlishi odatiy hol. Ular ulgʻaygan sari bu holat oʻtib ketishi mumkin. Farzandingizga foydali ovqatlarni taklif qiling va unga nima yeyishni tanlashiga ruxsat bering.&nbsp;\u003Cbr\u003E\n&nbsp;Ovqatlanish vaqtidagi qulay va tinch muhit boladagi ovqatni tanlash odatini yengishga yordam beradi. Ilk yoshdagi bolalar odatda juda kam ovqatlanadi, nima yeyishni tanlaydi yoki umuman ovqatlanishdan bosh tortadi. Farzandingizga foydali ovqatlarni bering va qancha yeyishni uning oʻzi hal qilsin.\"\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EFarzandingizning ishtahasini bir kunda emas, balki bir hafta ichida baholang. Ovqatlanish uchun qulay muhit yaratishga harakat qiling, yangi mahsulotlarni taklif qilishni davom eting va bolaning istaklarini tinglang. Taxminan 2 yoshgacha bo'lgan ko'plab bolalar o'zlari yoqtirgan ovqatni rad etishlari mumkin. Ko'pincha bu juda foydali nahsulotlar, masalan, sabzavotlar bo'lishi mumkin. Ovqatlanish bilan bog'liq nizolarni oldini olish muhim, lekin baribir to'g'ri ovqatlanishni qo'llab quvvatlashga harakat qiling.\u003C/p\u003E",
             "chatbot_subcategory": 110156,
             "related_article": 1676,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59591,
@@ -4794,10 +5191,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:41:03+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:41\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:00+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003ENogiron bolalar mustaqil ovqatlanishni oʻrganishi uchun koʻproq vaqt talab qilinishi mumkin, ovqat yeyish esa ayniqsa qiyin boʻlishi mumkin. Bola ovqatlanishga qiynalishining sabablari turlicha boʻlishi mumkin, masalan, yutish, chaynash, soʻrish yoki baʼzi oziq-ovqatlarni hazm qilishda qiyinchiliklarga sabab boʻladigan jismoniy muammolar; harakatning cheklanganligi oʻtirib ovqatlanishni yoki ichishni qiyinlashtirishi mumkin. Kichik motorika koʻnikmalarining rivojlanmaganligi (masalan, qoshiqni ushlashga qiynalish), sezgining cheklanganligi (masalan, falajlik yoki koʻrish qobiliyatining yoʻqolishi) va muvozanatni saqlashdagi muammolar ovqatlanishni qiyinlashtiradigan sabablarning ayrimlaridir. Bu sizni ham, bolangizni ham hafa qilishi mumkin. Bolalar qanday qilib ovqatni toʻkmasdan ogʻizga solishni oʻrganishi uchun koʻp vaqt, mashq va harakatlarni muvofiqlashtirish talab qilinadi, shuning uchun, iltimos, sabrli boʻling!\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Shifokor yoki hamshira sizga ovqatlanishning ko'p jihatlari bo'yicha maslahat beradi. Farzandingiz katta bo'lgan sari, sizga quyidagi mutaxassislarning yordami kerak bo'lishi mumkin:\u003Cbr\u003Elogoped - chaynash va yutish kabi jismoniy muammolarga yordam beradi;\u003Cbr\u003Eergoterapevt - bolangizga yordam beradigan vositalarni tanlashda yordam beradi: maxsus tarelkalar, kosalar, stakanlar, moslashtirilgan ovqatlanish buyumlar va toyiltirmaydigan gilamchalar\u003Cbr\u003Efizioterapevt yoki ergoterapevt - sizga ovqatlanish paytida bolaning to'g'ri holati haqida maslahat beradi.\u003Cbr\u003EDietolog - agar siz bola etarlicha ovqatlanmayapti deb xavotirlansangiz yordam beradi.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Shifokor yoki hamshira sizga ovqatlanishning ko'p jihatlari bo'yicha maslahat beradi. Farzandingiz katta bo'lgan sari, sizga quyidagi mutaxassislarning yordami kerak bo'lishi mumkin:\u003Cbr\u003E\nlogoped - chaynash va yutish kabi jismoniy muammolarga yordam beradi;\u003Cbr\u003E\nergoterapevt - bolangizga yordam beradigan vositalarni tanlashda yordam beradi: maxsus tarelkalar, kosalar, stakanlar, moslashtirilgan ovqatlanish buyumlar va toyiltirmaydigan gilamchalar\u003Cbr\u003E\nfizioterapevt yoki ergoterapevt - sizga ovqatlanish paytida bolaning to'g'ri holati haqida maslahat beradi.\u003Cbr\u003E\nDietolog - agar siz bola etarlicha ovqatlanmayapti deb xavotirlansangiz yordam beradi.\"\u003C/p\u003E",
             "chatbot_subcategory": 110156,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59596,
@@ -4805,11 +5203,12 @@ export const FaqsData: any = {
             "question": "Nega koʻkrak suti bilan boqish chaqaloq uchun muhim?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:41:02+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:41\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:00+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E\"Ona sutining oʻrnini bosadigan narsa yoʻq va boshqa hech qanday sunʼiy sutli aralashmalar u bilan tenglasha olmaydi! Emizish davrida va keyinchalik koʻkrak suti bilan boqishning bola uchun ham, siz uchun ham koʻp afzalliklari bor. Birinchidan, ona suti chaqaloqning sogʻlom boʻlishiga yordam beradi, chunki u barcha zarur oziq moddalarni toʻgʻri mutanosiblikda taʼminlaydi, allergiya va kasalliklardan himoya qiladi, koʻkrak suti bilan boqilayotgan bolalar esa bolaligida va katta boʻlganda semirishdan kamroq aziyat chekadi.\u003Cbr\u003E Bundan tashqari, u infeksiyalardan va kasalliklardan himoyalaydi, oson hazm boʻladi va bola ulgʻayishi davomida tana vazni meʼyorida boʻladi.\"\u003C/p\u003E\u003Cp\u003E \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E\"Ona sutining oʻrnini bosadigan narsa yoʻq va boshqa hech qanday sunʼiy sutli aralashmalar u bilan tenglasha olmaydi! Emizish davrida va keyinchalik koʻkrak suti bilan boqishning bola uchun ham, siz uchun ham koʻp afzalliklari bor. Birinchidan, ona suti chaqaloqning sogʻlom boʻlishiga yordam beradi, chunki u barcha zarur oziq moddalarni toʻgʻri mutanosiblikda taʼminlaydi, allergiya va kasalliklardan himoya qiladi, koʻkrak suti bilan boqilayotgan bolalar esa bolaligida va katta boʻlganda semirishdan kamroq aziyat chekadi.\u003Cbr\u003E\n&nbsp;Bundan tashqari, u infeksiyalardan va kasalliklardan himoyalaydi, oson hazm boʻladi va bola ulgʻayishi davomida tana vazni meʼyorida boʻladi.\"\u003C/p\u003E\n\n\u003Cp\u003E&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EBundan tashqari, bola o'sib ulg'aygan sayin, ona sutining tarkibi uning ehtiyojlariga qarab o'zgaradi. Sut ovqatlanish soniga va bolaning yoshiga qarab hajmi va tarkibini o'zgartiradi bu esa bolaning sog'lom o'sishiga yordam beradi. Shuning uchun ona suti chaqalog'ingiz uchun eng yaxshi ovqatdir. Emizish, shuningdek, yuqori aqliy vazifalar- fikrlash va xotirani yaxshilaydi va onaning salomatligi uchun ham foydalidir.\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 5811,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59601,
@@ -4818,10 +5217,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:41:02+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:41\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:00+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EBola hayotining dastlabki olti oyi davomida faqat ona suti (boshqa suyuqliklar yoki qattiq ovqatlarsiz) bilan boqish tavsiya etiladi. Bu yoshdan keyin emizishni ikki yoshga toʻlgunga qadar yoki ona va bola xohlagancha davom ettirish hamda bir vaqtning oʻzida qattiq oziq-ovqatlar (qoʻshimcha ovqatlar) berish tavsiya etiladi. Keyin siz istaganingizcha emizishni davom ettirishingiz mumkin. Qattiq oziq-ovqatlar (qoʻshimcha ovqatlar) bilan bir vaqtda emizish kamida 12–24 oylikkacha davom etsa, chaqaloq uchun foydali boʻladi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Sutdan ajratish asta-sekin amalga oshirilishi kerak, chunki  bola ovqatlanishning  tartibiga va taomning o'zgarishiga, sizning tanangiz esa boshqa sut ishlab chiqarmaslikka o'rganadi. \u003Cbr\u003EBolaning yoshiga qarab, uni piyoladan ichishga o'rgatishingiz mumkin. Bundan tashqari, uning yoshiga qarab, siz sun'iy sut aralashmalari bilan boqishga o'tishingiz mumkin. Farzandingizni sutdan ajratishni boshlaganingizda, ko'krak suti bilan boqish homiladorlikdan kamroq himoya qiladi, shuning uchun homiladorlikdan saqlanish vositalar haqida o'ylash tavsiya etiladi\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Sutdan ajratish asta-sekin amalga oshirilishi kerak, chunki &nbsp;bola ovqatlanishning &nbsp;tartibiga va taomning o'zgarishiga, sizning tanangiz esa boshqa sut ishlab chiqarmaslikka o'rganadi.&nbsp;\u003Cbr\u003E\nBolaning yoshiga qarab, uni piyoladan ichishga o'rgatishingiz mumkin. Bundan tashqari, uning yoshiga qarab, siz sun'iy sut aralashmalari bilan boqishga o'tishingiz mumkin. Farzandingizni sutdan ajratishni boshlaganingizda, ko'krak suti bilan boqish homiladorlikdan kamroq himoya qiladi, shuning uchun homiladorlikdan saqlanish vositalar haqida o'ylash tavsiya etiladi\"\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 1526,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59606,
@@ -4830,10 +5230,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:41:02+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:41\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:00+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EOna suti chaqaloqlarning sogʻlom rivojlanishiga yordam beradigan va koʻplab infeksiyalardan himoya qiluvchi antitanachalarni oʻz ichiga oladi. Agar chaqaloq COVID-19 bilan kasallansa, koʻkrak sutidagi antitanachalar va biologik faol omillar COVID-19 infeksiyasiga qarshi kurasha oladi. Ona sutida koronavirus aniqlanmagan va uning koʻkrak suti orqali yuqishi tasdiqlanmagan.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EShuning uchun, agar ona COVID-19 bilan kasallangan bo'lsa ham, ko'krak sitini  sun'iy sut aralashmalari bilan almashtirmaslik kerak. Yangi tug'ilgan chaqaloqlar va chaqaloqlarni sun'iy sut aralashmalari bilan boqishning  xavfi  har doim mavjud. Bunday xavflar uy-joy va ijtimoiy sharoitlar yomonlashganda kuchayadi, masalan, agar bola kasal bo'lib qolsa, tibbiy yordam olish imkoniyati yo'qligi; toza suvdan foydalanish cheklanganligi; sun'iy sut aralashmalarini sotib olishning cheklanganligi yoki sotib olish qobiliyatining kafolatlanmaganligi; sun'iy sut aralashmalarini sotib olishning iloji yo'qligi. Ko'krak suti bilan boqishning ko'plab afzalliklari COVID-19 virusi va unga bog'liq kasalliklarni yuqtirish xavfidan ancha ustundir.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EShuning uchun, agar ona COVID-19 bilan kasallangan bo'lsa ham, ko'krak sitini &nbsp;sun'iy sut aralashmalari bilan almashtirmaslik kerak. Yangi tug'ilgan chaqaloqlar va chaqaloqlarni sun'iy sut aralashmalari bilan boqishning &nbsp;xavfi &nbsp;har doim mavjud. Bunday xavflar uy-joy va ijtimoiy sharoitlar yomonlashganda kuchayadi, masalan, agar bola kasal bo'lib qolsa, tibbiy yordam olish imkoniyati yo'qligi; toza suvdan foydalanish cheklanganligi; sun'iy sut aralashmalarini sotib olishning cheklanganligi yoki sotib olish qobiliyatining kafolatlanmaganligi; sun'iy sut aralashmalarini sotib olishning iloji yo'qligi. Ko'krak suti bilan boqishning ko'plab afzalliklari COVID-19 virusi va unga bog'liq kasalliklarni yuqtirish xavfidan ancha ustundir.\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 4481,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59611,
@@ -4842,10 +5243,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:41:01+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:41\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:00+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EKoʻkrak suti bilan boqishni toʻxtatishni va sunʼiy sut aralashmalariga oʻtishni talab qiluvchi, onaning sogʻligʻi bilan bogʻliq sabablar juda kam. Kasallikda emizishga qarshi koʻrsatma berilganmi yoki u shunchaki emizishni qiyinlashtiradimi, aniqlab olish muhimdir.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EBa'zi onalar har hil sabablarga ko'ra emiza olmaydilar, masalan, sut kamligi, dori ichishi yoki nur bilan davolash kabi.  Agar sizda shunday holat  bo'lsa, emizish imkoni yo'qligidan xafa bo'lmang, bolangizga mehr berish va parvarish  qilishning boshqa usullari mavjud. Masalan, chaqalog'ingizni parvarish  qilayotganingizda, u bilan gaplashing va uning ko'ziga qarang. qiling.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EBa'zi onalar har hil sabablarga ko'ra emiza olmaydilar, masalan, sut kamligi, dori ichishi yoki nur bilan davolash kabi. &nbsp;Agar sizda shunday holat &nbsp;bo'lsa, emizish imkoni yo'qligidan xafa bo'lmang, bolangizga mehr berish va parvarish &nbsp;qilishning boshqa usullari mavjud. Masalan, chaqalog'ingizni parvarish &nbsp;qilayotganingizda, u bilan gaplashing va uning ko'ziga qarang. qiling.\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 5826,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59616,
@@ -4857,7 +5259,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EShifokor dorilarni qabul qilayotganingizda emizishingiz mumkinligini tasdiqlashi kerak.\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59621,
@@ -4866,10 +5269,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:41:01+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:41\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:00+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EMastit aksariyat emizikli ayollarda uchraydi. Koʻpincha uning belgilari tezda paydo boʻladi va koʻkrak sohasidagi shish, koʻkrak bezi terisining issiqligi, qizarish, doim yoki emizish paytidagi achishish va ogʻriq bilan kuzatiladi. Shuningdek, koʻkrak soʻrgʻichlaridan oq yoki qizgʻish ajralmalar chiqishi mumkin. Sizda grippdagi kabi alomatlar – ogʻriq, isitma, titroq va charchoq yuzaga kelishi mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EShifokorga murojaat qiling va uning tavsiyasi bo'yicha infeksiyaga qarshi, og'riqni qoldiruvchi  va isitmani tushuruvchi  dori-darmonlarni qabul qiling. Agar siz emizayotgan bo'lsangiz, ko'krakdan yiringli ajralma bo'lmasa, chaqaloqqa birinchi bo'lib kasal ko'krakni berishda davom eting. Oziqlantirish oralig'ida sut sog'ing va ko'kraklaringizni massaj qiling, sut yo'llaridagi to'siqlarni olib tashlash va sut oqib chiqishi uchun - muammoli joyni ko'krak so'rg'ichi  tomon silang. Bundan tashqari, dam oling va ko'p suyuqlik iching.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EShifokorga murojaat qiling va uning tavsiyasi bo'yicha infeksiyaga qarshi, og'riqni qoldiruvchi &nbsp;va isitmani tushuruvchi &nbsp;dori-darmonlarni qabul qiling. Agar siz emizayotgan bo'lsangiz, ko'krakdan yiringli ajralma bo'lmasa, chaqaloqqa birinchi bo'lib kasal ko'krakni berishda davom eting. Oziqlantirish oralig'ida sut sog'ing va ko'kraklaringizni massaj qiling, sut yo'llaridagi to'siqlarni olib tashlash va sut oqib chiqishi uchun - muammoli joyni ko'krak so'rg'ichi &nbsp;tomon silang. Bundan tashqari, dam oling va ko'p suyuqlik iching.\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 5771,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59626,
@@ -4881,7 +5285,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EMuayyan vaqtda nima kerak bo'lishiga qarab, siz chaqaloqni sog'ilgan sut bilan boqishingiz, keyingi oziqlantirishga qadar muzlatgich yoki muzxonaga qo'yishingiz, chaqaloqqa olib ketishingiz mumkin (agar u kasalxonada bo'lsa yoki boshqa sabablarga ko'ra ajralib qolgan bo'lsangiz). Ona sutini yig'ish va saqlash bo'yicha ko'rsatmalarga rioya qiling!\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 5681,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59631,
@@ -4890,10 +5295,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:41:00+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:41\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:00+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EBu chaqaloqqa, uning vazni va yoshiga bogʻliq. Baʼzi chaqaloqlar sekin va uzoq vaqt emadi, boshqalari esa kuchliroq boʻlgani sababli qisqa vaqt davomida ovqatlanadi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EOdatdagi oraliq 10 dan 60 daqiqagacha. Ikki emizish orasidagi vaqt birinchi emishning  boshlanishidan kkinchisining boshlanishigacha hisoblanadi.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EOdatdagi oraliq 10 dan 60 daqiqagacha. Ikki emizish orasidagi vaqt birinchi emishning &nbsp;boshlanishidan kkinchisining boshlanishigacha hisoblanadi.\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 5756,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59636,
@@ -4905,7 +5311,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EFarzandingiz suti yetarli emasligini ko‘rsatadigan ba’zi belgilar mavjud – u emizgandan keyin bezovtalanadi, tez uyg‘onadi, tez-tez va uzoqroq emizishni xohlaydi, kuniga 5 tadan kam ho‘l va 2 ta iflos tagliklar bo‘ladi, tana vazni oshmaydi.\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 5836,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59641,
@@ -4917,7 +5324,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EKo'krak qafasining og'rig'i odatda chaqaloqning ko'kragiga to'g'ri biriktirilmaganligi sababli yuzaga keladi. Agar buni davom ettirsangiz, og'riq yoki noqulaylik kuchayishi mumkin, shuning uchun emizish bo'yicha maslahat uchun imkon qadar tezroq akusher, shifokor, hamshiradan yordam so'rash muhimdir. Ko'krak infektsiyasi ba'zida ko'krak uchlari yorilib yoki shikastlanganda paydo bo'ladi. Iltimos, shifokoringiz bilan maslahatlashing.\u003C/p\u003E",
             "chatbot_subcategory": 110161,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59646,
@@ -4925,11 +5333,12 @@ export const FaqsData: any = {
             "question": "Yigʻlayotgan bolamni qanday tinchlantirishim mumkin?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:40:59+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:40\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:00+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E\"Yigʻi – kichkintoy nimadir boʻlganini sizga bildirishi uchun yagona yoʻl. Uni eʼtiborsiz qoldirmang! Bolani qoʻlingizga oling va sekin tebrating, tagligi hoʻl emasmi yoki och qolmaganmi, tekshiring. Farzandingizning yigʻlashiga doim javob qaytaring, shunda u sizga tayanish / ishonish mumkinligini bilib oladi. Bu eng muhim saboqlardan biri boʻladi! \u003Cbr\u003E Siz farzandingizni aynan nima tinchlantirishini tezda tushunib olasiz. Baʼzi bolalar, ayniqsa, sal kattaroq boʻlganida bir muddat yolgʻiz qolishi kerak. Bu jazo emas, balki mustaqil tinchlanishni oʻrganish usuli boʻladi.\"\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EKo'pgina maktabgacha yoshdagi bolalarni mustaqil tinchlanishga o'rgatish mumkin, masalan, ularni bir necha marta chuqur nafas olishni iltimos qiling. Bizning ilovamizda siz yosh va vaziyatga qarab nimani sinab ko'rish bo'yicha tavsiyalarni topasiz. Agar farzandingizda ijtimoiy-hissiy rivojlanishning o'ziga xos xususiyatlari masalan, (autizm spektrining buzilishi) bo'lsa, ularga kuchli  his-tuyg'ularini boshqarish qiyin bo'lishi mumkin. Shifokoringiz sizga \"hato\" ning oldini olish va boshqarish bo'yicha maslahat berishi mumkin. Yoki, agar bolangizda rivojlanishning o'ziga xos xususiyatlari bo'lmasa, lekin u ko'p yig'layotganidan juda xavotirda bo'lsangiz, bu muammo bo'yicha shifokor bilan maslahatlashing.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E\"Yigʻi – kichkintoy nimadir boʻlganini sizga bildirishi uchun yagona yoʻl. Uni eʼtiborsiz qoldirmang! Bolani qoʻlingizga oling va sekin tebrating, tagligi hoʻl emasmi yoki och qolmaganmi, tekshiring. Farzandingizning yigʻlashiga doim javob qaytaring, shunda u sizga tayanish / ishonish mumkinligini bilib oladi. Bu eng muhim saboqlardan biri boʻladi!&nbsp;\u003Cbr\u003E\n&nbsp;Siz farzandingizni aynan nima tinchlantirishini tezda tushunib olasiz. Baʼzi bolalar, ayniqsa, sal kattaroq boʻlganida bir muddat yolgʻiz qolishi kerak. Bu jazo emas, balki mustaqil tinchlanishni oʻrganish usuli boʻladi.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EKo'pgina maktabgacha yoshdagi bolalarni mustaqil tinchlanishga o'rgatish mumkin, masalan, ularni bir necha marta chuqur nafas olishni iltimos qiling. Bizning ilovamizda siz yosh va vaziyatga qarab nimani sinab ko'rish bo'yicha tavsiyalarni topasiz. Agar farzandingizda ijtimoiy-hissiy rivojlanishning o'ziga xos xususiyatlari masalan, (autizm spektrining buzilishi) bo'lsa, ularga kuchli &nbsp;his-tuyg'ularini boshqarish qiyin bo'lishi mumkin. Shifokoringiz sizga \"hato\" ning oldini olish va boshqarish bo'yicha maslahat berishi mumkin. Yoki, agar bolangizda rivojlanishning o'ziga xos xususiyatlari bo'lmasa, lekin u ko'p yig'layotganidan juda xavotirda bo'lsangiz, bu muammo bo'yicha shifokor bilan maslahatlashing.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 4601,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59651,
@@ -4941,7 +5350,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EKichkintoyingiz imkon qadar ko'proq narsani o'rganadi, shuning uchun pastki tortmalarni, eshiklarni va zinapoyaga chiqish joylarini yoping. Siz ba'zi ehtiyot choralarini ko'rishingiz kerak, lekin bolangizni xavfsizligini ta'minlash uchun eng muhim narsa uni hech qachon qarovsiz qoldirmaslikdir.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 4181,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59656,
@@ -4949,11 +5359,12 @@ export const FaqsData: any = {
             "question": "Ota-ona ajrashganda bolaga qanday yordam berish mumkin?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:40:58+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:40\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:00+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E\"Bolalar ajralishga har xil munosabatda boʻladi, chunki ular qiyin vaziyatlarni turli yoʻllar bilan hal qiladi. Birinchi navbatda, ular oʻzlarini ajralishga sabab boʻlgan biror narsa qilgandek sezishi mumkin, ular qattiq xavotirga tushishi yoki gʻalati harakat qilishi mumkin. Bularning barchasi oddiy holat ekanligini bilishingiz kerak. \u003Cbr\u003E Siz bajara oladigan eng yaxshi ish – bolalaringizga bu his-tuygʻular oddiy holat ekanligini va ajralish ularning aybi tufayli emasligini tushuntirishdir. \u003Cbr\u003E Siz uchun oson boʻlmasa ham, ular bilan gaplashing va nimani his qilayotganiga quloq soling. Ularni tinglaganingizda muammolarini hal qilishga urinmang. Buning oʻrniga ularning his-tuygʻularini qabul qilish yaxshiroqdir. Bu munosabatingiz bolalaringizga ular sizni xafa qilmasdan siz bilan gaplasha olishini his qilishga imkon beradi.\"\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Farzandlaringizning farovonligi uchun ularga ota-onalarining ajrashishiga yordam beradigan bir nechta oltin qoidalarga amal qiling:\u003Cbr\u003EFarzandlaringiz o'zlarini xavfsiz his qilishlari uchun imkon qadar xotirjam bo'ling;\u003Cbr\u003ETo'g'risini ayting: ajralish ularning aybi emas;\u003Cbr\u003EBolalar oldida turmish o'rtog'ingiz  haqida yomon gapirmang.\u003Cbr\u003EFarzandlar uchun siz va turmush o'rtog'ingiz bir xil qarashlarga ega ekanligini bilish muhimdir. Va, albatta, bolani yaxshi parvarish qilish uchun o'zingizga ehtiyot qiling.\"\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E\"Bolalar ajralishga har xil munosabatda boʻladi, chunki ular qiyin vaziyatlarni turli yoʻllar bilan hal qiladi. Birinchi navbatda, ular oʻzlarini ajralishga sabab boʻlgan biror narsa qilgandek sezishi mumkin, ular qattiq xavotirga tushishi yoki gʻalati harakat qilishi mumkin. Bularning barchasi oddiy holat ekanligini bilishingiz kerak.&nbsp;\u003Cbr\u003E\n&nbsp;Siz bajara oladigan eng yaxshi ish – bolalaringizga bu his-tuygʻular oddiy holat ekanligini va ajralish ularning aybi tufayli emasligini tushuntirishdir.&nbsp;\u003Cbr\u003E\n&nbsp;Siz uchun oson boʻlmasa ham, ular bilan gaplashing va nimani his qilayotganiga quloq soling. Ularni tinglaganingizda muammolarini hal qilishga urinmang. Buning oʻrniga ularning his-tuygʻularini qabul qilish yaxshiroqdir. Bu munosabatingiz bolalaringizga ular sizni xafa qilmasdan siz bilan gaplasha olishini his qilishga imkon beradi.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Farzandlaringizning farovonligi uchun ularga ota-onalarining ajrashishiga yordam beradigan bir nechta oltin qoidalarga amal qiling:\u003Cbr\u003E\nFarzandlaringiz o'zlarini xavfsiz his qilishlari uchun imkon qadar xotirjam bo'ling;\u003Cbr\u003E\nTo'g'risini ayting: ajralish ularning aybi emas;\u003Cbr\u003E\nBolalar oldida turmish o'rtog'ingiz &nbsp;haqida yomon gapirmang.\u003Cbr\u003E\nFarzandlar uchun siz va turmush o'rtog'ingiz bir xil qarashlarga ega ekanligini bilish muhimdir. Va, albatta, bolani yaxshi parvarish qilish uchun o'zingizga ehtiyot qiling.\"\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 4986,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59661,
@@ -4965,7 +5376,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EQo'lingizni uyda kamida 20 soniya davomida yuving va boshqalarni ham xuddi shunday qilishga o'rgating (masalan, qo'shiq o'ylab toping). Shuningdek, chaqaloqni emizishdan oldin, ko'chadan uyga qaytganingizdan keyin va chaqalog'ingiz parvarish qilishni rejalashtirganingizda qo'lingizni yuving. Farzandingizda biron bir kasallik belgilarini sezsangiz, uyda qolish, va shifokorga xabar berish tavsiya etiladi.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59666,
@@ -4974,10 +5386,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:40:58+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:40\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:00+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EQoʻrquv koʻplab maktabgacha yoshdagi bolalarga xosdir. Bu ularning tasavvurlari rivojlanayotganidan dalolat berishi mumkin. Baʼzida qoʻrquv ular eshitgan yoki koʻrgan voqealarga asoslanadi (farzandingiz bilan nimanidir birgalikda oʻqish yoki tomosha qilish ularning qoʻrquvini tushuntirishga yordam beradi). Baʼzida qoʻrquv kutilmaganda paydo boʻladiganga oʻxshaydi (“Mening karavotim ostida yirtqich hayvon bor!”). Ayrim vaqtlarda ular bolalar koʻradigan yoki eshitadigan xabarlar bilan izohlanadi, masalan, COVID-19 pandemiyasi paytidagi xavf-xatarlar, hududingizdagi zoʻravonlik holatlari haqida xabarlar.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EQanday bo'lmasin, farzandingiz qo'rquvi ustidan kulmang. Uni xavfsiz saqlash ota-ona sifatida sizning vazifangiz ekanligiga ishontiring. Uyquga ketishdan oldin yoki boshqa tashvishli paytlarda bolangiz bilan oddiy va tinchlantiruvchi kundalik ishlarni bajaring - yuzingizni yuving, yotishdan oldin o'qing, kichkintoyingizni  quchoqlang va unga alla ayting.Ko'pgina xayoliy qo'rquvlar vaqt o'tishi bilan yo'qoladi.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EQanday bo'lmasin, farzandingiz qo'rquvi ustidan kulmang. Uni xavfsiz saqlash ota-ona sifatida sizning vazifangiz ekanligiga ishontiring. Uyquga ketishdan oldin yoki boshqa tashvishli paytlarda bolangiz bilan oddiy va tinchlantiruvchi kundalik ishlarni bajaring - yuzingizni yuving, yotishdan oldin o'qing, kichkintoyingizni &nbsp;quchoqlang va unga alla ayting.Ko'pgina xayoliy qo'rquvlar vaqt o'tishi bilan yo'qoladi.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59671,
@@ -4985,11 +5398,12 @@ export const FaqsData: any = {
             "question": "Agar boshqa bola farzandingizni tahqirlasa, unga qanday yordam bera olasiz?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:40:57+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:40\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:00+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E\"Farzandingiz boshqa bola tomonidan jismoniy yoki ruhiy zarar koʻrayotgan boʻlsa, zoʻravonlikni toʻxtatish muhimdir. Boshqa bolalar ularni qabul qilmasa va zarar yetkazsa, bolalarning oʻzini oʻzi baholashi va xavfsizlik hissi juda yomonlashadi. \u003Cbr\u003E Ha, koʻplab maktabgacha yoshdagi bolalar boshqa bolalarga baqiradi va hatto munosabatlarni oʻrnatishni oʻrganayotganda ularni uradi. Bolangizga ziddiyatlarni boshqa yoʻllar bilan hal qilishni oʻrgatishingiz mumkin. \u003Cbr\u003E Biroq turli sabablarga koʻra, baʼzi bolalar boshqa bir bolani yomon koʻrishi, masxara qilishi, uning xatti-harakati, tashqi koʻrinishi, irqi yoki qobiliyati haqida haqoratli gaplar aytishi mumkin. Xuddi shu sabablarga koʻra, baʼzi bolalar farzandingiz bilan oʻynamasligi mumkin.\"\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Agar siz MTTda tahqirlash holatlaridan xabardor bo‘lsangiz, ushbu muammoni birgalikda hal qilish uchun ma’muriyatga xabar bering. Agar tahqirlash maktabgacha ta'lim tashkilotida sodir bo'lmasa, siz bolalarni kuzatasiz va o'yin xo`rlashga aylanmasdan oldin aralashasiz. Ehtimol, sizning farzandingiz va uni haqorat qilayotgan bola birgalikda ikkalasiga ham yoqadigan, ammo janjalni keltirib chiqarmaydigan narsani qilishlari mumkindir? Yoki boshqa bolalar bilan boshqa o'yin maydonchasida o'ynash mumkindir?\u003Cbr\u003EFarzandingizni bunday vaziyatlarni turli yo'llar bilan hal qilishga o'rgatishingiz mumkin - yoshiga qarab bola ketishi, zo'ravonga to'xtashni aytishi, yordam beradigan kattalarni topishi mumkin.\"\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E\"Farzandingiz boshqa bola tomonidan jismoniy yoki ruhiy zarar koʻrayotgan boʻlsa, zoʻravonlikni toʻxtatish muhimdir. Boshqa bolalar ularni qabul qilmasa va zarar yetkazsa, bolalarning oʻzini oʻzi baholashi va xavfsizlik hissi juda yomonlashadi.&nbsp;\u003Cbr\u003E\n&nbsp;Ha, koʻplab maktabgacha yoshdagi bolalar boshqa bolalarga baqiradi va hatto munosabatlarni oʻrnatishni oʻrganayotganda ularni uradi. Bolangizga ziddiyatlarni boshqa yoʻllar bilan hal qilishni oʻrgatishingiz mumkin.&nbsp;\u003Cbr\u003E\n&nbsp;Biroq turli sabablarga koʻra, baʼzi bolalar boshqa bir bolani yomon koʻrishi, masxara qilishi, uning xatti-harakati, tashqi koʻrinishi, irqi yoki qobiliyati haqida haqoratli gaplar aytishi mumkin. Xuddi shu sabablarga koʻra, baʼzi bolalar farzandingiz bilan oʻynamasligi mumkin.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Agar siz MTTda tahqirlash holatlaridan xabardor bo‘lsangiz, ushbu muammoni birgalikda hal qilish uchun ma’muriyatga xabar bering. Agar tahqirlash maktabgacha ta'lim tashkilotida sodir bo'lmasa, siz bolalarni kuzatasiz va o'yin xo`rlashga aylanmasdan oldin aralashasiz. Ehtimol, sizning farzandingiz va uni haqorat qilayotgan bola birgalikda ikkalasiga ham yoqadigan, ammo janjalni keltirib chiqarmaydigan narsani qilishlari mumkindir? Yoki boshqa bolalar bilan boshqa o'yin maydonchasida o'ynash mumkindir?\u003Cbr\u003E\nFarzandingizni bunday vaziyatlarni turli yo'llar bilan hal qilishga o'rgatishingiz mumkin - yoshiga qarab bola ketishi, zo'ravonga to'xtashni aytishi, yordam beradigan kattalarni topishi mumkin.\"\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 851,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59676,
@@ -4997,11 +5411,12 @@ export const FaqsData: any = {
             "question": "Bolaning hamma narsani oʻgʻziga solish odatini qanday yoʻqotish mumkin?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:40:57+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:40\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:00+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EKichkintoylar hamma narsaga tegishni yaxshi koʻradi. Ular nima ekanligini bilish uchun narsalarni olib, ogʻziga soladi. Sizning vazifangiz farzandingiz yeta oladigan narsalar toza va xavfsiz ekanligiga ishonch hosil qilishdir. Farzandingiz yutib yuborishi yoki tiqilib qilishi mumkin boʻlgan kichik narsalarni oʻynashiga yoʻl qoʻymang. Hatto mevalar bilan ham ehtiyot boʻling,  masalan, uzum ham kichikroq boʻlaklarga boʻlinishi kerak. Farzandingiz boʻyoqlari koʻchadigan oʻyinchoqlarni chaynashiga yoʻl qoʻymang, chunki ularning tarkibida zaharli moddalar boʻlishi mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EUyingizni ko`zdan kechiring va  yurishni o`rgangan kichkintoyingiz xavfli kichik narsalarga etib bormasligiga ishonch hosil qiling. Va, albatta, bolangiz og'ziga soladigan narsalar toza ekanligiga ishonch hosil qiling.  Bu bolangiz uchun xavfsiz tarzda \"sinab ko'rish\" va ko'plab qiziqarli buyumlarni o'rganish uchun etarli. Farzandingiz bilan ushbu narsalar haqida gaplashing: “Oh, bu katta qizil krujka! Uning bandini chaynashni yoqtirasanmi? Shunday qilib, siz bolangizga o'rganishga yordam berasiz.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EKichkintoylar hamma narsaga tegishni yaxshi koʻradi. Ular nima ekanligini bilish uchun narsalarni olib, ogʻziga soladi. Sizning vazifangiz farzandingiz yeta oladigan narsalar toza va xavfsiz ekanligiga ishonch hosil qilishdir. Farzandingiz yutib yuborishi yoki tiqilib qilishi mumkin boʻlgan kichik narsalarni oʻynashiga yoʻl qoʻymang. Hatto mevalar bilan ham ehtiyot boʻling, &nbsp;masalan, uzum ham kichikroq boʻlaklarga boʻlinishi kerak. Farzandingiz boʻyoqlari koʻchadigan oʻyinchoqlarni chaynashiga yoʻl qoʻymang, chunki ularning tarkibida zaharli moddalar boʻlishi mumkin.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EUyingizni ko`zdan kechiring va &nbsp;yurishni o`rgangan kichkintoyingiz xavfli kichik narsalarga etib bormasligiga ishonch hosil qiling. Va, albatta, bolangiz og'ziga soladigan narsalar toza ekanligiga ishonch hosil qiling. &nbsp;Bu bolangiz uchun xavfsiz tarzda \"sinab ko'rish\" va ko'plab qiziqarli buyumlarni o'rganish uchun etarli. Farzandingiz bilan ushbu narsalar haqida gaplashing: “Oh, bu katta qizil krujka! Uning bandini chaynashni yoqtirasanmi? Shunday qilib, siz bolangizga o'rganishga yordam berasiz.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 4201,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59681,
@@ -5009,11 +5424,12 @@ export const FaqsData: any = {
             "question": "Bolalarni begonalardan ehtiyot boʻlishga qanday oʻrgatish kerak?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:40:57+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:40\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:00+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E\"Farzandingiz katta boʻlib, MTTga borishni va boshqalar bilan muloqot qilishni boshlashi bilan u notanish odamlarga duch kelganda xavfsizlik qoidalarini bilishi va ularga amal qilishi kerak.\u003Cbr\u003E Buni bolani yangi odamlardan qoʻrqitmasdan turib qanday amalga oshiriladi? Birinchi navbatda, farzandingiz bolaning xavfsizligi uchun ota-onalar javobgar ekanligini bilishiga ishonch hosil qiling. Aynan siz bolani har qanday yomonlikdan himoya qila olasiz. Farzandingizni hech qachon begona odamlar bilan qoldirmang.\"\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E\"Farzandingiz katta boʻlib, MTTga borishni va boshqalar bilan muloqot qilishni boshlashi bilan u notanish odamlarga duch kelganda xavfsizlik qoidalarini bilishi va ularga amal qilishi kerak.\u003Cbr\u003E\n&nbsp;Buni bolani yangi odamlardan qoʻrqitmasdan turib qanday amalga oshiriladi? Birinchi navbatda, farzandingiz bolaning xavfsizligi uchun ota-onalar javobgar ekanligini bilishiga ishonch hosil qiling. Aynan siz bolani har qanday yomonlikdan himoya qila olasiz. Farzandingizni hech qachon begona odamlar bilan qoldirmang.\"\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EMaktabgacha yoshdagi bolangizga \"begona\" nimani anglatishini o'rgating. - bu bola tanimaydigan odam. Farzandingiz bilan oddiy qoidalar haqida gaplashing, masalan, “hech qachon bunday odam bilan yurma, garchi u bizni -ota-onangni bilaman, yoki senga konfet beraman desa ham\". Qoidalarni turli hikoyalar va qo'g'irchoqlar yordamida tushuntirish mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59686,
@@ -5022,10 +5438,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:40:57+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:40\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:00+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EZoʻravonlik jismoniy (urish, kaltaklash), hissiy (uyaltirish, bolaning tashqi koʻrinishi yoki xatti-harakatlarini masxara qilish) yoki jinsiy (tanaga va intim aʼzolarga nomaqbul teginish) boʻlishi mumkin. Bularning barchasi bolaning xavfsizlik tuygʻusiga zarar yetkazadi va uning rivojlanishiga katta salbiy taʼsir koʻrsatadi. Koʻpchilik kattalarga bolani ishonib topshirish mumkin boʻlsa-da, ular jamiyatda enagalar, pedagoglar, oila aʼzolari yoki atrofidagi boshqalar tomonidan zoʻravonlikka duch kelishi mumkin. Farzandingiz bilan yaqin va ishonchli munosabatlarni rivojlantirsangiz, u salbiy his-tuygʻular qoldiradigan biror narsa sodir boʻlsa, sizga aytishi mumkin. Farzandingizga uning tanasi faqat oʻziga tegishli ekanligini, yoqmaydigan boʻlsa, boshqalar unga tegmasligini tushuntiring.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EOilaning boshqa a'zosi bolangizni qattiq jazolaydigan holatlar bo'lishi mumkin. Barcha oila a'zolari bilan tartib-intizomni muhokama qilish va og'ir jismoniy jazo va ruhiy zo'ravonlik  qilmasliklariga  rozi bo'lishlari muhimdir. Bolalarning rivojlanishiga salbiy ta'sir ko'rsatadigan qattiq tartib-intizom, uyaltirishga urinishlar va boshqa zo'ravonlik xatti-harakatlari haqida gaplashing.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EOilaning boshqa a'zosi bolangizni qattiq jazolaydigan holatlar bo'lishi mumkin. Barcha oila a'zolari bilan tartib-intizomni muhokama qilish va og'ir jismoniy jazo va ruhiy zo'ravonlik &nbsp;qilmasliklariga &nbsp;rozi bo'lishlari muhimdir. Bolalarning rivojlanishiga salbiy ta'sir ko'rsatadigan qattiq tartib-intizom, uyaltirishga urinishlar va boshqa zo'ravonlik xatti-harakatlari haqida gaplashing.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 4981,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59691,
@@ -5037,7 +5454,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EUchinchidan, agar siz chaqalog'ingiz bilan uxlasangiz ehtoyot choralarini ko'ring va bolaning yonida u yotgan xonada chekmang. Bunday ehtiyot choralari chaqaloqning to'satdan o'lish sindromi ehtimolini kamaytiradi.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 16,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59696,
@@ -5049,7 +5467,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EAgar siz oiladagi zo'ravonlik qurboni bo'lsangiz va siz yoki farzandlaringiz xavf ostida bo'lsa, miliciyaga (102) qo'ng'iroq qiling. Kutmang va kechiktirmang! Iloji boricha tezroq yordam so'rash oiladagi zo'ravonlikning farzandlaringizga ta'sirini yumshatishga yordam beradi. Siz o'zingiz xohlagan ota-ona bo'lishingiz mumkin va farzandlaringizga muammolarni hal qila oladigan va yaxshi munosabatlar o'rnatadigan kattalar bo'lib ulg'ayishiga yordam bera olasiz. Agar siz oilada zo'ravonlikni boshdan kechirgan bo'lsangiz, oiladagi zo'ravonlik qurbonlariga yordam berish uchun maxsus markazlardan yordam so'rang, ular sizga va farzandlaringizga yordam beradilar.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 2391,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59701,
@@ -5061,7 +5480,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EShuningdek, siz suhbatlashish uchun oilangizning boshqa a'zosiga, do'stingizga, qarindoshingizga qo'ng'iroq qilishingiz mumkin. Siz tinchlanganingizda, nima bo'lganini va bu sizga va bolangizga qanday ta'sir qilishini o'ylab ko'ring. So'ng vaziyatni yaxshilash uchun nima qilish kerakligini o'ylang, o'zgarishlarni amalga oshirishda yordam kerakligini his etsangiz yordam olish yo'llarini toping. Agar siz bolangizga zarar etkazishingiz mumkin deb hisoblasangiz yoki bolangizga allaqachon zarar yetkazgan bo'lsangiz, darhol yordam so'rashingiz kerak. Farzandingiz tibbiy yordamga muhtoj bo'lsa, tez yordam chaqiring.\u003C/p\u003E",
             "chatbot_subcategory": 110166,
             "related_article": 2396,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59706,
@@ -5070,10 +5490,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:40:55+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:40\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:00+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EVaksinalar – tanamizning tabiiy himoyasini, yaʼni immun tizimini mustahkamlash orqali jiddiy, koʻpincha oʻlimga olib keladigan kasalliklardan himoya qiluvchi dorilar. Koʻpgina vaksinalar bolalik davrida, bolalar infeksiyalarga nisbatan zaifroq boʻlgan, hayotning dastlabki yillarida himoyani taʼminlash uchun yuboriladi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EImmunitet tizimini antitanachalarni ishlab chiqarishni kuchaytirish orqali vaksinalar tanamizni kasal bo'lishgan  oldin ma'lum viruslar yoki bakteriyalarni tanib olish va ularga qarshi kurashishga tayyorlaydi. Vaksinalarda viruslar yoki bakteriyalarning faqat o'ldirilgan yoki zaiflashgan mikroorganizmlarni o'z ichiga olganligi sababli, ular kasallikka olib kelmaydi yoki bolani ulardan asorat qoldirish xavfini tug'dirmaydi. Aksariyat vaksinalar in'ektsiya yo'li bilan beriladi, ammo ba'zilari og'iz orqali yuboriladi.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EImmunitet tizimini antitanachalarni ishlab chiqarishni kuchaytirish orqali vaksinalar tanamizni kasal bo'lishgan &nbsp;oldin ma'lum viruslar yoki bakteriyalarni tanib olish va ularga qarshi kurashishga tayyorlaydi. Vaksinalarda viruslar yoki bakteriyalarning faqat o'ldirilgan yoki zaiflashgan mikroorganizmlarni o'z ichiga olganligi sababli, ular kasallikka olib kelmaydi yoki bolani ulardan asorat qoldirish xavfini tug'dirmaydi. Aksariyat vaksinalar in'ektsiya yo'li bilan beriladi, ammo ba'zilari og'iz orqali yuboriladi.\u003C/p\u003E",
             "chatbot_subcategory": 110171,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59711,
@@ -5082,10 +5503,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:40:55+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:40\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:00+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EInson tanasiga mikroorganizmlar (odatda virus yoki bakteriya) tushganda, vaksinalar organizmda sodir boʻladigan jarayonlarni xuddi shunday aniqlikda takrorlaydi, lekin bunda odam kasal boʻlmaydi. Vaksinalar mikroorganizmlar oʻldirilgan yoki zaiflashgan shaklda ogʻizga tomchi yoki ukol usulida yuborilganda, tananing immun tizimi tabiiy ravishda kasallik bilan kurashadigan antitanachalarni ishlab chiqara boshlaydi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EKeyin tana bunday mikroorganizmlar bilan qanday kurashish kerakligini \"eslab qoladi\". Agar kelajakda shunga o'xshash, lekin tirik va kuchli mukroorganizmlar bilan kontakt bo'lganda va odam organizmiga haqiqiiy yuqishi natijasida, kasallik  boshlanishidan oldin sizning immun tizimingiz uni \"eslab qoladi\" va tezda bartarf etadi. Shunday qilib, vaksina organizmda kasallikning oldini oladigan immun reaksiyasini shakllanishida eng xavfsiz va eng yaxshi usul hisoblanadi.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EKeyin tana bunday mikroorganizmlar bilan qanday kurashish kerakligini \"eslab qoladi\". Agar kelajakda shunga o'xshash, lekin tirik va kuchli&nbsp;mukroorganizmlar bilan kontakt bo'lganda va odam organizmiga haqiqiiy yuqishi natijasida, kasallik &nbsp;boshlanishidan oldin sizning immun tizimingiz uni \"eslab qoladi\" va tezda bartarf etadi. Shunday qilib, vaksina organizmda kasallikning oldini oladigan immun reaksiyasini shakllanishida eng xavfsiz va eng yaxshi usul hisoblanadi.\u003C/p\u003E",
             "chatbot_subcategory": 110171,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59716,
@@ -5094,10 +5516,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:40:55+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:40\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:00+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EVaksinalar hayotni saqlab qoladi va bolalarning sogʻlom oʻsishiga yordam beradi. Ular bolalarni jiddiy kasalliklardan, jumladan, immun tizimi rivojlanayotgan yangi tugʻilgan chaqaloqlarni nogironlik yoki hatto oʻlimga olib kelishi mumkin boʻlgan kasalliklardan himoya qiladi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EFarzandingizni emlash juda muhimdir. Aks holda,  yuqumli kasalliklar ko'payganda, bu sizni, bolangizni va boshqalarni xavf ostiga qo'yadi. Emlanmagan bolalar ko'rlikka va hatto o'limga olib kelishi mumkin bo'lgan qizamiq yoki tuzalmaydigan falajlik va o'limga olib keladigan poliomielit (shol) kabi  kasallanishiga olib keladi.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EFarzandingizni emlash juda muhimdir. Aks holda, &nbsp;yuqumli kasalliklar ko'payganda, bu sizni, bolangizni va boshqalarni xavf ostiga qo'yadi. Emlanmagan bolalar ko'rlikka va hatto o'limga olib kelishi mumkin bo'lgan qizamiq yoki tuzalmaydigan falajlik va o'limga olib keladigan poliomielit (shol) kabi &nbsp;kasallanishiga olib keladi.\u003C/p\u003E",
             "chatbot_subcategory": 110171,
             "related_article": 4686,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59721,
@@ -5106,10 +5529,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:40:55+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:40\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:00+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EVaksinalar emlangan insonni, shuningdek, boshqa odamlarni xavfli kasalliklardan himoya qiladi, chunki emlangan odamlarda kasallik yuqishi va uni tarqatish ehtimoli kam. Koʻp sonli odamlar emlanganda, kasallikning yuqishi ehtimoli juda kam boʻladi, bu jamoaviy immunitetni shakllantirishga imkon beradi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EMisol uchun, qizamiq kasalligida, aholining katta qismi, ya'ni 95% ga yaqini emlanganda, jamoaviy immuniteti shakllanadi. Jamoaviy immuniteti tufayli biz hatto emlash mumkin bo'lmaganlarni ham himoya qilamiz (masalan, ba'zi vaksinalar homilador ayollar va immun tizimi zaif odamlarni emlash mumkin emas). Biroq, jamoaviy immunitet shakllanganda, bu ilgari hech qanday kasallikka duchor bo'lmagan va emlanmagan odamlarda immunitet paydo bo'ladi degani emas. Aksincha,  jamoaviy immunitet shakllangan joylardagi  immuniteti bo'lmagan odamlarning jamoaviy immunitet shakllanmagan joylardagi immunitet yo'q insonlarga nisbatan kasallik yuqish ehtimoli kam bo'ladi. O'z shahsiy manfaati va butun jamiyat farovonligi uchun, vaksina olish huquqiga ega bo'lgan barcha shaxslar emlashlarni olishlari kerak.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EMisol uchun, qizamiq kasalligida, aholining katta qismi, ya'ni 95% ga yaqini emlanganda, jamoaviy immuniteti shakllanadi. Jamoaviy immuniteti tufayli biz hatto emlash mumkin bo'lmaganlarni ham himoya qilamiz (masalan, ba'zi vaksinalar homilador ayollar va immun tizimi zaif odamlarni emlash mumkin emas). Biroq, jamoaviy immunitet shakllanganda, bu ilgari hech qanday kasallikka duchor bo'lmagan va emlanmagan odamlarda immunitet paydo bo'ladi degani emas. Aksincha, &nbsp;jamoaviy immunitet shakllangan joylardagi &nbsp;immuniteti bo'lmagan odamlarning jamoaviy immunitet shakllanmagan joylardagi immunitet yo'q insonlarga nisbatan kasallik yuqish ehtimoli kam bo'ladi. O'z shahsiy manfaati va butun jamiyat farovonligi uchun, vaksina olish huquqiga ega bo'lgan barcha shaxslar emlashlarni olishlari kerak.\u003C/p\u003E",
             "chatbot_subcategory": 110171,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59726,
@@ -5121,7 +5545,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EBoshqa zararsiz moddalar oz miqdorda qo'shiladi. Ular vaksinaning xavfsizligi va samaradorligini ta'minlashda muhim rol o'ynaydi. Masalan, maxsus qo'shimchalar immun javobni oshirishga yordam beradi. Bular vaksinalarning samarali bo'lishiga yordam beradi. Konservantlar (mahsulotlarni uzoq saqlashga yordam beradigan vositalar) vaksinani samarali saqlaydi, stabilizatorlar esa ularni saqlash va tashish vaqtida himoya qiladi.\u003C/p\u003E",
             "chatbot_subcategory": 110171,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59736,
@@ -5133,7 +5558,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EKatta ehtimol bilan bolalarga vaksinaning o'zidan ko'ra kasallik ko'proq zarar keltiradi. Misol uchun, qoqshol kuchli og'riq, mushaklarning qisqarishi (jag' mushaklari qisqarishi) va tromb (qon tomiri ichidagi bo'lak, lahta)hosil qilishi va o'limga olib kelishi mumkin. Qizamiq ensefalit (miya yallig'lanishi) va ko'rlikka olib kelishi mumkin. Vaksina bilan oldini olish mumkin bo'lgan ko'plab kasalliklar hatto o'limga olib kelishi mumkin. Emlashning foydalari xavflardan ancha ustundir, chunki vaksinalarsiz boshqa ko'plab kasalliklarga va o'limlarga duch kelish mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110176,
             "related_article": 6196,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59741,
@@ -5145,7 +5571,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EVaksina haqida ma'lumotni o'rganayotganda, ishonchli ma'lumot manbalariga tayanganingizga ishonch hosil qiling. Emlashni o'tkazib yuborish yoki kechiktirish bolangizni xavfli kasallik va hatto o'lim xavfi ostida qoldirishi mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110176,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59746,
@@ -5154,10 +5581,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:40:53+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:40\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:00+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EVaksinalarning kelib chiqishi haqida tashvishlanishga hojat yoʻq. Qaysi mamlakatda ishlab chiqarilganidan qatʼi nazar, vaksinalar ommaga taqdim etilishidan oldin qatʼiy tasdiqlash va tartibga solish jarayonidan oʻtadi. Vaksinaning xavfsizligi va samaradorligini taʼminlash uchun ular nazoratning bir necha bosqichlaridan, jumladan, puxta tadqiqot va sinovlardan oʻtadi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EEmlashni milliy  taqvimiga muvofiq tasdiqlangan klinikalarda yoki yashash joyidagi poliklinikalar tashkil etadigan emlash tadbirlari vaqtida o'ling.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EEmlashni milliy &nbsp;taqvimiga muvofiq tasdiqlangan klinikalarda yoki yashash joyidagi poliklinikalar tashkil etadigan emlash tadbirlari vaqtida o'ling.\u003C/p\u003E",
             "chatbot_subcategory": 110176,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59751,
@@ -5166,10 +5594,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:40:53+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:40\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:00+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EQoʻllash mumkin boʻlmagan holat – doriga jiddiy salbiy reaksiya ehtimolini oshiradigan tibbiy holat. Vaksinalar uchun qoʻllash mumkin boʻlmagan holatlar juda kam. Shulardan biri – vaksina tarkibiy qismlariga jiddiy va hayot uchun xavfli allergiya. Koʻpincha muayyan holatlar qoʻllash mumkin boʻlmagan holatlar sifatida notoʻgʻri qabul qilinadi. Baʼzi qoʻllash mumkin boʻlmagan holatlar (masalan, yuqori isitma) vaqtinchalik boʻlib, ular oʻtib ketishi bilan emlashni amalga oshirsa boʻladi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Qo'llash mumkin bo'lmagan holatlar vaksinaning o'ziga ham bog'liq. Masalan, viruslarni kuchsizlantirilgan  QPQ(qizamiq,parotit,qizilcha) vaksinasi bilan immun tizimi juda sust odamlarni emlash mumkin emas. Agar siz  bolangizda vaksina qo'llash mumkin bo'lmagan holat bo'lishi mumkin deb xavotirda bo'lsangiz,shifokoringiz bilan muhokama qiling.\u003Cbr\u003EVaksinalar xavfli kasalliklar rivojlanishini oldini olishini unutmang. Agar farzandingizni emlatsangiz, uning sog'lom o'sishi va rivojlanishiga yordam berasiz.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Qo'llash mumkin bo'lmagan holatlar vaksinaning o'ziga ham bog'liq. Masalan, viruslarni kuchsizlantirilgan &nbsp;QPQ(qizamiq,parotit,qizilcha) vaksinasi bilan immun tizimi juda sust odamlarni emlash mumkin emas. Agar siz &nbsp;bolangizda vaksina qo'llash mumkin bo'lmagan holat bo'lishi mumkin deb xavotirda bo'lsangiz,shifokoringiz bilan muhokama qiling.\u003Cbr\u003E\nVaksinalar xavfli kasalliklar rivojlanishini oldini olishini unutmang. Agar farzandingizni emlatsangiz, uning sog'lom o'sishi va rivojlanishiga yordam berasiz.\"\u003C/p\u003E",
             "chatbot_subcategory": 110176,
             "related_article": 5096,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59756,
@@ -5181,7 +5610,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EJiddiy nojo'ya ta'sirlar juda kam uchraydi. Vaksina yordamida oldini olish mumkin bo'lgan kasallik bilan bog'liq asoratlar xavfi vaksinalarning o'zi bilan bog'liq xavfdan ancha yuqori. Farzandingizda allergiya bo'lsa yoki oldingi emlashdan keyin kuchli reaksiya kuzatilgan bo'lsa, shifokorga ayting.\u003C/p\u003E",
             "chatbot_subcategory": 110176,
             "related_article": 6196,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59761,
@@ -5193,7 +5623,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EMilliy emlash taqvimiga rioya qiling va bolangiz uchun tavsiya etilgan emlashni o'tkazib yubormang yoki kechiktirmang.\u003C/p\u003E",
             "chatbot_subcategory": 110181,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59766,
@@ -5202,10 +5633,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:39:50+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:39\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EFarzandlaringiz vaksina yordamida oldini olish mumkin boʻlgan kasalliklar bilan ogʻrigan boʻlsa ham, baribir emlatishingiz kerak. Baʼzi kasalliklar, masalan, qizamiq oʻta xavfli boʻlishi mumkin va bolangizdagi immun tizimining boshqa infeksiyalarga qarshi himoyasini zaiflashtiradi. Shu bois kasallikdan keyin ham tananing himoyasini kuchaytirish uchun vaksina olish juda muhimdir.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Shuningdek, ba'zi vaksinalar bolani bir nechta kasalliklardan himoya qilganligi sababli, bolaning ushbu kasalliklardan bittasi bilan og'rigan bo'lsa, \u003Cbr\u003Euni himoya qilish uchun mo'ljallangan vaksina boshqa kasalliklardan himoya qilmaydi. Misol uchun, QPQ vaksinasi qizamiq, parotit va qizilchadan himoya qiladi, AKDS vaksinasi esa difteriya(bo'g'ma), qoqshol va ko'k yo'taldan himoya qiladi.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Shuningdek, ba'zi vaksinalar bolani bir nechta kasalliklardan himoya qilganligi sababli, bolaning ushbu kasalliklardan bittasi bilan og'rigan bo'lsa,&nbsp;\u003Cbr\u003E\nuni himoya qilish uchun mo'ljallangan vaksina boshqa kasalliklardan himoya qilmaydi. Misol uchun, QPQ vaksinasi qizamiq, parotit va qizilchadan himoya qiladi, AKDS vaksinasi esa difteriya(bo'g'ma), qoqshol va ko'k yo'taldan himoya qiladi.\"\u003C/p\u003E",
             "chatbot_subcategory": 110181,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59771,
@@ -5217,7 +5649,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EMuvaffaqiyatli o'tkazilgan emlash tufayli ko'plab mamlakatlarda poliomielit (shol)kabi ba'zi kasalliklar endi qayd etilmayapdi. Ammo, agar odamlar emlashni to'xtatsalar, bu kasalliklar yana kuzatilishi mumkin, undan himoyalanmagan barcha odamlarni xavf ostiga qo'yishi mumkin. Milliy emlash taqvimiga rioya qiling va bolangizning xavfsizligini va himoyalanganligini ta'minlang.\u003C/p\u003E",
             "chatbot_subcategory": 110181,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59776,
@@ -5226,10 +5659,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:39:50+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:39\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EJSST barcha bolalarni xavfli kasalliklardan himoya qilish uchun emlashni tavsiya etadi. Yurtingizda qanday emlashlar tavsiya etilishini bilish uchun “Bebbo” ilovasining emlashlar haqidagi boʻlimiga qarang va bolangiz uchun milliy emlash taqvimini toping.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EEmlash jadvalini shifokoringiz yoki patronaj hamshira  bilan muhokama qiling. Emlashlar haqida ma'lumotni albatta o'qib chiqing va ularni rejalashtiring. Emlashni o'tkazib yuborish yoki kechiktirish yuqish xavfini oshiradi, bu esa  jiddiy kasalliklarga, shuningdek, kasalxonaga yotqizishga va hatto o'limga olib kelishi mumkin.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EEmlash jadvalini shifokoringiz yoki patronaj hamshira &nbsp;bilan muhokama qiling. Emlashlar haqida ma'lumotni albatta o'qib chiqing va ularni rejalashtiring. Emlashni o'tkazib yuborish yoki kechiktirish yuqish xavfini oshiradi, bu esa &nbsp;jiddiy kasalliklarga, shuningdek, kasalxonaga yotqizishga va hatto o'limga olib kelishi mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110181,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59786,
@@ -5238,10 +5672,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:39:49+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:39\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EHar bir emlashning vaqti va dozasi yoshga qarab farq qiladi. Baʼzi vaksinalar, masalan, gepatit B vaksinasi chaqaloqlar tugʻilgandan keyin darhol qilinadi (zaif paytda ularning himoyasini iloji boricha ertaroq taʼminlash uchun). Milliy emlash taqvimiga koʻra farzandingiz qaysi vaksinalarni olishi kerakligini haqida “Bebbo” ilovasining emlashlar boʻlimida batafsil maʼlumot topasiz.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EBebbo ilovasi, shuningdek, qilingan emlashlarni  kuzatib borishda yordam beradi va keyingi emlash vaqti kelganida sizni xabardor qiladi. Farzandingiz barcha emlashlarni yashash joyidagi poliklinikada tavsiya etilgan emlash taqvimiga muvofiq olganligiga ishonch hosil qilish muhimdir. Agar siz emlashni kechiktirsangiz, bolangiz jiddiy kasallik xavfi ostida qoladi.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EBebbo ilovasi, shuningdek, qilingan emlashlarni &nbsp;kuzatib borishda yordam beradi va keyingi emlash vaqti kelganida sizni xabardor qiladi. Farzandingiz barcha emlashlarni yashash joyidagi poliklinikada tavsiya etilgan emlash taqvimiga muvofiq olganligiga ishonch hosil qilish muhimdir. Agar siz emlashni kechiktirsangiz, bolangiz jiddiy kasallik xavfi ostida qoladi.\u003C/p\u003E",
             "chatbot_subcategory": 110186,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59791,
@@ -5250,10 +5685,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:39:49+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:39\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EBolalar xavfli kasalliklardan iloji boricha tezroq himoyalanishi uchun emlanadi. Erta yoshda emlash juda muhim, chunki bu immuniteti hali toʻliq shakllanmagan chaqaloqlarni himoya qiladi. Koʻp sonli vaksinalar bolangizning organizmiga zarar yetkazmaydi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EKichkintoylar emlashlarni yaxshi o'tkazadilar, chunki ular tug'ilishdanoq o'z muhitidagi minglab mikroblar (bakteriyalar va viruslar) bilan kurashadilar. Emlash bolangizni hayot uchun xavfli  asoratlardan, kasalxonaga yotishgdan va hatto o'limga olib keladigan og'ir infeksiyalardan himoya qiladi. Vaksinalar bolangizning sog'lom bo'lishiga yordam beradi.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EKichkintoylar emlashlarni yaxshi o'tkazadilar, chunki ular tug'ilishdanoq o'z muhitidagi minglab mikroblar (bakteriyalar va viruslar) bilan kurashadilar. Emlash bolangizni hayot uchun xavfli &nbsp;asoratlardan, kasalxonaga yotishgdan va hatto o'limga olib keladigan og'ir infeksiyalardan himoya qiladi. Vaksinalar bolangizning sog'lom bo'lishiga yordam beradi.\u003C/p\u003E",
             "chatbot_subcategory": 110186,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59796,
@@ -5265,7 +5701,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EXavfdan ehtiyot bo'ling va farzandingizni hayotiga xavf soladigan kasallikka duchor boʻlishidan oldin, farzandingizni himoya qilish uchun mamlakatingizning milliy emlash taqvimiga amal qiling. Bebbo ilovasining emlashlar bo'limida siz keyingi emlash uchun bildirishnomalarni sozlashingiz, shuningdek,barcha tavsiya etilgan emlashlarni kuzatib borishingiz mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110186,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59801,
@@ -5277,7 +5714,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EIltimos, esda tuting, siz emlashni kechiktirsangiz yoki o'tkazib yuborsangiz, bolangiz uzoq vaqt davomida infeksiyani yuqtirish xavfi ostida bo'ladi, bu uning sog'lig'iga jiddiy zarar yetkazishi va hatto o'limga olib kelishi mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110186,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59806,
@@ -5286,10 +5724,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:39:48+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:39\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003ETibbiyot nuqtayi nazaridan, emlashni kechiktirish uchun sabablar juda kam. Yengil yoʻtal va shamollash bilan ogʻrigan yoki antibiotiklarni qabul qilayotgan bolalarni sogʻligʻiga zarar yetkazmasdan emlasa boʻladi. Farzandingizning isitmasi yuqori boʻlsa, shifokor emlashni vaqtincha kechiktirishni tavsiya qilishi mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EFarzandim sog'lig'i emlashni ko'tara oladimi yoki yo'qmi, degan xavotirda bo'lsangiz, buni emlash joyidagi shifokor yoki  mutaxassisi bilan muhokama qiling.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EFarzandim sog'lig'i emlashni ko'tara oladimi yoki yo'qmi, degan xavotirda bo'lsangiz, buni emlash joyidagi shifokor yoki &nbsp;mutaxassisi bilan muhokama qiling.\u003C/p\u003E",
             "chatbot_subcategory": 110191,
             "related_article": 5096,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59811,
@@ -5298,10 +5737,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:39:48+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:39\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EQoidaga koʻra, erta tugʻilgan chaqaloqlar odatdagi tarzda emlanishi kerak. Aslida, muddatidan oldin tugʻilgan chaqaloqlarni emlash juda muhim, chunki ular maʼlum infeksiyalar yuqishiga koʻproq moyil boʻladi, vaksinalar esa ularni himoyalashi mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EAgar tug'ilganda chaqalog'ingizning vazni kam bo'lgan bo'lsa, shifokoringiz bilan emlash zarurligini muhokama qiling. Tug'ilgandan keyin sariqligi bor  emizikli chaqaloqlar odatdagidek emlashlarni olishlari kerak.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EAgar tug'ilganda chaqalog'ingizning vazni kam bo'lgan bo'lsa, shifokoringiz bilan emlash zarurligini muhokama qiling. Tug'ilgandan keyin sariqligi bor &nbsp;emizikli chaqaloqlar odatdagidek emlashlarni olishlari kerak.\u003C/p\u003E",
             "chatbot_subcategory": 110191,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59816,
@@ -5313,7 +5753,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EAgar siz biron bir kasallik yoki holati tufayli bolangizni emlashdan xavotirda bo'lsangiz, bu haqda shifokoringiz bilan maslahatlashing.\u003C/p\u003E",
             "chatbot_subcategory": 110191,
             "related_article": 5096,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59821,
@@ -5325,7 +5766,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EIngalyator yoki past dozali steroid kremi bilan davolanayotgan bemor bolalar odatdagidek emlashlarni olishlari kerak. Agar sizda emlash haqida shubhangiz bo'lsa, emlash bo'yicha shifokor bilan maslahatlashing.\u003C/p\u003E",
             "chatbot_subcategory": 110191,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59826,
@@ -5337,7 +5779,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EFarzandingizning emlashi haqida tashvishlansangiz yoki bolangiz oldingi emlashda jiddiy nojo'ya ta'sir kuzatilgan bo'lsa, shifokoringiz bilan maslahatlashing. Esda tutingki, vaksinalar bolangizni uzoq muddatli sog'lig'iga jiddiy zarar etkazishi va hatto o'limga olib kelishi mumkin bo'lgan xavfli kasalliklardan himoya qilishning eng yaxshi usuli hisoblanadi.\u003C/p\u003E",
             "chatbot_subcategory": 110191,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59346,
@@ -5346,10 +5789,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:39:46+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:39\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EHa, yordam va umid hamisha bor. Agar xayolingizga shunday fikrlar kelsa, sizni qoʻllab-quvvatlaydigan odamga murojaat qiling. Bu oila aʼzosi, yaqin doʻst yoki tibbiyot xodimi boʻlishi mumkin. Hayotingizda roʻy bergan ruhiy tushkunlik yoki kuchli hayajonga berilish tufayli bu vaqtda oʻzingizni umidsiz his qilishingiz mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EAgar siz yoki oilangiz a'zolaridan kimdir bunday his-tuyg'ularni his etsa, yordam borligiga ishonch hosil qiling. Ruhiy jihatdan sog'lom bo'lish siz, farzandlaringiz va oilangiz uchun muhimdir. Agar siz o'zingizni yomon his qilsangiz, bu sizning ota-onalik vazifasini bajarishingizga salbiy ta'sir qiladi. Tinch turmang - yordam so'rang!\u003C/p\u003E\u003Cp\u003E103 - tez yordam ishonch raqami.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EAgar siz yoki oilangiz a'zolaridan kimdir bunday his-tuyg'ularni his etsa, yordam borligiga ishonch hosil qiling. Ruhiy jihatdan sog'lom bo'lish siz, farzandlaringiz va oilangiz uchun muhimdir. Agar siz o'zingizni yomon his qilsangiz, bu sizning ota-onalik vazifasini bajarishingizga salbiy ta'sir qiladi. Tinch turmang - yordam so'rang!\u003C/p\u003E\n\n\u003Cp\u003E103 - tez yordam ishonch raqami.\u003C/p\u003E",
             "chatbot_subcategory": 110201,
             "related_article": 1801,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59831,
@@ -5361,7 +5805,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EVaksinalar bolangizning immun tizimini mustahkamlaydi va uni turli kasalliklardan, masalan, ko'rlik va hatto o'limga olib kelishi mumkin bo'lgan qizamiqdan himoya qiladi.\u003C/p\u003E",
             "chatbot_subcategory": 110191,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59836,
@@ -5373,7 +5818,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EMA'LUMOT YO'Q\u003C/p\u003E",
             "chatbot_subcategory": 110191,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60171,
@@ -5385,7 +5831,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EMaktab yoshigacha boʻlgan farzandingiz bilan birgalikda nimalar qilishingiz mumkinligi haqida bosh qotirishingiz yoki u oʻzini qanday tutishini istashingizni tasvirlab berishingiz mumkin. Agar farzandingiz siz bilan yaqin boʻlsa, sizga ishonsa va siz bilan birga boʻlishni xohlasa, u oʻzini yaxshi tutib, sizni xursand qilishni istaydi.\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 2331,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59356,
@@ -5394,10 +5841,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:39:45+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:39\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EBaʼzida zoʻravonlik kichik harakatlar bilan boshlanadi, lekin vaqt oʻtishi bilan u tez-tez kuzatiladi va jiddiylashib boradi. Agar bolalar oilada jismoniy, hissiy yoki boshqa turdagi zoʻravonlikka duch kelsa, bu ularning rivojlanishiga jiddiy taʼsir koʻrsatishi mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EO'zingizni va yaqinlaringizni himoya qilish uchun yashash joyingizda qanday tashkilotlar yordam berishini bilib oling va agar siz yoki boshqalar xavf ostida bo'lsalaring huquqni himoya qilish organlariga murojaat eting. Bunday tashkilotlar orasiga \"\"ishonch telefonlari\"\", shafqatsiz munosabatda bo'lganlarga yordam beradigan ijtimoiy hizmat sohasi, \u003Cbr\u003Eshsuningdek tibbiyot hodimlari  bo'lishi mumkin. Ular sizga himoya xizmatlari bilan qanday bog'lanish mumkinligini  to'g'risida axborot berishadi. 102 - Ichki ishlar organlari,  103-Tez tibbiy yordam, 1050-qutqarish hizmati. 112-shoshilinch hizmat.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EO'zingizni va yaqinlaringizni himoya qilish uchun yashash joyingizda qanday tashkilotlar yordam berishini bilib oling va agar siz yoki boshqalar xavf ostida bo'lsalaring huquqni himoya qilish organlariga murojaat eting. Bunday tashkilotlar orasiga \"\"ishonch telefonlari\"\", shafqatsiz munosabatda bo'lganlarga yordam beradigan ijtimoiy hizmat sohasi,&nbsp;\u003Cbr\u003E\nshsuningdek tibbiyot hodimlari &nbsp;bo'lishi mumkin. Ular sizga himoya xizmatlari bilan qanday bog'lanish mumkinligini &nbsp;to'g'risida axborot berishadi. 102 - Ichki ishlar organlari, &nbsp;103-Tez tibbiy yordam, 1050-qutqarish hizmati. 112-shoshilinch hizmat.\u003C/p\u003E",
             "chatbot_subcategory": 110201,
             "related_article": 59281,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59396,
@@ -5406,10 +5854,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:39:45+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:39\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EFarzandingiz injiqlik qilayotganda oʻzingizni xotirjam tutish uchun baʼzi usullarni oʻrganib olish foydali boʻladi. Chuqur nafas olish, past ovozda gaplashish va baʼzan bir necha daqiqaga xonadan chiqish va tinchlanish – bularning barchasi xotirjam boʻlishingiz va bolangizga yordam berish uchun yaxshi usullardir.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EFarzandingizga g'azablanish, tishlash, tajovuskorlik qilish yoki erta yoshdagi boshqa muammolarda qanday yordam berish haqida ko'proq ma'lumot olish uchun maslahat bo'limiga murojaat qiling. Vaziyatni yengishning boshqa yana bir  usuli- do'stingiz bilan muhokama qilish va maslahat olish uchun shifokorga murojaat etish (ayniqsa, bolangizning xatti-harakati sizni juda bezovta qilsa).\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EFarzandingizga g'azablanish, tishlash, tajovuskorlik qilish yoki erta yoshdagi boshqa muammolarda qanday yordam berish haqida ko'proq ma'lumot olish uchun maslahat bo'limiga murojaat qiling. Vaziyatni yengishning boshqa yana bir &nbsp;usuli- do'stingiz bilan muhokama qilish va maslahat olish uchun shifokorga murojaat etish (ayniqsa, bolangizning xatti-harakati sizni juda bezovta qilsa).\u003C/p\u003E",
             "chatbot_subcategory": 110206,
             "related_article": 366,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59731,
@@ -5421,7 +5870,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EShuningdek, ishonchli ma’lumotlarni UNICEF, Jahon sog‘liqni saqlash tashkiloti (JSST), Yevropa Kasalliklarning oldini olish va nazorat qilish markazi (YKOON) yoki O‘zbekiston Respublikasi Sog‘liqni saqlash vazirligi/sog‘liqni saqlash muassasalari veb-saytlarida topishingiz mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110171,
             "related_article": 6196,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59781,
@@ -5429,11 +5879,12 @@ export const FaqsData: any = {
             "question": "Nima uchun emlashlar tugʻilishdan boshlab amalga oshiriladi?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:39:44+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:39\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EBolalar erta yoshida emlanishiga sabab – ularning tanasi hali rivojlanish bosqichida va zaif boʻlgan vaqtda ularni ogʻir kasalliklardan himoyalashdir. \u003Cbr\u003E Farzandingiz himoyasiz qolsa, virus va bakteriyalar keltirib chiqaradigan kasalliklarga chalinish xavfi yuqori boʻladi va bu uning sogʻligʻi va oʻsishiga taʼsir qilishi mumkin. Aynan shuning uchun bolalarni oʻz vaqtida emlash juda muhim ahamiyatga ega. “Bebbo” ilovasining emlashlar boʻlimida farzandingiz aniq bir vaqtda qaysi emlashlarni olishi kerakligi haqida batafsil maʼlumotlarni topasiz.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EEmlashlarni bolalarning erta yoshida qilishga sabab, ularning tanasi hali rivojlanish bosqichida va ayniqsa zaif bo'lgan vaqtda ularni og'ir kasalliklardan himoyasini ta'munlashdir. \u003Cbr\u003EHimoyasiz qolgan farzandingizda viruslar va bakteriyalar keltirib chiqaradigan kasalliklarga chalinish vavfi yuqori bo'ladi va bu uning sog'lig'i va o'sishiga ta'sir qilishi mumkin. Aynan shuning uchun bolalarni o'z vaqtida emlash juda muhimdir. Bebbo ilovasining emlashlar bo'limida siz farzandingiz aniq bir vaqtda qaysi emlashlarni olishi kerakligi haqida batafsil  ma'lumotlarni topasiz.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EBolalar erta yoshida emlanishiga sabab – ularning tanasi hali rivojlanish bosqichida va zaif boʻlgan vaqtda ularni ogʻir kasalliklardan himoyalashdir.&nbsp;\u003Cbr\u003E\n&nbsp;Farzandingiz himoyasiz qolsa, virus va bakteriyalar keltirib chiqaradigan kasalliklarga chalinish xavfi yuqori boʻladi va bu uning sogʻligʻi va oʻsishiga taʼsir qilishi mumkin. Aynan shuning uchun bolalarni oʻz vaqtida emlash juda muhim ahamiyatga ega. “Bebbo” ilovasining emlashlar boʻlimida farzandingiz aniq bir vaqtda qaysi emlashlarni olishi kerakligi haqida batafsil maʼlumotlarni topasiz.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EEmlashlarni bolalarning erta yoshida qilishga sabab, ularning tanasi hali rivojlanish bosqichida va ayniqsa zaif bo'lgan vaqtda ularni og'ir kasalliklardan himoyasini ta'munlashdir.&nbsp;\u003Cbr\u003E\nHimoyasiz qolgan farzandingizda viruslar va bakteriyalar keltirib chiqaradigan kasalliklarga chalinish vavfi yuqori bo'ladi va bu uning sog'lig'i va o'sishiga ta'sir qilishi mumkin. Aynan shuning uchun bolalarni o'z vaqtida emlash juda muhimdir. Bebbo ilovasining emlashlar bo'limida siz farzandingiz aniq bir vaqtda qaysi emlashlarni olishi kerakligi haqida batafsil &nbsp;ma'lumotlarni topasiz.\u003C/p\u003E",
             "chatbot_subcategory": 110186,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59286,
@@ -5442,10 +5893,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:59+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EIkki yoshga toʻlmagan bolalarga (videochatdan tashqari) ekran oldida vaqt oʻtkazish tavsiya etilmaydi. Ikki yoshdan oshgan bolalar koʻpi bilan bir soat ekran oldida boʻlishi mumkin, lekin ota-onasi uning nima koʻrayotganini nazorat qilib turishi kerak. Ilk yoshdagi bolalar harakatli oʻyin, koʻchadagi oʻyinlar, kitob oʻqish, ijodiy oʻyin, oila va doʻstlar bilan muloqot qilish kabi hayotiy tajribalardan yaxshi oʻrganadi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003ESiz  kichkintoyingizda, ekran ortidagi vaqtini o`tkazish bilan bog`liq to`gri odatlarini ilk yoshidanoq shakllantirishingiz mumkin. Tushlik paytida telefoningizni chetga qo'ying va bolangiz bilan o'ynaganingizda yoki uni ovqatlantirganda uni tekshirmaslikka odatlaning. Farzandlaringiz ekranda qanday kontent ko`rayotganidan doimiy ravishda xabardor bo`ling, uni qabul qilinishi mumkin bo`lmagan kontentdan himoya qiling.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003ESiz &nbsp;kichkintoyingizda, ekran ortidagi vaqtini o`tkazish bilan bog`liq to`gri odatlarini ilk yoshidanoq shakllantirishingiz mumkin. Tushlik paytida telefoningizni chetga qo'ying va bolangiz bilan o'ynaganingizda yoki uni ovqatlantirganda uni tekshirmaslikka odatlaning. Farzandlaringiz ekranda qanday kontent ko`rayotganidan doimiy ravishda xabardor bo`ling, uni qabul qilinishi mumkin bo`lmagan kontentdan himoya qiling.\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 2026,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59291,
@@ -5457,7 +5909,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EEhtimol, farzandlaringiz siz bilan raqsga tushishadi va hamma o'zlarini yaxshi his qilishlariga yordam beradi. Bundan tashqari, iloji bo'lsa, mahallangizda sayr qilishni o'ylab ko'ring. Farzandingiz bilan sayr vaqtida ko'rgan narsalaringiz haqida gaplashib, mashinalarni hisoblab, atrof olam haqida suhbat qurib \"o'yin va o'rganish\" mashg'ulotlarini amalga oshirishingiz mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110196,
             "related_article": 1811,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59296,
@@ -5469,7 +5922,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EBu vaqtda o'zingiz bir soatga bo'lsa ham yotishga harakat qiling. Agar imkoni bo'lsa, tungi mas'uliyatning bir qismini turmush o'rtog'ingiz yoki oilangizning boshqa a'zolari bilan bo'lishib oling. Agar siz emizayotgan bo'lsangiz, boshqa kimdir taglikni almashtirishi, bezovtalanayotgan chaqaloqni tinchlantirishi yoki siz biroz dam olishingiz uchun boshqa vazifalarni bajarishi mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110196,
             "related_article": 1821,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59301,
@@ -5478,10 +5932,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:58+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EAksariyat onalar koʻkrak suti bilan boqish davrida xohlagan oziq-ovqatini isteʼmol qilsa boʻladi. Ular odatdagi ovqatlanish qoidalariga rioya qilishi mumkin. Qizigʻi shundaki, onasi yegan mahsulotlarning taʼmini chaqaloqlar sut orqali his qiladi, bu ularni 6 oylik boʻlganida oddiy ovqatlarni isteʼmol qilishga tayyorlaydi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003ESiz va chaqalog'ingiz sog'lom bo'lishilaringiz uchun ko'krak suti bilan boqish davrida tanangizga har kuni ko'proq kaloriya kerak bo'ladi. Ko'p ovqat iste'mol qilish o'rniga , balki ko'proq to'yimli ovqat, jumladan kalsiy moddasiga boy mahsulotlarni jumladan, sut, pishloq, yashil sabzavotlar va yong'oqlarni (ovqatlanish an'analariga qarab) iste'mol qiling. Bu davrda , ehtimol, siz kuchli chanqoqlikni his qilasiz va chaqalog'ingizni emizayotganingizda sizda  suv, sharbat yoki sut ichish odat yusiga kirishi mumkin.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003ESiz va chaqalog'ingiz sog'lom bo'lishilaringiz uchun ko'krak suti bilan boqish davrida tanangizga har kuni ko'proq kaloriya kerak bo'ladi. Ko'p ovqat iste'mol qilish o'rniga , balki ko'proq to'yimli ovqat, jumladan kalsiy moddasiga boy mahsulotlarni jumladan, sut, pishloq, yashil sabzavotlar va yong'oqlarni (ovqatlanish an'analariga qarab) iste'mol qiling. Bu davrda , ehtimol, siz kuchli chanqoqlikni his qilasiz va chaqalog'ingizni emizayotganingizda sizda &nbsp;suv, sharbat yoki sut ichish odat yusiga kirishi mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110196,
             "related_article": 1836,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59306,
@@ -5490,10 +5945,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:57+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EFarzandingiz ulgʻayayotganda qoʻshnilar bilan muloqotda boʻlish siz uchun ham, farzandingiz ham foydali. Vaqt oʻtishi bilan qaysi qoʻshnilar bilan doʻstona munosabatda boʻlish mumkinligi aniq boʻladi. Baʼzilarining bolalari farzandingiz bilan tengdosh boʻladi, qoʻshnilar bogʻga borib suhbatlashishlaring, bolalar esa birga oʻynashlari mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Agar Covid-19 pandemiya sababli  siz uchrasha olmasangiz,  siz va qo'shnilaringiz ba'zida qandaydir shirinliklarni ulashishlaring mumkin. Bunday aloqalarni boshida o'rnatish qiyin bo'lsa ham, keyinchalik umr bo'yi davom etishi mumkin.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Agar Covid-19 pandemiya sababli &nbsp;siz uchrasha olmasangiz, &nbsp;siz va qo'shnilaringiz ba'zida qandaydir shirinliklarni ulashishlaring mumkin. Bunday aloqalarni boshida o'rnatish qiyin bo'lsa ham, keyinchalik umr bo'yi davom etishi mumkin.\"\u003C/p\u003E",
             "chatbot_subcategory": 110196,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59311,
@@ -5502,10 +5958,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:57+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003ETelefonda boʻlsa ham sizga kim yordam bera olishi haqida oʻylang. Oʻzingiznikiga oʻxshash holatda boʻlgan boshqa ota-onalarga murojaat qilib koʻring. Balki, umumiy muammolarni muhakama qilib, yashirin yechimlarni toparsiz. Bundan tashqari, tushkunlikka tushganingizda odatda qanday mashgʻulotlar kayfiyatni koʻtarishga yordam berishini eslang.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Siz tabiat qo'ynida vaqt o'tkazsangiz, oilangiz uchun ovqat tayyorlasangiz yoki o'zingizga yoqadigan musiqani eshitib hirgoyi qilsangiz, ehtimol o'zingizni yaxshi his qilasiz. Agar sizning ahvolingiz umuman yaxshilanmasa va shu sababli  boshqalar bilan muloqotda bo'lishni istamasangiz (ayniqsa farzandingiz bilan), his-tuyg'ularingizni do'stlaringiz, qarindoshlaringiz yoki mutahassis  bilan muhakama qiling: ular qanday yordam berishni o'ylab ko'rishadi.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Siz tabiat qo'ynida vaqt o'tkazsangiz, oilangiz uchun ovqat tayyorlasangiz yoki o'zingizga yoqadigan musiqani eshitib hirgoyi qilsangiz, ehtimol o'zingizni yaxshi his qilasiz. Agar sizning ahvolingiz umuman yaxshilanmasa va shu sababli &nbsp;boshqalar bilan muloqotda bo'lishni istamasangiz (ayniqsa farzandingiz bilan), his-tuyg'ularingizni do'stlaringiz, qarindoshlaringiz yoki mutahassis &nbsp;bilan muhakama qiling: ular qanday yordam berishni o'ylab ko'rishadi.\"\u003C/p\u003E",
             "chatbot_subcategory": 110196,
             "related_article": 1886,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59316,
@@ -5514,10 +5971,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:57+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EFarzandingiz ilgari maktabgacha taʼlim tashkilotiga borgan boʻlsa, tarbiyachi sizga boshqa ota-onalar bilan munosabat oʻrnatishga yordam berishi mumkin, shunda siz telefonda boshqa ota-onalar bilan gaplashishingiz yoki biror joyga birga borishingiz oson boʻladi. Shuningdek, boshqa ota-onalarni oʻyin maydonchasida uchratishingiz va kontakt maʼlumotlarini soʻrashingiz mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003Etengdosh bolalarning ota-onalari odatda umumiy tajribalarni baham ko'rishdan xursand bo`lishadi. Boshqa ota-onalar ham xuddi shunday tashvish yoki qiyinchiliklarga duch kelishlarini bilishsa, ko'pincha o'zlarini hotirjam his qilamiz. Hatto qisqa telefon qo'ng'iroqlari yoki ijtimoiy tarmoq suhbatlari ham o'zingizni kimningdir ko`magidaligingizni his qilishingizga yordam beradi. Shuningdek, yaqin atrofdagi  masjid, jamoat markazlari yoki boshqa tashkilotda oilalarni bir-biri bilan bog'lashga kerakli tavsiyalar beradigan idoralar amaliy yordam berishi mumkin.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003Etengdosh bolalarning ota-onalari odatda umumiy tajribalarni baham ko'rishdan xursand bo`lishadi. Boshqa ota-onalar ham xuddi shunday tashvish yoki qiyinchiliklarga duch kelishlarini bilishsa, ko'pincha o'zlarini hotirjam his qilamiz. Hatto qisqa telefon qo'ng'iroqlari yoki ijtimoiy tarmoq suhbatlari ham o'zingizni kimningdir ko`magidaligingizni his qilishingizga yordam beradi. Shuningdek, yaqin atrofdagi &nbsp;masjid, jamoat markazlari yoki boshqa tashkilotda oilalarni bir-biri bilan bog'lashga kerakli tavsiyalar beradigan idoralar amaliy yordam berishi mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110196,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59321,
@@ -5526,10 +5984,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:56+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003ECOVID-19 tufayli karantinda qolish kerak boʻlgan ogʻir davrlar yuzaga keldi. Bunday yoqimsiz paytlarni qiziqarliroq oʻtkazish uchun usul oʻylab toping. Masalan, uy yumushlarini bajarayotganda telefoningizda yoqtirgan musiqangizni tinglang. Agar kuch sarflanadigan jismoniy ishlaringiz boʻlsa, oʻtirish va dam olishga imkon beradigan boshqa vazifalar bilan navbatma-navbat bajarishga harakat qiling.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EFarzandlaringizga kelsak, uzoq vaqt televizor tomosha qilish tavsiya etilmadi. Lekin Siz bolangiz uchun bajarishi kerak bo`lgan vazifalarni shunday taqsimlangki, uning uchun televizor ko`rish \"yutuq yoki sovga\" bo`lishi kerak.  Bebbo-ning O'yinlar va maslahatlar bo'limlarida sizga g'oyalar berish uchun ko'plab manbalar mavjud.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EFarzandlaringizga kelsak, uzoq vaqt televizor tomosha qilish tavsiya etilmadi. Lekin Siz bolangiz uchun bajarishi kerak bo`lgan vazifalarni shunday taqsimlangki, uning uchun televizor ko`rish \"yutuq yoki sovga\" bo`lishi kerak. &nbsp;Bebbo-ning O'yinlar va maslahatlar bo'limlarida sizga g'oyalar berish uchun ko'plab manbalar mavjud.\u003C/p\u003E",
             "chatbot_subcategory": 110196,
             "related_article": 2101,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59326,
@@ -5538,10 +5997,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:56+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EAksariyat yosh ota-onalar qaygʻu, tushkunlik va yengil depressiya (ruhiy siqilish)ni boshdan kechiradi. Bu odatiy gormonal oʻzgarishlar, tugʻuruqdagi ruhiy zarbalar, uyqu yetishmasligi, ota / ona boʻlishdan (yoki oilaga yana bir bola qoʻshilishidan) tashvishlanish kabi omillar bilan bogʻliq.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Agar ruhiy zarba farzand tug'ilishi bilan bog'liq bo'lsa, boshqa omillarning qo'shilishi bunday holatni og'irlashtiradi. Agar depressiya (turg'unlik) uzoq davom etsa va ijobiy o'zgarish kuzatilmasa  bunday og'ir davrni yengish uchun  siz mutahassisga murojaat qiling yoki oila a'zolaringizdan kimdir bu vazifani bajarishini iltimos qiling.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Agar ruhiy zarba farzand tug'ilishi bilan bog'liq bo'lsa, boshqa omillarning qo'shilishi bunday holatni og'irlashtiradi. Agar depressiya (turg'unlik) uzoq davom etsa va ijobiy o'zgarish kuzatilmasa &nbsp;bunday og'ir davrni yengish uchun &nbsp;siz mutahassisga murojaat qiling yoki oila a'zolaringizdan kimdir bu vazifani bajarishini iltimos qiling.\"\u003C/p\u003E",
             "chatbot_subcategory": 110201,
             "related_article": 5101,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59331,
@@ -5553,7 +6013,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EMisol uchun, agar siz ikki yoshli bolangizning tili rivojlanishidan xavotirda bo'lsangiz, shifokoringiz bilan bu haqda gaplashish va ba'zi fikrlarni olish uchun uchrashuv tashkil qilishingiz mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110201,
             "related_article": 4506,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59336,
@@ -5561,11 +6022,12 @@ export const FaqsData: any = {
             "question": "Depressiya nima? U bilan qanday kurashish mumkin?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:55+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E\"Depressiya – ruhiy salomatlik bilan bogʻliq keng tarqalgan muammo. Odatda depressiya qaygʻu, umidsizlik va quvvatsizlik his-tuygʻulari orqali namoyon boʻladi. \u003Cbr\u003E Odam uxlashga qiynaladi va doim tashvishda yuradi. Depressiya shunchaki muvaffaqiyatsiz kun yoki kunlar emas. Bunday holat haftalab, hatto undan ham koʻp davom etishi mumkin.\"\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E\"Depressiya – ruhiy salomatlik bilan bogʻliq keng tarqalgan muammo. Odatda depressiya qaygʻu, umidsizlik va quvvatsizlik his-tuygʻulari orqali namoyon boʻladi.&nbsp;\u003Cbr\u003E\n&nbsp;Odam uxlashga qiynaladi va doim tashvishda yuradi. Depressiya shunchaki muvaffaqiyatsiz kun yoki kunlar emas. Bunday holat haftalab, hatto undan ham koʻp davom etishi mumkin.\"\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EDepressiyani bartaraf etishning eng yaxshi ususli - shifokorga murojaat qilish. U bevosita yordam yordam berishi yoki sizni mutaxassisga yuborishi mumkin. Yordam beriladi - faqat murojaat qiling!\u003C/p\u003E",
             "chatbot_subcategory": 110201,
             "related_article": 1841,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59341,
@@ -5574,10 +6036,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:55+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EOʻzingizdan soʻrab koʻring: hissiyotlaringizni boshqarish bilan bogʻliq holat oʻta muammoli emasmi? Yaxshi uxlolmayapsizmi? Boshqa biror narsa toʻgʻrisida oʻylashning iloji boʻlmayaptimi? Doim ruhiy bosim ostida va xavotirdamisiz?\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003ERuhiy zarbani boshdan kechirish kabi bunday holatlar o'sizni yaxshi his qilishga jiddiy ta'sir etishini ko'rsatadi. Shunga qaramay, muammo ruhiy zarbali vaziyatlarda emas, balki ularni  qanday bartaraf etishda.Mutaxassisga murojaat eting, ularda sizga yordam berish uchun barcha mos usullar mavjud.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003ERuhiy zarbani boshdan kechirish kabi bunday holatlar o'sizni yaxshi his qilishga jiddiy ta'sir etishini ko'rsatadi. Shunga qaramay, muammo ruhiy zarbali vaziyatlarda emas, balki ularni &nbsp;qanday bartaraf etishda.Mutaxassisga murojaat eting, ularda sizga yordam berish uchun barcha mos usullar mavjud.\u003C/p\u003E",
             "chatbot_subcategory": 110201,
             "related_article": 1801,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59351,
@@ -5586,10 +6049,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:55+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EOta-ona uchun bolaning nogironligini qabul qilish va uni parvarishlash oson emas. Farzandingizning sogʻligʻi toʻgʻrisidagi muammolar va unga qanday yordam bera olishingiz mumkinligi haqida gapirishga va savol berishga uyalmang. Nogironligi boʻlishiga qaramay, farzandingiz boshqa bolalar singari rivojlanishda muvaffaqiyat qozonishi va hayotingizga koʻp xursandchiliklar olib kelishi mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EBebbo ilovasining maslahatlar bo'limida nogironlik nima ekanligini  tushunishga yordam beradigan ko'plab manbalar mavjud. \"O'yinlar\" bo'limida siz har kungi muloqot va o'yin orqali bolangizning rivojlanishini qanday yordam berish mumkinligi haqida ko'plab maslahatlarni topasiz. Sizning shifokoringiz ham sizni qo'llab-quvvatlashi va ko'plab savollaringizga javob berishi mumkin. Nogiron bolasi bo'lgan  boshqa ota-onalar bilan muloqot qilish, muammolarni muhokama qilish va tajriba almashish tashvishlarni kamaytirishga yordam beradi va qanday qo'shimcha manbalardan foydalanish mumkinligini ko'rsatib beradi.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EBebbo ilovasining maslahatlar bo'limida nogironlik nima ekanligini &nbsp;tushunishga yordam beradigan ko'plab manbalar mavjud. \"O'yinlar\" bo'limida siz har kungi muloqot va o'yin orqali bolangizning rivojlanishini qanday yordam berish mumkinligi haqida ko'plab maslahatlarni topasiz. Sizning shifokoringiz ham sizni qo'llab-quvvatlashi va ko'plab savollaringizga javob berishi mumkin. Nogiron bolasi bo'lgan &nbsp;boshqa ota-onalar bilan muloqot qilish, muammolarni muhokama qilish va tajriba almashish tashvishlarni kamaytirishga yordam beradi va qanday qo'shimcha manbalardan foydalanish mumkinligini ko'rsatib beradi.\u003C/p\u003E",
             "chatbot_subcategory": 110201,
             "related_article": 3611,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59361,
@@ -5598,10 +6062,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:55+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EHar bir bola turli xil xususiyatga ega boʻlib, oʻz tezligida rivojlanadi. Yodda saqlang, farzandingizni boshqalardan koʻra siz yaxshiroq bilasiz! Har kuni yangi qiziqarli hodisalar sodir boʻladi. “Bebbo” ilovasi sizga bolaning rivojlanishi va oʻsishini kuzatishda yordam beradi. Unda siz bolaning boʻyi va vazni boʻyicha oʻrtacha koʻrsatkichlarni va odatda bolalar qaysi yoshda qanday koʻnikmalarga ega boʻlishini kuzatishingiz mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EBiroq, har bir bola o'ziga hos, shuning uchun o'sish va rivojlanish ushbu standartdan  chetga chiqishi mumkin. Masalan, bola odatda kattaroq yoshda rivojlanadigan harakatchan ko'nikmalarini ertaroq egallashi, biroq muloqot ko'nikmalari sust rivojlanishi  mumkin. Shunga qaramasdan, ushbu jadvallar sizga keyingi bosqich qandayligi va agar farzandingizning o'sishi va rivojlanishiga diqqat e'tibor qaratishingiz lozim bo'lsa, shifokorga murojaat qilishingiz zarurligi haqida ogohlantiradi.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EBiroq, har bir bola o'ziga hos, shuning uchun o'sish va rivojlanish ushbu standartdan &nbsp;chetga chiqishi mumkin. Masalan, bola odatda kattaroq yoshda rivojlanadigan harakatchan ko'nikmalarini ertaroq egallashi, biroq muloqot ko'nikmalari sust rivojlanishi &nbsp;mumkin. Shunga qaramasdan, ushbu jadvallar sizga keyingi bosqich qandayligi va agar farzandingizning o'sishi va rivojlanishiga diqqat e'tibor qaratishingiz lozim bo'lsa, shifokorga murojaat qilishingiz zarurligi haqida ogohlantiradi.\u003C/p\u003E",
             "chatbot_subcategory": 110146,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59366,
@@ -5613,7 +6078,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EBa'zan bolangizga uning xatti-harakatidan norozi ekanligingizni yoki xafa bo'lganingizni aytish foydali bo'ladi. lekin keyin tinchlanishga harakat qiling, xonadan chiqing va baqirish yoki shapatilash o'rniga tinchlaning. Farzandlaringizga o'zlarini qanday tutishlarini, nima bo'lganda ham ularni yaxshi ko'rishingiznini ayting. Charchaganingizda va zo'riqaningizda hissiyotlar to'planadi. O'zingizga g'amhorlik qilish o'zingizni xotirjam his qilishga va muammolarni yaxshiroq hal qilishga yordam beradi.\u003C/p\u003E",
             "chatbot_subcategory": 110206,
             "related_article": 1876,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59371,
@@ -5625,7 +6091,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EHar doim o'z sinfdoshlari yoki tengdoshlaridan \"oldinda\" bo'lib tuyuladigan bolalar bor - masalan, juda erta gapirish, o'qish, velosiped haydashni o'rganish va hokazo. Bu bolalar keyingi hayotda aqlliroq yoki o`ta rivojlangan bo'lishi shart emas - va ko'pincha bir sohada bir oz oldinda bo'lgan bola boshqa sohalarda boshqa bolalardan biroz orqada qoladi.\u003C/p\u003E",
             "chatbot_subcategory": 110146,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59376,
@@ -5633,11 +6100,12 @@ export const FaqsData: any = {
             "question": "Agar farzandimning rivojlanishi “orqada qolayotgandek” tuyulsa, u boshqa bolalarga yetib oladimi?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:54+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E\"Hamma bolalar har xil va koʻnikmalarni turli vaqtlarda oʻrganadi. Bolaning baʼzi sohalarda orqada, boshqalarida esa oldinda boʻlishi odatiy holdir. \u003Cbr\u003E Aksariyat hollarda, agar farzandingiz yurish, gapirish yoki oʻqishni boshqa bolalarga qaraganda kechroq boshlasa, tashvishlanishingizga hojat yoʻq. Farzandingiz qanday boʻlsa shundayligicha qabul qiling va uni qobiliyatlari uchun maqtang! Sizning har kungi muloqotingiz, birga oʻynashingiz va bolangizga boʻlgan muhabbatingiz uning rivojlanishiga va ortda qolgan sohasini yetkazib olishiga yordam beradi.\"\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Ammo, agar sizni tashvishga solayotgan katta farqlarni aniqlasangiz, shifokor yoki boshqa mutaxassis bilan maslahatlashing. Bebbo ilovasining \"\"Bola rivojlanishi\"\", \"\"Shifokorlarning maslahatlari\"\"  bo'limlarida  har bir yosh davrida diqqat-e'tibor talab qiladigan muammolar sanab o'tilgan. Rivojlanishning orqada qolishini erta aniqlanganda ularni tezda bartaraf etish mumkin.Bebbo  ilovasining \"\"O'yinlar\"\" bo'limida bolangizning rivojlanishini qanday rag'batlantirish haqida ko'plab maslahatlarni topish mumkin.\"\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E\"Hamma bolalar har xil va koʻnikmalarni turli vaqtlarda oʻrganadi. Bolaning baʼzi sohalarda orqada, boshqalarida esa oldinda boʻlishi odatiy holdir.&nbsp;\u003Cbr\u003E\n&nbsp;Aksariyat hollarda, agar farzandingiz yurish, gapirish yoki oʻqishni boshqa bolalarga qaraganda kechroq boshlasa, tashvishlanishingizga hojat yoʻq. Farzandingiz qanday boʻlsa shundayligicha qabul qiling va uni qobiliyatlari uchun maqtang! Sizning har kungi muloqotingiz, birga oʻynashingiz va bolangizga boʻlgan muhabbatingiz uning rivojlanishiga va ortda qolgan sohasini yetkazib olishiga yordam beradi.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Ammo, agar sizni tashvishga solayotgan katta farqlarni aniqlasangiz, shifokor yoki boshqa mutaxassis bilan maslahatlashing. Bebbo ilovasining \"\"Bola rivojlanishi\"\", \"\"Shifokorlarning maslahatlari\"\" &nbsp;bo'limlarida &nbsp;har bir yosh davrida diqqat-e'tibor talab qiladigan muammolar sanab o'tilgan. Rivojlanishning orqada qolishini erta aniqlanganda ularni tezda bartaraf etish mumkin.Bebbo &nbsp;ilovasining \"\"O'yinlar\"\" bo'limida bolangizning rivojlanishini qanday rag'batlantirish haqida ko'plab maslahatlarni topish mumkin.\"\u003C/p\u003E",
             "chatbot_subcategory": 110146,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59381,
@@ -5649,7 +6117,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003E\"Farzandingiz ulg'aygan sari, u boshqa bolalar bilan (ayniqsa, u sizning yagona farzandingiz bo'lsa)maktabgacha ta'lim tashkilotida yoki sizning mahallangizdagi tengdoshlari bilan o'ynash imkoniyatiga ega bo'lishini ta'minlash foydali bo'lishi mumkin. Siz yaqin orada yshaydigan yolg'iz ota-onalarni topishingiz va ular bilan do'stlashib, o'zingizning ota -onalik g'oyalaringizni muhokama qilish, shuningdek bolalarini parvarishi bo'yicha ba'zi vazifalarini bo'lishib olishingiz mumkin. Haqiqatan ham o'zingizga vaqt ajrating.\"\u003C/p\u003E",
             "chatbot_subcategory": 110206,
             "related_article": 1766,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59386,
@@ -5658,10 +6127,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:53+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EFarzandingizning nogironligi borligini bilsangiz, tabiiyki, siz uning rivojlanishidan xavotirlanasiz. Boshqacha boʻlishi ham mumkin emas! Lekin esda saqlang, farzandingiz qobiliyatli, uning boshqa bolalarnikidan baʼzi jihatdan farq qiladigan oʻziga xos rivojlanish usuli bor. Ammo u sizning yordamingiz bilan rivojlanadi!\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Sizning shifokoringiz yoki  o'qituvchi (tarbiyachi) sizga kundalik mashg'ulotlar va o'yinlarda bolangizni qanday qo'llab-quvvatlash bo'yicha reja tuzishda yordam berishi mumkin. Siz bolangizning kuchli tomonlarini aniqlashga harakat qilishingiz mumkin (ehtimol, u tezda o'rganmaydi, lekin u qiyinchiliklarga duch kelganda ham harakat qiladi yoki siz unga kitob o'qib berishingiz yoqadi). Ushbu kuchli tomonlarini ko'ring, uni maqtang va ulardan foydalanishning ko'proq imkoniyatlarini yaratib bering! Farzandingizning rivojlanishi sust va kam aniqlangan sohalarida katta muvaffaqiyatlar ega bo'lish uchun siz Bebbo ilovasida tavsiya etilgan oddiy o‘yinlarni sinab ko‘rishingiz mumkin. Misol uchun, agar bolangiz qo'llarini ishlatishda muammolar bo'lsa,  yorqin narsalarni bir - biringizga  berib va qaytarib olish kabi o'yinlarni sinab ko'rishingiz mumkin.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Sizning shifokoringiz yoki &nbsp;o'qituvchi (tarbiyachi) sizga kundalik mashg'ulotlar va o'yinlarda bolangizni qanday qo'llab-quvvatlash bo'yicha reja tuzishda yordam berishi mumkin. Siz bolangizning kuchli tomonlarini aniqlashga harakat qilishingiz mumkin (ehtimol, u tezda o'rganmaydi, lekin u qiyinchiliklarga duch kelganda ham harakat qiladi yoki siz unga kitob o'qib berishingiz yoqadi). Ushbu kuchli tomonlarini ko'ring, uni maqtang va ulardan foydalanishning ko'proq imkoniyatlarini yaratib bering! Farzandingizning rivojlanishi sust va kam aniqlangan sohalarida katta muvaffaqiyatlar ega bo'lish uchun siz Bebbo ilovasida tavsiya etilgan oddiy o‘yinlarni sinab ko‘rishingiz mumkin. Misol uchun, agar bolangiz qo'llarini ishlatishda muammolar bo'lsa, &nbsp;yorqin narsalarni bir - biringizga &nbsp;berib va qaytarib olish kabi o'yinlarni sinab ko'rishingiz mumkin.\"\u003C/p\u003E",
             "chatbot_subcategory": 110146,
             "related_article": 3611,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59391,
@@ -5673,7 +6143,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EBiroq, hatto bu yoshda ham, chaqalog'ingiz vaqti-vaqti bilan do'stingiz yoki boshqa oila a'zosining qaramog'ida qoldirilishi mumkin, shunda siz yolg'iz vaqt o'tkazib, jismoniy va ma`naviy dam olishingiz mumkin: sayr qilish, uxlash yoki shunchaki tinch xonada bo`lish oraqali! Kichkintoyingiz va maktabgacha yoshdagi bolangiz ba'zida yolg'iz o'z-o'zidan dam olishni o'rganishi mumkin (albatta, bolangizni xavfli narsalar bilan qoldirmaslikka e`tibor qarating). Siz bolangizga shunday deyishingiz mumkin: “Men hozir charchadim va dam olishim kerak. Siz bu rangli qalamlardan dadangiz yoki mening rasmlarimizni chizishingiz mumkin.\"\u003C/p\u003E",
             "chatbot_subcategory": 110206,
             "related_article": 4506,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59401,
@@ -5682,10 +6153,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:52+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003ESiz yolgʻiz emassiz. Buni aytish mumkin emasdir, lekin hamma ota-onalar ham oʻz farzandiga boʻlgan muhabbatni his etavermaydi, bu har doim ham “tabiiy” ravishda sodir boʻlmaydi. Ota-ona vazifasini bajarish qiyin, shuning uchun farzandingizga koʻp mehr bersangiz-da, oʻzingizga kamdek tuyulishi mumkin. Lekin taslim boʻlmang.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EQuchoqlar va o'pichlar orqali(hatto bu \"soxta ko'rinsa ham), o'yinlar, qo'shiqlar, mutoala qilish, tabiatni o'rganish orqali bolangiz  \"yonida bo'lishni\" davom eting. Asta-sekin sizning munosabatlaringiz o'zgaradi. Esingizda bo'lsin, bolangizga yaxshi g'amxo'rlik qilish o'zingizga g'amxo'rlik qilishdan boshlanadi: sog'lom ovqat iste'mol qiling, faol hayot tarzini olib boring va sizni baxtli yoki xotirjam his qiladigan mashg'ulotlarga vaqt ajratishga harakat qiling. Ozgina cuch to'plab, nafas rostlab olishingiz uchun yaqinlaringizdan bolangizga ozgina qarab turishlarini so'rang.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EQuchoqlar va o'pichlar orqali(hatto bu \"soxta ko'rinsa ham), o'yinlar, qo'shiqlar, mutoala qilish, tabiatni o'rganish orqali bolangiz &nbsp;\"yonida bo'lishni\" davom eting. Asta-sekin sizning munosabatlaringiz o'zgaradi. Esingizda bo'lsin, bolangizga yaxshi g'amxo'rlik qilish o'zingizga g'amxo'rlik qilishdan boshlanadi: sog'lom ovqat iste'mol qiling, faol hayot tarzini olib boring va sizni baxtli yoki xotirjam his qiladigan mashg'ulotlarga vaqt ajratishga harakat qiling. Ozgina cuch to'plab, nafas rostlab olishingiz uchun yaqinlaringizdan bolangizga ozgina qarab turishlarini so'rang.\u003C/p\u003E",
             "chatbot_subcategory": 110206,
             "related_article": 5036,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59406,
@@ -5694,10 +6166,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:52+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EHar bir insonning uygʻongan vaqtidan boshlab “ogʻir” kunlari bor. Agar ogʻir kunlar bir necha kun davom etsa, oʻzingiz nafas rostlab olishga harakat qiling. Kichkintoyning betobligi, chaqalogʻingizning xatti-harakatlari bilan bogʻliq muammolar yoki boshqa vaqtinchalik qiyinchiliklar kayfiyatingizga taʼsir qilishi mumkin. Ogʻir kunda har bir boshlangan ishni tugatishga urinmang va oʻzingizga ortiqcha bosim oʻtkazmang. Biroz qoʻshimcha dam olish, chaqalogʻingizni quchoqlash yoki kichkintoyingiz bilan kitoblar mutoala qilish maqsadga muvofiqdir.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EXatto yaxshi do'stingiz yoki oila a'zolaringiz bilan telefon orqali bog'lanish sizning kayfiyatingizni ko'tarishi va vaziyatni yaxshilash bo'yicha ba'zi yaxshi fikrlarni berishi mumkin. Agar bunday xolat uzoq muddat  sizni bezovta qilsa va sizda ko'p kun va haftalar mobaynida shunday hislar bo'lsa, tibbiy mutaxassisingiz bilan maslaxatlashishingiz kerak, chunki sizda depressiya bo'lishi mumkin. Bu mutlaqo  sizning aybingiz emas; bu kasallik yoki ruhiy salomatlik muammosi. Depressiya qanchalik og'irligi va alomatlariga qarab, dori-darmonlar yoki boshqa yordamlar qiyin davrni qisqartirish va engillashtirishga yordam beradi.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EXatto yaxshi do'stingiz yoki oila a'zolaringiz bilan telefon orqali bog'lanish sizning kayfiyatingizni ko'tarishi va vaziyatni yaxshilash bo'yicha ba'zi yaxshi fikrlarni berishi mumkin. Agar bunday xolat uzoq muddat &nbsp;sizni bezovta qilsa va sizda ko'p kun va haftalar mobaynida shunday hislar bo'lsa, tibbiy mutaxassisingiz bilan maslaxatlashishingiz kerak, chunki sizda depressiya bo'lishi mumkin. Bu mutlaqo &nbsp;sizning aybingiz emas; bu kasallik yoki ruhiy salomatlik muammosi. Depressiya qanchalik og'irligi va alomatlariga qarab, dori-darmonlar yoki boshqa yordamlar qiyin davrni qisqartirish va engillashtirishga yordam beradi.\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 1881,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59411,
@@ -5706,10 +6179,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:52+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EJahon sogʻliqni saqlash tashkiloti taʼkidlaganidek, “Salomatlik faqat kasallikning yoʻqligi emas, balki toʻliq jismoniy, ruhiy va ijtimoiy farovonlik holatidir”. Ruhiy kasallik odamlarning his-tuygʻulari, fikrlari va xatti-harakatlariga taʼsir qiladi. Ruhiy kasallik odamning yoki oilasining hayotiga salbiy taʼsir koʻrsatishi mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003ERuhiy kasalligi bor odamlar bu haqda bilmasligi yoki ehtimol gapirishdan uyalishlari mumkin. Bu ularga yordam so'rash va davolanishni qiyinlashtiradi. Ruhiy salomatlik jismoniy salomatlikka ta'sir qiladi. Ruhiy tushkunlikni his qilgan kishi -kerakli tibbiy yordamdan foydalana olmasligi, Immun tizimi zaif bo'lgani sababli tez-tez  kasallanishi, kerakli dori-darmonlarni qabul qila olmasligi mumkin.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003ERuhiy kasalligi bor odamlar bu haqda bilmasligi yoki ehtimol gapirishdan uyalishlari mumkin. Bu ularga yordam so'rash va davolanishni qiyinlashtiradi. Ruhiy salomatlik jismoniy salomatlikka ta'sir qiladi. Ruhiy tushkunlikni his qilgan kishi -kerakli tibbiy yordamdan foydalana olmasligi, Immun tizimi zaif bo'lgani sababli tez-tez &nbsp;kasallanishi, kerakli dori-darmonlarni qabul qila olmasligi mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 5036,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59416,
@@ -5718,10 +6192,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:51+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EKasallik belgilariga kayfiyatdagi oʻzgarish, real borliqni qabul qilishdagi, fikrlarni tartibga solish va jamlash qobiliyatidagi oʻzgarishlar kiradi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Ushbu o'zgarishlar odamlarning  ishlashlariga xalaqit berishi mumkin. Ruhiy kasallikdan aziyat chekadigan odamlar:\u003Cbr\u003Eishda mehnat qilish qobiliyatining past;\u003Cbr\u003Emuammolarni engish qobiliyati sust;\u003Cbr\u003Edo'stlari , qarindoshlari va tanishlari bilan aloqani yo'qotishlari mumkin.\u003Cbr\u003EDepressiya yoki xavotirlik bor yoki yo'qligi haqida shifokor bilan maslahatlashing.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Ushbu o'zgarishlar odamlarning &nbsp;ishlashlariga xalaqit berishi mumkin. Ruhiy kasallikdan aziyat chekadigan odamlar:\u003Cbr\u003E\nishda mehnat qilish qobiliyatining past;\u003Cbr\u003E\nmuammolarni engish qobiliyati sust;\u003Cbr\u003E\ndo'stlari , qarindoshlari va tanishlari bilan aloqani yo'qotishlari mumkin.\u003Cbr\u003E\nDepressiya yoki xavotirlik bor yoki yo'qligi haqida shifokor bilan maslahatlashing.\"\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 1841,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59421,
@@ -5730,10 +6205,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:51+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EOnalarda depressiya 2 xil boʻladi – prenatal (tugʻuruqdan oldin) va postnatal (tugʻuruqdan keyin). Bolaning tugʻilishi koʻpincha katta quvonch bilan kutilsa-da, baʼzi ayollar, erkaklar va umuman oilalar uchun homiladorlik va tugʻuruqdan keyingi davr ruhiy zarba va muammolar davri boʻlishi mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EHomilador yoki yaqinda tugqqan ayollarda  va bo'lajak  \"yosh\" otalarda ruhiy salomatlik muammolari barcha mamlakatlarda uchraydi. Ushbu ruhiy buzilzish odatda \"depressiya\" deb ataladi.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EHomilador yoki yaqinda tugqqan ayollarda &nbsp;va bo'lajak &nbsp;\"yosh\" otalarda ruhiy salomatlik muammolari barcha mamlakatlarda uchraydi. Ushbu ruhiy buzilzish odatda \"depressiya\" deb ataladi.\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 1841,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59426,
@@ -5741,11 +6217,12 @@ export const FaqsData: any = {
             "question": "Depressiya belgilari qanday?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:51+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E\"Depressiya belgilari quyidagilarni oʻz ichiga olishi mumkin:\u003Cbr\u003E haddan tashqari gʻamginlik;\u003Cbr\u003E xursandchilikni his qila olmaslik;\u003Cbr\u003E diqqatni jamlashga qiynalish;\u003Cbr\u003E ishtaha va vaznning sezilarli darajada ortishi yoki kamayishi;\u003Cbr\u003E charchoq yoki uxlash davomiyligining sezilarli darajada koʻpayishi yoki kamayishi;\u003Cbr\u003E kuchli aybdorlikni his qilish va oʻzini keraksizdek sezish;\u003Cbr\u003E umidsizlik va nochorlikni his qilish.\"\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E\"Depressiya belgilari quyidagilarni oʻz ichiga olishi mumkin:\u003Cbr\u003E\n&nbsp;haddan tashqari gʻamginlik;\u003Cbr\u003E\n&nbsp;xursandchilikni his qila olmaslik;\u003Cbr\u003E\n&nbsp;diqqatni jamlashga qiynalish;\u003Cbr\u003E\n&nbsp;ishtaha va vaznning sezilarli darajada ortishi yoki kamayishi;\u003Cbr\u003E\n&nbsp;charchoq yoki uxlash davomiyligining sezilarli darajada koʻpayishi yoki kamayishi;\u003Cbr\u003E\n&nbsp;kuchli aybdorlikni his qilish va oʻzini keraksizdek sezish;\u003Cbr\u003E\n&nbsp;umidsizlik va nochorlikni his qilish.\"\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EKeyinchalik og'ir holatlarda, yuqoridagi alomatlar o'z joniga qasd qilish fikrlari yoki o'z joniga qasd qilishga urinish bilan birga bo'lishi mumkin. Depressiya bilan odamning kayfiyati bir necha kundan haftalargacha past bo'ladi. Bu g'amgin kayfiyat odamning kundalik ishlarini bajarish qobiliyatiga ta'sir qiladi.\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 1841,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59431,
@@ -5757,7 +6234,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EVa agar turmush o'rtog'ingizning kayfiyati past bo'lsa yoki u odatda yoqtiradigan narsalarga qiziqishni yo'qotgan bo'lsa, buni juda jiddiy qabul qilishingiz kerak. Turmush o'rtog'ingizga va oilangizga depressiya holatida yordam beradigan ko'plab mutahassislar va xizmatlar bor, masalan, shifokoringiz va patronaj hamshirangiz.\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 1801,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59436,
@@ -5766,10 +6244,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:50+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:24:37+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:24\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003E\"Odamlarning oʻz his tuygʻulari, oʻy-fikrlari va xatti-harakatlarini qabul qilishga qiynalishi ruhiy salomatlik bilan bogʻliq muammolar belgisi boʻlishi mumkin. Inson muammo borligini anglashi ham, anglamasligi ham mumkin, lekin ruhiy kasallik alomatlarini birinchi boʻlib, aynan uning atrofidagilar payqaydi.\"\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003ERuhiy kasallik odamlarning hayotiga va yaqinlarining hayotiga salbiy ta'sir ko'rsatadi. Ruhiy kasallik belgilari ichidan deperessiya va notinchlik kabi kayfiyatning, real borliqni qabul qilishdagi, ishlash qobiliyatidagi va kundalik  ishlarni bajarishdagi o'zgarishlarini ko'rsatish mumkin.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003ERuhiy kasallik odamlarning hayotiga va yaqinlarining hayotiga salbiy ta'sir ko'rsatadi. Ruhiy kasallik belgilari ichidan deperessiya va notinchlik kabi kayfiyatning, real borliqni qabul qilishdagi, ishlash qobiliyatidagi va kundalik &nbsp;ishlarni bajarishdagi o'zgarishlarini ko'rsatish mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 4996,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59441,
@@ -5781,7 +6260,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003ERuhiy kasalligi bo'lgan odamlarga ko'pincha \"yorliqlar ilishadi\" va ayblashadi. Natijada odamlar ko'pincha ruhiy salomatlik bilan bog'liq muammolar borligini tan olishni xohlamaydilar, chunki ular yorliq ilishlaridan va ayblashlaridan qo'rqishadi.\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59446,
@@ -5793,7 +6273,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003ENotinchlik yoki xavotirlanish haddan tashqari b'olganda muammo paydo bo'ladi. Bunday holatda xavotirlanish sizning sog'lig'ingizga va kundalik hayotingizga salbiy ta'sir qilishi mumkin. Bu hatto siz \"o'zingiz xohlagan ota-ona bo'lish\"ingizga to'sqinlik qilishi mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 1881,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59451,
@@ -5801,11 +6282,12 @@ export const FaqsData: any = {
             "question": "Xavotirlanishning qanday belgilari bor?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:49+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:25:15+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:25\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E\"Xavotirlanishning baʼzi umumiy belgilari:\u003Cbr\u003E hayajonni tutib turolmaslik;\u003Cbr\u003E bezovtalik hissi;\u003Cbr\u003E dam olish yoki uyqudagi muammolar;\u003Cbr\u003E diqqatni jamlashga qiynalish;\u003Cbr\u003E yurakning tez urishini his qilish.\"\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EVaqti-vaqti bilan bu belgilardan ba'zilarini  paydo bo'lishi oddiy holat. Ammo agar siz ushbu belgilarni haddan tashqari ko'p his qilsangiz va bu oddiy kundalik hayotingizni davom ettirishni qiyinlashtirsa, xavotirlanish holatini yengish yo'llarini izlash vaqti kelganligini bildiradi.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E\"Xavotirlanishning baʼzi umumiy belgilari:\u003Cbr\u003E\n&nbsp;hayajonni tutib turolmaslik;\u003Cbr\u003E\n&nbsp;bezovtalik hissi;\u003Cbr\u003E\n&nbsp;dam olish yoki uyqudagi muammolar;\u003Cbr\u003E\n&nbsp;diqqatni jamlashga qiynalish;\u003Cbr\u003E\n&nbsp;yurakning tez urishini his qilish.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EVaqti-vaqti bilan bu belgilardan ba'zilarini &nbsp;paydo bo'lishi oddiy holat. Ammo agar siz ushbu belgilarni haddan tashqari ko'p his qilsangiz va bu oddiy kundalik hayotingizni davom ettirishni qiyinlashtirsa, xavotirlanish holatini yengish yo'llarini izlash vaqti kelganligini bildiradi.\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 1881,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59456,
@@ -5814,10 +6296,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:49+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:25:15+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:25\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EKoʻpgina bolalar nutq rivojlanishining dastlabki bir necha yillarida gapirishda xatolarga yoʻl qoʻyadi. Taxminan uch yoshga kelib koʻpchilik bolalarning nutqi ularni parvarish qiluvchilarga, aka-opalariga va tengdoshlariga tushunarli boʻlishi mumkin. Agar farzandingizning nutqida nuqson boʻlishi mumkinligidan xavotirda boʻlsangiz, uni tanimaydiganlar uning gapini qanchalik tushuna olishini baholab koʻring. Bola ikki yoshga toʻlganda notanish inson uning gaplarining yarmini yoki undan koʻp qismini tushunishi kerak.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EBola uch yosh  va undan katta bo'lganda, garchi bola hali ham ba'zi tovushlar va so'zlarni kattalar kabi gapira olmasa ham, notanish odam bola gapining ko'p qismini tushunishi kerak. Agar bola o'zining yoshsiga nisbatan  juda yomon gapirsa, uning nutqini tushunushmasa, gapirishga uyalsa yoki eshitishida muammo bo'lsa xavotirlaringizni shifokor bilan muhokama qiling. U bolani chuqurroq tekshirish bo'yicha maslahat berishi yoki bolangizning ko'proq gapirishga yordam beradigan qo'shimcha usullarni taklif qilishi mumkin.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EBola uch yosh &nbsp;va undan katta bo'lganda, garchi bola hali ham ba'zi tovushlar va so'zlarni kattalar kabi gapira olmasa ham, notanish odam bola gapining ko'p qismini tushunishi kerak. Agar bola o'zining yoshsiga nisbatan &nbsp;juda yomon gapirsa, uning nutqini tushunushmasa, gapirishga uyalsa yoki eshitishida muammo bo'lsa xavotirlaringizni shifokor bilan muhokama qiling. U bolani chuqurroq tekshirish bo'yicha maslahat berishi yoki bolangizning ko'proq gapirishga yordam beradigan qo'shimcha usullarni taklif qilishi mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110201,
             "related_article": 691,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59461,
@@ -5826,10 +6309,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:49+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:25:15+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:25\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EToʻgʻrilangan yoki moslashtirilgan yosh –chaqalogʻingizning necha hafta yoki oy oldin tugʻilganini ayirib tashlab hisoblangan xronologik yoshi. Misol uchun, muddatidan uch oy oldin tugʻilgan bir yoshli bolaning toʻgʻrilangan yoshi toʻqqiz oylik boʻladi. Toʻgʻrilangan yoshni bilish farzandingizning boshqa bolalar kabi rivojlanishini tushunishda foydali boʻlishi mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Misol uchun, agar kimdir sizning farzandingiz olti oylik bo’lganda va kimdir u hali ham o’tirmayotganini aniqlasa, siz hohlasangiz kichkintoy muddatidan uch oy oldin tug’ilganligini aytishingiz mumkin. Agar siz uning tuzatilgan yoshiga qarasangiz, u haqiqatan ham uch oylik va u odatda uch oylik bola qiladigan hamma narsani qiladi. \u003Cbr\u003EAniq yosh, ayniqsa, kichkintoyning dastlabki yillarida juda muhim, chunki bu rivojlanishda orqada qolayotganligiga o’xshagan holatlarini tushunishga yordam berishi mumkin.\u003Cbr\u003EAgar siz farzandingizning birinchi tug'ilgan kunini nishonlash uchun bayram uyushtirayotgan bo'lsangiz, unda, albatta, uni aniq yoshidan qat'iy nazar tug'ilgandan keyin bir yil o'tgach, nishonlang!\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Misol uchun, agar kimdir sizning farzandingiz olti oylik bo’lganda va kimdir u hali ham o’tirmayotganini aniqlasa, siz hohlasangiz kichkintoy muddatidan uch oy oldin tug’ilganligini aytishingiz mumkin. Agar siz uning tuzatilgan yoshiga qarasangiz, u haqiqatan ham uch oylik va u odatda uch oylik bola qiladigan hamma narsani qiladi.&nbsp;\u003Cbr\u003E\nAniq yosh, ayniqsa, kichkintoyning dastlabki yillarida juda muhim, chunki bu rivojlanishda orqada qolayotganligiga o’xshagan holatlarini tushunishga yordam berishi mumkin.\u003Cbr\u003E\nAgar siz farzandingizning birinchi tug'ilgan kunini nishonlash uchun bayram uyushtirayotgan bo'lsangiz, unda, albatta, uni aniq yoshidan qat'iy nazar tug'ilgandan keyin bir yil o'tgach, nishonlang!\"\u003C/p\u003E",
             "chatbot_subcategory": 110146,
             "related_article": 271,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59466,
@@ -5838,10 +6322,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:48+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:25:15+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:25\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EMuddatidan oldin tugʻilgan koʻpgina chaqaloqlar muddatida tugʻilgan tengdoshlari kabi rivojlanadi. Ammo chaqaloq qanchalik erta tugʻilsa, uning rivojlanishida muammolar paydo boʻlishi ehtimoli shunchalik yuqori boʻladi. Mehr-muhabbatga toʻla, xotirjam va xavfsiz uy muhiti, shuningdek, farzandingiz doʻst orttira oladigan maktab muhiti uning rivojlanishiga koʻmaklashadi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EBunday muhitlar, shuningdek, ba'zi rivojlanishdagi muammolarini engillashtirishga  va orqada qolganlikni  kech bolalik yoki o'smirlik davrida yetkizib olishiga yordam beradi.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EBunday muhitlar, shuningdek, ba'zi rivojlanishdagi muammolarini engillashtirishga &nbsp;va orqada qolganlikni &nbsp;kech bolalik yoki o'smirlik davrida yetkizib olishiga yordam beradi.\u003C/p\u003E",
             "chatbot_subcategory": 110146,
             "related_article": 281,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59471,
@@ -5850,10 +6335,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:48+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:25:15+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:25\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EXavotirlanish insonga xos oddiy hissiyot boʻlib, yashashga va ishlashga xalaqit bergandagina kasallik hisoblanadi. Kuchli ruhiy zarba holatlari (uyqusiz tunlar, uyda birinchi farzandning tugʻilishi, kolika (ichakdagi ogʻriqlar) va (yoki) doimiy yigʻi, pandemiya, suv toshqini kabi xavfli vaziyatlar yuzaga kelganda, xavotirlanish “kurashish yoki qochish” fiziologik reaksiyasini keltirib chiqarishi mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EAgar biz, qochichni  emas, qolishni tanlasak, bizga kurashish uchun ko'proq bilim olishimiz, do'stimiz yoki yaxshi ko'rgan insonimizdan yordam va qo'llab-quvvatlashini so'rashimiz kerak. Ko'chkisi, yong'in yoki jismoniy xavf kabi tahdidlar vaqtida qochish to'g'ri bo'ladi, qachonki  masofa va tezlik  bizga xavfsizlikni ta'minlagandaBa'zida odamlar hech qanday haqiqiy tahdid bo'lmasa ham, lekin ichki qandaydir  bir narsa  xavotirga soladi. Bu har doim ham insonning ishlash qobiliyatiga halaqit bermaydi. Shunday bo'lsa-da, agar  uzoq vaqt terlash, yurak urishining tezlashishi, nafas qisilishi, ko'ngil aynishi, haddan tashqari bezovtalik hissi, doimiy hayajonlanish kabi belgilar bo'lsa buning asosida diqqat e'tiborni talab etadigan xavotirli holatlar bo'lishi mumkin.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EAgar biz, qochichni &nbsp;emas, qolishni tanlasak, bizga kurashish uchun ko'proq bilim olishimiz, do'stimiz yoki yaxshi ko'rgan insonimizdan yordam va qo'llab-quvvatlashini so'rashimiz kerak. Ko'chkisi, yong'in yoki jismoniy xavf kabi tahdidlar vaqtida qochish to'g'ri bo'ladi, qachonki &nbsp;masofa va tezlik &nbsp;bizga xavfsizlikni ta'minlagandaBa'zida odamlar hech qanday haqiqiy tahdid bo'lmasa ham, lekin ichki qandaydir &nbsp;bir narsa &nbsp;xavotirga soladi. Bu har doim ham insonning ishlash qobiliyatiga halaqit bermaydi. Shunday bo'lsa-da, agar &nbsp;uzoq vaqt terlash, yurak urishining tezlashishi, nafas qisilishi, ko'ngil aynishi, haddan tashqari bezovtalik hissi, doimiy hayajonlanish kabi belgilar bo'lsa buning asosida diqqat e'tiborni talab etadigan xavotirli holatlar bo'lishi mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 1881,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59476,
@@ -5862,10 +6348,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:48+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:25:15+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:25\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003ETurli yoshdagi aksariyat bolalar normal qoʻrquvlarni boshdan kechiradi. Misol uchun, bir yoshli bolalarning koʻpi tanimagan odamlaridan qoʻrqadi. Bu ularning yaxshi rivojlanayotganini koʻrsatadi – tanish va begona odamlarni tanib oladi. Maktabgacha yoshdagi bolalar baʼzida yirtqich hayvonlar / maxluqlardan yoki qoʻrqinchli filmlardan qoʻrqadi. Farzandingiz bilan uning qoʻrquvlari haqida gaplashing, lekin uning ustidan kulmang. Shuningdek, farzandingizning ekran oldida oʻtkazadigan vaqtini cheklashni ham unutmang.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Ha, ba'zida qo'rquvning haqiqiy sabablari bor. Masalan, kuchli qo'rquv yoki boshqa yangi xatti-harakatlar kattalar tomonidan qilingan tajovuskorlik bilan bog'liq bo'lishi mumkin. \u003Cbr\u003EDiqqat e'tiborni qaratadigan belgilarni o'tkazib yubormaslik va muammolarni yechish yo'llarini aniqlash uchun ushbu axborotlar bilan tanishib chiqing.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Ha, ba'zida qo'rquvning haqiqiy sabablari bor. Masalan, kuchli qo'rquv yoki boshqa yangi xatti-harakatlar kattalar tomonidan qilingan tajovuskorlik bilan bog'liq bo'lishi mumkin.&nbsp;\u003Cbr\u003E\nDiqqat e'tiborni qaratadigan belgilarni o'tkazib yubormaslik va muammolarni yechish yo'llarini aniqlash uchun ushbu axborotlar bilan tanishib chiqing.\"\u003C/p\u003E",
             "chatbot_subcategory": 110146,
             "related_article": 346,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59481,
@@ -5874,10 +6361,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:48+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:25:15+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:25\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EHomiladorlik ayollar uchun ham, erkaklar uchun ham kuchli hayotiy tajribadir. Har 10 erkakdan bittasi perinatal depressiyani boshdan kechiradi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E\"Depressiya belgilariga ikki haftadan ortiq davom etadigan jismoniy, hissiy, fikrlash va xatti-harakatlardagi o'zgarishlarni kiradi. Iloji boricha tezroq yuqori malakali yordam olish muhim.\u003Cbr\u003EShifokorga murojaat eting.\"\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E\"Depressiya belgilariga ikki haftadan ortiq davom etadigan jismoniy, hissiy, fikrlash va xatti-harakatlardagi o'zgarishlarni kiradi. Iloji boricha tezroq yuqori malakali yordam olish muhim.\u003Cbr\u003E\nShifokorga murojaat eting.\"\u003C/p\u003E",
             "chatbot_subcategory": 110211,
             "related_article": 1806,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59486,
@@ -5886,10 +6374,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:47+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:25:15+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:25\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EKun tartibi oilaviy hayotning muammosiz oʻtishiga yordam beradi. Kun tartibi bolalarga oʻzlarini xotirjam va xavfsiz his qilishga koʻmaklashishi bilan muhimdir. Kun tartibiga koʻra kundalik ishlarni oldindan aytish mumkin va bu bolalarga oʻz hayotidagi hodisalarni nazorat qilish hissini beradi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EKun tartibi  bolalarga muntazam mashg'ulotlarini tashkillashtirish va kunning tig'iz vaqtlarini rejalashtirishda ko'maklashishi  mumkin, masalan, ertalab maktabgacha ta'lim tashkilotiga tayyorgarlik ko'rish. Bolalarni kun tartibi muxokamasiga yoki ularni yaratishda jalb qilish   ularga tartiblarni osonlik bilan tushunishga va ularga rioya qilishga yordam beradi.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EKun tartibi &nbsp;bolalarga muntazam mashg'ulotlarini tashkillashtirish va kunning tig'iz vaqtlarini rejalashtirishda ko'maklashishi &nbsp;mumkin, masalan, ertalab maktabgacha ta'lim tashkilotiga tayyorgarlik ko'rish. Bolalarni kun tartibi muxokamasiga yoki ularni yaratishda jalb qilish &nbsp; ularga tartiblarni osonlik bilan tushunishga va ularga rioya qilishga yordam beradi.\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 816,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59491,
@@ -5901,7 +6390,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EQo'rqinchli filmlar yoki boshqa kontentdan saqlaning va uyqudan kamida 60 daqiqa oldin ekran vaqtini taqiqlang. Bolalarda hurrak otish, tungi qo'rquvlar va tish g'ijirlatish kabi uyqu muammolari odatda zararsizdir, ammo agar tashvishlansangiz, shifokoringizga murojaat qiling.\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 1121,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59496,
@@ -5910,10 +6400,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:47+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:25:15+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:25\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EBolalarning uyquga boʻlgan ehtiyoji ulgʻaygan sari oʻzgaradi. Tabiiyki, yangi tugʻilgan chaqaloqlar eng koʻp uxlaydi, ular ovqatlanish oraligʻida 2–3 soat tanaffus bilan sutkada 14–17 soatgacha uxlaydi.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EHayotining birinchi yilida  chaqaloqlar odatda 12-15 soat uxlashlari kerak, ikkinchi yilida eng ko'pi 14 soatgacha kamayadi. 3-5 yoshli bolalar uchun 10-13 soat uxlash tavsiya etiladi.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EHayotining birinchi yilida &nbsp;chaqaloqlar odatda 12-15 soat uxlashlari kerak, ikkinchi yilida eng ko'pi 14 soatgacha kamayadi. 3-5 yoshli bolalar uchun 10-13 soat uxlash tavsiya etiladi.\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 11,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59501,
@@ -5922,10 +6413,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:33:46+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:33\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:25:15+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:25\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EFarzandingiz bilan har qanday munosabat – muloqot va uning rivojlanishini kuchaytirish uchun imkoniyatdir. Siz chaqalogʻingiz bilan kundalik ishlarni bajarish davomida, masalan, taglik almashtirish, uni ovqatlantirish yoki koʻtarib yurish orqali vaqt oʻtkazasiz. Bularning barchasi rivojlanishning hamma sohalarini kuchaytirish uchun ajoyib imkoniyat. Shu tariqa siz bolangiz bilan gaplashishingiz, koʻz aloqasini oʻrnatishingiz, uni qoʻllarini ishlatishga yoki oʻgirilishga undashingiz mumkin.\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EFarzandingiz turli xil sezgi bilan bog'liq  hid, teginish va tovush hissiyotlarini o'rganib boradi, bu aloqaiar miya rivojlanishiga va muloqotga yordam beradi . Ularni siz va farzandingiz uchun qiziqarli o'yin tajribasiga aylantiring!\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EFarzandingiz turli xil sezgi bilan bog'liq &nbsp;hid, teginish va tovush hissiyotlarini o'rganib boradi, bu aloqaiar miya rivojlanishiga va muloqotga yordam beradi . Ularni siz va farzandingiz uchun qiziqarli o'yin tajribasiga aylantiring!\u003C/p\u003E",
             "chatbot_subcategory": 110151,
             "related_article": 4846,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59946,
@@ -5933,11 +6425,12 @@ export const FaqsData: any = {
             "question": "Farzandim uchun qanday oʻyinchoqlar muhim?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:26:32+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:26\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:25:15+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:25\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EFarzandingiz uchun eng muhim oʻyinchoq nima deb oʻylaysiz? Bu – siz! Ayniqsa, hayotining birinchi oylarida sizning yuzingizga qarash, ovozingizni eshitish, tanangizning iliqligini his qilish va siz bilan birga atrofdagi dunyoni oʻrganish farzandingiz uchun juda qiziqdir.\u003Cbr\u003E\u003Cbr\u003E \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EFarzandingiz uchun eng muhim oʻyinchoq nima deb oʻylaysiz? Bu – siz! Ayniqsa, hayotining birinchi oylarida sizning yuzingizga qarash, ovozingizni eshitish, tanangizning iliqligini his qilish va siz bilan birga atrofdagi dunyoni oʻrganish farzandingiz uchun juda qiziqdir.\u003Cbr\u003E\n\u003Cbr\u003E\n&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EFarzandingiz katta boʻlgach, doʻkondan sotib olgan oʻyinchoqlaringiz boʻlmasa, xavfsiz uy-roʻzgʻor buyumlari bilan oʻynang. Faqat ularni yutib yubormasligiga yoki tiqilib qolmasligiga ishonch hosil qiling. 1 yoshgacha boʻlgan bolalarga ogʻziga solsa, ushlasa va tashlab yuborsa boʻladigan (oʻyinchoqlarni yuvish mumkinligiga ishonch hosil qiling), shuningdek, oldiga solib itarsa yoki orqasidan tortib yursa boʻladigan yorqin rangli va xilma-xil materialdan tayyorlangan oʻyinchoqlar yoqadi.\u003C/p\u003E",
             "chatbot_subcategory": 110106,
             "related_article": 1991,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59951,
@@ -5945,11 +6438,12 @@ export const FaqsData: any = {
             "question": "Erta va maktabgacha yoshdagi bolalarga qanday oʻyinchoqlar mos keladi?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:26:32+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:26\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:25:15+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:25\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EBu yoshda bolalar bemalol yuradilar va ularning qoʻl harakatlari yetarlicha rivojlangan boʻladi. Ularga faollikka boʻlgan ehtiyojlarini qondira oladigan oʻyinlar (masalan, pedalli moslamalar, toʻplar, halqalar), mayda harakatlarni rivojlantiruvchi oʻyinchoqlar (masalan, kubiklar, rangli boshqotirmalar), kiyinish va yolgʻondakam oʻyinlar uchun ishlatilishi mumkin boʻlgan oʻyinchoqlar (kiyimlar, qoʻgʻirchoqlar) yoqadi. Ular, ayniqsa, boʻyoqlar, plastilin, rangli qalamlar, boʻr bilan qilinadigan, bir soʻz bilan aytganda, ijodkorlik va hunarmandchilik mashgʻulotlarini va, albatta, rasmli kitoblarni yaxshi koʻradilar.\u003Cbr\u003E\u003Cbr\u003E \u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EBolalar qogʻozga qalam yoki mumli qalam bilan chizganda keyinchalik harflarga aylanadigan chizmalarni yaratadilar. Yuqorida sanalganlar bir nechta misol xolos. Yodda tuting: yaxshi oʻyinchoq degani qimmat oʻyinchoq degani emas.\u003Cbr\u003EAgar farzandlaringiz oʻz oʻyinchoqlaridan zeriksa, siz oʻyinchoqlarni boshqa bolalar bilan bir muddat almashtirishingiz mumkin (ularning ota-onalari ruxsati bilan, albatta).\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EBu yoshda bolalar bemalol yuradilar va ularning qoʻl harakatlari yetarlicha rivojlangan boʻladi. Ularga faollikka boʻlgan ehtiyojlarini qondira oladigan oʻyinlar (masalan, pedalli moslamalar, toʻplar, halqalar), mayda harakatlarni rivojlantiruvchi oʻyinchoqlar (masalan, kubiklar, rangli boshqotirmalar), kiyinish va yolgʻondakam oʻyinlar uchun ishlatilishi mumkin boʻlgan oʻyinchoqlar (kiyimlar, qoʻgʻirchoqlar) yoqadi. Ular, ayniqsa, boʻyoqlar, plastilin, rangli qalamlar, boʻr bilan qilinadigan, bir soʻz bilan aytganda, ijodkorlik va hunarmandchilik mashgʻulotlarini va, albatta, rasmli kitoblarni yaxshi koʻradilar.\u003Cbr\u003E\n\u003Cbr\u003E\n&nbsp;\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EBolalar qogʻozga qalam yoki mumli qalam bilan chizganda keyinchalik harflarga aylanadigan chizmalarni yaratadilar. Yuqorida sanalganlar bir nechta misol xolos. Yodda tuting: yaxshi oʻyinchoq degani qimmat oʻyinchoq degani emas.\u003Cbr\u003E\nAgar farzandlaringiz oʻz oʻyinchoqlaridan zeriksa, siz oʻyinchoqlarni boshqa bolalar bilan bir muddat almashtirishingiz mumkin (ularning ota-onalari ruxsati bilan, albatta).\u003C/p\u003E",
             "chatbot_subcategory": 110106,
             "related_article": 4491,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59956,
@@ -5957,11 +6451,12 @@ export const FaqsData: any = {
             "question": "Qanday kundalik mashgʻulotlar farzandimning oʻqib-oʻrganishiga yordam beradi?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:26:32+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:26\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:25:15+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:25\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EHar kuni u bilan suhbatlashing, qoʻshiq ayting, oʻynang va birgalikda oʻqing. Bolalar hatto eng oddiy ishlarni bajarganlarida ham koʻp narsalarni oʻrganadilar. Masalan, bola siz bilan oziq-ovqat sotib olayotganda juda koʻp yangi soʻzlarni – meva va sabzavotlar, siz odatda sotib oladigan turli xil mahsulotlarning nomlarini eslab qoladi.\u003Cbr\u003EBu jarayonda siz meva va sabzavotlarning rangi va shakli, baliq va goʻsht qanday koʻrinishda boʻlishini, makaron va yormalarni qayerdan olishni aytib oʻtishingiz mumkin.\u003Cbr\u003E\u003Cbr\u003E \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EHar kuni u bilan suhbatlashing, qoʻshiq ayting, oʻynang va birgalikda oʻqing. Bolalar hatto eng oddiy ishlarni bajarganlarida ham koʻp narsalarni oʻrganadilar. Masalan, bola siz bilan oziq-ovqat sotib olayotganda juda koʻp yangi soʻzlarni – meva va sabzavotlar, siz odatda sotib oladigan turli xil mahsulotlarning nomlarini eslab qoladi.\u003Cbr\u003E\nBu jarayonda siz meva va sabzavotlarning rangi va shakli, baliq va goʻsht qanday koʻrinishda boʻlishini, makaron va yormalarni qayerdan olishni aytib oʻtishingiz mumkin.\u003Cbr\u003E\n\u003Cbr\u003E\n&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EFarzandingizning yoshi va qiziqishlariga qarab atrofdagi yangi maʼlumotlarni oʻrganishiga yordam beradigan mashgʻulotlarni oʻylab toping (barglarni yigʻing va ularni rangi boʻyicha ajrating, ajoyib shakldagi toshlarni qidiring, oʻrdaklarni sanang), topishmoqlar topish oʻynang (top-chi, men qaysi hayvonni oʻylayapman?) yoki raqamlarni oʻrganing (stolga qoʻyishdan oldin qoshiqlarni sanang) va hokazo!\u003C/p\u003E",
             "chatbot_subcategory": 110106,
             "related_article": 1996,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59961,
@@ -5969,11 +6464,12 @@ export const FaqsData: any = {
             "question": "Koʻchada oʻynash bolamning oʻrganishiga yordam beradimi?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:26:31+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:26\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:25:15+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:25\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EHa! Yosh bolalar sizning yordamingiz bilan ochiq havoda juda koʻp narsalarni oʻrganadilar. Ular oʻsimliklar va qushlarni tanib oladilar, jismoniy koʻnikmalarni (tepaga koʻtarilish, agʻanash, uloqtirish va tutib olishni) shakllantiradilar.\u003Cbr\u003EDoimiy ravishda ochiq havoda oʻynaydigan bolalar qiziquvchan boʻlib, oʻzlari uchun yangi mashgʻulotlarni oʻylab topishlari va uzoq vaqt davomida bir narsaga eʼtiborlarini qaratishlari mumkin.\u003Cbr\u003EKuniga kamida bir soat tashqarida oʻynang. Ochiq havodagi mashgʻulotlar kitob oʻqish yoki oʻyinchoqlar oʻynash kabi oddiy mashgʻulotlar boʻlishi ham mumkin.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EHa! Yosh bolalar sizning yordamingiz bilan ochiq havoda juda koʻp narsalarni oʻrganadilar. Ular oʻsimliklar va qushlarni tanib oladilar, jismoniy koʻnikmalarni (tepaga koʻtarilish, agʻanash, uloqtirish va tutib olishni) shakllantiradilar.\u003Cbr\u003E\nDoimiy ravishda ochiq havoda oʻynaydigan bolalar qiziquvchan boʻlib, oʻzlari uchun yangi mashgʻulotlarni oʻylab topishlari va uzoq vaqt davomida bir narsaga eʼtiborlarini qaratishlari mumkin.\u003Cbr\u003E\nKuniga kamida bir soat tashqarida oʻynang. Ochiq havodagi mashgʻulotlar kitob oʻqish yoki oʻyinchoqlar oʻynash kabi oddiy mashgʻulotlar boʻlishi ham mumkin.\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EKuniga kamida bir soat tashqarida oʻynang. Ochiq havodagi mashgʻulotlar kitob oʻqish yoki oʻyinchoqlar oʻynash kabi oddiy mashgʻulotlar boʻlishi ham mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110106,
             "related_article": 2101,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59966,
@@ -5981,11 +6477,12 @@ export const FaqsData: any = {
             "question": "Alohida ehtiyojli farzandim uyda oʻqish-oʻrganishiga yordam bera olamanmi?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:26:31+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:26\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:25:15+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:25\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EAlbatta! Farzandingiz bolalar bogʻchasiga borsa-da, u bilan uyda muntazam shugʻullanish juda muhim, bu uning rivojlanishiga hissa qoʻshadi.\u003Cbr\u003EPediatringiz yoki tarbiyachingiz bolangizning rivojlanish xususiyatlariga, ehtiyojlariga va qiziqishlarining turiga qarab muvaffaqiyatli taʼlim uchun tayyor takliflarni beradilar.\u003Cbr\u003E\u003Cbr\u003E \u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EMasalan, bolaning zaif qoʻllarini oʻyin oʻynash orqali kuchaytirish mumkin – oddiy kundalik buyumlarni oling, bolaga bering, soʻng bola ularni sizga qaytarsin.\u003Cbr\u003EAgar nutqi sekin rivojlanayotgan boʻlsa, farzandingiz bilan tez-tez gaplashib turing va uni tovushlardan foydalanishga muloyimlik bilan ragʻbatlantiring.\u003Cbr\u003EIstalgan vaqtda mashq qiling, lekin buni darsga aylantirmang, ishlar oraligʻida va kundalik mashgʻulotlaringiz davomida mashq qiling.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EAlbatta! Farzandingiz bolalar bogʻchasiga borsa-da, u bilan uyda muntazam shugʻullanish juda muhim, bu uning rivojlanishiga hissa qoʻshadi.\u003Cbr\u003E\nPediatringiz yoki tarbiyachingiz bolangizning rivojlanish xususiyatlariga, ehtiyojlariga va qiziqishlarining turiga qarab muvaffaqiyatli taʼlim uchun tayyor takliflarni beradilar.\u003Cbr\u003E\n\u003Cbr\u003E\n&nbsp;\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EMasalan, bolaning zaif qoʻllarini oʻyin oʻynash orqali kuchaytirish mumkin – oddiy kundalik buyumlarni oling, bolaga bering, soʻng bola ularni sizga qaytarsin.\u003Cbr\u003E\nAgar nutqi sekin rivojlanayotgan boʻlsa, farzandingiz bilan tez-tez gaplashib turing va uni tovushlardan foydalanishga muloyimlik bilan ragʻbatlantiring.\u003Cbr\u003E\nIstalgan vaqtda mashq qiling, lekin buni darsga aylantirmang, ishlar oraligʻida va kundalik mashgʻulotlaringiz davomida mashq qiling.\u003C/p\u003E",
             "chatbot_subcategory": 110106,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59971,
@@ -5993,11 +6490,12 @@ export const FaqsData: any = {
             "question": "Qanday qilib uyimni erta yoshda oʻrganish uchun qulay joyga aylantirish mumkin?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:26:31+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:26\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:25:15+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:25\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EUyingiz erta yoshda oʻrganish uchun juda qulay joy va uni maktabga aylantirishga hojat yoʻq.\u003Cbr\u003EFarzandingiz rasm chizishi, oʻyinchoqlar yoki uy-roʻzgʻor buyumlari bilan oʻynashi uchun xavfsiz va toza joy ajrating.\u003Cbr\u003EBu shunchaki xonaning burchagi boʻlishi ham mumkin. Asosiysi, bu aynan “uning joyi” boʻlishi kerak.\u003Cbr\u003E\u003Cbr\u003E \u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EIlk bolalik davridagi taʼlimda asosiy vazifani siz yoki unga gʻamxoʻrlik qiladigan boshqa oila aʼzosi bajaradi.\u003Cbr\u003EOʻrganish paytida farzandingizga nisbatan sabrli va mehrli boʻling.\u003Cbr\u003EQattiqqoʻllik, qichqiriq va qoʻpollik bolada yangi narsalarni oʻrganishdagi qoʻrquvni uygʻotishi mumkin.\u003Cbr\u003EXotirjamlikni saqlang, bolangiz endi oʻrganyapti – tartibsizlik, shovqin va xatolar oʻquv jarayonining ajralmas qismidir.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EUyingiz erta yoshda oʻrganish uchun juda qulay joy va uni maktabga aylantirishga hojat yoʻq.\u003Cbr\u003E\nFarzandingiz rasm chizishi, oʻyinchoqlar yoki uy-roʻzgʻor buyumlari bilan oʻynashi uchun xavfsiz va toza joy ajrating.\u003Cbr\u003E\nBu shunchaki xonaning burchagi boʻlishi ham mumkin. Asosiysi, bu aynan “uning joyi” boʻlishi kerak.\u003Cbr\u003E\n\u003Cbr\u003E\n&nbsp;\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EIlk bolalik davridagi taʼlimda asosiy vazifani siz yoki unga gʻamxoʻrlik qiladigan boshqa oila aʼzosi bajaradi.\u003Cbr\u003E\nOʻrganish paytida farzandingizga nisbatan sabrli va mehrli boʻling.\u003Cbr\u003E\nQattiqqoʻllik, qichqiriq va qoʻpollik bolada yangi narsalarni oʻrganishdagi qoʻrquvni uygʻotishi mumkin.\u003Cbr\u003E\nXotirjamlikni saqlang, bolangiz endi oʻrganyapti – tartibsizlik, shovqin va xatolar oʻquv jarayonining ajralmas qismidir.\u003C/p\u003E",
             "chatbot_subcategory": 110106,
             "related_article": 1491,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59981,
@@ -6005,11 +6503,12 @@ export const FaqsData: any = {
             "question": "Nima uchun farzandim bolalar bogʻchasiga borishi kerak?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:26:30+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:26\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:25:15+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:25\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EFarzandingizning bolalar bogʻchasiga (maktabgacha taʼlim tashkilotiga) borishi uning rivojlanishiga yordam beradi va maktabga tayyorlaydi. Bolalar bogʻchasida ular sabr-toqatli boʻlishni va oʻz navbatini kutishni, kun tartibiga rioya qilishni va uni eslab qolishni, fikrlash va suhbatlashish orqali savollarga javob topishni oʻrganadilar.\u003Cbr\u003E\u003Cbr\u003E \u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EBolalar bogʻchasiga borish ijtimoiy-hissiy rivojlanishga yordam beradi – farzandingiz murosaga kelishni, hurmat koʻrsatishni va muammolarni hal qilishni oʻrganadi.\u003Cbr\u003EBu kelajakda uning oʻziga ishonchini oshirishiga yordam beradi, chunki u oʻzi mustaqil nimadir qilishni oʻrganadi.\u003Cbr\u003EBogʻcha oqali bolalar ota-onalarisiz yolgʻiz qolish va tengdoshlarining muhitidan zavqlanishni ham oʻrganadilar.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EFarzandingizning bolalar bogʻchasiga (maktabgacha taʼlim tashkilotiga) borishi uning rivojlanishiga yordam beradi va maktabga tayyorlaydi. Bolalar bogʻchasida ular sabr-toqatli boʻlishni va oʻz navbatini kutishni, kun tartibiga rioya qilishni va uni eslab qolishni, fikrlash va suhbatlashish orqali savollarga javob topishni oʻrganadilar.\u003Cbr\u003E\n\u003Cbr\u003E\n&nbsp;\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EBolalar bogʻchasiga borish ijtimoiy-hissiy rivojlanishga yordam beradi – farzandingiz murosaga kelishni, hurmat koʻrsatishni va muammolarni hal qilishni oʻrganadi.\u003Cbr\u003E\nBu kelajakda uning oʻziga ishonchini oshirishiga yordam beradi, chunki u oʻzi mustaqil nimadir qilishni oʻrganadi.\u003Cbr\u003E\nBogʻcha oqali bolalar ota-onalarisiz yolgʻiz qolish va tengdoshlarining muhitidan zavqlanishni ham oʻrganadilar.\u003C/p\u003E",
             "chatbot_subcategory": 110111,
             "related_article": 6731,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60106,
@@ -6021,7 +6520,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EFarzandingiz harakatlanishi kerak! Farzandlaringizni jismoniy qobiliyatlarini ochiq havoda, siz bilan yoki mustaqil ravishda rivojlantirishga undang. Ularni rasm chizish, kiyimlarni yigʻish, qoshiqlarni joylashtirish, boshqa kundalik va ijodiy mashgʻulotlarga jalb qiling. Bu ularning motorikasini rivojlantirishga yordam beradi (barmoqlar bilan ekranga teginish bilangina qoʻl harakatlari rivojlanib qolmaydi). Farzandingiz his qilishi, tegishi, oʻrganishi, qurishi va rolga kirib oʻynashi mumkin boʻlgan haqiqiy narsalarni bering! Oʻynasin, oʻrgansin!\u003C/p\u003E",
             "chatbot_subcategory": 110116,
             "related_article": 2046,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60111,
@@ -6029,11 +6529,12 @@ export const FaqsData: any = {
             "question": "Uyda oʻyinchoqlar kam boʻlsa, nima qilish kerak?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:26:30+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:26\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:25:15+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:25\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E \u003C/p\u003E\u003Cp\u003EBolalar oʻynashi uchun qimmatbaho oʻyinchoqlar boʻlishi shart emas. Ular oddiy narsa-buyumlar bilan oʻynashni yaxshi koʻradilar va siz bajargan harakatlarni takrorlashni yoqtiradilar. Farzandlaringizga oʻynash uchun oddiy narsalarni bering va ularning tasavvurini kuchaytiring. Oddiy karton qutisi samolyot, mashina, qayiq yoki raketaga aylanishi mumkin.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E&nbsp;\u003C/p\u003E\n\n\u003Cp\u003EBolalar oʻynashi uchun qimmatbaho oʻyinchoqlar boʻlishi shart emas. Ular oddiy narsa-buyumlar bilan oʻynashni yaxshi koʻradilar va siz bajargan harakatlarni takrorlashni yoqtiradilar. Farzandlaringizga oʻynash uchun oddiy narsalarni bering va ularning tasavvurini kuchaytiring. Oddiy karton qutisi samolyot, mashina, qayiq yoki raketaga aylanishi mumkin.\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EOddiy tayoqlarni koʻchada sanash yoki biror moslama qurish uchun ishlatish mumkin. Mehr va eʼtibor berishingiz bolaning rivojlanishi (jumladan, aqliy rivojlanishi) uchun har qanday pul yoki boylikdan koʻra foydalidir.\u003C/p\u003E",
             "chatbot_subcategory": 110116,
             "related_article": 1996,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59986,
@@ -6041,11 +6542,12 @@ export const FaqsData: any = {
             "question": "\"Farzandim bolalar bogʻchasida nimani oʻrganadi?\"",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:26:29+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:26\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:25:15+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:25\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EYaxshi bolalar bogʻchalarida koʻplab yoʻnalishlar boʻyicha rivojlanish va oʻrganish mashgʻulotlari, jumladan, jismoniy rivojlanish uchun ochiq havoda oʻyinlar tashkil qilinadi.\u003Cbr\u003ETarbiyachilar bolangizga ertaklar oʻqib beradi va u bilan gaplashadi. Bu esa nutqni, oʻqish va yozish koʻnikmalarini ragʻbatlantiradi.\u003Cbr\u003EBolalar bogʻchasida bola toʻgʻri ovqatlanishga odatlananadi. Farzandingiz tarbiyachilarning rahbarligi ostida boshqa bolalar bilan oʻzaro hamkorlik qilishni oʻrganadi.\u003Cbr\u003E \u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EFarzandingizning ijodini qoʻshiqlar, chizmalar va qoʻl sanʼatlari orqali rivojlantirish mumkin.\u003Cbr\u003EBolalar bogʻchasi farzandingizga kelajakdagi taʼlim uchun asos yaratadigan bilim va koʻnikmalarni beradi. Bolaning bogʻchaga qatnashi unumli boʻlishi uchun uy taʼlimida faol qatnashishda davom eting – bolalar bogʻchasiga borishga vaqt ajrating, tarbiyachi bilan suhbatlashing va bolang taʼlimida qay tarzda qatnashishingiz yaxshiroq ekani haqida soʻrang.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EYaxshi bolalar bogʻchalarida koʻplab yoʻnalishlar boʻyicha rivojlanish va oʻrganish mashgʻulotlari, jumladan, jismoniy rivojlanish uchun ochiq havoda oʻyinlar tashkil qilinadi.\u003Cbr\u003E\nTarbiyachilar bolangizga ertaklar oʻqib beradi va u bilan gaplashadi. Bu esa nutqni, oʻqish va yozish koʻnikmalarini ragʻbatlantiradi.\u003Cbr\u003E\nBolalar bogʻchasida bola toʻgʻri ovqatlanishga odatlananadi. Farzandingiz tarbiyachilarning rahbarligi ostida boshqa bolalar bilan oʻzaro hamkorlik qilishni oʻrganadi.\u003Cbr\u003E\n&nbsp;\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EFarzandingizning ijodini qoʻshiqlar, chizmalar va qoʻl sanʼatlari orqali rivojlantirish mumkin.\u003Cbr\u003E\nBolalar bogʻchasi farzandingizga kelajakdagi taʼlim uchun asos yaratadigan bilim va koʻnikmalarni beradi. Bolaning bogʻchaga qatnashi unumli boʻlishi uchun uy taʼlimida faol qatnashishda davom eting – bolalar bogʻchasiga borishga vaqt ajrating, tarbiyachi bilan suhbatlashing va bolang taʼlimida qay tarzda qatnashishingiz yaxshiroq ekani haqida soʻrang.\u003C/p\u003E",
             "chatbot_subcategory": 110111,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60096,
@@ -6057,7 +6559,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EKeyinchalik siz ularga oʻz istaklarini soʻz bilan ifodalashni oʻrgatishingiz mumkin. Farzandlaringiz juda kichik ekanini unutmang. Ular oʻynashni va oʻrganishni davom ettirishlari uchun ularga oʻzini qanday tutish kerakligini aytishingiz kerak.\u003C/p\u003E",
             "chatbot_subcategory": 110116,
             "related_article": 2331,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60101,
@@ -6069,7 +6572,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EFarzandlaringiz doʻstlari bilan oʻynaganda boshqalar bilan qanday munosabatda boʻlishni va nizolarni hal qilishni oʻrganadilar. Bular oʻyinlarning baʼzilari xolos. Barcha oʻyinlar farzandlaringiz oʻqib-oʻrganishi va muvaffaqiyatli maktab taʼlimiga tayyorgarlik koʻrishi uchun yordam beradi.\u003C/p\u003E",
             "chatbot_subcategory": 110116,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59991,
@@ -6077,11 +6581,12 @@ export const FaqsData: any = {
             "question": "Bolalar qaysi yoshda maktabgacha taʼlim muassasalariga borishga tayyor boʻladi?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:26:28+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:26\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:25:15+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:25\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EAksariyat bolalar maktabgacha taʼlim muassasalariga borishga 3 yoshda tayyor boʻladi. Farzandning bolalar bogʻchasiga borishga tayyorligini quyidagi belgilar bilan baholash mumkin: bola mustaqil ravishda biror narsa qilishni xohlaydi, kattalar va bolalar bilan muloqot qilishni yaxshi koʻradi.\u003Cbr\u003E \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EAksariyat bolalar maktabgacha taʼlim muassasalariga borishga 3 yoshda tayyor boʻladi. Farzandning bolalar bogʻchasiga borishga tayyorligini quyidagi belgilar bilan baholash mumkin: bola mustaqil ravishda biror narsa qilishni xohlaydi, kattalar va bolalar bilan muloqot qilishni yaxshi koʻradi.\u003Cbr\u003E\n&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EFarzandingiz yaqin qarindoshi boʻlmagan odamlar bilan (masalan, doʻstlaringiz bilan) yigʻlamasdan yoki muammolarsiz qolishi ham muhim ahamiyatga ega.\u003C/p\u003E",
             "chatbot_subcategory": 110111,
             "related_article": 6856,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60086,
@@ -6093,7 +6598,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EBolalar qanday ekanidan qatʼi nazar, borligi uchun (ular qanday boʻlishi kerakligi uchun emas) va ularning uddalay olayotgan yutuqlari uchun qadrlang. Bu ularning ishonchini oshiradi va ular undan ham koʻproq oʻrganishga tayyor boʻladi. Bebbo ilovasining “Oʻyinlar” boʻlimida farzandingizni qiziqtirishi mumkin boʻlgan oddiy mashgʻulotlar boʻyicha koʻplab gʻoyalarni topasiz. U nimaga qiziqayotganini bilib oling va qiziqishlarini qoʻllab-quvvatlang!\u003C/p\u003E",
             "chatbot_subcategory": 110116,
             "related_article": 2226,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60091,
@@ -6105,7 +6611,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EOddiy oʻyinlar oʻrganishga (bilim olishga): jismoniy koʻnikmalardan foydalanishga, gapirishni oʻrganishga va muloqot koʻnikmalarini rivojlantirishga turtki berishi mumkin. Farzandingiz nimaga qiziqayotganini bilib oling va uni oʻyinga aylantirib, bu jarayonni qiziqarli qiling.\u003C/p\u003E",
             "chatbot_subcategory": 110116,
             "related_article": 291,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59996,
@@ -6113,11 +6620,12 @@ export const FaqsData: any = {
             "question": "Bolalar bogʻchasi alohida ehtiyojli bolaga mos keladimi?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:26:27+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:26\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:25:15+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:25\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EAlohida ehtiyojli bolangizga bolalar bogʻchasiga yoki boshqa erta taʼlim muassasasiga borish, albatta, faqat foyda keltiradi.\u003Cbr\u003EAgar bola oʻz tengdoshlari orasida boʻlsa, ayniqsa, guruhlarda alohida ehtiyojga ega boʻlgan va unday ehtiyoji boʻlmagan bolalar boʻlsa, bu uning rivojlanishini yaxshi ragʻbatlantiradi. Aralash guruhda boʻlish barcha bolalar uchun foydalidir.\u003Cbr\u003E\u003Cbr\u003E \u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EFarzandingiz bolalar bogʻchasiga borishga qodir boʻlsa, bolalar bogʻchasi (ayniqsa, farzandingiz tarbiyachisi) va bolangizning rivojlanishini ragʻbatlantirish uchun eng yaxshi yechimlar boʻyicha maslahat beradigan pediatr oʻrtasida aloqa borligiga ishonch hosil qiling.\u003Cbr\u003ESiz, farzandingizning tarbiyachisi va pediatri birgalikda ajoyib jamoa boʻla olasiz!\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EAlohida ehtiyojli bolangizga bolalar bogʻchasiga yoki boshqa erta taʼlim muassasasiga borish, albatta, faqat foyda keltiradi.\u003Cbr\u003E\nAgar bola oʻz tengdoshlari orasida boʻlsa, ayniqsa, guruhlarda alohida ehtiyojga ega boʻlgan va unday ehtiyoji boʻlmagan bolalar boʻlsa, bu uning rivojlanishini yaxshi ragʻbatlantiradi. Aralash guruhda boʻlish barcha bolalar uchun foydalidir.\u003Cbr\u003E\n\u003Cbr\u003E\n&nbsp;\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EFarzandingiz bolalar bogʻchasiga borishga qodir boʻlsa, bolalar bogʻchasi (ayniqsa, farzandingiz tarbiyachisi) va bolangizning rivojlanishini ragʻbatlantirish uchun eng yaxshi yechimlar boʻyicha maslahat beradigan pediatr oʻrtasida aloqa borligiga ishonch hosil qiling.\u003Cbr\u003E\nSiz, farzandingizning tarbiyachisi va pediatri birgalikda ajoyib jamoa boʻla olasiz!\u003C/p\u003E",
             "chatbot_subcategory": 110111,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60076,
@@ -6129,7 +6637,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EAgar siz yoki tarbiyachi “yodlash” yordamida oʻqitish usulidan foydalansangiz, bolalarning oʻrganishlari samarasiz boʻladi va ularning oʻrganishga qiziqishlari soʻnishi mumkin. Farzandingiz qoʻgʻirchoqlar bilan oʻynab, ular bilan gaplashishi yoki ularga yolgʻondakam dori-darmon berishi mumkin, bu esa ularni tilni oʻrganishga, tasavvurini rivojlantirishga va boshqalarga gʻamxoʻrlik qilishga oʻrgatadi!\u003C/p\u003E",
             "chatbot_subcategory": 110116,
             "related_article": 6766,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60081,
@@ -6141,7 +6650,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EOʻyinning atigi 15 daqiqasi bolangiz koʻp narsalarni oʻrganishiga yordam beradi. Bu orqali siz u bilan yaqinroq munosabatda boʻlasiz. Bolalaringiz bilan oʻynaganingizda unga bor eʼtiboringizni qaratsangiz (boshqa fikrlarni bir chetga surib qoʻying, shuningdek, telefoningizni ham), keyin bolalar uzoq vaqt oʻzlari oʻynaydilar.\u003C/p\u003E",
             "chatbot_subcategory": 110116,
             "related_article": 1906,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60001,
@@ -6149,11 +6659,12 @@ export const FaqsData: any = {
             "question": "COVID-19 pandemiyasi tufayli haqiqiy bogʻchalar ishlamasa, uyda bolalar bogʻchasi tashkil qilish kerakmi?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:26:26+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:26\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:25:15+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:25\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EKoʻpgina ota-onalar pandemiya tufayli farzandlarining bogʻchasi yopilgan boʻlsa, nima qilish kerakligi haqida tashvishlanadilar.\u003Cbr\u003ESiz oʻqituvchi emassiz, shuningdek, maxsus maʼlumotga ham ega emassiz.\u003Cbr\u003EFarzandingizning mustaqil oʻynashi, uyda nimanidir oʻrganishi va faol boʻlishi uchun sharoit yaratsangiz, uning rivojlanishi va oʻrganishiga yordam bera olasiz.\u003Cbr\u003E \u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EBolalar bilan suhbatlashing, kitoblar va rasmlarni birgalikda tomosha qiling, ularga bajara oladigan uy ishlarini va boshqa vazifalarni topshiring. Bularning barchasi taʼlimdir, lekin “maktab” maʼnosida emas.\u003Cbr\u003EBebbo ilovasining “Oʻyinlar” boʻlimida uyda oʻynash va oʻrganishni tashkil qilish boʻyicha gʻoyalar va maslahatlarni topishingiz mumkin.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EKoʻpgina ota-onalar pandemiya tufayli farzandlarining bogʻchasi yopilgan boʻlsa, nima qilish kerakligi haqida tashvishlanadilar.\u003Cbr\u003E\nSiz oʻqituvchi emassiz, shuningdek, maxsus maʼlumotga ham ega emassiz.\u003Cbr\u003E\nFarzandingizning mustaqil oʻynashi, uyda nimanidir oʻrganishi va faol boʻlishi uchun sharoit yaratsangiz, uning rivojlanishi va oʻrganishiga yordam bera olasiz.\u003Cbr\u003E\n&nbsp;\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EBolalar bilan suhbatlashing, kitoblar va rasmlarni birgalikda tomosha qiling, ularga bajara oladigan uy ishlarini va boshqa vazifalarni topshiring. Bularning barchasi taʼlimdir, lekin “maktab” maʼnosida emas.\u003Cbr\u003E\nBebbo ilovasining “Oʻyinlar” boʻlimida uyda oʻynash va oʻrganishni tashkil qilish boʻyicha gʻoyalar va maslahatlarni topishingiz mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110111,
             "related_article": 861,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60016,
@@ -6165,7 +6676,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EBolalar yangi tillarni kattalarga qaraganda ancha oson oʻrganadilar! Yaxshi maktabgacha taʼlim muassasalari bolalar kun davomida birgalikda oʻynashlari va oʻrganishlarini ragʻbatlantiradilar. Oʻyin davomida bolangiz yangi tilda oddiy soʻz va iboralarni yodlab oladi. Farzandingizning tarbiyachisi bolangizga oʻzini ishonchli his qilishi va asta-sekin yangi tilni yaxshilashi uchun yordam beradigan boshqa yondashuvlarga ega boʻlishi mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110111,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60021,
@@ -6177,7 +6689,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EDastur salomatlik va oʻzini yaxshi his qilish, nutq, ijtimoiy va hissiy koʻnikmalar, fikrlash qobiliyatlari va boshqalarni rivojlantirish boʻyicha mashgʻulotlarni oʻz ichiga olishi kerak. U ijodkorlikni ragʻbatlantirishi va bolalarning birgalikdagi mashgʻulotlarini oʻz ichiga olishi lozim. Masalan, bolalar qushlarni tomosha qilishlari, ularni chizishlari, ular haqida hikoyalar tuzishlari, oʻzlarini qushlardek koʻrsatishlari va boshqalar bilan shugʻullanishi mumkin. Bunday turfa xil mashgʻulotlar bolalarning har tomonlama faol rivojlanishiga va erta taʼlim olishiga yordam beradi.\u003C/p\u003E",
             "chatbot_subcategory": 110111,
             "related_article": 1491,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60006,
@@ -6185,11 +6698,12 @@ export const FaqsData: any = {
             "question": "Bolalar bogʻchasi yaxshiligini qanday bilsam boʻladi?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:26:25+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:26\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:25:15+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:25\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EQuyidagi bir nechta holatlarga eʼtibor bering:\u003Cbr\u003E1. Tarbiyachilar bolalar bilan suhbatlashadilar hamda doʻstona va ragʻbatlantiruvchi yondashuvdan foydalanadilar.\u003Cbr\u003E2. Bolalar koʻp vaqtlarini faqat stol atrofida oʻqish yoki yozishni oʻrganishga emas, balki oʻynashga va atrofdagi haqiqiy voqealarni oʻrganishga sarflaydilar.\u003Cbr\u003E3. Bolalar kichik guruhlarda vaqt oʻtkazadilar, taʼlim har doim ham katta guruhlarda olib borilmaydi.\u003Cbr\u003E4. Bolalarning qoʻl ostida foydalanish, almashish va oʻynash uchun yetarli darajada oʻyinchoqlar va ijodiy materiallar mavjud.\u003Cbr\u003E \u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E5. Xonalar va tasharidagi ochiq oʻyin maydonchalari toza hamda bolalar uchun xavfsiz koʻrinadi.\u003Cbr\u003E6. Tarbiyachilar bolalarning xavfsizligini taʼminlash uchun ularni kuzatib boradilar. Birgalikda oʻynash va oʻrganishni ragʻbatlantiradilar.\u003Cbr\u003EMukammal bolalar bogʻchasining oʻzi yoʻq, lekin endi siz bolalar bogʻchasi yetarli darajada yaxshiligini tushunishga yordam beradigan kamida bir nechta holatlarni bilasiz.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EQuyidagi bir nechta holatlarga eʼtibor bering:\u003Cbr\u003E\n1. Tarbiyachilar bolalar bilan suhbatlashadilar hamda doʻstona va ragʻbatlantiruvchi yondashuvdan foydalanadilar.\u003Cbr\u003E\n2. Bolalar koʻp vaqtlarini faqat stol atrofida oʻqish yoki yozishni oʻrganishga emas, balki oʻynashga va atrofdagi haqiqiy voqealarni oʻrganishga sarflaydilar.\u003Cbr\u003E\n3. Bolalar kichik guruhlarda vaqt oʻtkazadilar, taʼlim har doim ham katta guruhlarda olib borilmaydi.\u003Cbr\u003E\n4. Bolalarning qoʻl ostida foydalanish, almashish va oʻynash uchun yetarli darajada oʻyinchoqlar va ijodiy materiallar mavjud.\u003Cbr\u003E\n&nbsp;\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E5. Xonalar va tasharidagi ochiq oʻyin maydonchalari toza hamda bolalar uchun xavfsiz koʻrinadi.\u003Cbr\u003E\n6. Tarbiyachilar bolalarning xavfsizligini taʼminlash uchun ularni kuzatib boradilar. Birgalikda oʻynash va oʻrganishni ragʻbatlantiradilar.\u003Cbr\u003E\nMukammal bolalar bogʻchasining oʻzi yoʻq, lekin endi siz bolalar bogʻchasi yetarli darajada yaxshiligini tushunishga yordam beradigan kamida bir nechta holatlarni bilasiz.\u003C/p\u003E",
             "chatbot_subcategory": 110111,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60011,
@@ -6201,7 +6715,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EFarzandingizni bolalar bogʻchasiga olib borish yoki olib ketish uchun borganingizda tarbiyachilar ishlar qanday ketayotgani haqida qisqacha gapirishga vaqt topadilarmi? Oʻzlashtirish haqida bilish mumkin boʻlgan jurnallar bormi? Farzandingizning xatti-harakati yoki oʻrganishi haqida savollaringiz yoki muammolaringiz boʻlsa, nima qilish kerakligini tarbiyachidan soʻrang.\u003C/p\u003E",
             "chatbot_subcategory": 110111,
             "related_article": 1921,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60046,
@@ -6213,7 +6728,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EBolalar ularga muhabbatimizni hatto oʻzimizni yaxshi tomondan koʻrsata olmaganimizda ham his qilishadi. Agar siz ayni damda oʻynay olmasangiz, bolangizni tebratishingiz, unga qoʻshiq aytib berishingiz yoki kichkintoyingiz atrofidagi buyumlar bilan oʻynayotganida uning yonida yotib, biroz dam olishingiz mumkin. Maktabgacha yoshdagi kattaroq bolangizga charchaganingizni, kuningiz ogʻir oʻtganini aytishingiz mumkin. Farzandlaringiz bu holatga sababchi boʻlmaganlarini va yomon odamlar emasliklarini bilishlari kerak.\u003C/p\u003E",
             "chatbot_subcategory": 110121,
             "related_article": 6701,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60051,
@@ -6225,7 +6741,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EEhtimol, farzandingiz sokin temperament (mijozli)lidir yoki jamiyatga kirishib ketishi qiyinroqdir. Bu – normal holat. Lekin siz uni asta-sekinlik bilan boshqalar bilan oʻynashga daʼvat qilishingiz mumkin. Boshida u shunchaki tomosha qilishni xohlar, keyinroq gaplashmasdan boshqa bolaning yonida oʻynashi ham mumkin, sal kattarib, oʻzini qulay his qila boshlagach esa, hamkorlikdagi oʻyinlarda qatnashishi va bundan zavqlanishi mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110126,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60056,
@@ -6237,7 +6754,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EUlar jilmayish yoki luqma tashlash orqali xayrixohlik ifoda etishingiz mumkin (“Oʻh, zoʻr-ku! Katta uy chizayotgan ekansan-da!”). baʼzan farzandingiz bilan birga oʻynash taklifini ayting. Bunday tashabbus unga juda yoqadi: “Topgin-chi, hozir nima qilamiz? Koʻchaga chiqib, koptok oʻynash uchun vaqtimiz bor. Oʻynaysanmi?\u003C/p\u003E",
             "chatbot_subcategory": 110126,
             "related_article": 6771,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60061,
@@ -6249,7 +6767,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EEhtimol, yangi oʻyinchoqni kuzatishi, soʻng unga choʻzilishi uchun bu oʻyinchoqni unga koʻp marta koʻrsatishga toʻgʻri kelar. Lekin rivojlanish ketyapti, siz esa bu oʻsishning ajralmas bir qismisiz! Shifokoringiz farzandingizga yoqadigan va rivojlanishiga turtki boʻladigan oʻyinlarni maslahat berishi kerak. Masalan, bolangizda qoʻlini qimirlatish bilan bogʻliq muammolar boʻlsa, buyumlarni yashirish va topish (misol uchun, yostiq tagiga) bilan bogʻliq mashgʻulotlar farzandingizni qoʻlini ishlatishga va buyumlarni olishga undaydi.\u003C/p\u003E",
             "chatbot_subcategory": 110126,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60066,
@@ -6261,7 +6780,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EBolalaringizni nimalar qiziqtirishni kuzatish muhim. Ular kublardan imorat solishyaptimi? Qoʻgʻirchoqlariga qoʻshiq aytishyaptimi? Ularni kuzating va oʻyinlariga qoʻshiling. Bolangizning rivojlanishiga koʻmaklashish va oʻyinlarga oid koʻplab maʼlumotlarni topish uchun Bebbo ilovasidan foydalaning.\u003C/p\u003E",
             "chatbot_subcategory": 110126,
             "related_article": 1966,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60071,
@@ -6273,7 +6793,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EBolaning yonida oʻtirib yoki yotib uni kuzatishingiz mumkin – ularga sizning yaqinligingiz yoqadi, siz esa dam olasiz. Telefoningizdagi biror sokin musiqani qoʻysangiz ham boʻladi, farzandingiz qoʻshiq aytishi yoki raqsga tushishi, siz esa musiqadan zavqlanib unga joʻr boʻlishingiz mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110126,
             "related_article": 1906,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60116,
@@ -6281,11 +6802,12 @@ export const FaqsData: any = {
             "question": "Bolam bilan birga videooʻyinlar oʻynashim yaxshimi?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:25:02+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:25\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:25:15+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:25\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EVideooʻyinlar birgalikdagi oʻyinlarning bir turi boʻlishi mumkin. Lekin bunday oʻyinlarning koʻpayib ketishi harakatli oʻyinlarga ajratilgan vaqtni qisqartiradi. Shuningdek, koʻpgina videooʻyinlar kichik yoshli bolalarga toʻgʻri kelmaydi. Mutaxassislar ikki yoshgacha boʻlgan kichkintoylarning onlayn faoliyatlariga yoʻl qoʻymaslikni maslahat beradi.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EVideooʻyinlar birgalikdagi oʻyinlarning bir turi boʻlishi mumkin. Lekin bunday oʻyinlarning koʻpayib ketishi harakatli oʻyinlarga ajratilgan vaqtni qisqartiradi. Shuningdek, koʻpgina videooʻyinlar kichik yoshli bolalarga toʻgʻri kelmaydi.&nbsp;Mutaxassislar ikki yoshgacha boʻlgan kichkintoylarning onlayn faoliyatlariga yoʻl qoʻymaslikni maslahat beradi.\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EMaktabgacha yoshdagi yillarda ba'zi onlayn tadbirlar ijodkorlik va muhim ko'nikmalarni oʻrganishadi. Shunga qaramay, kuniga bir soatdan kam vaqt ajrating va iloji boʻlsa, farzandlaringiz bilan oʻynang, shunda hissiy aloqangizni kuchaytirasiz va ularning qiziqishini oshira olasiz.\u003C/p\u003E",
             "chatbot_subcategory": 110126,
             "related_article": 2036,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60121,
@@ -6297,7 +6819,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EOta-ona sifatidagi vazifangiz bolangiz foydalanadigan buyum va hodisalarni har kuni unga moslashtirish orqali kichkintoyingizni ruhlantirishdir. Baʼzan bolangizning yonida oʻtirib, oʻyinda qatnashishingiz, unga qiziqarli usullarini taklif qilishingiz mumkin. Bu orqali “oʻyinli taʼlim”ni ragʻbatlintirgan boʻlasiz.\u003C/p\u003E",
             "chatbot_subcategory": 110126,
             "related_article": 1491,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60126,
@@ -6309,7 +6832,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EBu bola xulqiga nisbatan samarasiz javob usulidir. Bunday usul uning xatti-harakatlari yomonlashuviga olib kelishi ham mumkin. Bundan tashqari, bolaga hech qachon “Sen yomonsan!” yoki “Sen quloqsizsan!” demang. “Sen quloqsiz bolasan!” der ekansiz, bola oʻziga ishonchini yoʻqotishi, oʻzini hech narsaga qodir emasday his qilishi mumkin. Bolalar yomon emas, faqat oʻzlarini yomon tutishadi.\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 846,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60131,
@@ -6321,7 +6845,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EBunday hissiyot va stressni har qanday yoʻl bilan “yechish” kerak, u kelgusida salbiy xulq-atvor koʻrinishida namoyon boʻlishi mumkin (masalan, urishlar). Farzandingiz tinchlangach, yomon xulq toʻgʻrisida gaplashib olish zarur. Farzandingiz har qanday xulq-atvor emas, balki har qanday hissiyot odatiy holligini tushunib olishi kerak. Soʻng siz undan kelajakda kutayotgan xulq-atvorni taʼriflang. Bu juda muhim, aks holda farzandingiz baribir nima qilish kerakligini tushunmaydi va oʻzini yomon tutishda davom etaveradi. Undan keyin biror qiziqarli mashgʻulot bilan shugʻullaning va birgalikda zavqlaning, bolangiz oʻzini yomon tutganida ham, siz uni yaxshi koʻrishingizni bilishi kerak.\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 2331,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60136,
@@ -6333,7 +6858,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EFarzandingizni jarayonga savollar bergan holda jalb qiling, nima qilishni aytib turgandan koʻra bu usul samaraliroqdir. “Bugun menga yordam bera olasanmi?” deb soʻrang. Ayrim holatlarda bolaga tanlash imkoni berilganda “yoʻq” soʻzi bilan bogʻliq bahslarning oldini olsa boʻladi. Masalan: “Bugungi sovuq havoda koʻchaga chiqishimiz uchun palto kiyishimizga toʻgʻri keladi. Sen qizil paltoni kiymoqchimisan yoki mallasinimi?”. Bu yerda asosiy qoida – javob uchun faqat oʻzingiz koʻnadigan variantlarni bering.\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 816,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60141,
@@ -6345,7 +6871,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EDavolovchi shifokoringiz kerakli maslahatlar berishi mumkin. Masalan, rasmlarda ifodalangan kun tartibi bolangizga oldindagi voqealar haqida maʼlumot berishi mumkin. Ehtimol, bunday koʻngilsiz vazifani kichik bosqichlarga boʻlib, bolangizni undan oʻtishga yoʻnaltirishingizga toʻgʻri kelar. Farzandlaringizga ularning qiyinchiliklarini tushunayotganingizni, mehr-muhabbat va qoʻllab-quvvatlovingizni koʻrsating.\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60176,
@@ -6357,7 +6884,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EFarzandingiz tinchlanganch, unga shunday desangiz boʻladi: “Sen menga “Hozir oʻyinni toʻxtatishni istamayman”, deyishing mumkin. Lekin mushtlashish yaramaydi. Uqding-a?”\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 4961,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60146,
@@ -6369,7 +6897,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EKeyin esa farzaningizga undan qanaqa harakatlar kutayotganingizni bildiring. Shu bilan birga, tishlangan bolani ham tinchlantirish muhimdir. Odatda maktabgacha yoshdagi kattaroq bolalar boshqa bolalarni tishlamaydi. Agar farzandingiz juda tez xafa boʻlsa, xulqi va rivojlanishida boshqa muammolari boʻlsa (masalan, ijtimoiy aloqalardan qochish yoki 3–5 yoshida ham nutqidan foydalana olmaslik), bu haqda shifokoringiz bilan gaplashing.\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 366,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60151,
@@ -6381,7 +6910,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EMaktabgacha yoshdagi bolalar (3–5 yosh atrofidagi bolalar) sizning yordamingiz bilan oʻzaro baham koʻrishni oʻrganishlari mumkin: “Mashinachani oʻynayapsan-a? Malika oʻyinni tugatishingni kutib turibdi. Ana, ajoyib, endi Malikaning navbati. Yaxshi almashinuv! Malika, oʻyinni tugatganingda mashinachani Azizbekka ber”.\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60156,
@@ -6393,7 +6923,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EFarzandingiz sababini oʻzi tushunmagan holda xavotir va tashvishga tushishi mumkin. Farzandingizning yoshidan kelib chiqqan holda unga nega uyda qolayotganingiz, niqob taqayotganingiz, doʻstlaringiz bilan koʻrisha olmayotganingiz va shu kabi cheklovlarga amal qilayotganingizni tushuntiring.\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60161,
@@ -6405,7 +6936,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EEʼtibor va maqtovingiz farzandingiz uchun juda muhim, koʻp hollarda ular farzandingizni ruhlantiradi. Bolalar katta boʻlganlari sari oʻzlarining ijobiy xulq-atvorlari oʻzgalarga taʼsir qilayotganini kuzatish orqali ham motivatsiya olishlari mumkin. Masalan: “Qara, oʻyinchoqni oʻynab boʻlib, singlingga berganing uchun u rosa xursand boʻldi!” deyishingiz mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 1476,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60166,
@@ -6417,7 +6949,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EEhtimol, unga oʻzi oʻrgangan ovunish usullarini eslatib qoʻyarsiz. Hech qachon yigʻlayotgan bolani yolgʻiz qoldirmang. Oʻzingizni bosib, farzandingizning yonida boʻlishga harakat qiling. Bu uning hissiyotlarini tushunishingiz va har qanday holatga bardosh bera olishingizni namoyon qiladi. Unga: “Xafa boʻlish, jahl qilish, qoʻrqish – oddiy holat. Men yoningdaman”, deb ayting. Farzandingizning jazavalari yaqinda paydo boʻlgan boʻlib, bunday holat tezlashib ketayotgan va holatni boshqarish qiyinlashayotgan boʻlsa, ayniqsa, bu toʻngʻich farzandingiz boʻlsa, shifokoringizga murojaat qiling.\u003C/p\u003E",
             "chatbot_subcategory": 110131,
             "related_article": 2361,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60181,
@@ -6429,7 +6962,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EKichik yoshdagi farzandingiz har kuni u bilan suhbatlashganingizda, oddiygina oʻyinlar oʻynaganingizda, birgalikda rasmlar chizganingizda, mahalla boʻylab sayrga chiqqaningizda, kuylab, hikoyalar aytib, yoki kitob oʻqib berganingizda sizdan koʻp narsalarni oʻrganadi. Bular va bu kabi boshqa mashgʻulotlar oʻqituvchi boʻlmay turib taʼlim berishingizdir.\u003C/p\u003E",
             "chatbot_subcategory": 110136,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60186,
@@ -6441,7 +6975,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EShunday boʻlsa-da, farzandingizni birdaniga soatlab ekran qarshisiga oʻtqizib qoʻyishdan saqlaning. Ekran qarshisida kuniga uzogʻi bilan bir soat vaqt oʻtkazishiga (tomosha qilishiga, oʻyinlar oʻynashiga va hokazo) harakat qiling. U real buyumlarni oʻynashi, oʻz uyi va jamoviy muhitni oʻrganishi, jismonan faol boʻlishi va imkoni boʻlganda vaqtini boshqa bolalar bilan oʻtkazishi kerak. Agar farzandingiz onlayn mashgʻulotlarda qatnashsa, bunday mashgʻulotlarni oilaviy mashgʻulotlarga aylantirish va birgalikda muloqot qilish uchun u bilan koʻproq birga boʻling.\u003C/p\u003E",
             "chatbot_subcategory": 110136,
             "related_article": 2046,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60191,
@@ -6453,7 +6988,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EFarzandingiz hech qanday materiallarsiz, shunchaki oilangiz bajarayotgan ishlarda qatnashish orqali ham koʻp narsalarni oʻrganishi mumkin. U sizlar bilan biror ovqat tayyorlashi, bogʻdagi ishlarda sizga yordam berishi yoki otasi bilan bozorlik qilishi mumkin. Siz u bilan shu ishlar haqida gaplashish orqali soʻz boyligini oshirib, maktabga tayyorlanishiga yordam berishingiz mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110136,
             "related_article": 2001,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60196,
@@ -6465,7 +7001,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EUning maktabida darslar boshqa tilda oʻtilishiga qaramay, sizning yordamingiz bilan farzandingiz kitob va hikoyalarni bilib oladi, ularni qanday soʻzlab berishni, savollar berish va ularga javob aytishni oʻrganadi. Ona tilidagi bilim poydevori mustahkam boʻlar ekan, farzandingiz maktabga borganidan soʻng yangi tilni oʻrganishda qiyinchilikka duch kelmaydi.\u003C/p\u003E",
             "chatbot_subcategory": 110136,
             "related_article": 31,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60201,
@@ -6477,7 +7014,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EFarzandingiz kubchalarni tartib bilan ustma-ust qoʻyish orqali muvozanat nima ekanini bilib oladi. U kublarning shakli va soniga eʼtibor qaratadi. Ehtimol, u kublarni qator boʻlib ketayotgan odamlar deb tasavvur qilar. Bu – oʻyin orqali oʻrgatishga shunchaki bir misol.\u003C/p\u003E",
             "chatbot_subcategory": 110136,
             "related_article": 1961,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60206,
@@ -6489,7 +7027,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003ETayyorgarlik jismoniy (salomatlik, jismoniy koʻnikmalar), ijtimoiy-hissiy (hamkorlik, tushunish va his-tuygʻularni boshqarish), til bilish (soʻzlashish va boshqalarni tinglash) va boshqa tayyorgarliklarni oʻz ichiga oladi. Kundalik harakatlaringiz va farzandingiz bilan munosabatlaringiz ana shu “tayyorgarlik”ni taʼminlashga yordam beradi.\u003C/p\u003E",
             "chatbot_subcategory": 110136,
             "related_article": 2226,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60211,
@@ -6501,7 +7040,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EShunchaki u nima qilishni yoqtirishini kuzating va vaqtingiz boʻlganda uning qiziqishlarini oʻzaro baham koʻring. Masalan, balki, u avtomobil va yuk mashinalariga qiziqar. Yoʻldan oʻtayongan mashinlarni birga kuzatishingiz mumkin. Turli mashinalar haqida gaplashishingiz, ularni sanashingiz, yuk mashinalari qayerlarga ketayotgani va qanday yuk olib ketayotgani haqida soʻzlab berishingiz mumkin. Farzandingizning qiziqishlari siz uchun ham qiziqarli ekanini koʻrsatish orqali uni taʼlim olishga yanada ragʻbatlantirishga erishasiz. Bu esa unga berishingiz mumkin boʻlgan eng muhim sovgʻadir.\u003C/p\u003E",
             "chatbot_subcategory": 110136,
             "related_article": 1491,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60216,
@@ -6513,7 +7053,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EMasalan, farzandingiz bobo-buvisiga oʻzi chizgan rasmlar yoki sevimli oʻyinchogʻini koʻrsatishi mumkin. Aloqada boʻlishning boshqa yoʻllari ham bor. Masalan, birgalikda oilaviy suratlarni tomosha qilish, birgalikda xat yozish (bu xatga bironta suratni ilova qilish ham mumkin), shunchaki oila haqida suhbatlashish.\u003C/p\u003E",
             "chatbot_subcategory": 110141,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60221,
@@ -6525,7 +7066,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EAgar bunda til muammo boʻladigan boʻlsa, ona tilingizda soʻzlashadigan boshqa oilalarni topishingiz mumkin. Balki, ular qatnashadigan tadbirlarda siz ham farzandingiz bilan birgalikda ishtirok etarsiz. Yoki bozorga borganda baʼzi sotuvchilar bilan tanishishingiz mumkin. Farzandingiz ularning ismlarini bilib olishi, sizga xarid qilishda yordamlashishi va u yerga muntazam borishingiz oqibatida ular bilan doʻstlashib olishi mumkin. Samimiy, salom-alikli qoʻshnilaringiz bormi? Balki, ularning oilasida farzandingizning tengdoshi bordir va bolalar birga oʻynashlari uchun biror yoʻl toparsiz. Taom odamlarni birlashtiradi. Bir necha oilalar ora-orada birga ovqatlanishingiz yoki barchangizga yoqadigan milliy taomlarni bir-biringizga ulashishingiz mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110141,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60226,
@@ -6537,7 +7079,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EMasalan, farzandingizda Daun sindromi bor va u biron narsani oʻrganishda qiyinchiliklarga duch keladi, lekin u boshqalar bilan iliq va doʻstona munosabatda boʻladi. Iloji boʻlsa, oila aʼzolaringizni farzandingiz bilan vaqt oʻtkazishga undang. Bu uni nafaqat nogiron, balki kichkina bir toʻliq inson sifatida bilishlarga yordam beradi. Mehringiz va quvonchingizni boshqalar bilan baham koʻring. Iloji boʻlsa, oila aʼzolaringizga siz va shifokoringiz farzandingiz rivojlanishi uchun oddiy kundalik mashgʻulotlar orqali qanday yordam berayotganini koʻrsating.\u003C/p\u003E",
             "chatbot_subcategory": 110141,
             "related_article": 1456,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60231,
@@ -6545,11 +7088,12 @@ export const FaqsData: any = {
             "question": "Qanday qilib sobiq turmush oʻrtogʻim va farzandim oʻrtasidagi munosabatlarni mustahkamlashim mumkin?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:24:55+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:24\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:26:12+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:26\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003ESobiq turmush oʻrtogʻingiz bilan birga yashamaysiz. Lekin  farzandingiz otasi (onasi) bilan yaxshi munosabatni saqlab qolgani maʼqul. Bolaning rivojlanishi uchun ikkala ota-onaning oʻrni muhim, hatto bolalar ular bilan birga yashamagan taqdirda ham.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003ESobiq turmush oʻrtogʻingiz bilan birga yashamaysiz. Lekin &nbsp;farzandingiz otasi (onasi) bilan yaxshi munosabatni saqlab qolgani maʼqul. Bolaning rivojlanishi uchun ikkala ota-onaning oʻrni muhim, hatto bolalar ular bilan birga yashamagan taqdirda ham.\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EFarzandingizning oldida sobiq turmush oʻrtogʻingiz haqida yomon gapirmang. Bolalar ota yoki onalari haqida biror yomon gap eshitsalar, hatto bu haqiqat boʻlsa ham, ogʻir qabul qiladilar. Unutmang, sobiq turmush oʻrtogʻingiz farzandingiz uchun doim ota yoki ona boʻlib qoladi va shu sababli ham uning hayotida muhim oʻrin egallaydi.\u003C/p\u003E",
             "chatbot_subcategory": 110141,
             "related_article": 4986,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59851,
@@ -6557,11 +7101,12 @@ export const FaqsData: any = {
             "question": "Rivojlanishi uchun bolaga qanday yordam berish kerak?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:24:54+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:24\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:26:12+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:26\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EBola hayotining eng erta yillarida rivojlanishiga yordam berish uchun siz juda koʻp oddiy, lekin muhim narsalarni qilishingiz mumkin:\u003Cbr\u003E· chiqarayotgan tovushiga, yigʻisiga, diqqatingizni tortish uchun qilgan harakatlariga javob bering;\u003Cbr\u003E· bola xafa boʻlganda yoki injiqlik qilganda tinchlantiring, uni himoya qilayotganingizni his qilsin;\u003Cbr\u003E· oʻynashi va oʻrganishi uchun oddiy jismlarni bering, bu uning fikrlash qobiliyatini oshiradi;\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E· bola bilan har kuni gaplashing, birga oʻqing, ashula ayting, bu kelajakda gapirishni, oʻqishni, yozishni oʻrganishiga va bunga tayyorgarlik koʻrishiga yordam beradi;\u003Cbr\u003E· bola bilan oʻynang, bu miya rivojlanishi uchun juda foydali.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EBola hayotining eng erta yillarida rivojlanishiga yordam berish uchun siz juda koʻp oddiy, lekin muhim narsalarni qilishingiz mumkin:\u003Cbr\u003E\n· chiqarayotgan tovushiga, yigʻisiga, diqqatingizni tortish uchun qilgan harakatlariga javob bering;\u003Cbr\u003E\n· bola xafa boʻlganda yoki injiqlik qilganda tinchlantiring, uni himoya qilayotganingizni his qilsin;\u003Cbr\u003E\n· oʻynashi va oʻrganishi uchun oddiy jismlarni bering, bu uning fikrlash qobiliyatini oshiradi;\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E· bola bilan har kuni gaplashing, birga oʻqing, ashula ayting, bu kelajakda gapirishni, oʻqishni, yozishni oʻrganishiga va bunga tayyorgarlik koʻrishiga yordam beradi;\u003Cbr\u003E\n· bola bilan oʻynang, bu miya rivojlanishi uchun juda foydali.\u003C/p\u003E",
             "chatbot_subcategory": 110096,
             "related_article": 2001,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60236,
@@ -6573,7 +7118,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EVaʼdangizni bajarishingiz yoki bajara olmagan taqdiringizda, nima sababdan vaqtida kelolmaganingizni yaxshilab tushuntirishingiz juda muhim. Farzandingiz sizga ishonishi uchun subutli boʻlishingiz juda muhimdir. Farzandingizga birga tanlagan oʻyinchogʻingizni yoki birorta kiyimingizni qoldirishingiz mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110141,
             "related_article": 356,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60241,
@@ -6585,7 +7131,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EFarzandingizga qarovchi odamga farzandingizning kun tartibi yoki amal qilish zarur boʻlgan qoidalar haqida aytishingiz mumkin. Buni hatto yozma ravishda tayyorlasangiz ham boʻladi. Farzandingiz boshqalar qaramogʻida boʻlgan payt u bilan WhatsApp va shunga oʻxshash ilovalar orqali aloqada boʻlishingiz mumkin.\u003C/p\u003E",
             "chatbot_subcategory": 110141,
             "related_article": 1921,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59856,
@@ -6597,7 +7144,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EUning rivojlanishini muayyan bosqichlarga mos keltirishga harakat qilsangiz foydadan koʻra koʻproq zarar keltiradi. Farzandingiz nima qilayotgani va nimaga qiziqayotganiga diqqat-eʼtibor bering va oʻrganish istagini oshirish uchun uni maqtang. Bolaning rivojlanishini kuchaytirish uchun u bilan shugʻullaning, masalan, Bebbo ilovasidagi yoʻnalishlarga mos oʻyinlarni oʻynang, lekin hech qachon bolangizni majburlamang yoki unga bosim oʻtkazmang.\u003C/p\u003E",
             "chatbot_subcategory": 110096,
             "related_article": 6731,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59861,
@@ -6605,11 +7153,12 @@ export const FaqsData: any = {
             "question": "Farzandimning imkoniyati cheklangan, uning rivojalnishini kuchaytirishim mumkinmi?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:24:53+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:24\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:26:12+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:26\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EHa albatta! Har bir bola oʻrganish va rivojlanish qobiliyatiga ega. Farzandingizda rivojlanishning oʻziga hos xususiyatlari borligi sababli u sekin yoki boshqacha rivojlanishi mumkin.\u003Cbr\u003EAlohida ehtiyojga ega bolalarga mehr berish, ulardagi aqliy va jismoniy faollikni kuchaytirish katta yordam beradi. Bunday eʼtibor alohida ehtiyojga ega boʻlmagan bolalarga ham juda foydali. Siz Bebbo ilovasining “Oʻyinlar” boʻlimida foydali maslahatlar va gʻoyalarni topasiz. \u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EAgar aniqroq maslahat kerak boʻlsa,\u003Cbr\u003Emutaxassisga murojaat qiling. U farzandingizning rivojlanishishi boʻyicha batafsil tavsiyalar beradi. Boshidanoq mehr-muhabbat, sabr-toqat koʻrsatsangiz va bolangizni qoʻllab-quvvatlasangiz, tez orada muvaffaqiyat qozonasiz\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EHa albatta! Har bir bola oʻrganish va rivojlanish qobiliyatiga ega. Farzandingizda rivojlanishning oʻziga hos xususiyatlari borligi sababli u sekin yoki boshqacha rivojlanishi mumkin.\u003Cbr\u003E\nAlohida ehtiyojga ega bolalarga mehr berish, ulardagi aqliy va jismoniy faollikni kuchaytirish katta yordam beradi. Bunday eʼtibor alohida ehtiyojga ega boʻlmagan bolalarga ham juda foydali. Siz Bebbo ilovasining “Oʻyinlar” boʻlimida foydali maslahatlar va gʻoyalarni topasiz.&nbsp;\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EAgar aniqroq maslahat kerak boʻlsa,\u003Cbr\u003E\nmutaxassisga murojaat qiling. U farzandingizning rivojlanishishi boʻyicha batafsil tavsiyalar beradi. Boshidanoq mehr-muhabbat, sabr-toqat koʻrsatsangiz va bolangizni qoʻllab-quvvatlasangiz, tez orada muvaffaqiyat qozonasiz\u003C/p\u003E",
             "chatbot_subcategory": 110096,
             "related_article": 331,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59866,
@@ -6617,23 +7166,25 @@ export const FaqsData: any = {
             "question": "Hayotimizdagi stress farzandimning rivojlanishiga zarar qiladimi?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:24:53+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:24\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:26:12+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:26\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EBugun koʻplab oilalarning hayoti stressga har qachongidan ham koʻproq toʻla.\u003Cbr\u003EUzoq muddatli yoki kuchli stress (baʼzan “toksik stress” deb ataladi) miya rivojlanishiga salbiy taʼsir koʻrsatishi mumkin. Mehribon oilada bolalar himoyalangan boʻladi. \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EBugun koʻplab oilalarning hayoti stressga har qachongidan ham koʻproq toʻla.\u003Cbr\u003E\nUzoq muddatli yoki kuchli stress (baʼzan “toksik stress” deb ataladi) miya rivojlanishiga salbiy taʼsir koʻrsatishi mumkin. Mehribon oilada bolalar himoyalangan boʻladi.&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EOʻz mehringiz va qoʻllab-quvvatlashingiz bilan bolangizni qiyinchiliklarni yengishga oʻrgatasiz (stress, noqulay hodisalar va hatto jarohatlardan keyin tiklanishni oʻrgating). Bu koʻnikmalar bolalarda qiyin vaqtlarda taslim boʻlmaslikni shakllantiradi, mehribon kattalar esa ularga imkoni boricha yordam beradilar. Bolalar hatto qiynalishsa ham, kundalik mashgʻulotlarini davom ettirishlari uchun harakat qiling, ularni qoʻllab-quvvatlang, tinchlantiring va mehr-muhabbat bering.\u003C/p\u003E",
             "chatbot_subcategory": 110096,
             "related_article": 1886,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59876,
             "type": "FAQ",
-            "question": "What can I do to help my child to become smarter? ",
+            "question": "Balama aqıllıraq bolıwına járdem beriw ushın ne isley alaman?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:24:53+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:24\u003C/time\u003E\n",
-            "updated_at": "\u003Ctime datetime=\"2026-03-05T13:26:12+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:26\u003C/time\u003E\n",
+            "updated_at": "\u003Ctime datetime=\"2026-08-13T14:52:31+02:00\" class=\"datetime\"\u003EThu, 08/13/2026 - 14:52\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EEng avvalo, “aqlli boʻlish” yagona maqsad emasligini unutmang. Farzandingiz mehribon, boshqalarni hurmat qiladigan va oʻzaro aloqaga kirisha oladigan, qiynalganlarga yordam beradigan inson boʻlishiga yordam bering.\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EBundan tashqari, “aqlli boʻlish” faqat alifboni, hisoblashni bilishi yoki oʻqishni boshqalardan oldinroq oʻrganishi emas. Aqlli boʻlish muhim hayotiy koʻnikmalarni, masalan, muloqot qilish, muammolarni hal qilish va his-tuygʻularni boshqarishni oʻrganishni ham anglatadi.\u003C/p\u003E",
             "chatbot_subcategory": 110096,
             "related_article": 6731,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59871,
@@ -6641,11 +7192,12 @@ export const FaqsData: any = {
             "question": "Bolamda stress boʻlsa, nima qilishim kerak?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:24:52+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:24\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:26:12+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:26\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E \u003C/p\u003E\u003Cp\u003EFarzandingizga nima kerakligini qanchalik tez aniqlasangiz, undagi kuchli ruhiy zoʻriqishning oldini olishingiz mumkin (tinchlantiring, unga eʼtibor qarating, ovqatlantiring, tagligini almashtiring, uxlatishga harakat qiling).\u003Cbr\u003EFarzandlaringiz sizga ehtiyoj sezganida yonida boʻling, chunki kichkina bolalar kuchli ruhiy zoʻriqishni mustaqil ravishda qanday yengishni bilmaydilar. Bolaga yordam bering, har qanday tuygʻuni his qilish meʼyor ekanini tushuntiring, ammo har qanday xulq-atvor meʼyor boʻla olmaydi. \u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EMisol uchun, gʻazablanish odatiy holdir, lekin hech kimni xafa qilmaslik va kaltaklamaslik kerak. Agar salbiy his-tuygʻular bostirilgan boʻlsa (biz bolaga “yigʻlama” desak), ular toʻplanib boradi va keyinchalik qandaydir tarzda chiqish yoʻlini topadi (masalan, bola oʻzini yomon tutadi, hatto urishadi).\u003Cbr\u003ESizning yordamingiz bilan bolalar asta-sekin bunday vaziyatlardan mustaqil va salbiy oqibatlarsiz chiqish yoʻlini topadilar. Masalan, ular oʻzlarini tinchlantirishni oʻrganadilar yoki xafa boʻlsalar, kim bilandir gaplashishni xohlaydilar.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E&nbsp;\u003C/p\u003E\n\n\u003Cp\u003EFarzandingizga nima kerakligini qanchalik tez aniqlasangiz, undagi kuchli ruhiy zoʻriqishning oldini olishingiz mumkin (tinchlantiring, unga eʼtibor qarating, ovqatlantiring, tagligini almashtiring, uxlatishga harakat qiling).\u003Cbr\u003E\nFarzandlaringiz sizga ehtiyoj sezganida yonida boʻling, chunki kichkina bolalar kuchli ruhiy zoʻriqishni mustaqil ravishda qanday yengishni bilmaydilar. Bolaga yordam bering, har qanday tuygʻuni his qilish meʼyor ekanini tushuntiring, ammo har qanday xulq-atvor meʼyor boʻla olmaydi.&nbsp;\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EMisol uchun, gʻazablanish odatiy holdir, lekin hech kimni xafa qilmaslik va kaltaklamaslik kerak. Agar salbiy his-tuygʻular bostirilgan boʻlsa (biz bolaga “yigʻlama” desak), ular toʻplanib boradi va keyinchalik qandaydir tarzda chiqish yoʻlini topadi (masalan, bola oʻzini yomon tutadi, hatto urishadi).\u003Cbr\u003E\nSizning yordamingiz bilan bolalar asta-sekin bunday vaziyatlardan mustaqil va salbiy oqibatlarsiz chiqish yoʻlini topadilar. Masalan, ular oʻzlarini tinchlantirishni oʻrganadilar yoki xafa boʻlsalar, kim bilandir gaplashishni xohlaydilar.\u003C/p\u003E",
             "chatbot_subcategory": 110096,
             "related_article": 331,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59881,
@@ -6653,11 +7205,12 @@ export const FaqsData: any = {
             "question": "Agar mablagʻim boʻlmasa, bolani qanday rivojlantirish mumkin?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:24:52+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:24\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:26:12+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:26\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EFarzandingizning rivojlanishiga yordam berishni boshlash uchun pul sarflashingiz shart emas. Unga katta mablagʻ talab qilmaydigan koʻp foydali amaliyotni koʻrsatishingiz mumkin. \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EFarzandingizning rivojlanishiga yordam berishni boshlash uchun pul sarflashingiz shart emas. Unga katta mablagʻ talab qilmaydigan koʻp foydali amaliyotni koʻrsatishingiz mumkin.&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EMasalan, ovqat pishirayotganingizda, uy yumushlarini bajarayotganingizda yoki uy tozalayotganingizda bolangiz bilan gaplashish uchun sizga pul kerak emas. Siz bolangizga har daqiqada nimadir oʻrgata olasiz!\u003C/p\u003E",
             "chatbot_subcategory": 110096,
             "related_article": 4846,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59886,
@@ -6669,7 +7222,8 @@ export const FaqsData: any = {
             "answer_part_2": "",
             "chatbot_subcategory": 110096,
             "related_article": 716,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59891,
@@ -6677,11 +7231,12 @@ export const FaqsData: any = {
             "question": "Zoʻravonlikka uchragan bola uning asoratidan qutulib keta oladimi?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:24:51+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:24\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:26:12+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:26\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003E \u003C/p\u003E\u003Cp\u003EZoʻravonlik bilan bogʻliq jarohatlar, ayniqsa, bolalarning rivojlanishiga, shu jumladan, miyasining rivojlanishiga taʼsir qiladi. Biroq mehribon kattalar yosh bolalarda qiyinchiliklarni yengish qobiliyatini rivojlantirishga yordam berishlari mimkun. Sizning yordamingiz tufayli bolalar vaqt oʻtishi bilan erta yoshda boshdan kechirgan hodisalarning asoratidan qutulib, tiklanib oladilar.\u003Cbr\u003E \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003E&nbsp;\u003C/p\u003E\n\n\u003Cp\u003EZoʻravonlik bilan bogʻliq jarohatlar, ayniqsa, bolalarning rivojlanishiga, shu jumladan, miyasining rivojlanishiga taʼsir qiladi. Biroq mehribon kattalar yosh bolalarda qiyinchiliklarni yengish qobiliyatini rivojlantirishga yordam berishlari mimkun. Sizning yordamingiz tufayli bolalar vaqt oʻtishi bilan erta yoshda boshdan kechirgan hodisalarning asoratidan qutulib, tiklanib oladilar.\u003Cbr\u003E\n&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EUlar oʻzlarini xavfsiz sezishlari va sizga yana ishonch hosil qilishlari uchun yordamingiz muhim. Oldin qoʻpol muomala salbiy taʼsir koʻrsatgan jabhalarda bolalar qayta shakllangan ishonch hissi kuchi bilan oʻqib-oʻrganadilar va rivojlanadilar.\u003C/p\u003E",
             "chatbot_subcategory": 110096,
             "related_article": 4981,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59896,
@@ -6689,11 +7244,12 @@ export const FaqsData: any = {
             "question": "Farzandim bilan gaplashishni qachon boshlashim kerak?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:24:51+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:24\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:26:12+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:26\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EFarzandingiz tugʻilishi bilanoq boshlang! Aslida chaqalogʻingiz sizni hatto tugʻilishdan oldin, homiladorlik vaqtida ham eshitishi, keyinchalik esa ovozingizni tanishi mumkin. Ovozingiz chaqalogʻingizni tinchlantiradi va yangi tugʻilgan chaqaloq aynan ovozingizga talpinadi. \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EFarzandingiz tugʻilishi bilanoq boshlang! Aslida chaqalogʻingiz sizni hatto tugʻilishdan oldin, homiladorlik vaqtida ham eshitishi, keyinchalik esa ovozingizni tanishi mumkin. Ovozingiz chaqalogʻingizni tinchlantiradi va yangi tugʻilgan chaqaloq aynan ovozingizga talpinadi.&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EYangi tugʻilgan chaqalogʻingizga qoʻshiq ayting! Ovozingiz jarangdor boʻlishi u uchun muhim emas. Farzandingiz bu qoʻshiqlarni yaxshi koʻrib qoladi va katta boʻlganda ularni eslaydi.\u003C/p\u003E",
             "chatbot_subcategory": 110101,
             "related_article": 2071,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59901,
@@ -6701,11 +7257,12 @@ export const FaqsData: any = {
             "question": "Agar bolalar biror narsani tushunish uchun juda yosh boʻlsa, ular bilan nima haqida gaplashish kerak?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:24:51+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:24\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:26:12+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:26\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EBaʼzi ota-onalarga chaqalogʻi bilan gaplashish gʻalati tuyuladi. Ammo bolalar bilan muloqot ularning har tomonlama rivojlanishiga yordam berishini unutmang. Agar hozircha u sizga javob bermasa, xavotirlanmang. Kichkintoyning tagligini almashtirganingizda, ovqatlantirganingizda, yuvintirayotganingizda, qoʻlingizga olganingizda – umuman, har qanday vaziyatda – goʻyo bolangiz sizni tushungandek har bir qilayotgan harakatingizni gapirib bering. \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EBaʼzi ota-onalarga chaqalogʻi bilan gaplashish gʻalati tuyuladi. Ammo bolalar bilan muloqot ularning har tomonlama rivojlanishiga yordam berishini unutmang. Agar hozircha u sizga javob bermasa, xavotirlanmang. Kichkintoyning tagligini almashtirganingizda, ovqatlantirganingizda, yuvintirayotganingizda, qoʻlingizga olganingizda – umuman, har qanday vaziyatda – goʻyo bolangiz sizni tushungandek har bir qilayotgan harakatingizni gapirib bering.&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003ESoʻzlaringiz uning miyasida toʻplanaib boradi. “Endi maykani kiyaylik! Qara, qanday chiroyli koʻk mayka. Yoqyaptimi? Koʻryapsanmi? Yumshoq ekanmi?”. Bunday oddiy suhbatlar chaqaloq yangi narsalarni oʻrganishiga yordam beradi.\u003C/p\u003E",
             "chatbot_subcategory": 110101,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59906,
@@ -6713,11 +7270,12 @@ export const FaqsData: any = {
             "question": "Farzandim bilan qanday gaplashishim kerak?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:24:51+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:24\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:26:12+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:26\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EBaʼzilarning fikricha, bolalarni toʻgʻri gapirishga oʻrgatish kerak. Aslida esa koʻpchilik kattalar kichkintoylar bilan gaplashganda odatda sekinroq gapirishadi, xuddi qoʻshiq aytayotgandek gapirishga, gapirish ohangini baland yoki past qilishga, soddaroq soʻzlardan foydalanishga intiladi. \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EBaʼzilarning fikricha, bolalarni toʻgʻri gapirishga oʻrgatish kerak. Aslida esa koʻpchilik kattalar kichkintoylar bilan gaplashganda odatda sekinroq gapirishadi, xuddi qoʻshiq aytayotgandek gapirishga, gapirish ohangini baland yoki past qilishga, soddaroq soʻzlardan foydalanishga intiladi.&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EKichkintoylar bu oddiy muloqot uslubidan zavqlanadi. Bu ularning eʼtiborini nutqning keyingi rivojlanishi uchun muhim boʻlgan soʻzlar va tovushlarga qaratadi!\u003C/p\u003E",
             "chatbot_subcategory": 110101,
             "related_article": 336,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59911,
@@ -6725,11 +7283,12 @@ export const FaqsData: any = {
             "question": "Bola soʻzlarni notoʻgʻri qoʻllasa, nima qilish kerak?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:24:50+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:24\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:26:12+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:26\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EBolalar gapira boshlaganlarida, ular har bir tovushni darhol talaffuz qila olmaydi. Masalan, “jirafa” oʻrniga “iyafa” deyishlari mumkin. Bu oddiy holat, bolaga notoʻgʻri gapirayotganini aytmang, bu uning gapirishni oʻrganishga boʻlgan ishonchini soʻndirishi mumkin. Lekin boladan keyin notoʻgʻri soʻzlarni siz takrorlamang.\u003Cbr\u003E \u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EOta-onaning vazifasi – bolalarga qanday toʻgʻri bajarish kerakligini aytish. Shundagina ular soʻz va grammatikani toʻgʻri eslab qolishlari mumkin boʻladi. Soʻzning toʻgʻri talaffuzini bir necha marta takrorlash ancha foydalidir. Masalan, bunday deng: “Qanday yoqimli jirafa! Jirafani qutiga solib qoʻy, keyinroq yana jirafani qutidan olamiz”.\u003C/p\u003E\u003Cp\u003E \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EBolalar gapira boshlaganlarida, ular har bir tovushni darhol talaffuz qila olmaydi. Masalan, “jirafa” oʻrniga “iyafa” deyishlari mumkin. Bu oddiy holat, bolaga notoʻgʻri gapirayotganini aytmang, bu uning gapirishni oʻrganishga boʻlgan ishonchini soʻndirishi mumkin. Lekin boladan keyin notoʻgʻri soʻzlarni siz takrorlamang.\u003Cbr\u003E\n&nbsp;\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EOta-onaning vazifasi – bolalarga qanday toʻgʻri bajarish kerakligini aytish. Shundagina ular soʻz va grammatikani toʻgʻri eslab qolishlari mumkin boʻladi. Soʻzning toʻgʻri talaffuzini bir necha marta takrorlash ancha foydalidir. Masalan, bunday deng: “Qanday yoqimli jirafa! Jirafani qutiga solib qoʻy, keyinroq yana jirafani qutidan olamiz”.\u003C/p\u003E\n\n\u003Cp\u003E&nbsp;\u003C/p\u003E",
             "chatbot_subcategory": 110101,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59916,
@@ -6737,11 +7296,12 @@ export const FaqsData: any = {
             "question": "Farzandim oʻqishni oʻrganishiga qanday yordam berishim mumkin?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:24:50+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:24\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:26:12+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:26\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EOta-onalar uchun bu, albatta, juda muhim. Biroq bolangizga atay oʻrgatish kerak emas, chunki u keyinchalik maktabda oʻqishni oʻrganadi. Uyda bajariladigan deyarli barcha harakatlar bola keyinchalik oʻqishni yaxshi oʻrganishiga yordam beradi. \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EOta-onalar uchun bu, albatta, juda muhim. Biroq bolangizga atay oʻrgatish kerak emas, chunki u keyinchalik maktabda oʻqishni oʻrganadi. Uyda bajariladigan deyarli barcha harakatlar bola keyinchalik oʻqishni yaxshi oʻrganishiga yordam beradi.&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EAgar siz bolalar bilan oddiy narsalar haqida gaplashsangiz yoki ularga kitob oʻqib bersangiz, ular oʻqish uchun kerak boʻlgan soʻz boyligini shakllantiradilar. Agar bolalar bilan gaplashayotganda jismlarni koʻrsatsangiz, ular soʻz va koʻrgan jismlari oʻrtasidagi bogʻliqlikni tushunadilar. Biroq eng muhimi – bolangizda oʻqishga, soʻzlarga, tovushlarga, kitoblarga va hikoyalarga qiziqish uygʻotishdir.\u003C/p\u003E",
             "chatbot_subcategory": 110101,
             "related_article": 81,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59921,
@@ -6753,7 +7313,8 @@ export const FaqsData: any = {
             "answer_part_2": "",
             "chatbot_subcategory": 110101,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59926,
@@ -6761,11 +7322,12 @@ export const FaqsData: any = {
             "question": "Farzandlarim nogironligi sababli gapira olmasa, meʼyorida rivojlana oladimi?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:24:49+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:24\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:26:12+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:26\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EHa, farzandingiz sizning va tibbiyot sohasidagi mutaxassislarning yordami bilan meʼyorida rivojlana oladi. Baʼzi bolalar gapirishni sekin oʻrganadilar, lekin agar maʼlum uslub asosida va muntazam ravishda mashq qilsangiz, mutaxassislardan yordam soʻrasangiz, ular muvaffaqiyatga erishadilar. Boshqa bolalar, masalan, kar yoki rivojlanishida shunga oʻxshash nuqsoni boʻlgan bolalar hech qachon gapira olmaydilar. Ammo ular turli usullar bilan muloqot qilishlari mumkin. \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EHa, farzandingiz sizning va tibbiyot sohasidagi mutaxassislarning yordami bilan meʼyorida rivojlana oladi. Baʼzi bolalar gapirishni sekin oʻrganadilar, lekin agar maʼlum uslub asosida va muntazam ravishda mashq qilsangiz, mutaxassislardan yordam soʻrasangiz, ular muvaffaqiyatga erishadilar. Boshqa bolalar, masalan, kar yoki rivojlanishida shunga oʻxshash nuqsoni boʻlgan bolalar hech qachon gapira olmaydilar. Ammo ular turli usullar bilan muloqot qilishlari mumkin.&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003EFarzandingiz imo-ishora tilini oʻrganishi mumkin, siz unga odamlar bilan muloqot qilish uchun raqamli qurilmalar yoki jihozlardan qanday foydalanishni oʻrgatishingiz mumkin, bu uning boshqa qobiliyatlarini rivojlantirishga yordam beradi. Tabassum qiling, muloyimlik bilan silang va rasmlardan foydalaning, bu oʻzaro aloqa oʻrnatishning yana bir usuli boʻladi.\u003C/p\u003E",
             "chatbot_subcategory": 110101,
             "related_article": 446,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59931,
@@ -6777,7 +7339,8 @@ export const FaqsData: any = {
             "answer_part_2": "",
             "chatbot_subcategory": 110101,
             "related_article": 6756,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59936,
@@ -6785,11 +7348,12 @@ export const FaqsData: any = {
             "question": "Uyda kitoblar yetarli boʻlmasa, nima qilishim kerak?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:24:49+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:24\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:26:12+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:26\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EAgar kitob sotib olishga imkoniyatingiz boʻlmasa, ularni kutubxonadan olishingiz mumkin. Yoki doʻstlaringiz, qoʻshnilaringiz sizga ulgʻayib qolgan bolalariga kerak boʻlmagan kitoblarini berishlari mumkin. Oʻzingiz oddiy kitoblar yasashga harakat qiling. Oʻzingizning ertagingizni oʻylab toping va unga rasmlar chizing, gazeta yoki jurnallardan rasmlarni kesib oling va ular asosida hikoya yarating. \u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003EFarzandingiz 4 yoshga toʻlganda u siz bilan birga rasm chizishi va shu asosda hikoyalar yaratishi, siz esa hikoyani kitobga yozishingiz mumkin.\u003Cbr\u003EBunday “kitob” bolalarning sevimli kitobiga aylanishi mumkin. Bolalar bir xil kitobni qayta-qayta oʻqishni yoqtiradilar, shuning uchun sizga koʻp kitob kerak boʻlmaydi.\u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EAgar kitob sotib olishga imkoniyatingiz boʻlmasa, ularni kutubxonadan olishingiz mumkin. Yoki doʻstlaringiz, qoʻshnilaringiz sizga ulgʻayib qolgan bolalariga kerak boʻlmagan kitoblarini berishlari mumkin. Oʻzingiz oddiy kitoblar yasashga harakat qiling. Oʻzingizning ertagingizni oʻylab toping va unga rasmlar chizing, gazeta yoki jurnallardan rasmlarni kesib oling va ular asosida hikoya yarating.&nbsp;\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003EFarzandingiz 4 yoshga toʻlganda u siz bilan birga rasm chizishi va shu asosda hikoyalar yaratishi, siz esa hikoyani kitobga yozishingiz mumkin.\u003Cbr\u003E\nBunday “kitob” bolalarning sevimli kitobiga aylanishi mumkin. Bolalar bir xil kitobni qayta-qayta oʻqishni yoqtiradilar, shuning uchun sizga koʻp kitob kerak boʻlmaydi.\u003C/p\u003E",
             "chatbot_subcategory": 110101,
             "related_article": 2011,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59941,
@@ -6797,11 +7361,12 @@ export const FaqsData: any = {
             "question": "Farzandim qachon oʻrganishni boshlaydi?",
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:24:49+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:24\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:26:12+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:26\u003C/time\u003E\n",
-            "answer_part_1": "\u003Cp\u003EBolaning miyasi tez rivojlanishi tugʻilishidan oldin boshlanadi. Homiladorlik davridan to 5 yoshgacha boʻlgan davr bolangiz miyasining eng faol rivojlanishi davri hisoblanadi. Tugʻilgandan boshlab bolangiz har kuni oʻrganadi. \u003C/p\u003E",
+            "answer_part_1": "\u003Cp\u003EBolaning miyasi tez rivojlanishi tugʻilishidan oldin boshlanadi. Homiladorlik davridan to 5 yoshgacha boʻlgan davr bolangiz miyasining eng faol rivojlanishi davri hisoblanadi. Tugʻilgandan boshlab bolangiz har kuni oʻrganadi.&nbsp;\u003C/p\u003E",
             "answer_part_2": "\u003Cp\u003ESizning mehringiz va chaqalogʻingizning “ishoralari”ga javob berish qobiliyatingiz uning miyasini rivojlantirishga yordam beradi. Bolalar oʻyinlar orqali oʻrganadilar, shuning uchun Bebbo ilovasining “Oʻyinlar” boʻlimida kerakli maslahatlar va gʻoyalarni topasiz. Ular oʻynash orqali oʻrgatishning har qanday imkoniyatdan foydalanishga koʻmaklashadi.\u003C/p\u003E",
             "chatbot_subcategory": 110106,
             "related_article": 2001,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 59976,
@@ -6813,7 +7378,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EUlar biror yangi narsadan norozi boʻlganlarida yoki hayajonlanganlarida sizga ehtiyoj sezishadi! Bunday erta “bogʻlanish” bolalaringiz har tomonlama yaxshi rivojlanishiga yordam beradigan ajoyib va ishonchli asosdir. Ammo oʻzingiz uchun ham vaqt ajratishingiz kerak! Siz dam olishingiz, sport bilan shugʻullanishingiz yoki yolgʻiz vaqt oʻtkazishingiz zarur boʻlgan paytda bolangizga qarab turadigan oila aʼzolaringiz yoki doʻstlaringiz bormi?\u003C/p\u003E",
             "chatbot_subcategory": 110121,
             "related_article": 6706,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60026,
@@ -6825,7 +7391,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EDadasini koʻrganda bola qanchalik hayajonlanishini turmush oʻrtogʻingizga koʻrsatishingiz va oddiy narsalardan foydalanib farzandingizni oʻynatishingiz mumkin. Farzandingizning oʻsib-ulgʻayayotgani, taʼlim olayotganini birga kuzating. Baʼzan sizning vazifangiz farzandi bilan oʻzi istaganday oʻynashi uchun turmush oʻrtogʻingizni “erkin qoʻyib yuborish”dangina iborat boʻlishi mumkin. Uning tarbiya uslubi siznikidan farq qilishi mumkin, bu ham oddiy holatdir. Farzandlar tarbiyasida otasining oʻziga xos hissasini qadrlang. Bolalaringiz ikkala tarbiya usulidan ham foyda koʻrishadi.\u003C/p\u003E",
             "chatbot_subcategory": 110121,
             "related_article": 4501,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60031,
@@ -6837,7 +7404,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EAsrab olingan bola bilan har kuni gaplashish, oʻyin oʻynash, uni ovuntirish va unga gʻamxoʻrlik qilish orqali munosabatlaringizni mustahkamlaysiz. Ayrim bolalarda noxush xotiralar va taassurotlar qolgan boʻlishi, oʻz xavfsizligi taʼminlashda kattalarga ishonishi qiyin kechishi mumkin. Kundalik mehr va sabringiz unga juda-juda yordam beradi.\u003C/p\u003E",
             "chatbot_subcategory": 110121,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60036,
@@ -6849,7 +7417,8 @@ export const FaqsData: any = {
             "answer_part_2": "\u003Cp\u003EFarzandlaringiz ulgʻaygani sari ularning ajoyib muloqot usullarini oʻrganib borasiz va ularga qanday faoliyat turlari va oʻyinlar yoqishini bilib borasiz. Bolangiz sizni rad etmaydi, unda mehr va muhabbatingizga oʻziga xos javob munosabati bordir ham. Agar bolamning sezgirligi sust deb hisoblasangiz, shifokoringizga murojaat qiling, u kichkintoyingizning rivojlanishini baholaydi va muammoga yechim topishda amaliy yordam beradi.\u003C/p\u003E",
             "chatbot_subcategory": 110121,
             "related_article": 0,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         },
         {
             "id": 60041,
@@ -6858,10 +7427,11 @@ export const FaqsData: any = {
             "created_at": "\u003Ctime datetime=\"2025-08-06T14:23:45+02:00\" class=\"datetime\"\u003EWed, 08/06/2025 - 14:23\u003C/time\u003E\n",
             "updated_at": "\u003Ctime datetime=\"2026-03-05T13:26:12+01:00\" class=\"datetime\"\u003EThu, 03/05/2026 - 13:26\u003C/time\u003E\n",
             "answer_part_1": "\u003Cp\u003EYangi bola yangi oʻzgarishlarni olib kelishi mumkin! Katta bolangiz onam mendan koʻra chaqaloqni yaxshi koʻradi deb oʻylaydi va bundan xavotirga tushadi. Katta bolalaringizni koʻproq quchoqlang, ularga antiqa mashgʻulotlar bering va bu orqali xavotirlardan xalos boʻlishlariga yordam bering. Qoʻshimcha oʻyin obyektlarining boʻlishiga ahamiyat bering (masalan, yumshoq oʻyinchoqlar ikkalasiga ham yetadigan boʻlsin).\u003C/p\u003E",
-            "answer_part_2": "\u003Cp\u003E Bir-birlariga oʻzlari bilmagan holda ziyon yetkazmasliklari uchun bolalaringizni nazoratsiz qoldirmang. Katta farzandlaringiz ulgʻayganlari sari sizga “yordamchi” boʻlishlari mumkin boʻlgan oddiy usullar, choralarni oʻylab toping. Ular ukachasi yoki singilchasi uchun nimadir qilayotganlaridan oʻzlarini baxtiyor his qilishadi va ularning munosabatlari ham ijobiy tarzda rivojlanadi.\u003C/p\u003E",
+            "answer_part_2": "\u003Cp\u003E&nbsp;Bir-birlariga oʻzlari bilmagan holda ziyon yetkazmasliklari uchun bolalaringizni nazoratsiz qoldirmang. Katta farzandlaringiz ulgʻayganlari sari sizga “yordamchi” boʻlishlari mumkin boʻlgan oddiy usullar, choralarni oʻylab toping. Ular ukachasi yoki singilchasi uchun nimadir qilayotganlaridan oʻzlarini baxtiyor his qilishadi va ularning munosabatlari ham ijobiy tarzda rivojlanadi.\u003C/p\u003E",
             "chatbot_subcategory": 110121,
             "related_article": 381,
-            "mandatory": 1
+            "mandatory": 1,
+            "child_age": []
         }
     ],
     "sk": []

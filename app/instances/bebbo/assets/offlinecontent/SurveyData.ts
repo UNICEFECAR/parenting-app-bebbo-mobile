@@ -51,7 +51,7 @@ export const SurveyData: any = {
         {
             "id": 58081,
             "title": "Помогите сделать Беббо лучше",
-            "body": "\u003Cp\u003EВаше мнение о приложении Беббо очень важно для нас. Этот опрос займет не больше 5 минут, а все ответы будут полностью анонимны. Благодарим за участие!\u003C/p\u003E",
+            "body": "\u003Cp\u003EВаше мнение&nbsp;о приложении Беббо&nbsp;очень важно для нас.&nbsp;Этот опрос займет не больше&nbsp;5 минут, а все ответы будут полностью анонимны. Благодарим&nbsp;за участие!\u003C/p\u003E",
             "type": "feedback",
             "survey_feedback_link": "https://docs.google.com/forms/d/e/1FAIpQLScRGectgVtt-qp9SxyuaEM5bKF3v0PkZzftPjioPahf19LedA/viewform",
             "created_at": "\u003Ctime datetime=\"2021-10-03T11:45:34+02:00\" class=\"datetime\"\u003ESun, 10/03/2021 - 11:45\u003C/time\u003E\n",

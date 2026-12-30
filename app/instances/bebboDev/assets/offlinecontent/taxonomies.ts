@@ -29,100 +29,110 @@ export const taxonomydata: any = {
                     "id": 1,
                     "name": "Nutrition and Breastfeeding",
                     "unique_name": "nutrition_and_breastfeeding",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 2,
                     "name": "Health",
                     "unique_name": "health_and_wellbeing",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 3,
                     "name": "Child Safety",
                     "unique_name": "safety_and_protection",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 4,
                     "name": "Parental Wellbeing",
                     "unique_name": "parenting_corner",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 5,
                     "name": "Child Growth",
                     "unique_name": "child_growth",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 6,
                     "name": "Child Development",
                     "unique_name": "child_development",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 7,
                     "name": "Health Check-ups",
                     "unique_name": "health_check_ups",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 8,
                     "name": "Vaccination",
                     "unique_name": "vaccination",
-                    "field_type_of_article": "Article for health and growth tools"
-                },
-                {
-                    "id": 166186,
-                    "name": "Week by Week",
-                    "unique_name": "week_by_week",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 55,
                     "name": "Play and Learning",
                     "unique_name": "play_and_learning",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 56,
                     "name": "Responsive Parenting",
                     "unique_name": "responsive_parenting",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
+                },
+                {
+                    "id": 166186,
+                    "name": "Week by Week",
+                    "unique_name": "week_by_week",
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166791,
                     "name": "Staying Healthy",
                     "unique_name": "staying_healthy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166796,
                     "name": "Preparing for a baby",
                     "unique_name": "preparing_for_a_baby",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166801,
                     "name": "Support during pregnancy",
                     "unique_name": "support_during_pregnancy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166806,
                     "name": "Labour and Birth",
                     "unique_name": "labour_and_birth",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166811,
                     "name": "Pregnancy Complications",
                     "unique_name": "pregnancy_complications",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 }
             ],
             "chatbot_category": [
+                {
+                    "id": 110071,
+                    "name": "Child development",
+                    "unique_name": "child_development"
+                },
+                {
+                    "id": 110076,
+                    "name": "Better parenting",
+                    "unique_name": "better_parenting"
+                },
                 {
                     "id": 110081,
                     "name": "Raising healthy children",
@@ -137,16 +147,6 @@ export const taxonomydata: any = {
                     "id": 110091,
                     "name": "Keeping Yourself Healthy and Happy",
                     "unique_name": "taking_care_of_yourself"
-                },
-                {
-                    "id": 110071,
-                    "name": "Child development",
-                    "unique_name": "child_development"
-                },
-                {
-                    "id": 110076,
-                    "name": "Better parenting",
-                    "unique_name": "better_parenting"
                 }
             ],
             "chatbot_child_age": [
@@ -500,56 +500,6 @@ export const taxonomydata: any = {
             ],
             "growth_period": [
                 {
-                    "id": 159491,
-                    "name": "from 8 to 11 weeks",
-                    "vaccination_opens": 49
-                },
-                {
-                    "id": 159496,
-                    "name": "from 3 to 5 months",
-                    "vaccination_opens": 70
-                },
-                {
-                    "id": 159501,
-                    "name": "from 5 to 7 months",
-                    "vaccination_opens": 122
-                },
-                {
-                    "id": 159506,
-                    "name": "from 7 to 9 months",
-                    "vaccination_opens": 183
-                },
-                {
-                    "id": 159511,
-                    "name": "from 9 to 11 months",
-                    "vaccination_opens": 274
-                },
-                {
-                    "id": 159516,
-                    "name": "from 11 to 13 months",
-                    "vaccination_opens": 305
-                },
-                {
-                    "id": 159521,
-                    "name": "from 3 to 4 years",
-                    "vaccination_opens": 913
-                },
-                {
-                    "id": 159531,
-                    "name": "from 6 to 8 years",
-                    "vaccination_opens": 1825
-                },
-                {
-                    "id": 159536,
-                    "name": "with full 6 weeks",
-                    "vaccination_opens": 42
-                },
-                {
-                    "id": 159541,
-                    "name": "from 5 to 8 weeks",
-                    "vaccination_opens": 31
-                },
-                {
                     "id": 6466,
                     "name": "at birth",
                     "vaccination_opens": 0
@@ -605,39 +555,14 @@ export const taxonomydata: any = {
                     "vaccination_opens": 244
                 },
                 {
-                    "id": 161656,
-                    "name": "with full 10 weeks",
-                    "vaccination_opens": 70
-                },
-                {
                     "id": 6521,
                     "name": "with full 9 months",
                     "vaccination_opens": 274
                 },
                 {
-                    "id": 161661,
-                    "name": "with full 14 weeks",
-                    "vaccination_opens": 98
-                },
-                {
-                    "id": 135806,
-                    "name": "from 2 to 4 months",
-                    "vaccination_opens": 60
-                },
-                {
                     "id": 6526,
                     "name": "with full 10 months",
                     "vaccination_opens": 305
-                },
-                {
-                    "id": 135041,
-                    "name": "from 1.5 months",
-                    "vaccination_opens": 45
-                },
-                {
-                    "id": 135811,
-                    "name": "from 15 to 18 months",
-                    "vaccination_opens": 427
                 },
                 {
                     "id": 6531,
@@ -665,11 +590,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 486
                 },
                 {
-                    "id": 59016,
-                    "name": "from 5 to 6 years",
-                    "vaccination_opens": 1460
-                },
-                {
                     "id": 6537,
                     "name": "with full 21 months",
                     "vaccination_opens": 639
@@ -680,19 +600,9 @@ export const taxonomydata: any = {
                     "vaccination_opens": 730
                 },
                 {
-                    "id": 32906,
-                    "name": "with full 5,5 years",
-                    "vaccination_opens": 2007
-                },
-                {
                     "id": 6540,
                     "name": "with full 27 Months",
                     "vaccination_opens": 821
-                },
-                {
-                    "id": 135821,
-                    "name": "from 2 to 3 years",
-                    "vaccination_opens": 730
                 },
                 {
                     "id": 6541,
@@ -760,11 +670,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 2190
                 },
                 {
-                    "id": 109721,
-                    "name": "with 15 days",
-                    "vaccination_opens": 15
-                },
-                {
                     "id": 6556,
                     "name": "with full 6,5 years",
                     "vaccination_opens": 2372
@@ -778,6 +683,16 @@ export const taxonomydata: any = {
                     "id": 6560,
                     "name": "with full 18 months",
                     "vaccination_opens": 547
+                },
+                {
+                    "id": 32906,
+                    "name": "with full 5,5 years",
+                    "vaccination_opens": 2007
+                },
+                {
+                    "id": 59016,
+                    "name": "from 5 to 6 years",
+                    "vaccination_opens": 1460
                 },
                 {
                     "id": 59041,
@@ -800,6 +715,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 547
                 },
                 {
+                    "id": 59076,
+                    "name": "from 12 to 18 months",
+                    "vaccination_opens": 365
+                },
+                {
+                    "id": 59326,
+                    "name": "from 19 to 23 Months",
+                    "vaccination_opens": 578
+                },
+                {
+                    "id": 109721,
+                    "name": "with 15 days",
+                    "vaccination_opens": 15
+                },
+                {
                     "id": 110006,
                     "name": "from 7 to 14 days",
                     "vaccination_opens": 7
@@ -810,19 +740,29 @@ export const taxonomydata: any = {
                     "vaccination_opens": 1460
                 },
                 {
-                    "id": 59326,
-                    "name": "from 19 to 23 Months",
-                    "vaccination_opens": 578
-                },
-                {
                     "id": 110016,
                     "name": "with 21 days",
                     "vaccination_opens": 21
                 },
                 {
-                    "id": 59076,
-                    "name": "from 12 to 18 months",
-                    "vaccination_opens": 365
+                    "id": 135041,
+                    "name": "from 1.5 months",
+                    "vaccination_opens": 45
+                },
+                {
+                    "id": 135806,
+                    "name": "from 2 to 4 months",
+                    "vaccination_opens": 60
+                },
+                {
+                    "id": 135811,
+                    "name": "from 15 to 18 months",
+                    "vaccination_opens": 427
+                },
+                {
+                    "id": 135821,
+                    "name": "from 2 to 3 years",
+                    "vaccination_opens": 730
                 },
                 {
                     "id": 159456,
@@ -853,18 +793,78 @@ export const taxonomydata: any = {
                     "id": 159486,
                     "name": "with full 5 weeks",
                     "vaccination_opens": 35
+                },
+                {
+                    "id": 159491,
+                    "name": "from 8 to 11 weeks",
+                    "vaccination_opens": 49
+                },
+                {
+                    "id": 159496,
+                    "name": "from 3 to 5 months",
+                    "vaccination_opens": 70
+                },
+                {
+                    "id": 159501,
+                    "name": "from 5 to 7 months",
+                    "vaccination_opens": 122
+                },
+                {
+                    "id": 159506,
+                    "name": "from 7 to 9 months",
+                    "vaccination_opens": 183
+                },
+                {
+                    "id": 159511,
+                    "name": "from 9 to 11 months",
+                    "vaccination_opens": 274
+                },
+                {
+                    "id": 159516,
+                    "name": "from 11 to 13 months",
+                    "vaccination_opens": 305
+                },
+                {
+                    "id": 159521,
+                    "name": "from 3 to 4 years",
+                    "vaccination_opens": 913
+                },
+                {
+                    "id": 159531,
+                    "name": "from 6 to 8 years",
+                    "vaccination_opens": 1825
+                },
+                {
+                    "id": 159536,
+                    "name": "with full 6 weeks",
+                    "vaccination_opens": 42
+                },
+                {
+                    "id": 159541,
+                    "name": "from 5 to 8 weeks",
+                    "vaccination_opens": 31
+                },
+                {
+                    "id": 161656,
+                    "name": "with full 10 weeks",
+                    "vaccination_opens": 70
+                },
+                {
+                    "id": 161661,
+                    "name": "with full 14 weeks",
+                    "vaccination_opens": 98
                 }
             ],
             "growth_type": [
                 {
-                    "id": 32786,
-                    "name": "Height for age",
-                    "unique_name": "height_for_age"
-                },
-                {
                     "id": 6461,
                     "name": "Weight for height",
                     "unique_name": "height_for_weight"
+                },
+                {
+                    "id": 32786,
+                    "name": "Height for age",
+                    "unique_name": "height_for_age"
                 }
             ],
             "parent_gender": [
@@ -908,10 +908,6 @@ export const taxonomydata: any = {
             ],
             "standard_deviation_category": [
                 {
-                    "id": 32771,
-                    "name": "below -3SD"
-                },
-                {
                     "id": 32736,
                     "name": "between -2SD to +2SD"
                 },
@@ -934,234 +930,238 @@ export const taxonomydata: any = {
                 {
                     "id": 32766,
                     "name": "below -2SD"
+                },
+                {
+                    "id": 32771,
+                    "name": "below -3SD"
                 }
             ],
             "subcategory": [
                 {
-                    "id": 161536,
-                    "name": "First foods",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166916,
-                    "name": "Work-life balance",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166921,
-                    "name": "Partner relationships",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161296,
-                    "name": "Food recipes",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161301,
-                    "name": "Healthy eating",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161306,
-                    "name": "Physical activity",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161311,
-                    "name": "Socio-emotional skills",
-                    "unique_name": ""
-                },
-                {
                     "id": 160801,
                     "name": "Sleep",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161316,
-                    "name": "Language & Reading",
-                    "unique_name": ""
+                    "unique_name": "sleep"
                 },
                 {
                     "id": 160806,
                     "name": "Care & Hygiene",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161321,
-                    "name": "Play tips",
-                    "unique_name": ""
+                    "unique_name": "care_hygiene"
                 },
                 {
                     "id": 160811,
                     "name": "Vaccinations & Check-ups",
-                    "unique_name": ""
+                    "unique_name": "vaccinations_check_ups"
                 },
                 {
                     "id": 160816,
                     "name": "Developmental concerns",
-                    "unique_name": ""
+                    "unique_name": "developmental_concerns"
                 },
                 {
-                    "id": 161586,
-                    "name": "Understanding child behaviour",
-                    "unique_name": ""
+                    "id": 161296,
+                    "name": "Food recipes",
+                    "unique_name": "food_recipes"
                 },
                 {
-                    "id": 161591,
-                    "name": "Parent-child bond",
-                    "unique_name": ""
+                    "id": 161301,
+                    "name": "Healthy eating",
+                    "unique_name": "healthy_eating"
                 },
                 {
-                    "id": 161596,
-                    "name": "Family relationships",
-                    "unique_name": ""
+                    "id": 161306,
+                    "name": "Physical activity",
+                    "unique_name": "physical_activity"
                 },
                 {
-                    "id": 161601,
-                    "name": "Eco-friendly parenting (ARCHIVE)",
-                    "unique_name": ""
+                    "id": 161311,
+                    "name": "Socio-emotional skills",
+                    "unique_name": "socio_emotional_skills"
+                },
+                {
+                    "id": 161316,
+                    "name": "Language & Reading",
+                    "unique_name": "language_reading"
+                },
+                {
+                    "id": 161321,
+                    "name": "Play tips",
+                    "unique_name": "play_tips"
                 },
                 {
                     "id": 161431,
                     "name": "First aid",
-                    "unique_name": ""
+                    "unique_name": "first_aid"
                 },
                 {
                     "id": 161436,
                     "name": "Preventing risks",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166816,
-                    "name": "0-12 weeks",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166821,
-                    "name": "13-28 weeks",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166826,
-                    "name": "29-40 weeks",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166831,
-                    "name": "Healthy habits",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166836,
-                    "name": "Mental health",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166841,
-                    "name": "Tests & Check-ups",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166846,
-                    "name": "Baby products",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166851,
-                    "name": "Work and career",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166856,
-                    "name": "Pregnancy scenarios",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166861,
-                    "name": "Partner support",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166866,
-                    "name": "Partner relations",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166871,
-                    "name": "Planning",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166876,
-                    "name": "Birth types",
-                    "unique_name": ""
+                    "unique_name": "preventing_risks"
                 },
                 {
                     "id": 161501,
                     "name": "Child protection",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166881,
-                    "name": "Recovery",
-                    "unique_name": ""
+                    "unique_name": "child_protection"
                 },
                 {
                     "id": 161506,
                     "name": "Emergencies",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166886,
-                    "name": "First weeks",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166891,
-                    "name": "Premature birth",
-                    "unique_name": ""
+                    "unique_name": "emergencies"
                 },
                 {
                     "id": 161516,
                     "name": "Parenting strategies",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166896,
-                    "name": "Miscarriage & Stillbirth",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166901,
-                    "name": "Health concerns",
-                    "unique_name": ""
+                    "unique_name": "parenting_strategies"
                 },
                 {
                     "id": 161526,
                     "name": "Breastfeeding basics",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166906,
-                    "name": "Mental health",
-                    "unique_name": ""
+                    "unique_name": "breastfeeding_basics"
                 },
                 {
                     "id": 161531,
                     "name": "Breastfeeding challenges",
-                    "unique_name": ""
+                    "unique_name": "breastfeeding_challenges"
+                },
+                {
+                    "id": 161536,
+                    "name": "First foods",
+                    "unique_name": "first_foods"
+                },
+                {
+                    "id": 161586,
+                    "name": "Understanding child behaviour",
+                    "unique_name": "understanding_child_behaviour"
+                },
+                {
+                    "id": 161591,
+                    "name": "Parent-child bond",
+                    "unique_name": "parent_child_bond"
+                },
+                {
+                    "id": 161596,
+                    "name": "Family relationships",
+                    "unique_name": "family_relationships"
+                },
+                {
+                    "id": 161601,
+                    "name": "Eco-friendly parenting (ARCHIVE)",
+                    "unique_name": "eco_friendly_parenting_archive"
+                },
+                {
+                    "id": 166816,
+                    "name": "0-12 weeks",
+                    "unique_name": "0_12_weeks"
+                },
+                {
+                    "id": 166821,
+                    "name": "13-28 weeks",
+                    "unique_name": "13_28_weeks"
+                },
+                {
+                    "id": 166826,
+                    "name": "29-40 weeks",
+                    "unique_name": "29_40_weeks"
+                },
+                {
+                    "id": 166831,
+                    "name": "Healthy habits",
+                    "unique_name": "healthy_habits"
+                },
+                {
+                    "id": 166836,
+                    "name": "Mental health",
+                    "unique_name": "mental_health"
+                },
+                {
+                    "id": 166841,
+                    "name": "Tests & Check-ups",
+                    "unique_name": "tests_check_ups"
+                },
+                {
+                    "id": 166846,
+                    "name": "Baby products",
+                    "unique_name": "baby_products"
+                },
+                {
+                    "id": 166851,
+                    "name": "Work and career",
+                    "unique_name": "work_and_career"
+                },
+                {
+                    "id": 166856,
+                    "name": "Pregnancy scenarios",
+                    "unique_name": "pregnancy_scenarios"
+                },
+                {
+                    "id": 166861,
+                    "name": "Partner support",
+                    "unique_name": "partner_support"
+                },
+                {
+                    "id": 166866,
+                    "name": "Partner relations",
+                    "unique_name": "partner_relations"
+                },
+                {
+                    "id": 166871,
+                    "name": "Planning",
+                    "unique_name": "planning"
+                },
+                {
+                    "id": 166876,
+                    "name": "Birth types",
+                    "unique_name": "birth_types"
+                },
+                {
+                    "id": 166881,
+                    "name": "Recovery",
+                    "unique_name": "recovery"
+                },
+                {
+                    "id": 166886,
+                    "name": "First weeks",
+                    "unique_name": "first_weeks"
+                },
+                {
+                    "id": 166891,
+                    "name": "Premature birth",
+                    "unique_name": "premature_birth"
+                },
+                {
+                    "id": 166896,
+                    "name": "Miscarriage & Stillbirth",
+                    "unique_name": "miscarriage_stillbirth"
+                },
+                {
+                    "id": 166901,
+                    "name": "Health concerns",
+                    "unique_name": "health_concerns"
+                },
+                {
+                    "id": 166906,
+                    "name": "Mental health",
+                    "unique_name": "mental_health"
                 },
                 {
                     "id": 166911,
                     "name": "Physical health",
-                    "unique_name": ""
+                    "unique_name": "physical_health"
+                },
+                {
+                    "id": 166916,
+                    "name": "Work-life balance",
+                    "unique_name": "work_life_balance"
+                },
+                {
+                    "id": 166921,
+                    "name": "Partner relationships",
+                    "unique_name": "partner_relationships"
                 }
             ],
             "type_of_article": [
                 {
                     "id": 166776,
-                    "name": "Article for birth to 6 years"
+                    "name": "Tusitusiga mo le fanau mai se'ia oo i le 6 tausaga"
                 },
                 {
                     "id": 166781,
@@ -1195,22 +1195,22 @@ export const taxonomydata: any = {
             "activity_category": [
                 {
                     "id": 6421,
-                    "name": "Двигательная",
+                    "name": "Двигательные",
                     "unique_name": "motor"
                 },
                 {
                     "id": 6431,
-                    "name": "Социально-эмоциональная",
+                    "name": "Социально-эмоциональные",
                     "unique_name": "socio_ emotional"
                 },
                 {
                     "id": 6436,
-                    "name": "Когнитивная",
+                    "name": "Двигательные",
                     "unique_name": "cognitive"
                 },
                 {
                     "id": 6441,
-                    "name": "Языковая и коммуникативная",
+                    "name": "Языковые и коммуникативные",
                     "unique_name": "language_and_communication"
                 }
             ],
@@ -1219,100 +1219,110 @@ export const taxonomydata: any = {
                     "id": 1,
                     "name": "Питание",
                     "unique_name": "nutrition_and_breastfeeding",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 2,
                     "name": "Здоровье",
                     "unique_name": "health_and_wellbeing",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 3,
                     "name": "Безопасность ребенка",
                     "unique_name": "safety_and_protection",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 4,
                     "name": "Благополучие родителей",
                     "unique_name": "parenting_corner",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 5,
                     "name": "Рост ребенка",
                     "unique_name": "child_growth",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 6,
                     "name": "Развитие ребенка",
                     "unique_name": "child_development",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 7,
                     "name": "Медосмотры",
                     "unique_name": "health_check_ups",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 8,
                     "name": "Вакцинация",
                     "unique_name": "vaccination",
-                    "field_type_of_article": "Article for health and growth tools"
-                },
-                {
-                    "id": 166186,
-                    "name": "Недельный календарь",
-                    "unique_name": "week_by_week",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 55,
                     "name": "Игры и обучение",
                     "unique_name": "play_and_learning",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 56,
                     "name": "Чуткое воспитание",
                     "unique_name": "responsive_parenting",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
+                },
+                {
+                    "id": 166186,
+                    "name": "Недельный календарь",
+                    "unique_name": "week_by_week",
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166791,
                     "name": "Поддержание здоровья",
                     "unique_name": "staying_healthy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166796,
                     "name": "Подготовка к рождению ребенка",
                     "unique_name": "preparing_for_a_baby",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166801,
                     "name": "Поддержка во время беременности",
                     "unique_name": "support_during_pregnancy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166806,
                     "name": "Роды и появление ребенка",
                     "unique_name": "labour_and_birth",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166811,
                     "name": "Осложнения беременности",
                     "unique_name": "pregnancy_complications",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 }
             ],
             "chatbot_category": [
+                {
+                    "id": 110071,
+                    "name": "Развитие ребенка",
+                    "unique_name": "child_development"
+                },
+                {
+                    "id": 110076,
+                    "name": "Что значит быть хорошим родителем",
+                    "unique_name": "better_parenting"
+                },
                 {
                     "id": 110081,
                     "name": "Здоровье ребенка",
@@ -1327,16 +1337,6 @@ export const taxonomydata: any = {
                     "id": 110091,
                     "name": "Забота о себе",
                     "unique_name": "taking_care_of_yourself"
-                },
-                {
-                    "id": 110071,
-                    "name": "Развитие ребенка",
-                    "unique_name": "child_development"
-                },
-                {
-                    "id": 110076,
-                    "name": "Что значит быть хорошим родителем",
-                    "unique_name": "better_parenting"
                 }
             ],
             "chatbot_child_age": [
@@ -1780,11 +1780,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 486
                 },
                 {
-                    "id": 59016,
-                    "name": "c 5 до 6 лет",
-                    "vaccination_opens": 1460
-                },
-                {
                     "id": 6537,
                     "name": "в полный 21 месяц",
                     "vaccination_opens": 639
@@ -1793,11 +1788,6 @@ export const taxonomydata: any = {
                     "id": 6538,
                     "name": "в полных 2 года",
                     "vaccination_opens": 730
-                },
-                {
-                    "id": 32906,
-                    "name": "в полных 5.5 лет",
-                    "vaccination_opens": 2007
                 },
                 {
                     "id": 6540,
@@ -1870,11 +1860,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 2190
                 },
                 {
-                    "id": 109721,
-                    "name": "на 15-й день",
-                    "vaccination_opens": 15
-                },
-                {
                     "id": 6556,
                     "name": "в полных 6.5 лет",
                     "vaccination_opens": 2372
@@ -1888,6 +1873,16 @@ export const taxonomydata: any = {
                     "id": 6560,
                     "name": "в полных 18 месяцев",
                     "vaccination_opens": 547
+                },
+                {
+                    "id": 32906,
+                    "name": "в полных 5.5 лет",
+                    "vaccination_opens": 2007
+                },
+                {
+                    "id": 59016,
+                    "name": "c 5 до 6 лет",
+                    "vaccination_opens": 1460
                 },
                 {
                     "id": 59041,
@@ -1910,6 +1905,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 547
                 },
                 {
+                    "id": 59076,
+                    "name": "c 12 до 18 месяцев",
+                    "vaccination_opens": 365
+                },
+                {
+                    "id": 59326,
+                    "name": "c 19 до 23 месяцев",
+                    "vaccination_opens": 578
+                },
+                {
+                    "id": 109721,
+                    "name": "на 15-й день",
+                    "vaccination_opens": 15
+                },
+                {
                     "id": 110006,
                     "name": "с 7 до 14 дней",
                     "vaccination_opens": 7
@@ -1920,31 +1930,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 1460
                 },
                 {
-                    "id": 59326,
-                    "name": "c 19 до 23 месяцев",
-                    "vaccination_opens": 578
-                },
-                {
                     "id": 110016,
                     "name": "на 21-й день",
                     "vaccination_opens": 21
-                },
-                {
-                    "id": 59076,
-                    "name": "c 12 до 18 месяцев",
-                    "vaccination_opens": 365
                 }
             ],
             "growth_type": [
                 {
-                    "id": 32786,
-                    "name": "Рост по возрасту",
-                    "unique_name": "height_for_age"
-                },
-                {
                     "id": 6461,
                     "name": "Рост для веса",
                     "unique_name": "height_for_weight"
+                },
+                {
+                    "id": 32786,
+                    "name": "Рост по возрасту",
+                    "unique_name": "height_for_age"
                 }
             ],
             "parent_gender": [
@@ -1988,10 +1988,6 @@ export const taxonomydata: any = {
             ],
             "standard_deviation_category": [
                 {
-                    "id": 32771,
-                    "name": "ниже -3СО"
-                },
-                {
                     "id": 32736,
                     "name": "между -2СО и +2СО"
                 },
@@ -2014,180 +2010,227 @@ export const taxonomydata: any = {
                 {
                     "id": 32766,
                     "name": "ниже -2СО"
+                },
+                {
+                    "id": 32771,
+                    "name": "ниже -3СО"
                 }
             ],
             "subcategory": [
                 {
-                    "id": 161536,
-                    "name": "Первый прикорм"
-                },
-                {
-                    "id": 166916,
-                    "name": "Баланс между работой и личной жизнью"
-                },
-                {
-                    "id": 166921,
-                    "name": "Партнерские отношения"
-                },
-                {
-                    "id": 161296,
-                    "name": "Рецепты еды"
-                },
-                {
-                    "id": 161301,
-                    "name": "Здоровое питание"
-                },
-                {
-                    "id": 161306,
-                    "name": "Физическая активность"
-                },
-                {
-                    "id": 161311,
-                    "name": "Социально- эмоциональные навыки"
-                },
-                {
                     "id": 160801,
-                    "name": "Сон"
-                },
-                {
-                    "id": 161316,
-                    "name": "Язык и чтение"
+                    "name": "Сон",
+                    "unique_name": "sleep"
                 },
                 {
                     "id": 160806,
-                    "name": "Забота и гигиена"
-                },
-                {
-                    "id": 161321,
-                    "name": "Советы для игр"
+                    "name": "Забота и гигиена",
+                    "unique_name": "care_hygiene"
                 },
                 {
                     "id": 160811,
-                    "name": "Вакцинация и регулярные осмотры"
+                    "name": "Вакцинация и регулярные осмотры",
+                    "unique_name": "vaccinations_check_ups"
                 },
                 {
                     "id": 160816,
-                    "name": "Проблемы развития"
+                    "name": "Проблемы развития",
+                    "unique_name": "developmental_concerns"
                 },
                 {
-                    "id": 161586,
-                    "name": "Понимание поведения ребенка"
+                    "id": 161296,
+                    "name": "Рецепты еды",
+                    "unique_name": "food_recipes"
                 },
                 {
-                    "id": 161591,
-                    "name": "Связь между родителями и детьми"
+                    "id": 161301,
+                    "name": "Здоровое питание",
+                    "unique_name": "healthy_eating"
                 },
                 {
-                    "id": 161596,
-                    "name": "Семейные отношения"
+                    "id": 161306,
+                    "name": "Физическая активность",
+                    "unique_name": "physical_activity"
+                },
+                {
+                    "id": 161311,
+                    "name": "Социально- эмоциональные навыки",
+                    "unique_name": "socio_emotional_skills"
+                },
+                {
+                    "id": 161316,
+                    "name": "Язык и чтение",
+                    "unique_name": "language_reading"
+                },
+                {
+                    "id": 161321,
+                    "name": "Советы для игр",
+                    "unique_name": "play_tips"
                 },
                 {
                     "id": 161431,
-                    "name": "Первая помощь"
+                    "name": "Первая помощь",
+                    "unique_name": "first_aid"
                 },
                 {
                     "id": 161436,
-                    "name": "Предотвращение рисков"
-                },
-                {
-                    "id": 166816,
-                    "name": "0-12 недель"
-                },
-                {
-                    "id": 166821,
-                    "name": "13-28 недель"
-                },
-                {
-                    "id": 166826,
-                    "name": "29-40 недель"
-                },
-                {
-                    "id": 166831,
-                    "name": "Здоровые привычки"
-                },
-                {
-                    "id": 166836,
-                    "name": "Ментальное здоровье"
-                },
-                {
-                    "id": 166841,
-                    "name": "Тесты и регулярные осмотры"
-                },
-                {
-                    "id": 166846,
-                    "name": "Детские товары"
-                },
-                {
-                    "id": 166851,
-                    "name": "Работа и карьера"
-                },
-                {
-                    "id": 166856,
-                    "name": "Течение беременности"
-                },
-                {
-                    "id": 166861,
-                    "name": "Поддержка партнера"
-                },
-                {
-                    "id": 166866,
-                    "name": "Партнерские отношения"
-                },
-                {
-                    "id": 166871,
-                    "name": "Планирование"
-                },
-                {
-                    "id": 166876,
-                    "name": "Типы родов"
+                    "name": "Предотвращение рисков",
+                    "unique_name": "preventing_risks"
                 },
                 {
                     "id": 161501,
-                    "name": "Защита детей"
-                },
-                {
-                    "id": 166881,
-                    "name": "Восстановление"
+                    "name": "Защита детей",
+                    "unique_name": "child_protection"
                 },
                 {
                     "id": 161506,
-                    "name": "Чрезвычайные ситуации"
-                },
-                {
-                    "id": 166886,
-                    "name": "Первые недели"
-                },
-                {
-                    "id": 166891,
-                    "name": "Преждевременные роды"
+                    "name": "Чрезвычайные ситуации",
+                    "unique_name": "emergencies"
                 },
                 {
                     "id": 161516,
-                    "name": "Стратегии воспитания"
-                },
-                {
-                    "id": 166896,
-                    "name": "Выкидыш и мертворождение"
-                },
-                {
-                    "id": 166901,
-                    "name": "Проблемы со здоровьем"
+                    "name": "Стратегии воспитания",
+                    "unique_name": "parenting_strategies"
                 },
                 {
                     "id": 161526,
-                    "name": "Основы грудного вскармливания"
-                },
-                {
-                    "id": 166906,
-                    "name": "Ментальное здоровье"
+                    "name": "Основы грудного вскармливания",
+                    "unique_name": "breastfeeding_basics"
                 },
                 {
                     "id": 161531,
-                    "name": "Проблемы грудного вскармливания"
+                    "name": "Проблемы грудного вскармливания",
+                    "unique_name": "breastfeeding_challenges"
+                },
+                {
+                    "id": 161536,
+                    "name": "Первый прикорм",
+                    "unique_name": "first_foods"
+                },
+                {
+                    "id": 161586,
+                    "name": "Понимание поведения ребенка",
+                    "unique_name": "understanding_child_behaviour"
+                },
+                {
+                    "id": 161591,
+                    "name": "Связь между родителями и детьми",
+                    "unique_name": "parent_child_bond"
+                },
+                {
+                    "id": 161596,
+                    "name": "Семейные отношения",
+                    "unique_name": "family_relationships"
+                },
+                {
+                    "id": 166816,
+                    "name": "0-12 недель",
+                    "unique_name": "0_12_weeks"
+                },
+                {
+                    "id": 166821,
+                    "name": "13-28 недель",
+                    "unique_name": "13_28_weeks"
+                },
+                {
+                    "id": 166826,
+                    "name": "29-40 недель",
+                    "unique_name": "29_40_weeks"
+                },
+                {
+                    "id": 166831,
+                    "name": "Здоровые привычки",
+                    "unique_name": "healthy_habits"
+                },
+                {
+                    "id": 166836,
+                    "name": "Ментальное здоровье",
+                    "unique_name": "mental_health"
+                },
+                {
+                    "id": 166841,
+                    "name": "Тесты и регулярные осмотры",
+                    "unique_name": "tests_check_ups"
+                },
+                {
+                    "id": 166846,
+                    "name": "Детские товары",
+                    "unique_name": "baby_products"
+                },
+                {
+                    "id": 166851,
+                    "name": "Работа и карьера",
+                    "unique_name": "work_and_career"
+                },
+                {
+                    "id": 166856,
+                    "name": "Течение беременности",
+                    "unique_name": "pregnancy_scenarios"
+                },
+                {
+                    "id": 166861,
+                    "name": "Поддержка партнера",
+                    "unique_name": "partner_support"
+                },
+                {
+                    "id": 166866,
+                    "name": "Партнерские отношения",
+                    "unique_name": "partner_relations"
+                },
+                {
+                    "id": 166871,
+                    "name": "Планирование",
+                    "unique_name": "planning"
+                },
+                {
+                    "id": 166876,
+                    "name": "Типы родов",
+                    "unique_name": "birth_types"
+                },
+                {
+                    "id": 166881,
+                    "name": "Восстановление",
+                    "unique_name": "recovery"
+                },
+                {
+                    "id": 166886,
+                    "name": "Первые недели",
+                    "unique_name": "first_weeks"
+                },
+                {
+                    "id": 166891,
+                    "name": "Преждевременные роды",
+                    "unique_name": "premature_birth"
+                },
+                {
+                    "id": 166896,
+                    "name": "Выкидыш и мертворождение",
+                    "unique_name": "miscarriage_stillbirth"
+                },
+                {
+                    "id": 166901,
+                    "name": "Проблемы со здоровьем",
+                    "unique_name": "health_concerns"
+                },
+                {
+                    "id": 166906,
+                    "name": "Ментальное здоровье",
+                    "unique_name": "mental_health"
                 },
                 {
                     "id": 166911,
-                    "name": "Физическое здоровье"
+                    "name": "Физическое здоровье",
+                    "unique_name": "physical_health"
+                },
+                {
+                    "id": 166916,
+                    "name": "Баланс между работой и личной жизнью",
+                    "unique_name": "work_life_balance"
+                },
+                {
+                    "id": 166921,
+                    "name": "Партнерские отношения",
+                    "unique_name": "partner_relationships"
                 }
             ],
             "type_of_support": [
@@ -3286,100 +3329,110 @@ export const taxonomydata: any = {
                     "id": 1,
                     "name": "Харчаванне",
                     "unique_name": "nutrition_and_breastfeeding",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 2,
-                    "name": "Здароўе і дабрабыт",
+                    "name": "Здароўе",
                     "unique_name": "health_and_wellbeing",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 3,
-                    "name": "Бяспека і абарона",
+                    "name": "Бяспека дзіцяці",
                     "unique_name": "safety_and_protection",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 4,
-                    "name": "Для бацькоў",
+                    "name": "Дабрабыт бацькоў",
                     "unique_name": "parenting_corner",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 5,
                     "name": "Рост дзіцяці",
                     "unique_name": "child_growth",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 6,
                     "name": "Развіццё дзіцяці",
                     "unique_name": "child_development",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 7,
                     "name": "Медагляды",
                     "unique_name": "health_check_ups",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 8,
                     "name": "Вакцынацыя",
                     "unique_name": "vaccination",
-                    "field_type_of_article": "Article for health and growth tools"
-                },
-                {
-                    "id": 166186,
-                    "name": "Тыдзень за тыднем",
-                    "unique_name": "week_by_week",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 55,
                     "name": "Гульні і навучанне",
                     "unique_name": "play_and_learning",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 56,
                     "name": "Адказнае выхаванне",
                     "unique_name": "responsive_parenting",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
+                },
+                {
+                    "id": 166186,
+                    "name": "Тыдзень за тыднем",
+                    "unique_name": "week_by_week",
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166791,
                     "name": "Падтрыманне здароўя",
                     "unique_name": "staying_healthy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166796,
                     "name": "Падрыхтоўка да нараджэння дзіцяці",
                     "unique_name": "preparing_for_a_baby",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166801,
                     "name": "Падтрымка падчас цяжарнасці",
                     "unique_name": "support_during_pregnancy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166806,
                     "name": "Роды і нараджэнне",
                     "unique_name": "labour_and_birth",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166811,
                     "name": "Ускладненні цяжарнасці",
                     "unique_name": "pregnancy_complications",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 }
             ],
             "chatbot_category": [
+                {
+                    "id": 110071,
+                    "name": "Развіццё дзіцяці",
+                    "unique_name": "child_development"
+                },
+                {
+                    "id": 110076,
+                    "name": "Што значыць быць добрай маці/бацькам",
+                    "unique_name": "better_parenting"
+                },
                 {
                     "id": 110081,
                     "name": "Здароўе дзіцяці",
@@ -3394,16 +3447,6 @@ export const taxonomydata: any = {
                     "id": 110091,
                     "name": "Клопат пра сябе",
                     "unique_name": "taking_care_of_yourself"
-                },
-                {
-                    "id": 110071,
-                    "name": "Развіццё дзіцяці",
-                    "unique_name": "child_development"
-                },
-                {
-                    "id": 110076,
-                    "name": "Што значыць быць добрай маці/бацькам",
-                    "unique_name": "better_parenting"
                 }
             ],
             "chatbot_child_age": [
@@ -3576,16 +3619,20 @@ export const taxonomydata: any = {
             ],
             "child_age": [
                 {
+                    "id": 166191,
+                    "name": "Цяжарнасць",
+                    "days_from": -300,
+                    "days_to": -1,
+                    "buffers_days": 0,
+                    "age_bracket": [166191]
+                },
+                {
                     "id": 43,
                     "name": "1-ы месяц",
                     "days_from": 0,
                     "days_to": 31,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        43,
-                        44,
-                        45
-                    ]
+                    "age_bracket": [43, 44, 45]
                 },
                 {
                     "id": 44,
@@ -3593,11 +3640,7 @@ export const taxonomydata: any = {
                     "days_from": 32,
                     "days_to": 60,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        44,
-                        45,
-                        46
-                    ]
+                    "age_bracket": [44, 45, 46]
                 },
                 {
                     "id": 45,
@@ -3605,11 +3648,7 @@ export const taxonomydata: any = {
                     "days_from": 61,
                     "days_to": 121,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        45,
-                        46,
-                        47
-                    ]
+                    "age_bracket": [45, 46, 47]
                 },
                 {
                     "id": 46,
@@ -3617,11 +3656,7 @@ export const taxonomydata: any = {
                     "days_from": 122,
                     "days_to": 182,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        46,
-                        47,
-                        48
-                    ]
+                    "age_bracket": [46, 47, 48]
                 },
                 {
                     "id": 47,
@@ -3629,10 +3664,7 @@ export const taxonomydata: any = {
                     "days_from": 183,
                     "days_to": 274,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        47,
-                        48
-                    ]
+                    "age_bracket": [47, 48]
                 },
                 {
                     "id": 48,
@@ -3640,10 +3672,7 @@ export const taxonomydata: any = {
                     "days_from": 275,
                     "days_to": 365,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        48,
-                        49
-                    ]
+                    "age_bracket": [48, 49]
                 },
                 {
                     "id": 49,
@@ -3651,10 +3680,7 @@ export const taxonomydata: any = {
                     "days_from": 366,
                     "days_to": 547,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        49,
-                        50
-                    ]
+                    "age_bracket": [49, 50]
                 },
                 {
                     "id": 50,
@@ -3662,10 +3688,7 @@ export const taxonomydata: any = {
                     "days_from": 548,
                     "days_to": 730,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        50,
-                        51
-                    ]
+                    "age_bracket": [50, 51]
                 },
                 {
                     "id": 51,
@@ -3673,10 +3696,7 @@ export const taxonomydata: any = {
                     "days_from": 731,
                     "days_to": 1095,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        51,
-                        52
-                    ]
+                    "age_bracket": [51, 52]
                 },
                 {
                     "id": 52,
@@ -3684,10 +3704,7 @@ export const taxonomydata: any = {
                     "days_from": 1096,
                     "days_to": 1460,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        52,
-                        57
-                    ]
+                    "age_bracket": [52, 57]
                 },
                 {
                     "id": 57,
@@ -3695,10 +3712,7 @@ export const taxonomydata: any = {
                     "days_from": 1461,
                     "days_to": 1825,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        57,
-                        58
-                    ]
+                    "age_bracket": [57, 58]
                 },
                 {
                     "id": 58,
@@ -3706,9 +3720,7 @@ export const taxonomydata: any = {
                     "days_from": 1826,
                     "days_to": 2190,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        58
-                    ]
+                    "age_bracket": [58]
                 }
             ],
             "child_gender": [
@@ -3878,11 +3890,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 486
                 },
                 {
-                    "id": 59016,
-                    "name": "З 5 да 6 гадоў",
-                    "vaccination_opens": 1460
-                },
-                {
                     "id": 6537,
                     "name": "у поўны 21 месяц",
                     "vaccination_opens": 639
@@ -3891,11 +3898,6 @@ export const taxonomydata: any = {
                     "id": 6538,
                     "name": "y поўныя 2 гады",
                     "vaccination_opens": 730
-                },
-                {
-                    "id": 32906,
-                    "name": "у поўных 5.5 гадоў",
-                    "vaccination_opens": 2007
                 },
                 {
                     "id": 6540,
@@ -3968,11 +3970,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 2190
                 },
                 {
-                    "id": 109721,
-                    "name": "на 15-ы дзень",
-                    "vaccination_opens": 15
-                },
-                {
                     "id": 6556,
                     "name": "у поўных 6.5 гадоў",
                     "vaccination_opens": 2372
@@ -3986,6 +3983,16 @@ export const taxonomydata: any = {
                     "id": 6560,
                     "name": "у поўных 18 месяцаў",
                     "vaccination_opens": 547
+                },
+                {
+                    "id": 32906,
+                    "name": "у поўных 5.5 гадоў",
+                    "vaccination_opens": 2007
+                },
+                {
+                    "id": 59016,
+                    "name": "З 5 да 6 гадоў",
+                    "vaccination_opens": 1460
                 },
                 {
                     "id": 59041,
@@ -4008,6 +4015,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 547
                 },
                 {
+                    "id": 59076,
+                    "name": "з 12 да 18 месяцаў",
+                    "vaccination_opens": 365
+                },
+                {
+                    "id": 59326,
+                    "name": "З 19 да 23 месяцаў",
+                    "vaccination_opens": 578
+                },
+                {
+                    "id": 109721,
+                    "name": "на 15-ы дзень",
+                    "vaccination_opens": 15
+                },
+                {
                     "id": 110006,
                     "name": "З 7 да 14 дзён",
                     "vaccination_opens": 7
@@ -4018,31 +4040,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 1460
                 },
                 {
-                    "id": 59326,
-                    "name": "З 19 да 23 месяцаў",
-                    "vaccination_opens": 578
-                },
-                {
                     "id": 110016,
                     "name": "на 21-ы дзень",
                     "vaccination_opens": 21
-                },
-                {
-                    "id": 59076,
-                    "name": "з 12 да 18 месяцаў",
-                    "vaccination_opens": 365
                 }
             ],
             "growth_type": [
                 {
-                    "id": 32786,
-                    "name": "Рост па ўзросце",
-                    "unique_name": "height_for_age"
-                },
-                {
                     "id": 6461,
                     "name": "Рост для вагі",
                     "unique_name": "height_for_weight"
+                },
+                {
+                    "id": 32786,
+                    "name": "Рост па ўзросце",
+                    "unique_name": "height_for_age"
                 }
             ],
             "parent_gender": [
@@ -4086,10 +4098,6 @@ export const taxonomydata: any = {
             ],
             "standard_deviation_category": [
                 {
-                    "id": 32771,
-                    "name": "ніжэй за -3СА"
-                },
-                {
                     "id": 32736,
                     "name": "паміж -2СА і +2СА"
                 },
@@ -4112,180 +4120,227 @@ export const taxonomydata: any = {
                 {
                     "id": 32766,
                     "name": "ніжэй за -2СА"
+                },
+                {
+                    "id": 32771,
+                    "name": "ніжэй за -3СА"
                 }
             ],
             "subcategory": [
                 {
-                    "id": 161536,
-                    "name": "Першыя прадукты"
-                },
-                {
-                    "id": 166916,
-                    "name": "Баланс паміж працай і асабістым жыццём"
-                },
-                {
-                    "id": 166921,
-                    "name": "Адносіны паміж партнёрамі"
-                },
-                {
-                    "id": 161296,
-                    "name": "Рэцэпты страў"
-                },
-                {
-                    "id": 161301,
-                    "name": "Здаровае харчаванне"
-                },
-                {
-                    "id": 161306,
-                    "name": "Фізічная актыўнасць"
-                },
-                {
-                    "id": 161311,
-                    "name": "Сацыяльна-эмацыйныя навыкі"
-                },
-                {
                     "id": 160801,
-                    "name": "Сон"
-                },
-                {
-                    "id": 161316,
-                    "name": "Прамова і чытанне"
+                    "name": "Сон",
+                    "unique_name": "sleep"
                 },
                 {
                     "id": 160806,
-                    "name": "Догляд гігіена"
-                },
-                {
-                    "id": 161321,
-                    "name": "Саветы па гульні"
+                    "name": "Догляд гігіена",
+                    "unique_name": "care_hygiene"
                 },
                 {
                     "id": 160811,
-                    "name": "Вакцынацыя і прафілактычныя прыёмы"
+                    "name": "Вакцынацыя і прафілактычныя прыёмы",
+                    "unique_name": "vaccinations_check_ups"
                 },
                 {
                     "id": 160816,
-                    "name": "Праблемы развіцця"
+                    "name": "Праблемы развіцця",
+                    "unique_name": "developmental_concerns"
                 },
                 {
-                    "id": 161586,
-                    "name": "Разуменне паводзін дзіцяці"
+                    "id": 161296,
+                    "name": "Рэцэпты страў",
+                    "unique_name": "food_recipes"
                 },
                 {
-                    "id": 161591,
-                    "name": "Сувязь паміж бацькам і дзіцем"
+                    "id": 161301,
+                    "name": "Здаровае харчаванне",
+                    "unique_name": "healthy_eating"
                 },
                 {
-                    "id": 161596,
-                    "name": "Сямейныя адносіны"
+                    "id": 161306,
+                    "name": "Фізічная актыўнасць",
+                    "unique_name": "physical_activity"
+                },
+                {
+                    "id": 161311,
+                    "name": "Сацыяльна-эмацыйныя навыкі",
+                    "unique_name": "socio_emotional_skills"
+                },
+                {
+                    "id": 161316,
+                    "name": "Прамова і чытанне",
+                    "unique_name": "language_reading"
+                },
+                {
+                    "id": 161321,
+                    "name": "Саветы па гульні",
+                    "unique_name": "play_tips"
                 },
                 {
                     "id": 161431,
-                    "name": "Першая дапамога"
+                    "name": "Першая дапамога",
+                    "unique_name": "first_aid"
                 },
                 {
                     "id": 161436,
-                    "name": "Папярэджанне рызык"
-                },
-                {
-                    "id": 166816,
-                    "name": "0-12 недель"
-                },
-                {
-                    "id": 166821,
-                    "name": "13-28 недель"
-                },
-                {
-                    "id": 166826,
-                    "name": "29-40 недель"
-                },
-                {
-                    "id": 166831,
-                    "name": "Здоровые привычки"
-                },
-                {
-                    "id": 166836,
-                    "name": "Психическое здоровье"
-                },
-                {
-                    "id": 166841,
-                    "name": "Анализы и профилактические приемы"
-                },
-                {
-                    "id": 166846,
-                    "name": "Детские товары"
-                },
-                {
-                    "id": 166851,
-                    "name": "Работа и карьера"
-                },
-                {
-                    "id": 166856,
-                    "name": "Планирование беременности"
-                },
-                {
-                    "id": 166861,
-                    "name": "Поддержка партнера"
-                },
-                {
-                    "id": 166866,
-                    "name": "Отношения между партнерами"
-                },
-                {
-                    "id": 166871,
-                    "name": "Планирование"
-                },
-                {
-                    "id": 166876,
-                    "name": "Виды родов"
+                    "name": "Папярэджанне рызык",
+                    "unique_name": "preventing_risks"
                 },
                 {
                     "id": 161501,
-                    "name": "Абарона дзяцей"
-                },
-                {
-                    "id": 166881,
-                    "name": "Восстановление"
+                    "name": "Абарона дзяцей",
+                    "unique_name": "child_protection"
                 },
                 {
                     "id": 161506,
-                    "name": "Надзвычайныя сітуацыі"
-                },
-                {
-                    "id": 166886,
-                    "name": "Первые недели"
-                },
-                {
-                    "id": 166891,
-                    "name": "Недоношенность"
+                    "name": "Надзвычайныя сітуацыі",
+                    "unique_name": "emergencies"
                 },
                 {
                     "id": 161516,
-                    "name": "Бацькоўскія стратэгіі"
-                },
-                {
-                    "id": 166896,
-                    "name": "Выкидыш и мертворождение"
-                },
-                {
-                    "id": 166901,
-                    "name": "Праблемы здароўя"
+                    "name": "Бацькоўскія стратэгіі",
+                    "unique_name": "parenting_strategies"
                 },
                 {
                     "id": 161526,
-                    "name": "Асновы груднога гадавання"
-                },
-                {
-                    "id": 166906,
-                    "name": "Псіхічнае здароўе"
+                    "name": "Асновы груднога гадавання",
+                    "unique_name": "breastfeeding_basics"
                 },
                 {
                     "id": 161531,
-                    "name": "Цяжкасці груднога гадавання"
+                    "name": "Цяжкасці груднога гадавання",
+                    "unique_name": "breastfeeding_challenges"
+                },
+                {
+                    "id": 161536,
+                    "name": "Першыя прадукты",
+                    "unique_name": "first_foods"
+                },
+                {
+                    "id": 161586,
+                    "name": "Разуменне паводзін дзіцяці",
+                    "unique_name": "understanding_child_behaviour"
+                },
+                {
+                    "id": 161591,
+                    "name": "Сувязь паміж бацькам і дзіцем",
+                    "unique_name": "parent_child_bond"
+                },
+                {
+                    "id": 161596,
+                    "name": "Сямейныя адносіны",
+                    "unique_name": "family_relationships"
+                },
+                {
+                    "id": 166816,
+                    "name": "0-12 недель",
+                    "unique_name": "0_12_weeks"
+                },
+                {
+                    "id": 166821,
+                    "name": "13-28 недель",
+                    "unique_name": "13_28_weeks"
+                },
+                {
+                    "id": 166826,
+                    "name": "29-40 недель",
+                    "unique_name": "29_40_weeks"
+                },
+                {
+                    "id": 166831,
+                    "name": "Здоровые привычки",
+                    "unique_name": "healthy_habits"
+                },
+                {
+                    "id": 166836,
+                    "name": "Психическое здоровье",
+                    "unique_name": "mental_health"
+                },
+                {
+                    "id": 166841,
+                    "name": "Анализы и профилактические приемы",
+                    "unique_name": "tests_check_ups"
+                },
+                {
+                    "id": 166846,
+                    "name": "Детские товары",
+                    "unique_name": "baby_products"
+                },
+                {
+                    "id": 166851,
+                    "name": "Работа и карьера",
+                    "unique_name": "work_and_career"
+                },
+                {
+                    "id": 166856,
+                    "name": "Планирование беременности",
+                    "unique_name": "pregnancy_scenarios"
+                },
+                {
+                    "id": 166861,
+                    "name": "Поддержка партнера",
+                    "unique_name": "partner_support"
+                },
+                {
+                    "id": 166866,
+                    "name": "Отношения между партнерами",
+                    "unique_name": "partner_relations"
+                },
+                {
+                    "id": 166871,
+                    "name": "Планирование",
+                    "unique_name": "planning"
+                },
+                {
+                    "id": 166876,
+                    "name": "Виды родов",
+                    "unique_name": "birth_types"
+                },
+                {
+                    "id": 166881,
+                    "name": "Восстановление",
+                    "unique_name": "recovery"
+                },
+                {
+                    "id": 166886,
+                    "name": "Первые недели",
+                    "unique_name": "first_weeks"
+                },
+                {
+                    "id": 166891,
+                    "name": "Недоношенность",
+                    "unique_name": "premature_birth"
+                },
+                {
+                    "id": 166896,
+                    "name": "Выкидыш и мертворождение",
+                    "unique_name": "miscarriage_stillbirth"
+                },
+                {
+                    "id": 166901,
+                    "name": "Праблемы здароўя",
+                    "unique_name": "health_concerns"
+                },
+                {
+                    "id": 166906,
+                    "name": "Псіхічнае здароўе",
+                    "unique_name": "mental_health"
                 },
                 {
                     "id": 166911,
-                    "name": "Фізічнае здароўе"
+                    "name": "Фізічнае здароўе",
+                    "unique_name": "physical_health"
+                },
+                {
+                    "id": 166916,
+                    "name": "Баланс паміж працай і асабістым жыццём",
+                    "unique_name": "work_life_balance"
+                },
+                {
+                    "id": 166921,
+                    "name": "Адносіны паміж партнёрамі",
+                    "unique_name": "partner_relationships"
                 }
             ],
             "type_of_support": [
@@ -4335,100 +4390,110 @@ export const taxonomydata: any = {
                     "id": 1,
                     "name": "Питание",
                     "unique_name": "nutrition_and_breastfeeding",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 2,
                     "name": "Здоровье",
                     "unique_name": "health_and_wellbeing",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 3,
-                    "name": "Защита ребенка",
+                    "name": "Безопасность ребенка",
                     "unique_name": "safety_and_protection",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 4,
-                    "name": "Для родителей",
+                    "name": "Благополучие родителей",
                     "unique_name": "parenting_corner",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 5,
                     "name": "Рост ребенка",
                     "unique_name": "child_growth",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 6,
                     "name": "Развитие ребенка",
                     "unique_name": "child_development",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 7,
                     "name": "Медосмотры",
                     "unique_name": "health_check_ups",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 8,
                     "name": "Вакцинация",
                     "unique_name": "vaccination",
-                    "field_type_of_article": "Article for health and growth tools"
-                },
-                {
-                    "id": 166186,
-                    "name": "Недельный календарь",
-                    "unique_name": "week_by_week",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 55,
                     "name": "Игры и обучение",
                     "unique_name": "play_and_learning",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 56,
                     "name": "Чуткое воспитание",
                     "unique_name": "responsive_parenting",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
+                },
+                {
+                    "id": 166186,
+                    "name": "Недельный календарь",
+                    "unique_name": "week_by_week",
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166791,
                     "name": "Поддержание здоровья",
                     "unique_name": "staying_healthy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166796,
                     "name": "Подготовка к рождению ребенка",
                     "unique_name": "preparing_for_a_baby",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166801,
                     "name": "Поддержка во время беременности",
                     "unique_name": "support_during_pregnancy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166806,
                     "name": "Роды и появление ребенка",
                     "unique_name": "labour_and_birth",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166811,
                     "name": "Осложнения беременности",
                     "unique_name": "pregnancy_complications",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 }
             ],
             "chatbot_category": [
+                {
+                    "id": 110071,
+                    "name": "Развитие ребенка",
+                    "unique_name": "child_development"
+                },
+                {
+                    "id": 110076,
+                    "name": "Что значит быть хорошим родителем",
+                    "unique_name": "better_parenting"
+                },
                 {
                     "id": 110081,
                     "name": "Здоровье ребенка",
@@ -4443,16 +4508,6 @@ export const taxonomydata: any = {
                     "id": 110091,
                     "name": "Забота о себе",
                     "unique_name": "taking_care_of_yourself"
-                },
-                {
-                    "id": 110071,
-                    "name": "Развитие ребенка",
-                    "unique_name": "child_development"
-                },
-                {
-                    "id": 110076,
-                    "name": "Что значит быть хорошим родителем",
-                    "unique_name": "better_parenting"
                 }
             ],
             "chatbot_child_age": [
@@ -4625,16 +4680,20 @@ export const taxonomydata: any = {
             ],
             "child_age": [
                 {
+                    "id": 166191,
+                    "name": "Беременность",
+                    "days_from": -300,
+                    "days_to": -1,
+                    "buffers_days": 0,
+                    "age_bracket": [166191]
+                },
+                {
                     "id": 43,
                     "name": "1-й месяц",
                     "days_from": 0,
                     "days_to": 31,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        43,
-                        44,
-                        45
-                    ]
+                    "age_bracket": [43, 44, 45]
                 },
                 {
                     "id": 44,
@@ -4642,11 +4701,7 @@ export const taxonomydata: any = {
                     "days_from": 32,
                     "days_to": 60,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        44,
-                        45,
-                        46
-                    ]
+                    "age_bracket": [44, 45, 46]
                 },
                 {
                     "id": 45,
@@ -4654,11 +4709,7 @@ export const taxonomydata: any = {
                     "days_from": 61,
                     "days_to": 121,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        45,
-                        46,
-                        47
-                    ]
+                    "age_bracket": [45, 46, 47]
                 },
                 {
                     "id": 46,
@@ -4666,11 +4717,7 @@ export const taxonomydata: any = {
                     "days_from": 122,
                     "days_to": 182,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        46,
-                        47,
-                        48
-                    ]
+                    "age_bracket": [46, 47, 48]
                 },
                 {
                     "id": 47,
@@ -4678,10 +4725,7 @@ export const taxonomydata: any = {
                     "days_from": 183,
                     "days_to": 274,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        47,
-                        48
-                    ]
+                    "age_bracket": [47, 48]
                 },
                 {
                     "id": 48,
@@ -4689,10 +4733,7 @@ export const taxonomydata: any = {
                     "days_from": 275,
                     "days_to": 365,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        48,
-                        49
-                    ]
+                    "age_bracket": [48, 49]
                 },
                 {
                     "id": 49,
@@ -4700,10 +4741,7 @@ export const taxonomydata: any = {
                     "days_from": 366,
                     "days_to": 547,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        49,
-                        50
-                    ]
+                    "age_bracket": [49, 50]
                 },
                 {
                     "id": 50,
@@ -4711,10 +4749,7 @@ export const taxonomydata: any = {
                     "days_from": 548,
                     "days_to": 730,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        50,
-                        51
-                    ]
+                    "age_bracket": [50, 51]
                 },
                 {
                     "id": 51,
@@ -4722,10 +4757,7 @@ export const taxonomydata: any = {
                     "days_from": 731,
                     "days_to": 1095,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        51,
-                        52
-                    ]
+                    "age_bracket": [51, 52]
                 },
                 {
                     "id": 52,
@@ -4733,10 +4765,7 @@ export const taxonomydata: any = {
                     "days_from": 1096,
                     "days_to": 1460,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        52,
-                        57
-                    ]
+                    "age_bracket": [52, 57]
                 },
                 {
                     "id": 57,
@@ -4744,10 +4773,7 @@ export const taxonomydata: any = {
                     "days_from": 1461,
                     "days_to": 1825,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        57,
-                        58
-                    ]
+                    "age_bracket": [57, 58]
                 },
                 {
                     "id": 58,
@@ -4755,9 +4781,7 @@ export const taxonomydata: any = {
                     "days_from": 1826,
                     "days_to": 2190,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        58
-                    ]
+                    "age_bracket": [58]
                 }
             ],
             "child_gender": [
@@ -4927,11 +4951,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 486
                 },
                 {
-                    "id": 59016,
-                    "name": "c 5 до 6 лет",
-                    "vaccination_opens": 1460
-                },
-                {
                     "id": 6537,
                     "name": "в полный 21 месяц",
                     "vaccination_opens": 639
@@ -4940,11 +4959,6 @@ export const taxonomydata: any = {
                     "id": 6538,
                     "name": "в полных 2 года",
                     "vaccination_opens": 730
-                },
-                {
-                    "id": 32906,
-                    "name": "в полных 5.5 лет",
-                    "vaccination_opens": 2007
                 },
                 {
                     "id": 6540,
@@ -5017,11 +5031,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 2190
                 },
                 {
-                    "id": 109721,
-                    "name": "на 15-й день",
-                    "vaccination_opens": 15
-                },
-                {
                     "id": 6556,
                     "name": "в полных 6.5 лет",
                     "vaccination_opens": 2372
@@ -5035,6 +5044,16 @@ export const taxonomydata: any = {
                     "id": 6560,
                     "name": "в полных 18 месяцев",
                     "vaccination_opens": 547
+                },
+                {
+                    "id": 32906,
+                    "name": "в полных 5.5 лет",
+                    "vaccination_opens": 2007
+                },
+                {
+                    "id": 59016,
+                    "name": "c 5 до 6 лет",
+                    "vaccination_opens": 1460
                 },
                 {
                     "id": 59041,
@@ -5057,6 +5076,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 547
                 },
                 {
+                    "id": 59076,
+                    "name": "c 12 до 18 месяцев",
+                    "vaccination_opens": 365
+                },
+                {
+                    "id": 59326,
+                    "name": "c 19 до 23 месяцев",
+                    "vaccination_opens": 578
+                },
+                {
+                    "id": 109721,
+                    "name": "на 15-й день",
+                    "vaccination_opens": 15
+                },
+                {
                     "id": 110006,
                     "name": "c 7 до 14 дней",
                     "vaccination_opens": 7
@@ -5067,31 +5101,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 1460
                 },
                 {
-                    "id": 59326,
-                    "name": "c 19 до 23 месяцев",
-                    "vaccination_opens": 578
-                },
-                {
                     "id": 110016,
                     "name": "на 21-й день",
                     "vaccination_opens": 21
-                },
-                {
-                    "id": 59076,
-                    "name": "c 12 до 18 месяцев",
-                    "vaccination_opens": 365
                 }
             ],
             "growth_type": [
                 {
-                    "id": 32786,
-                    "name": "Рост по возрасту",
-                    "unique_name": "height_for_age"
-                },
-                {
                     "id": 6461,
                     "name": "Рост для веса",
                     "unique_name": "height_for_weight"
+                },
+                {
+                    "id": 32786,
+                    "name": "Рост по возрасту",
+                    "unique_name": "height_for_age"
                 }
             ],
             "parent_gender": [
@@ -5135,10 +5159,6 @@ export const taxonomydata: any = {
             ],
             "standard_deviation_category": [
                 {
-                    "id": 32771,
-                    "name": "ниже -3СО"
-                },
-                {
                     "id": 32736,
                     "name": "между -2СО и +2СО"
                 },
@@ -5161,180 +5181,227 @@ export const taxonomydata: any = {
                 {
                     "id": 32766,
                     "name": "ниже -2СО"
+                },
+                {
+                    "id": 32771,
+                    "name": "ниже -3СО"
                 }
             ],
             "subcategory": [
                 {
-                    "id": 161536,
-                    "name": "Первый прикорм"
-                },
-                {
-                    "id": 166916,
-                    "name": "Баланс между работой и личной жизнью"
-                },
-                {
-                    "id": 166921,
-                    "name": "Партнерские отношения"
-                },
-                {
-                    "id": 161296,
-                    "name": "Рецепты еды"
-                },
-                {
-                    "id": 161301,
-                    "name": "Здоровое питание"
-                },
-                {
-                    "id": 161306,
-                    "name": "Физическая активность"
-                },
-                {
-                    "id": 161311,
-                    "name": "Социально- эмоциональные навыки"
-                },
-                {
                     "id": 160801,
-                    "name": "Сон"
-                },
-                {
-                    "id": 161316,
-                    "name": "Язык и чтение"
+                    "name": "Сон",
+                    "unique_name": "sleep"
                 },
                 {
                     "id": 160806,
-                    "name": "Забота и гигиена"
-                },
-                {
-                    "id": 161321,
-                    "name": "Советы для игр"
+                    "name": "Забота и гигиена",
+                    "unique_name": "care_hygiene"
                 },
                 {
                     "id": 160811,
-                    "name": "Вакцинация и регулярные осмотры"
+                    "name": "Вакцинация и регулярные осмотры",
+                    "unique_name": "vaccinations_check_ups"
                 },
                 {
                     "id": 160816,
-                    "name": "Проблемы развития"
+                    "name": "Проблемы развития",
+                    "unique_name": "developmental_concerns"
                 },
                 {
-                    "id": 161586,
-                    "name": "Понимание поведения ребенка"
+                    "id": 161296,
+                    "name": "Рецепты еды",
+                    "unique_name": "food_recipes"
                 },
                 {
-                    "id": 161591,
-                    "name": "Связь между родителями и детьми"
+                    "id": 161301,
+                    "name": "Здоровое питание",
+                    "unique_name": "healthy_eating"
                 },
                 {
-                    "id": 161596,
-                    "name": "Семейные отношения"
+                    "id": 161306,
+                    "name": "Физическая активность",
+                    "unique_name": "physical_activity"
+                },
+                {
+                    "id": 161311,
+                    "name": "Социально- эмоциональные навыки",
+                    "unique_name": "socio_emotional_skills"
+                },
+                {
+                    "id": 161316,
+                    "name": "Язык и чтение",
+                    "unique_name": "language_reading"
+                },
+                {
+                    "id": 161321,
+                    "name": "Советы для игр",
+                    "unique_name": "play_tips"
                 },
                 {
                     "id": 161431,
-                    "name": "Первая помощь"
+                    "name": "Первая помощь",
+                    "unique_name": "first_aid"
                 },
                 {
                     "id": 161436,
-                    "name": "Предотвращение рисков"
-                },
-                {
-                    "id": 166816,
-                    "name": "0-12 недель"
-                },
-                {
-                    "id": 166821,
-                    "name": "13-28 недель"
-                },
-                {
-                    "id": 166826,
-                    "name": "29-40 недель"
-                },
-                {
-                    "id": 166831,
-                    "name": "Здоровые привычки"
-                },
-                {
-                    "id": 166836,
-                    "name": "Ментальное здоровье"
-                },
-                {
-                    "id": 166841,
-                    "name": "Тесты и регулярные осмотры"
-                },
-                {
-                    "id": 166846,
-                    "name": "Детские товары"
-                },
-                {
-                    "id": 166851,
-                    "name": "Работа и карьера"
-                },
-                {
-                    "id": 166856,
-                    "name": "Течение беременности"
-                },
-                {
-                    "id": 166861,
-                    "name": "Поддержка партнера"
-                },
-                {
-                    "id": 166866,
-                    "name": "Партнерские отношения"
-                },
-                {
-                    "id": 166871,
-                    "name": "Планирование"
-                },
-                {
-                    "id": 166876,
-                    "name": "Типы родов"
+                    "name": "Предотвращение рисков",
+                    "unique_name": "preventing_risks"
                 },
                 {
                     "id": 161501,
-                    "name": "Защита детей"
-                },
-                {
-                    "id": 166881,
-                    "name": "Восстановление"
+                    "name": "Защита детей",
+                    "unique_name": "child_protection"
                 },
                 {
                     "id": 161506,
-                    "name": "Чрезвычайные ситуации"
-                },
-                {
-                    "id": 166886,
-                    "name": "Первые недели"
-                },
-                {
-                    "id": 166891,
-                    "name": "Преждевременные роды"
+                    "name": "Чрезвычайные ситуации",
+                    "unique_name": "emergencies"
                 },
                 {
                     "id": 161516,
-                    "name": "Стратегии воспитания"
-                },
-                {
-                    "id": 166896,
-                    "name": "Выкидыш и мертворождение"
-                },
-                {
-                    "id": 166901,
-                    "name": "Проблемы со здоровьем"
+                    "name": "Стратегии воспитания",
+                    "unique_name": "parenting_strategies"
                 },
                 {
                     "id": 161526,
-                    "name": "Основы грудного вскармливания"
-                },
-                {
-                    "id": 166906,
-                    "name": "Ментальное здоровье"
+                    "name": "Основы грудного вскармливания",
+                    "unique_name": "breastfeeding_basics"
                 },
                 {
                     "id": 161531,
-                    "name": "Проблемы грудного вскармливания"
+                    "name": "Проблемы грудного вскармливания",
+                    "unique_name": "breastfeeding_challenges"
+                },
+                {
+                    "id": 161536,
+                    "name": "Первый прикорм",
+                    "unique_name": "first_foods"
+                },
+                {
+                    "id": 161586,
+                    "name": "Понимание поведения ребенка",
+                    "unique_name": "understanding_child_behaviour"
+                },
+                {
+                    "id": 161591,
+                    "name": "Связь между родителями и детьми",
+                    "unique_name": "parent_child_bond"
+                },
+                {
+                    "id": 161596,
+                    "name": "Семейные отношения",
+                    "unique_name": "family_relationships"
+                },
+                {
+                    "id": 166816,
+                    "name": "0-12 недель",
+                    "unique_name": "0_12_weeks"
+                },
+                {
+                    "id": 166821,
+                    "name": "13-28 недель",
+                    "unique_name": "13_28_weeks"
+                },
+                {
+                    "id": 166826,
+                    "name": "29-40 недель",
+                    "unique_name": "29_40_weeks"
+                },
+                {
+                    "id": 166831,
+                    "name": "Здоровые привычки",
+                    "unique_name": "healthy_habits"
+                },
+                {
+                    "id": 166836,
+                    "name": "Ментальное здоровье",
+                    "unique_name": "mental_health"
+                },
+                {
+                    "id": 166841,
+                    "name": "Тесты и регулярные осмотры",
+                    "unique_name": "tests_check_ups"
+                },
+                {
+                    "id": 166846,
+                    "name": "Детские товары",
+                    "unique_name": "baby_products"
+                },
+                {
+                    "id": 166851,
+                    "name": "Работа и карьера",
+                    "unique_name": "work_and_career"
+                },
+                {
+                    "id": 166856,
+                    "name": "Течение беременности",
+                    "unique_name": "pregnancy_scenarios"
+                },
+                {
+                    "id": 166861,
+                    "name": "Поддержка партнера",
+                    "unique_name": "partner_support"
+                },
+                {
+                    "id": 166866,
+                    "name": "Партнерские отношения",
+                    "unique_name": "partner_relations"
+                },
+                {
+                    "id": 166871,
+                    "name": "Планирование",
+                    "unique_name": "planning"
+                },
+                {
+                    "id": 166876,
+                    "name": "Типы родов",
+                    "unique_name": "birth_types"
+                },
+                {
+                    "id": 166881,
+                    "name": "Восстановление",
+                    "unique_name": "recovery"
+                },
+                {
+                    "id": 166886,
+                    "name": "Первые недели",
+                    "unique_name": "first_weeks"
+                },
+                {
+                    "id": 166891,
+                    "name": "Преждевременные роды",
+                    "unique_name": "premature_birth"
+                },
+                {
+                    "id": 166896,
+                    "name": "Выкидыш и мертворождение",
+                    "unique_name": "miscarriage_stillbirth"
+                },
+                {
+                    "id": 166901,
+                    "name": "Проблемы со здоровьем",
+                    "unique_name": "health_concerns"
+                },
+                {
+                    "id": 166906,
+                    "name": "Ментальное здоровье",
+                    "unique_name": "mental_health"
                 },
                 {
                     "id": 166911,
-                    "name": "Физическое здоровье"
+                    "name": "Физическое здоровье",
+                    "unique_name": "physical_health"
+                },
+                {
+                    "id": 166916,
+                    "name": "Баланс между работой и личной жизнью",
+                    "unique_name": "work_life_balance"
+                },
+                {
+                    "id": 166921,
+                    "name": "Партнерские отношения",
+                    "unique_name": "partner_relationships"
                 }
             ],
             "type_of_support": [
@@ -5384,100 +5451,110 @@ export const taxonomydata: any = {
                     "id": 1,
                     "name": "Хранене и кърмене",
                     "unique_name": "nutrition_and_breastfeeding",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 2,
-                    "name": "Здраве и благосъстояние",
+                    "name": "Здраве",
                     "unique_name": "health_and_wellbeing",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 3,
-                    "name": "Безопасност и защита",
+                    "name": "Безопасност на децата",
                     "unique_name": "safety_and_protection",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 4,
-                    "name": "Родителски кът",
+                    "name": "Благосъстояние на родителите",
                     "unique_name": "parenting_corner",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 5,
                     "name": "Детски растеж",
                     "unique_name": "child_growth",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 6,
                     "name": "Детско развитие",
                     "unique_name": "child_development",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 7,
                     "name": "Профилактични прегледи",
                     "unique_name": "health_check_ups",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 8,
                     "name": "Ваксинация",
                     "unique_name": "vaccination",
-                    "field_type_of_article": "Article for health and growth tools"
-                },
-                {
-                    "id": 166186,
-                    "name": "Седмица по седмица",
-                    "unique_name": "week_by_week",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 55,
                     "name": "Игра и учене",
                     "unique_name": "play_and_learning",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 56,
                     "name": "Отзивчиво родителство",
                     "unique_name": "responsive_parenting",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
+                },
+                {
+                    "id": 166186,
+                    "name": "Седмица по седмица",
+                    "unique_name": "week_by_week",
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166791,
                     "name": "Поддържане на здравето",
                     "unique_name": "staying_healthy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166796,
                     "name": "Подготовка за дете",
                     "unique_name": "preparing_for_a_baby",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166801,
                     "name": "Подрепа по време на бременността",
                     "unique_name": "support_during_pregnancy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166806,
                     "name": "Раждане",
                     "unique_name": "labour_and_birth",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166811,
                     "name": "Усложнения при бременност",
                     "unique_name": "pregnancy_complications",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 }
             ],
             "chatbot_category": [
+                {
+                    "id": 110071,
+                    "name": "Детско развитие",
+                    "unique_name": "child_development"
+                },
+                {
+                    "id": 110076,
+                    "name": "По-добро родителство",
+                    "unique_name": "better_parenting"
+                },
                 {
                     "id": 110081,
                     "name": "Отглеждане на здрави деца",
@@ -5492,16 +5569,6 @@ export const taxonomydata: any = {
                     "id": 110091,
                     "name": "Грижа за себе си",
                     "unique_name": "taking_care_of_yourself"
-                },
-                {
-                    "id": 110071,
-                    "name": "Детско развитие",
-                    "unique_name": "child_development"
-                },
-                {
-                    "id": 110076,
-                    "name": "По-добро родителство",
-                    "unique_name": "better_parenting"
                 }
             ],
             "chatbot_child_age": [
@@ -5661,7 +5728,7 @@ export const taxonomydata: any = {
                 },
                 {
                     "id": 110206,
-                    "name": "Справяне с предизвикателствата в родителството",
+                    "name": "Справяне с предизвикателствата в родителството",
                     "parent_category_id": 110091,
                     "unique_name": "coping_with_parenting_challenges"
                 },
@@ -5674,16 +5741,20 @@ export const taxonomydata: any = {
             ],
             "child_age": [
                 {
+                    "id": 166191,
+                    "name": "Бременност",
+                    "days_from": -300,
+                    "days_to": -1,
+                    "buffers_days": 0,
+                    "age_bracket": [166191]
+                },
+                {
                     "id": 43,
                     "name": "1ви месец",
                     "days_from": 0,
                     "days_to": 31,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        43,
-                        44,
-                        45
-                    ]
+                    "age_bracket": [43, 44, 45]
                 },
                 {
                     "id": 44,
@@ -5691,11 +5762,7 @@ export const taxonomydata: any = {
                     "days_from": 32,
                     "days_to": 60,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        44,
-                        45,
-                        46
-                    ]
+                    "age_bracket": [44, 45, 46]
                 },
                 {
                     "id": 45,
@@ -5703,11 +5770,7 @@ export const taxonomydata: any = {
                     "days_from": 61,
                     "days_to": 121,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        45,
-                        46,
-                        47
-                    ]
+                    "age_bracket": [45, 46, 47]
                 },
                 {
                     "id": 46,
@@ -5715,11 +5778,7 @@ export const taxonomydata: any = {
                     "days_from": 122,
                     "days_to": 182,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        46,
-                        47,
-                        48
-                    ]
+                    "age_bracket": [46, 47, 48]
                 },
                 {
                     "id": 47,
@@ -5727,10 +5786,7 @@ export const taxonomydata: any = {
                     "days_from": 183,
                     "days_to": 274,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        47,
-                        48
-                    ]
+                    "age_bracket": [47, 48]
                 },
                 {
                     "id": 48,
@@ -5738,10 +5794,7 @@ export const taxonomydata: any = {
                     "days_from": 275,
                     "days_to": 365,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        48,
-                        49
-                    ]
+                    "age_bracket": [48, 49]
                 },
                 {
                     "id": 49,
@@ -5749,10 +5802,7 @@ export const taxonomydata: any = {
                     "days_from": 366,
                     "days_to": 547,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        49,
-                        50
-                    ]
+                    "age_bracket": [49, 50]
                 },
                 {
                     "id": 50,
@@ -5760,10 +5810,7 @@ export const taxonomydata: any = {
                     "days_from": 548,
                     "days_to": 730,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        50,
-                        51
-                    ]
+                    "age_bracket": [50, 51]
                 },
                 {
                     "id": 51,
@@ -5771,10 +5818,7 @@ export const taxonomydata: any = {
                     "days_from": 731,
                     "days_to": 1095,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        51,
-                        52
-                    ]
+                    "age_bracket": [51, 52]
                 },
                 {
                     "id": 52,
@@ -5782,10 +5826,7 @@ export const taxonomydata: any = {
                     "days_from": 1096,
                     "days_to": 1460,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        52,
-                        57
-                    ]
+                    "age_bracket": [52, 57]
                 },
                 {
                     "id": 57,
@@ -5793,10 +5834,7 @@ export const taxonomydata: any = {
                     "days_from": 1461,
                     "days_to": 1825,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        57,
-                        58
-                    ]
+                    "age_bracket": [57, 58]
                 },
                 {
                     "id": 58,
@@ -5804,9 +5842,7 @@ export const taxonomydata: any = {
                     "days_from": 1826,
                     "days_to": 2190,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        58
-                    ]
+                    "age_bracket": [58]
                 }
             ],
             "child_gender": [
@@ -5886,11 +5922,6 @@ export const taxonomydata: any = {
             ],
             "growth_period": [
                 {
-                    "id": 159536,
-                    "name": "от 6-ата седмица",
-                    "vaccination_opens": 42
-                },
-                {
                     "id": 6466,
                     "name": "при раждането",
                     "vaccination_opens": 0
@@ -5946,19 +5977,9 @@ export const taxonomydata: any = {
                     "vaccination_opens": 244
                 },
                 {
-                    "id": 161656,
-                    "name": "от 10-ата седмица",
-                    "vaccination_opens": 70
-                },
-                {
                     "id": 6521,
                     "name": "на навършени 9 месеца",
                     "vaccination_opens": 274
-                },
-                {
-                    "id": 161661,
-                    "name": "от 14-ата седмица",
-                    "vaccination_opens": 98
                 },
                 {
                     "id": 6526,
@@ -5991,11 +6012,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 486
                 },
                 {
-                    "id": 59016,
-                    "name": "oт 5 до 6 години",
-                    "vaccination_opens": 1460
-                },
-                {
                     "id": 6537,
                     "name": "на навършени 21 месеца",
                     "vaccination_opens": 639
@@ -6004,11 +6020,6 @@ export const taxonomydata: any = {
                     "id": 6538,
                     "name": "на навършени 2 години",
                     "vaccination_opens": 730
-                },
-                {
-                    "id": 32906,
-                    "name": "на навършени 5.5 години",
-                    "vaccination_opens": 2007
                 },
                 {
                     "id": 6540,
@@ -6081,11 +6092,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 2190
                 },
                 {
-                    "id": 109721,
-                    "name": "на 15 дни",
-                    "vaccination_opens": 15
-                },
-                {
                     "id": 6556,
                     "name": "на навършени 6.5 години",
                     "vaccination_opens": 2372
@@ -6099,6 +6105,16 @@ export const taxonomydata: any = {
                     "id": 6560,
                     "name": "на навършени 18 месеца",
                     "vaccination_opens": 547
+                },
+                {
+                    "id": 32906,
+                    "name": "на навършени 5.5 години",
+                    "vaccination_opens": 2007
+                },
+                {
+                    "id": 59016,
+                    "name": "oт 5 до 6 години",
+                    "vaccination_opens": 1460
                 },
                 {
                     "id": 59041,
@@ -6121,6 +6137,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 547
                 },
                 {
+                    "id": 59076,
+                    "name": "oт 12 до 18 месеца",
+                    "vaccination_opens": 365
+                },
+                {
+                    "id": 59326,
+                    "name": "oт 19 до 23 месеца",
+                    "vaccination_opens": 578
+                },
+                {
+                    "id": 109721,
+                    "name": "на 15 дни",
+                    "vaccination_opens": 15
+                },
+                {
                     "id": 110006,
                     "name": "от 7 до 14 дни",
                     "vaccination_opens": 7
@@ -6131,31 +6162,36 @@ export const taxonomydata: any = {
                     "vaccination_opens": 1460
                 },
                 {
-                    "id": 59326,
-                    "name": "oт 19 до 23 месеца",
-                    "vaccination_opens": 578
-                },
-                {
                     "id": 110016,
                     "name": "на 21 дни",
                     "vaccination_opens": 21
                 },
                 {
-                    "id": 59076,
-                    "name": "oт 12 до 18 месеца",
-                    "vaccination_opens": 365
+                    "id": 159536,
+                    "name": "от 6-ата седмица",
+                    "vaccination_opens": 42
+                },
+                {
+                    "id": 161656,
+                    "name": "от 10-ата седмица",
+                    "vaccination_opens": 70
+                },
+                {
+                    "id": 161661,
+                    "name": "от 14-ата седмица",
+                    "vaccination_opens": 98
                 }
             ],
             "growth_type": [
                 {
-                    "id": 32786,
-                    "name": "Ръст за възраст",
-                    "unique_name": "height_for_age"
-                },
-                {
                     "id": 6461,
                     "name": "Ръст за тегло",
                     "unique_name": "height_for_weight"
+                },
+                {
+                    "id": 32786,
+                    "name": "Ръст за възраст",
+                    "unique_name": "height_for_age"
                 }
             ],
             "parent_gender": [
@@ -6199,10 +6235,6 @@ export const taxonomydata: any = {
             ],
             "standard_deviation_category": [
                 {
-                    "id": 32771,
-                    "name": "под -3SD"
-                },
-                {
                     "id": 32736,
                     "name": "между -2SD и +2SD"
                 },
@@ -6225,180 +6257,227 @@ export const taxonomydata: any = {
                 {
                     "id": 32766,
                     "name": "под -2SD"
+                },
+                {
+                    "id": 32771,
+                    "name": "под -3SD"
                 }
             ],
             "subcategory": [
                 {
-                    "id": 161536,
-                    "name": "Първи храни"
-                },
-                {
-                    "id": 166916,
-                    "name": "Баланс между работата и личния живот"
-                },
-                {
-                    "id": 166921,
-                    "name": "Отношения с партньора"
-                },
-                {
-                    "id": 161296,
-                    "name": "Рецепти за храна"
-                },
-                {
-                    "id": 161301,
-                    "name": "Здравословно хранене"
-                },
-                {
-                    "id": 161306,
-                    "name": "Физическа активност"
-                },
-                {
-                    "id": 161311,
-                    "name": "Социално-емоционални умения"
-                },
-                {
                     "id": 160801,
-                    "name": "Сън"
-                },
-                {
-                    "id": 161316,
-                    "name": "Език и четене"
+                    "name": "Сън",
+                    "unique_name": "sleep"
                 },
                 {
                     "id": 160806,
-                    "name": "Грижа и хигиена"
-                },
-                {
-                    "id": 161321,
-                    "name": "Съвети за игра"
+                    "name": "Грижа и хигиена",
+                    "unique_name": "care_hygiene"
                 },
                 {
                     "id": 160811,
-                    "name": "Ваксинации и профилактични прегледи"
+                    "name": "Ваксинации и профилактични прегледи",
+                    "unique_name": "vaccinations_check_ups"
                 },
                 {
                     "id": 160816,
-                    "name": "Затруднения с развитието"
+                    "name": "Затруднения с развитието",
+                    "unique_name": "developmental_concerns"
                 },
                 {
-                    "id": 161586,
-                    "name": "Разбиране на детското поведение"
+                    "id": 161296,
+                    "name": "Рецепти за храна",
+                    "unique_name": "food_recipes"
                 },
                 {
-                    "id": 161591,
-                    "name": "Отношения между родител и дете"
+                    "id": 161301,
+                    "name": "Здравословно хранене",
+                    "unique_name": "healthy_eating"
                 },
                 {
-                    "id": 161596,
-                    "name": "Отношения в семейството"
+                    "id": 161306,
+                    "name": "Физическа активност",
+                    "unique_name": "physical_activity"
+                },
+                {
+                    "id": 161311,
+                    "name": "Социално-емоционални умения",
+                    "unique_name": "socio_emotional_skills"
+                },
+                {
+                    "id": 161316,
+                    "name": "Език и четене",
+                    "unique_name": "language_reading"
+                },
+                {
+                    "id": 161321,
+                    "name": "Съвети за игра",
+                    "unique_name": "play_tips"
                 },
                 {
                     "id": 161431,
-                    "name": "Първа помощ"
+                    "name": "Първа помощ",
+                    "unique_name": "first_aid"
                 },
                 {
                     "id": 161436,
-                    "name": "Превенция на рисковете"
-                },
-                {
-                    "id": 166816,
-                    "name": "0-12 седмици"
-                },
-                {
-                    "id": 166821,
-                    "name": "13-28 седмици"
-                },
-                {
-                    "id": 166826,
-                    "name": "29-40 седмици"
-                },
-                {
-                    "id": 166831,
-                    "name": "Здравословни навици"
-                },
-                {
-                    "id": 166836,
-                    "name": "Психично здраве"
-                },
-                {
-                    "id": 166841,
-                    "name": "Тестове и изследвания"
-                },
-                {
-                    "id": 166846,
-                    "name": "Бебешки продукти"
-                },
-                {
-                    "id": 166851,
-                    "name": "Работа и кариера"
-                },
-                {
-                    "id": 166856,
-                    "name": "Сценарии за бременност"
-                },
-                {
-                    "id": 166861,
-                    "name": "Подкрепа за партньора"
-                },
-                {
-                    "id": 166866,
-                    "name": "Отношения с партньора"
-                },
-                {
-                    "id": 166871,
-                    "name": "Планиране"
-                },
-                {
-                    "id": 166876,
-                    "name": "Видове раждане"
+                    "name": "Превенция на рисковете",
+                    "unique_name": "preventing_risks"
                 },
                 {
                     "id": 161501,
-                    "name": "Закрила на детето"
-                },
-                {
-                    "id": 166881,
-                    "name": "Възстановяване"
+                    "name": "Закрила на детето",
+                    "unique_name": "child_protection"
                 },
                 {
                     "id": 161506,
-                    "name": "Спешни случаи"
-                },
-                {
-                    "id": 166886,
-                    "name": "Първи седмици"
-                },
-                {
-                    "id": 166891,
-                    "name": "Преждевремнно раждане"
+                    "name": "Спешни случаи",
+                    "unique_name": "emergencies"
                 },
                 {
                     "id": 161516,
-                    "name": "Стратегии за родителство"
-                },
-                {
-                    "id": 166896,
-                    "name": "Спонтанен аборт и мъртвораждане"
-                },
-                {
-                    "id": 166901,
-                    "name": "Здравословни проблеми"
+                    "name": "Стратегии за родителство",
+                    "unique_name": "parenting_strategies"
                 },
                 {
                     "id": 161526,
-                    "name": "Основи на кърменето"
-                },
-                {
-                    "id": 166906,
-                    "name": "Психично здраве"
+                    "name": "Основи на кърменето",
+                    "unique_name": "breastfeeding_basics"
                 },
                 {
                     "id": 161531,
-                    "name": "Трудности с кърменето"
+                    "name": "Трудности с кърменето",
+                    "unique_name": "breastfeeding_challenges"
+                },
+                {
+                    "id": 161536,
+                    "name": "Първи храни",
+                    "unique_name": "first_foods"
+                },
+                {
+                    "id": 161586,
+                    "name": "Разбиране на детското поведение",
+                    "unique_name": "understanding_child_behaviour"
+                },
+                {
+                    "id": 161591,
+                    "name": "Отношения между родител и дете",
+                    "unique_name": "parent_child_bond"
+                },
+                {
+                    "id": 161596,
+                    "name": "Отношения в семейството",
+                    "unique_name": "family_relationships"
+                },
+                {
+                    "id": 166816,
+                    "name": "0-12 седмици",
+                    "unique_name": "0_12_weeks"
+                },
+                {
+                    "id": 166821,
+                    "name": "13-28 седмици",
+                    "unique_name": "13_28_weeks"
+                },
+                {
+                    "id": 166826,
+                    "name": "29-40 седмици",
+                    "unique_name": "29_40_weeks"
+                },
+                {
+                    "id": 166831,
+                    "name": "Здравословни навици",
+                    "unique_name": "healthy_habits"
+                },
+                {
+                    "id": 166836,
+                    "name": "Психично здраве",
+                    "unique_name": "mental_health"
+                },
+                {
+                    "id": 166841,
+                    "name": "Тестове и изследвания",
+                    "unique_name": "tests_check_ups"
+                },
+                {
+                    "id": 166846,
+                    "name": "Бебешки продукти",
+                    "unique_name": "baby_products"
+                },
+                {
+                    "id": 166851,
+                    "name": "Работа и кариера",
+                    "unique_name": "work_and_career"
+                },
+                {
+                    "id": 166856,
+                    "name": "Сценарии за бременност",
+                    "unique_name": "pregnancy_scenarios"
+                },
+                {
+                    "id": 166861,
+                    "name": "Подкрепа за партньора",
+                    "unique_name": "partner_support"
+                },
+                {
+                    "id": 166866,
+                    "name": "Отношения с партньора",
+                    "unique_name": "partner_relations"
+                },
+                {
+                    "id": 166871,
+                    "name": "Планиране",
+                    "unique_name": "planning"
+                },
+                {
+                    "id": 166876,
+                    "name": "Видове раждане",
+                    "unique_name": "birth_types"
+                },
+                {
+                    "id": 166881,
+                    "name": "Възстановяване",
+                    "unique_name": "recovery"
+                },
+                {
+                    "id": 166886,
+                    "name": "Първи седмици",
+                    "unique_name": "first_weeks"
+                },
+                {
+                    "id": 166891,
+                    "name": "Преждевремнно раждане",
+                    "unique_name": "premature_birth"
+                },
+                {
+                    "id": 166896,
+                    "name": "Спонтанен аборт и мъртвораждане",
+                    "unique_name": "miscarriage_stillbirth"
+                },
+                {
+                    "id": 166901,
+                    "name": "Здравословни проблеми",
+                    "unique_name": "health_concerns"
+                },
+                {
+                    "id": 166906,
+                    "name": "Психично здраве",
+                    "unique_name": "mental_health"
                 },
                 {
                     "id": 166911,
-                    "name": "Физическо здраве"
+                    "name": "Физическо здраве",
+                    "unique_name": "physical_health"
+                },
+                {
+                    "id": 166916,
+                    "name": "Баланс между работата и личния живот",
+                    "unique_name": "work_life_balance"
+                },
+                {
+                    "id": 166921,
+                    "name": "Отношения с партньора",
+                    "unique_name": "partner_relationships"
                 }
             ],
             "type_of_support": [
@@ -6448,100 +6527,110 @@ export const taxonomydata: any = {
                     "id": 1,
                     "name": "Διατροφή και Θηλασμός",
                     "unique_name": "nutrition_and_breastfeeding",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 2,
-                    "name": "Υγεία και Ευεξία",
+                    "name": "Υγεία",
                     "unique_name": "health_and_wellbeing",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 3,
-                    "name": "Ασφάλεια & Προστασία",
+                    "name": "Ασφάλεια και Προστασία",
                     "unique_name": "safety_and_protection",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 4,
                     "name": "Γωνιά των γονέων",
                     "unique_name": "parenting_corner",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 5,
                     "name": "Ανάπτυξη Παιδιού",
                     "unique_name": "child_growth",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 6,
                     "name": "Εξέλιξη Παιδιού",
                     "unique_name": "child_development",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 7,
                     "name": "Ιατρικοί Έλεγχοι",
                     "unique_name": "health_check_ups",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 8,
                     "name": "Εμβολιασμός",
                     "unique_name": "vaccination",
-                    "field_type_of_article": "Article for health and growth tools"
-                },
-                {
-                    "id": 166186,
-                    "name": "Εβδομάδα κύησης",
-                    "unique_name": "week_by_week",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 55,
                     "name": "Παιχνίδι και Μάθηση",
                     "unique_name": "play_and_learning",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 56,
                     "name": "Γονική Μέριμνα",
                     "unique_name": "responsive_parenting",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
+                },
+                {
+                    "id": 166186,
+                    "name": "Εβδομάδα κύησης",
+                    "unique_name": "week_by_week",
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166791,
                     "name": "Μένοντας Υγιείς",
                     "unique_name": "staying_healthy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166796,
                     "name": "Προετοιμασία για τον ερχομό του μωρού",
                     "unique_name": "preparing_for_a_baby",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166801,
                     "name": "Υποστήριξη κατά την εγκυμοσύνη",
                     "unique_name": "support_during_pregnancy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166806,
                     "name": "Τοκετός & Γέννα",
                     "unique_name": "labour_and_birth",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166811,
                     "name": "Επιπλοκές εγκυμοσύνης",
                     "unique_name": "pregnancy_complications",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 }
             ],
             "chatbot_category": [
+                {
+                    "id": 110071,
+                    "name": "Παιδική Ανάπτυξη",
+                    "unique_name": "child_development"
+                },
+                {
+                    "id": 110076,
+                    "name": "Καλύτερη γονεϊκή μέριμνα",
+                    "unique_name": "better_parenting"
+                },
                 {
                     "id": 110081,
                     "name": "Μεγαλώνοντας υγιή παιδιά",
@@ -6556,16 +6645,6 @@ export const taxonomydata: any = {
                     "id": 110091,
                     "name": "Φροντίζοντας τον εαυτό σου",
                     "unique_name": "taking_care_of_yourself"
-                },
-                {
-                    "id": 110071,
-                    "name": "Παιδική Ανάπτυξη",
-                    "unique_name": "child_development"
-                },
-                {
-                    "id": 110076,
-                    "name": "Καλύτερη γονεϊκή μέριμνα",
-                    "unique_name": "better_parenting"
                 }
             ],
             "chatbot_child_age": [
@@ -6738,16 +6817,20 @@ export const taxonomydata: any = {
             ],
             "child_age": [
                 {
+                    "id": 166191,
+                    "name": "Εγκυμοσύνη",
+                    "days_from": -300,
+                    "days_to": -1,
+                    "buffers_days": 0,
+                    "age_bracket": [166191]
+                },
+                {
                     "id": 43,
                     "name": "1ος μήνας",
                     "days_from": 0,
                     "days_to": 31,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        43,
-                        44,
-                        45
-                    ]
+                    "age_bracket": [43, 44, 45]
                 },
                 {
                     "id": 44,
@@ -6755,11 +6838,7 @@ export const taxonomydata: any = {
                     "days_from": 32,
                     "days_to": 60,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        44,
-                        45,
-                        46
-                    ]
+                    "age_bracket": [44, 45, 46]
                 },
                 {
                     "id": 45,
@@ -6767,11 +6846,7 @@ export const taxonomydata: any = {
                     "days_from": 61,
                     "days_to": 121,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        45,
-                        46,
-                        47
-                    ]
+                    "age_bracket": [45, 46, 47]
                 },
                 {
                     "id": 46,
@@ -6779,11 +6854,7 @@ export const taxonomydata: any = {
                     "days_from": 122,
                     "days_to": 182,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        46,
-                        47,
-                        48
-                    ]
+                    "age_bracket": [46, 47, 48]
                 },
                 {
                     "id": 47,
@@ -6791,10 +6862,7 @@ export const taxonomydata: any = {
                     "days_from": 183,
                     "days_to": 274,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        47,
-                        48
-                    ]
+                    "age_bracket": [47, 48]
                 },
                 {
                     "id": 48,
@@ -6802,10 +6870,7 @@ export const taxonomydata: any = {
                     "days_from": 275,
                     "days_to": 365,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        48,
-                        49
-                    ]
+                    "age_bracket": [48, 49]
                 },
                 {
                     "id": 49,
@@ -6813,10 +6878,7 @@ export const taxonomydata: any = {
                     "days_from": 366,
                     "days_to": 547,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        49,
-                        50
-                    ]
+                    "age_bracket": [49, 50]
                 },
                 {
                     "id": 50,
@@ -6824,10 +6886,7 @@ export const taxonomydata: any = {
                     "days_from": 548,
                     "days_to": 730,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        50,
-                        51
-                    ]
+                    "age_bracket": [50, 51]
                 },
                 {
                     "id": 51,
@@ -6835,10 +6894,7 @@ export const taxonomydata: any = {
                     "days_from": 731,
                     "days_to": 1095,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        51,
-                        52
-                    ]
+                    "age_bracket": [51, 52]
                 },
                 {
                     "id": 52,
@@ -6846,10 +6902,7 @@ export const taxonomydata: any = {
                     "days_from": 1096,
                     "days_to": 1460,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        52,
-                        57
-                    ]
+                    "age_bracket": [52, 57]
                 },
                 {
                     "id": 57,
@@ -6857,10 +6910,7 @@ export const taxonomydata: any = {
                     "days_from": 1461,
                     "days_to": 1825,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        57,
-                        58
-                    ]
+                    "age_bracket": [57, 58]
                 },
                 {
                     "id": 58,
@@ -6868,9 +6918,7 @@ export const taxonomydata: any = {
                     "days_from": 1826,
                     "days_to": 2190,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        58
-                    ]
+                    "age_bracket": [58]
                 }
             ],
             "child_gender": [
@@ -7015,11 +7063,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 305
                 },
                 {
-                    "id": 135811,
-                    "name": "από 15 έως 18 μήνες",
-                    "vaccination_opens": 427
-                },
-                {
                     "id": 6531,
                     "name": "στους 11 μήνες",
                     "vaccination_opens": 335
@@ -7045,11 +7088,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 486
                 },
                 {
-                    "id": 59016,
-                    "name": "από 5 έως 6 χρονών",
-                    "vaccination_opens": 1460
-                },
-                {
                     "id": 6537,
                     "name": "στους 21 μήνες",
                     "vaccination_opens": 639
@@ -7060,19 +7098,9 @@ export const taxonomydata: any = {
                     "vaccination_opens": 730
                 },
                 {
-                    "id": 32906,
-                    "name": "στα 5,5 χρόνια",
-                    "vaccination_opens": 2007
-                },
-                {
                     "id": 6540,
                     "name": "στους 27 μήνες",
                     "vaccination_opens": 821
-                },
-                {
-                    "id": 135821,
-                    "name": "από 2 έως 3 χρονών ",
-                    "vaccination_opens": 730
                 },
                 {
                     "id": 6541,
@@ -7140,11 +7168,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 2190
                 },
                 {
-                    "id": 109721,
-                    "name": "15 ημερών ",
-                    "vaccination_opens": 15
-                },
-                {
                     "id": 6556,
                     "name": "στα 6,5 χρόνια",
                     "vaccination_opens": 2372
@@ -7158,6 +7181,16 @@ export const taxonomydata: any = {
                     "id": 6560,
                     "name": "στους 18 μήνες",
                     "vaccination_opens": 547
+                },
+                {
+                    "id": 32906,
+                    "name": "στα 5,5 χρόνια",
+                    "vaccination_opens": 2007
+                },
+                {
+                    "id": 59016,
+                    "name": "από 5 έως 6 χρονών",
+                    "vaccination_opens": 1460
                 },
                 {
                     "id": 59041,
@@ -7180,6 +7213,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 547
                 },
                 {
+                    "id": 59076,
+                    "name": "από 12 έως 18 μηνών",
+                    "vaccination_opens": 365
+                },
+                {
+                    "id": 59326,
+                    "name": "από 19 έως 23 μηνών",
+                    "vaccination_opens": 578
+                },
+                {
+                    "id": 109721,
+                    "name": "15 ημερών ",
+                    "vaccination_opens": 15
+                },
+                {
                     "id": 110006,
                     "name": "από 7 έως 14 ημερών",
                     "vaccination_opens": 7
@@ -7190,31 +7238,31 @@ export const taxonomydata: any = {
                     "vaccination_opens": 1460
                 },
                 {
-                    "id": 59326,
-                    "name": "από 19 έως 23 μηνών",
-                    "vaccination_opens": 578
-                },
-                {
                     "id": 110016,
                     "name": "21 ημερών ",
                     "vaccination_opens": 21
                 },
                 {
-                    "id": 59076,
-                    "name": "από 12 έως 18 μηνών",
-                    "vaccination_opens": 365
+                    "id": 135811,
+                    "name": "από 15 έως 18 μήνες",
+                    "vaccination_opens": 427
+                },
+                {
+                    "id": 135821,
+                    "name": "από 2 έως 3 χρονών ",
+                    "vaccination_opens": 730
                 }
             ],
             "growth_type": [
                 {
-                    "id": 32786,
-                    "name": "Ύψος για την ηλικία του/της",
-                    "unique_name": "height_for_age"
-                },
-                {
                     "id": 6461,
                     "name": "Ύψος για το βάρος του/της",
                     "unique_name": "height_for_weight"
+                },
+                {
+                    "id": 32786,
+                    "name": "Ύψος για την ηλικία του/της",
+                    "unique_name": "height_for_age"
                 }
             ],
             "parent_gender": [
@@ -7258,10 +7306,6 @@ export const taxonomydata: any = {
             ],
             "standard_deviation_category": [
                 {
-                    "id": 32771,
-                    "name": "Κάτω από -3ΤΑ"
-                },
-                {
                     "id": 32736,
                     "name": "Μεταξύ- 2ΤΑ και 2ΤΑ"
                 },
@@ -7284,180 +7328,227 @@ export const taxonomydata: any = {
                 {
                     "id": 32766,
                     "name": "Κάτω από -2ΤΑ"
+                },
+                {
+                    "id": 32771,
+                    "name": "Κάτω από -3ΤΑ"
                 }
             ],
             "subcategory": [
                 {
-                    "id": 161536,
-                    "name": "Πρώτες τροφές"
-                },
-                {
-                    "id": 166916,
-                    "name": "Ισορροπία επαγγελματικής και προσωπικής ζωής"
-                },
-                {
-                    "id": 166921,
-                    "name": "Συντροφικές σχέσεις"
-                },
-                {
-                    "id": 161296,
-                    "name": "Συνταγές"
-                },
-                {
-                    "id": 161301,
-                    "name": "Υγιεινή διατροφή"
-                },
-                {
-                    "id": 161306,
-                    "name": "Σωματική δραστηριότητα"
-                },
-                {
-                    "id": 161311,
-                    "name": "Κοινωνικοσυναισθηματικές δεξιότητες"
-                },
-                {
                     "id": 160801,
-                    "name": "Ύπνος"
-                },
-                {
-                    "id": 161316,
-                    "name": "Γλώσσα & Ανάγνωση"
+                    "name": "Ύπνος",
+                    "unique_name": "sleep"
                 },
                 {
                     "id": 160806,
-                    "name": "Φροντίδα & Υγιεινή"
-                },
-                {
-                    "id": 161321,
-                    "name": "Συμβουλές παιχνιδιού"
+                    "name": "Φροντίδα & Υγιεινή",
+                    "unique_name": "care_hygiene"
                 },
                 {
                     "id": 160811,
-                    "name": "Εμβολιασμοί & Έλεγχοι"
+                    "name": "Εμβολιασμοί & Έλεγχοι",
+                    "unique_name": "vaccinations_check_ups"
                 },
                 {
                     "id": 160816,
-                    "name": "Αναπτυξιακά ζητήματα"
+                    "name": "Αναπτυξιακά ζητήματα",
+                    "unique_name": "developmental_concerns"
                 },
                 {
-                    "id": 161586,
-                    "name": "Κατανόηση συμπεριφοράς του παιδιού"
+                    "id": 161296,
+                    "name": "Συνταγές",
+                    "unique_name": "food_recipes"
                 },
                 {
-                    "id": 161591,
-                    "name": "Δεσμός γονέα-παιδιού"
+                    "id": 161301,
+                    "name": "Υγιεινή διατροφή",
+                    "unique_name": "healthy_eating"
                 },
                 {
-                    "id": 161596,
-                    "name": "Οικογενειακές σχέσεις"
+                    "id": 161306,
+                    "name": "Σωματική δραστηριότητα",
+                    "unique_name": "physical_activity"
+                },
+                {
+                    "id": 161311,
+                    "name": "Κοινωνικοσυναισθηματικές δεξιότητες",
+                    "unique_name": "socio_emotional_skills"
+                },
+                {
+                    "id": 161316,
+                    "name": "Γλώσσα & Ανάγνωση",
+                    "unique_name": "language_reading"
+                },
+                {
+                    "id": 161321,
+                    "name": "Συμβουλές παιχνιδιού",
+                    "unique_name": "play_tips"
                 },
                 {
                     "id": 161431,
-                    "name": "Πρώτες βοήθειες"
+                    "name": "Πρώτες βοήθειες",
+                    "unique_name": "first_aid"
                 },
                 {
                     "id": 161436,
-                    "name": "Πρόληψη κινδύνων"
-                },
-                {
-                    "id": 166816,
-                    "name": "0-12 εβδομάδες"
-                },
-                {
-                    "id": 166821,
-                    "name": "13-28 εβδομάδες"
-                },
-                {
-                    "id": 166826,
-                    "name": "29-40 εβδομάδες"
-                },
-                {
-                    "id": 166831,
-                    "name": "Υγιεινές συνήθειες"
-                },
-                {
-                    "id": 166836,
-                    "name": "Ψυχική υγεία"
-                },
-                {
-                    "id": 166841,
-                    "name": "Εξετάσεις & έλεγχοι"
-                },
-                {
-                    "id": 166846,
-                    "name": "Βρεφικά προϊόντα"
-                },
-                {
-                    "id": 166851,
-                    "name": "Εργασία και καριέρα"
-                },
-                {
-                    "id": 166856,
-                    "name": "Ενημέρωση και εγκυμοσύνη"
-                },
-                {
-                    "id": 166861,
-                    "name": "Υποστήριξη συντρόφου"
-                },
-                {
-                    "id": 166866,
-                    "name": "Συντροφικές σχέσεις"
-                },
-                {
-                    "id": 166871,
-                    "name": "Σχεδιασμός"
-                },
-                {
-                    "id": 166876,
-                    "name": "Είδη τοκετού"
+                    "name": "Πρόληψη κινδύνων",
+                    "unique_name": "preventing_risks"
                 },
                 {
                     "id": 161501,
-                    "name": "Παιδική προστασία"
-                },
-                {
-                    "id": 166881,
-                    "name": "Αποκατάσταση"
+                    "name": "Παιδική προστασία",
+                    "unique_name": "child_protection"
                 },
                 {
                     "id": 161506,
-                    "name": "Επείγοντα περιστατικά"
-                },
-                {
-                    "id": 166886,
-                    "name": "Πρώτες εβδομάδες"
-                },
-                {
-                    "id": 166891,
-                    "name": "Πρόωρος τοκετός"
+                    "name": "Επείγοντα περιστατικά",
+                    "unique_name": "emergencies"
                 },
                 {
                     "id": 161516,
-                    "name": "Στρατηγικές γονέων"
-                },
-                {
-                    "id": 166896,
-                    "name": "Αποβολή & Απώλεια"
-                },
-                {
-                    "id": 166901,
-                    "name": "Ανυσυχίες για θέματα υγείας"
+                    "name": "Στρατηγικές γονέων",
+                    "unique_name": "parenting_strategies"
                 },
                 {
                     "id": 161526,
-                    "name": "Βασικές αρχές θηλασμού"
-                },
-                {
-                    "id": 166906,
-                    "name": "Ψυχική υγεία"
+                    "name": "Βασικές αρχές θηλασμού",
+                    "unique_name": "breastfeeding_basics"
                 },
                 {
                     "id": 161531,
-                    "name": "Προκλήσεις θηλασμού"
+                    "name": "Προκλήσεις θηλασμού",
+                    "unique_name": "breastfeeding_challenges"
+                },
+                {
+                    "id": 161536,
+                    "name": "Πρώτες τροφές",
+                    "unique_name": "first_foods"
+                },
+                {
+                    "id": 161586,
+                    "name": "Κατανόηση συμπεριφοράς του παιδιού",
+                    "unique_name": "understanding_child_behaviour"
+                },
+                {
+                    "id": 161591,
+                    "name": "Δεσμός γονέα-παιδιού",
+                    "unique_name": "parent_child_bond"
+                },
+                {
+                    "id": 161596,
+                    "name": "Οικογενειακές σχέσεις",
+                    "unique_name": "family_relationships"
+                },
+                {
+                    "id": 166816,
+                    "name": "0-12 εβδομάδες",
+                    "unique_name": "0_12_weeks"
+                },
+                {
+                    "id": 166821,
+                    "name": "13-28 εβδομάδες",
+                    "unique_name": "13_28_weeks"
+                },
+                {
+                    "id": 166826,
+                    "name": "29-40 εβδομάδες",
+                    "unique_name": "29_40_weeks"
+                },
+                {
+                    "id": 166831,
+                    "name": "Υγιεινές συνήθειες",
+                    "unique_name": "healthy_habits"
+                },
+                {
+                    "id": 166836,
+                    "name": "Ψυχική υγεία",
+                    "unique_name": "mental_health"
+                },
+                {
+                    "id": 166841,
+                    "name": "Εξετάσεις & έλεγχοι",
+                    "unique_name": "tests_check_ups"
+                },
+                {
+                    "id": 166846,
+                    "name": "Βρεφικά προϊόντα",
+                    "unique_name": "baby_products"
+                },
+                {
+                    "id": 166851,
+                    "name": "Εργασία και καριέρα",
+                    "unique_name": "work_and_career"
+                },
+                {
+                    "id": 166856,
+                    "name": "Ενημέρωση και εγκυμοσύνη",
+                    "unique_name": "pregnancy_scenarios"
+                },
+                {
+                    "id": 166861,
+                    "name": "Υποστήριξη συντρόφου",
+                    "unique_name": "partner_support"
+                },
+                {
+                    "id": 166866,
+                    "name": "Συντροφικές σχέσεις",
+                    "unique_name": "partner_relations"
+                },
+                {
+                    "id": 166871,
+                    "name": "Σχεδιασμός",
+                    "unique_name": "planning"
+                },
+                {
+                    "id": 166876,
+                    "name": "Είδη τοκετού",
+                    "unique_name": "birth_types"
+                },
+                {
+                    "id": 166881,
+                    "name": "Αποκατάσταση",
+                    "unique_name": "recovery"
+                },
+                {
+                    "id": 166886,
+                    "name": "Πρώτες εβδομάδες",
+                    "unique_name": "first_weeks"
+                },
+                {
+                    "id": 166891,
+                    "name": "Πρόωρος τοκετός",
+                    "unique_name": "premature_birth"
+                },
+                {
+                    "id": 166896,
+                    "name": "Αποβολή & Απώλεια",
+                    "unique_name": "miscarriage_stillbirth"
+                },
+                {
+                    "id": 166901,
+                    "name": "Ανυσυχίες για θέματα υγείας",
+                    "unique_name": "health_concerns"
+                },
+                {
+                    "id": 166906,
+                    "name": "Ψυχική υγεία",
+                    "unique_name": "mental_health"
                 },
                 {
                     "id": 166911,
-                    "name": "Σωματική υγεία"
+                    "name": "Σωματική υγεία",
+                    "unique_name": "physical_health"
+                },
+                {
+                    "id": 166916,
+                    "name": "Ισορροπία επαγγελματικής και προσωπικής ζωής",
+                    "unique_name": "work_life_balance"
+                },
+                {
+                    "id": 166921,
+                    "name": "Συντροφικές σχέσεις",
+                    "unique_name": "partner_relationships"
                 }
             ],
             "type_of_support": [
@@ -7507,100 +7598,110 @@ export const taxonomydata: any = {
                     "id": 1,
                     "name": "Тамактануу жана эмчек эмизүү",
                     "unique_name": "nutrition_and_breastfeeding",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 2,
-                    "name": "Ден-соолук жана бакубат жашоо",
+                    "name": "Ден соолук",
                     "unique_name": "health_and_wellbeing",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 3,
-                    "name": "Коопсуздук жана коргоо",
+                    "name": "Баланын коопсуздугу",
                     "unique_name": "safety_and_protection",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 4,
-                    "name": "Ата-энелердин бурчу",
+                    "name": "Ата-эненин жыргалчылыгы",
                     "unique_name": "parenting_corner",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 5,
                     "name": "Баланын өсүшү",
                     "unique_name": "child_growth",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 6,
                     "name": "Баланын өнүгүшү",
                     "unique_name": "child_development",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 7,
                     "name": "Ден-соолукту текшерүү",
                     "unique_name": "health_check_ups",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 8,
                     "name": "Эмдөө",
                     "unique_name": "vaccination",
-                    "field_type_of_article": "Article for health and growth tools"
-                },
-                {
-                    "id": 166186,
-                    "name": "Апталык календарь",
-                    "unique_name": "week_by_week",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 55,
                     "name": "Оюн жана үйрөнүү",
                     "unique_name": "play_and_learning",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 56,
                     "name": "Жоопкерчиликтүү ата-эне",
                     "unique_name": "responsive_parenting",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
+                },
+                {
+                    "id": 166186,
+                    "name": "Апталык календарь",
+                    "unique_name": "week_by_week",
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166791,
                     "name": "Ден соолукту сактоо",
                     "unique_name": "staying_healthy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166796,
                     "name": "Баланын төрөлүшүнө камдануу",
                     "unique_name": "preparing_for_a_baby",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166801,
                     "name": "Кош бойлуулук маалында колдоо",
                     "unique_name": "support_during_pregnancy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166806,
                     "name": "Төрөт жана баланын жарык дүйнөгө келиши",
                     "unique_name": "labour_and_birth",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166811,
                     "name": "Кош бойлуулук маалындагы кыйынчылыктар",
                     "unique_name": "pregnancy_complications",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 }
             ],
             "chatbot_category": [
+                {
+                    "id": 110071,
+                    "name": "Баланы өнүктүрүү",
+                    "unique_name": "child_development"
+                },
+                {
+                    "id": 110076,
+                    "name": "Жакшы тарбия берүү",
+                    "unique_name": "better_parenting"
+                },
                 {
                     "id": 110081,
                     "name": "Дени сак балдарды  өстүрүү",
@@ -7615,16 +7716,6 @@ export const taxonomydata: any = {
                     "id": 110091,
                     "name": "Өзүңүзгө кам көрүү",
                     "unique_name": "taking_care_of_yourself"
-                },
-                {
-                    "id": 110071,
-                    "name": "Баланы өнүктүрүү",
-                    "unique_name": "child_development"
-                },
-                {
-                    "id": 110076,
-                    "name": "Жакшы тарбия берүү",
-                    "unique_name": "better_parenting"
                 }
             ],
             "chatbot_child_age": [
@@ -7706,7 +7797,7 @@ export const taxonomydata: any = {
                 },
                 {
                     "id": 110141,
-                    "name": "Баланын башкалар менен байланышы",
+                    "name": "Баланын башкалар менен байланышы",
                     "parent_category_id": 110076,
                     "unique_name": "child_connecting_with_others"
                 },
@@ -7797,16 +7888,20 @@ export const taxonomydata: any = {
             ],
             "child_age": [
                 {
+                    "id": 166191,
+                    "name": "Кош бойлуулук",
+                    "days_from": -300,
+                    "days_to": -1,
+                    "buffers_days": 0,
+                    "age_bracket": [166191]
+                },
+                {
                     "id": 43,
                     "name": "1-ай",
                     "days_from": 0,
                     "days_to": 31,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        43,
-                        44,
-                        45
-                    ]
+                    "age_bracket": [43, 44, 45]
                 },
                 {
                     "id": 44,
@@ -7814,11 +7909,7 @@ export const taxonomydata: any = {
                     "days_from": 32,
                     "days_to": 60,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        44,
-                        45,
-                        46
-                    ]
+                    "age_bracket": [44, 45, 46]
                 },
                 {
                     "id": 45,
@@ -7826,11 +7917,7 @@ export const taxonomydata: any = {
                     "days_from": 61,
                     "days_to": 121,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        45,
-                        46,
-                        47
-                    ]
+                    "age_bracket": [45, 46, 47]
                 },
                 {
                     "id": 46,
@@ -7838,11 +7925,7 @@ export const taxonomydata: any = {
                     "days_from": 122,
                     "days_to": 182,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        46,
-                        47,
-                        48
-                    ]
+                    "age_bracket": [46, 47, 48]
                 },
                 {
                     "id": 47,
@@ -7850,10 +7933,7 @@ export const taxonomydata: any = {
                     "days_from": 183,
                     "days_to": 274,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        47,
-                        48
-                    ]
+                    "age_bracket": [47, 48]
                 },
                 {
                     "id": 48,
@@ -7861,10 +7941,7 @@ export const taxonomydata: any = {
                     "days_from": 275,
                     "days_to": 365,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        48,
-                        49
-                    ]
+                    "age_bracket": [48, 49]
                 },
                 {
                     "id": 49,
@@ -7872,10 +7949,7 @@ export const taxonomydata: any = {
                     "days_from": 366,
                     "days_to": 547,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        49,
-                        50
-                    ]
+                    "age_bracket": [49, 50]
                 },
                 {
                     "id": 50,
@@ -7883,10 +7957,7 @@ export const taxonomydata: any = {
                     "days_from": 548,
                     "days_to": 730,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        50,
-                        51
-                    ]
+                    "age_bracket": [50, 51]
                 },
                 {
                     "id": 51,
@@ -7894,10 +7965,7 @@ export const taxonomydata: any = {
                     "days_from": 731,
                     "days_to": 1095,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        51,
-                        52
-                    ]
+                    "age_bracket": [51, 52]
                 },
                 {
                     "id": 52,
@@ -7905,10 +7973,7 @@ export const taxonomydata: any = {
                     "days_from": 1096,
                     "days_to": 1460,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        52,
-                        57
-                    ]
+                    "age_bracket": [52, 57]
                 },
                 {
                     "id": 57,
@@ -7916,10 +7981,7 @@ export const taxonomydata: any = {
                     "days_from": 1461,
                     "days_to": 1825,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        57,
-                        58
-                    ]
+                    "age_bracket": [57, 58]
                 },
                 {
                     "id": 58,
@@ -7927,9 +7989,7 @@ export const taxonomydata: any = {
                     "days_from": 1826,
                     "days_to": 2190,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        58
-                    ]
+                    "age_bracket": [58]
                 }
             ],
             "child_gender": [
@@ -8074,11 +8134,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 305
                 },
                 {
-                    "id": 135041,
-                    "name": "Толук 1,5 айлыгында",
-                    "vaccination_opens": 45
-                },
-                {
                     "id": 6531,
                     "name": "толук 11 айда",
                     "vaccination_opens": 335
@@ -8104,11 +8159,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 486
                 },
                 {
-                    "id": 59016,
-                    "name": "5 жаштан 6 жашка чейин",
-                    "vaccination_opens": 1460
-                },
-                {
                     "id": 6537,
                     "name": "толук 21 айда",
                     "vaccination_opens": 639
@@ -8117,11 +8167,6 @@ export const taxonomydata: any = {
                     "id": 6538,
                     "name": "толук 2 жашта",
                     "vaccination_opens": 730
-                },
-                {
-                    "id": 32906,
-                    "name": "толук 5 жарым жашта",
-                    "vaccination_opens": 2007
                 },
                 {
                     "id": 6540,
@@ -8194,11 +8239,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 2190
                 },
                 {
-                    "id": 109721,
-                    "name": "15 күндүк болгондо",
-                    "vaccination_opens": 15
-                },
-                {
                     "id": 6556,
                     "name": "толук 6 жарым жашта",
                     "vaccination_opens": 2372
@@ -8212,6 +8252,16 @@ export const taxonomydata: any = {
                     "id": 6560,
                     "name": "толук 18 айда",
                     "vaccination_opens": 547
+                },
+                {
+                    "id": 32906,
+                    "name": "толук 5 жарым жашта",
+                    "vaccination_opens": 2007
+                },
+                {
+                    "id": 59016,
+                    "name": "5 жаштан 6 жашка чейин",
+                    "vaccination_opens": 1460
                 },
                 {
                     "id": 59041,
@@ -8234,6 +8284,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 547
                 },
                 {
+                    "id": 59076,
+                    "name": "12 айдан 18 айга чейин",
+                    "vaccination_opens": 365
+                },
+                {
+                    "id": 59326,
+                    "name": "19 дан 23 айга чейин",
+                    "vaccination_opens": 578
+                },
+                {
+                    "id": 109721,
+                    "name": "15 күндүк болгондо",
+                    "vaccination_opens": 15
+                },
+                {
                     "id": 110006,
                     "name": "7 күндөн 14 күнгө чейин",
                     "vaccination_opens": 7
@@ -8244,31 +8309,26 @@ export const taxonomydata: any = {
                     "vaccination_opens": 1460
                 },
                 {
-                    "id": 59326,
-                    "name": "19 дан 23 айга чейин",
-                    "vaccination_opens": 578
-                },
-                {
                     "id": 110016,
                     "name": "21 күндүк болгондо",
                     "vaccination_opens": 21
                 },
                 {
-                    "id": 59076,
-                    "name": "12 айдан 18 айга чейин",
-                    "vaccination_opens": 365
+                    "id": 135041,
+                    "name": "Толук 1,5 айлыгында",
+                    "vaccination_opens": 45
                 }
             ],
             "growth_type": [
                 {
-                    "id": 32786,
-                    "name": "Курагына жараша бою",
-                    "unique_name": "height_for_age"
-                },
-                {
                     "id": 6461,
                     "name": "Салмагына жараша бою",
                     "unique_name": "height_for_weight"
+                },
+                {
+                    "id": 32786,
+                    "name": "Курагына жараша бою",
+                    "unique_name": "height_for_age"
                 }
             ],
             "parent_gender": [
@@ -8312,10 +8372,6 @@ export const taxonomydata: any = {
             ],
             "standard_deviation_category": [
                 {
-                    "id": 32771,
-                    "name": "-3SDден төмөн"
-                },
-                {
                     "id": 32736,
                     "name": "-2SDден + 2SDге чейин"
                 },
@@ -8338,180 +8394,227 @@ export const taxonomydata: any = {
                 {
                     "id": 32766,
                     "name": "-2SDден төмөн"
+                },
+                {
+                    "id": 32771,
+                    "name": "-3SDден төмөн"
                 }
             ],
             "subcategory": [
                 {
-                    "id": 161536,
-                    "name": "Биринчи тамактар"
-                },
-                {
-                    "id": 166916,
-                    "name": "Жумуш менен жеке жашоонун ортосундагы тең салмактуулук"
-                },
-                {
-                    "id": 166921,
-                    "name": "Өнөктөштөр ортосундагы мамилелер"
-                },
-                {
-                    "id": 161296,
-                    "name": "Тамактардын рецепттери"
-                },
-                {
-                    "id": 161301,
-                    "name": "Туура тамактануу"
-                },
-                {
-                    "id": 161306,
-                    "name": "Физикалык активдүүлүк"
-                },
-                {
-                    "id": 161311,
-                    "name": "Социалдык-эмоционалдык көндүмдөр"
-                },
-                {
                     "id": 160801,
-                    "name": "Уйку"
-                },
-                {
-                    "id": 161316,
-                    "name": "Сүйлөө жана китеп окуу"
+                    "name": "Уйку",
+                    "unique_name": "sleep"
                 },
                 {
                     "id": 160806,
-                    "name": "Кам көрүү жана гигиена"
-                },
-                {
-                    "id": 161321,
-                    "name": "Оюндар боюнча кеңештер"
+                    "name": "Кам көрүү жана гигиена",
+                    "unique_name": "care_hygiene"
                 },
                 {
                     "id": 160811,
-                    "name": "Эмдөө жана профилактикалык текшерүүлөр"
+                    "name": "Эмдөө жана профилактикалык текшерүүлөр",
+                    "unique_name": "vaccinations_check_ups"
                 },
                 {
                     "id": 160816,
-                    "name": "Өнүгүүгө байланышкан көйгөйлөр"
+                    "name": "Өнүгүүгө байланышкан көйгөйлөр",
+                    "unique_name": "developmental_concerns"
                 },
                 {
-                    "id": 161586,
-                    "name": "Баланын жүрүм-турумун түшүнүү"
+                    "id": 161296,
+                    "name": "Тамактардын рецепттери",
+                    "unique_name": "food_recipes"
                 },
                 {
-                    "id": 161591,
-                    "name": "Ата-эне менен баланын ортосундагы байланыш"
+                    "id": 161301,
+                    "name": "Туура тамактануу",
+                    "unique_name": "healthy_eating"
                 },
                 {
-                    "id": 161596,
-                    "name": "Үй-бүлөлүк мамиле"
+                    "id": 161306,
+                    "name": "Физикалык активдүүлүк",
+                    "unique_name": "physical_activity"
+                },
+                {
+                    "id": 161311,
+                    "name": "Социалдык-эмоционалдык көндүмдөр",
+                    "unique_name": "socio_emotional_skills"
+                },
+                {
+                    "id": 161316,
+                    "name": "Сүйлөө жана китеп окуу",
+                    "unique_name": "language_reading"
+                },
+                {
+                    "id": 161321,
+                    "name": "Оюндар боюнча кеңештер",
+                    "unique_name": "play_tips"
                 },
                 {
                     "id": 161431,
-                    "name": "Биринчи жардам"
+                    "name": "Биринчи жардам",
+                    "unique_name": "first_aid"
                 },
                 {
                     "id": 161436,
-                    "name": "Тобокелдиктерди алдын алуу"
-                },
-                {
-                    "id": 166816,
-                    "name": "0-12 апта"
-                },
-                {
-                    "id": 166821,
-                    "name": "13-28 апта"
-                },
-                {
-                    "id": 166826,
-                    "name": "29-40 апта"
-                },
-                {
-                    "id": 166831,
-                    "name": "Туура адаттар"
-                },
-                {
-                    "id": 166836,
-                    "name": "Психикалык саламаттык"
-                },
-                {
-                    "id": 166841,
-                    "name": "Анализдер жана профилактикалык текшерүүлөр"
-                },
-                {
-                    "id": 166846,
-                    "name": "Балдардын товарлары"
-                },
-                {
-                    "id": 166851,
-                    "name": "Жумуш жана карьера"
-                },
-                {
-                    "id": 166856,
-                    "name": "Кош бойлуулукту пландаштыруу"
-                },
-                {
-                    "id": 166861,
-                    "name": "Күйөөнүн/атанын колдоосу"
-                },
-                {
-                    "id": 166866,
-                    "name": "Күйөө/ата менен мамиле"
-                },
-                {
-                    "id": 166871,
-                    "name": "Пландаштыруу"
-                },
-                {
-                    "id": 166876,
-                    "name": "Төрөттүн түрлөрү"
+                    "name": "Тобокелдиктерди алдын алуу",
+                    "unique_name": "preventing_risks"
                 },
                 {
                     "id": 161501,
-                    "name": "Балдарды коргоо"
-                },
-                {
-                    "id": 166881,
-                    "name": "Төрөттөн кийин калыпка келүү"
+                    "name": "Балдарды коргоо",
+                    "unique_name": "child_protection"
                 },
                 {
                     "id": 161506,
-                    "name": "Чукул кырдаалдар"
-                },
-                {
-                    "id": 166886,
-                    "name": "Алгачкы апталар"
-                },
-                {
-                    "id": 166891,
-                    "name": "Ара төрөт"
+                    "name": "Чукул кырдаалдар",
+                    "unique_name": "emergencies"
                 },
                 {
                     "id": 161516,
-                    "name": "Ата-эненин стратегиясы"
-                },
-                {
-                    "id": 166896,
-                    "name": "Бойдон түшүү жана ымыркайдын чарчап калуусу"
-                },
-                {
-                    "id": 166901,
-                    "name": "Ден соолукка тиешелүү маселелер"
+                    "name": "Ата-эненин стратегиясы",
+                    "unique_name": "parenting_strategies"
                 },
                 {
                     "id": 161526,
-                    "name": "Баланы эмизүүнүн негиздери"
-                },
-                {
-                    "id": 166906,
-                    "name": "Психикалык саламаттык"
+                    "name": "Баланы эмизүүнүн негиздери",
+                    "unique_name": "breastfeeding_basics"
                 },
                 {
                     "id": 161531,
-                    "name": "Баланы эмизүүдөгү кыйынчылыктар"
+                    "name": "Баланы эмизүүдөгү кыйынчылыктар",
+                    "unique_name": "breastfeeding_challenges"
+                },
+                {
+                    "id": 161536,
+                    "name": "Биринчи тамактар",
+                    "unique_name": "first_foods"
+                },
+                {
+                    "id": 161586,
+                    "name": "Баланын жүрүм-турумун түшүнүү",
+                    "unique_name": "understanding_child_behaviour"
+                },
+                {
+                    "id": 161591,
+                    "name": "Ата-эне менен баланын ортосундагы байланыш",
+                    "unique_name": "parent_child_bond"
+                },
+                {
+                    "id": 161596,
+                    "name": "Үй-бүлөлүк мамиле",
+                    "unique_name": "family_relationships"
+                },
+                {
+                    "id": 166816,
+                    "name": "0-12 апта",
+                    "unique_name": "0_12_weeks"
+                },
+                {
+                    "id": 166821,
+                    "name": "13-28 апта",
+                    "unique_name": "13_28_weeks"
+                },
+                {
+                    "id": 166826,
+                    "name": "29-40 апта",
+                    "unique_name": "29_40_weeks"
+                },
+                {
+                    "id": 166831,
+                    "name": "Туура адаттар",
+                    "unique_name": "healthy_habits"
+                },
+                {
+                    "id": 166836,
+                    "name": "Психикалык саламаттык",
+                    "unique_name": "mental_health"
+                },
+                {
+                    "id": 166841,
+                    "name": "Анализдер жана профилактикалык текшерүүлөр",
+                    "unique_name": "tests_check_ups"
+                },
+                {
+                    "id": 166846,
+                    "name": "Балдардын товарлары",
+                    "unique_name": "baby_products"
+                },
+                {
+                    "id": 166851,
+                    "name": "Жумуш жана карьера",
+                    "unique_name": "work_and_career"
+                },
+                {
+                    "id": 166856,
+                    "name": "Кош бойлуулукту пландаштыруу",
+                    "unique_name": "pregnancy_scenarios"
+                },
+                {
+                    "id": 166861,
+                    "name": "Күйөөнүн/атанын колдоосу",
+                    "unique_name": "partner_support"
+                },
+                {
+                    "id": 166866,
+                    "name": "Күйөө/ата менен мамиле",
+                    "unique_name": "partner_relations"
+                },
+                {
+                    "id": 166871,
+                    "name": "Пландаштыруу",
+                    "unique_name": "planning"
+                },
+                {
+                    "id": 166876,
+                    "name": "Төрөттүн түрлөрү",
+                    "unique_name": "birth_types"
+                },
+                {
+                    "id": 166881,
+                    "name": "Төрөттөн кийин калыпка келүү",
+                    "unique_name": "recovery"
+                },
+                {
+                    "id": 166886,
+                    "name": "Алгачкы апталар",
+                    "unique_name": "first_weeks"
+                },
+                {
+                    "id": 166891,
+                    "name": "Ара төрөт",
+                    "unique_name": "premature_birth"
+                },
+                {
+                    "id": 166896,
+                    "name": "Бойдон түшүү жана ымыркайдын чарчап калуусу",
+                    "unique_name": "miscarriage_stillbirth"
+                },
+                {
+                    "id": 166901,
+                    "name": "Ден соолукка тиешелүү маселелер",
+                    "unique_name": "health_concerns"
+                },
+                {
+                    "id": 166906,
+                    "name": "Психикалык саламаттык",
+                    "unique_name": "mental_health"
                 },
                 {
                     "id": 166911,
-                    "name": "Физикалык саламаттык"
+                    "name": "Физикалык саламаттык",
+                    "unique_name": "physical_health"
+                },
+                {
+                    "id": 166916,
+                    "name": "Жумуш менен жеке жашоонун ортосундагы тең салмактуулук",
+                    "unique_name": "work_life_balance"
+                },
+                {
+                    "id": 166921,
+                    "name": "Өнөктөштөр ортосундагы мамилелер",
+                    "unique_name": "partner_relationships"
                 }
             ],
             "type_of_support": [
@@ -8561,100 +8664,110 @@ export const taxonomydata: any = {
                     "id": 1,
                     "name": "Питание и грудное вскармливание",
                     "unique_name": "nutrition_and_breastfeeding",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 2,
-                    "name": "Здоровье и благополучие ",
+                    "name": "Здоровье",
                     "unique_name": "health_and_wellbeing",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 3,
-                    "name": "Безопасность и защита",
+                    "name": "Безопасность ребенка",
                     "unique_name": "safety_and_protection",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 4,
-                    "name": "Уголок для родителей",
+                    "name": "Благополучие родителей",
                     "unique_name": "parenting_corner",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 5,
                     "name": "Рост ребенка",
                     "unique_name": "child_growth",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 6,
                     "name": "Развитие ребенка",
                     "unique_name": "child_development",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 7,
                     "name": "Медицинские осмотры",
                     "unique_name": "health_check_ups",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 8,
                     "name": "Вакцинация",
                     "unique_name": "vaccination",
-                    "field_type_of_article": "Article for health and growth tools"
-                },
-                {
-                    "id": 166186,
-                    "name": "Недельный календарь",
-                    "unique_name": "week_by_week",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 55,
                     "name": "Игра и обучение",
                     "unique_name": "play_and_learning",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 56,
                     "name": "Ответственное родительство",
                     "unique_name": "responsive_parenting",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
+                },
+                {
+                    "id": 166186,
+                    "name": "Недельный календарь",
+                    "unique_name": "week_by_week",
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166791,
                     "name": "Поддержание здоровья",
                     "unique_name": "staying_healthy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166796,
                     "name": "Подготовка к рождению ребенка",
                     "unique_name": "preparing_for_a_baby",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166801,
                     "name": "Поддержка во время беременности",
                     "unique_name": "support_during_pregnancy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166806,
                     "name": "Роды и появление ребенка",
                     "unique_name": "labour_and_birth",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166811,
                     "name": "Осложнения беременности",
                     "unique_name": "pregnancy_complications",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 }
             ],
             "chatbot_category": [
+                {
+                    "id": 110071,
+                    "name": "Развитие ребенка",
+                    "unique_name": "child_development"
+                },
+                {
+                    "id": 110076,
+                    "name": "Хорошее родительство",
+                    "unique_name": "better_parenting"
+                },
                 {
                     "id": 110081,
                     "name": "Воспитание здоровых детей",
@@ -8669,16 +8782,6 @@ export const taxonomydata: any = {
                     "id": 110091,
                     "name": "Забота о себе",
                     "unique_name": "taking_care_of_yourself"
-                },
-                {
-                    "id": 110071,
-                    "name": "Развитие ребенка",
-                    "unique_name": "child_development"
-                },
-                {
-                    "id": 110076,
-                    "name": "Хорошее родительство",
-                    "unique_name": "better_parenting"
                 }
             ],
             "chatbot_child_age": [
@@ -8851,16 +8954,20 @@ export const taxonomydata: any = {
             ],
             "child_age": [
                 {
+                    "id": 166191,
+                    "name": "Беременность",
+                    "days_from": -300,
+                    "days_to": -1,
+                    "buffers_days": 0,
+                    "age_bracket": [166191]
+                },
+                {
                     "id": 43,
                     "name": "1-й месяц",
                     "days_from": 0,
                     "days_to": 31,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        43,
-                        44,
-                        45
-                    ]
+                    "age_bracket": [43, 44, 45]
                 },
                 {
                     "id": 44,
@@ -8868,11 +8975,7 @@ export const taxonomydata: any = {
                     "days_from": 32,
                     "days_to": 60,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        44,
-                        45,
-                        46
-                    ]
+                    "age_bracket": [44, 45, 46]
                 },
                 {
                     "id": 45,
@@ -8880,11 +8983,7 @@ export const taxonomydata: any = {
                     "days_from": 61,
                     "days_to": 121,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        45,
-                        46,
-                        47
-                    ]
+                    "age_bracket": [45, 46, 47]
                 },
                 {
                     "id": 46,
@@ -8892,11 +8991,7 @@ export const taxonomydata: any = {
                     "days_from": 122,
                     "days_to": 182,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        46,
-                        47,
-                        48
-                    ]
+                    "age_bracket": [46, 47, 48]
                 },
                 {
                     "id": 47,
@@ -8904,10 +8999,7 @@ export const taxonomydata: any = {
                     "days_from": 183,
                     "days_to": 274,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        47,
-                        48
-                    ]
+                    "age_bracket": [47, 48]
                 },
                 {
                     "id": 48,
@@ -8915,10 +9007,7 @@ export const taxonomydata: any = {
                     "days_from": 275,
                     "days_to": 365,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        48,
-                        49
-                    ]
+                    "age_bracket": [48, 49]
                 },
                 {
                     "id": 49,
@@ -8926,10 +9015,7 @@ export const taxonomydata: any = {
                     "days_from": 366,
                     "days_to": 547,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        49,
-                        50
-                    ]
+                    "age_bracket": [49, 50]
                 },
                 {
                     "id": 50,
@@ -8937,10 +9023,7 @@ export const taxonomydata: any = {
                     "days_from": 548,
                     "days_to": 730,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        50,
-                        51
-                    ]
+                    "age_bracket": [50, 51]
                 },
                 {
                     "id": 51,
@@ -8948,10 +9031,7 @@ export const taxonomydata: any = {
                     "days_from": 731,
                     "days_to": 1095,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        51,
-                        52
-                    ]
+                    "age_bracket": [51, 52]
                 },
                 {
                     "id": 52,
@@ -8959,10 +9039,7 @@ export const taxonomydata: any = {
                     "days_from": 1096,
                     "days_to": 1460,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        52,
-                        57
-                    ]
+                    "age_bracket": [52, 57]
                 },
                 {
                     "id": 57,
@@ -8970,10 +9047,7 @@ export const taxonomydata: any = {
                     "days_from": 1461,
                     "days_to": 1825,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        57,
-                        58
-                    ]
+                    "age_bracket": [57, 58]
                 },
                 {
                     "id": 58,
@@ -8981,9 +9055,7 @@ export const taxonomydata: any = {
                     "days_from": 1826,
                     "days_to": 2190,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        58
-                    ]
+                    "age_bracket": [58]
                 }
             ],
             "child_gender": [
@@ -9153,11 +9225,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 486
                 },
                 {
-                    "id": 59016,
-                    "name": "oт 5 до 6 лет",
-                    "vaccination_opens": 1460
-                },
-                {
                     "id": 6537,
                     "name": "в полные 21 месяц",
                     "vaccination_opens": 639
@@ -9166,11 +9233,6 @@ export const taxonomydata: any = {
                     "id": 6538,
                     "name": "в полные 2 года",
                     "vaccination_opens": 730
-                },
-                {
-                    "id": 32906,
-                    "name": "в полные 5 с половиной лет",
-                    "vaccination_opens": 2007
                 },
                 {
                     "id": 6540,
@@ -9243,11 +9305,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 2190
                 },
                 {
-                    "id": 109721,
-                    "name": "c 15 дней",
-                    "vaccination_opens": 15
-                },
-                {
                     "id": 6556,
                     "name": "в полные 6 с половиной лет",
                     "vaccination_opens": 2372
@@ -9261,6 +9318,16 @@ export const taxonomydata: any = {
                     "id": 6560,
                     "name": "в полные 18 месяцев",
                     "vaccination_opens": 547
+                },
+                {
+                    "id": 32906,
+                    "name": "в полные 5 с половиной лет",
+                    "vaccination_opens": 2007
+                },
+                {
+                    "id": 59016,
+                    "name": "oт 5 до 6 лет",
+                    "vaccination_opens": 1460
                 },
                 {
                     "id": 59041,
@@ -9283,6 +9350,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 547
                 },
                 {
+                    "id": 59076,
+                    "name": "oт 12 до 18 месяцев",
+                    "vaccination_opens": 365
+                },
+                {
+                    "id": 59326,
+                    "name": "oт 19 до 23 месяцев",
+                    "vaccination_opens": 578
+                },
+                {
+                    "id": 109721,
+                    "name": "c 15 дней",
+                    "vaccination_opens": 15
+                },
+                {
                     "id": 110006,
                     "name": "от 7 до 14 дней",
                     "vaccination_opens": 7
@@ -9293,31 +9375,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 1460
                 },
                 {
-                    "id": 59326,
-                    "name": "oт 19 до 23 месяцев",
-                    "vaccination_opens": 578
-                },
-                {
                     "id": 110016,
                     "name": "c 21 дня",
                     "vaccination_opens": 21
-                },
-                {
-                    "id": 59076,
-                    "name": "oт 12 до 18 месяцев",
-                    "vaccination_opens": 365
                 }
             ],
             "growth_type": [
                 {
-                    "id": 32786,
-                    "name": "Рост в соответствии с возрастом",
-                    "unique_name": "height_for_age"
-                },
-                {
                     "id": 6461,
                     "name": "Рост в соотношении с весом",
                     "unique_name": "height_for_weight"
+                },
+                {
+                    "id": 32786,
+                    "name": "Рост в соответствии с возрастом",
+                    "unique_name": "height_for_age"
                 }
             ],
             "parent_gender": [
@@ -9361,10 +9433,6 @@ export const taxonomydata: any = {
             ],
             "standard_deviation_category": [
                 {
-                    "id": 32771,
-                    "name": "ниже -3SD"
-                },
-                {
                     "id": 32736,
                     "name": "от -2SD до +2SD"
                 },
@@ -9387,180 +9455,227 @@ export const taxonomydata: any = {
                 {
                     "id": 32766,
                     "name": "ниже -2SD"
+                },
+                {
+                    "id": 32771,
+                    "name": "ниже -3SD"
                 }
             ],
             "subcategory": [
                 {
-                    "id": 161536,
-                    "name": "Первый прикорм"
-                },
-                {
-                    "id": 166916,
-                    "name": "Баланс между работой и личной жизнью"
-                },
-                {
-                    "id": 166921,
-                    "name": "Партнерские отношения"
-                },
-                {
-                    "id": 161296,
-                    "name": "Рецепты еды"
-                },
-                {
-                    "id": 161301,
-                    "name": "Здоровое питание"
-                },
-                {
-                    "id": 161306,
-                    "name": "Физическая активность"
-                },
-                {
-                    "id": 161311,
-                    "name": "Социально- эмоциональные навыки"
-                },
-                {
                     "id": 160801,
-                    "name": "Сон"
-                },
-                {
-                    "id": 161316,
-                    "name": "Язык и чтение"
+                    "name": "Сон",
+                    "unique_name": "sleep"
                 },
                 {
                     "id": 160806,
-                    "name": "Забота и гигиена"
-                },
-                {
-                    "id": 161321,
-                    "name": "Советы для игр"
+                    "name": "Забота и гигиена",
+                    "unique_name": "care_hygiene"
                 },
                 {
                     "id": 160811,
-                    "name": "Вакцинация и регулярные осмотры"
+                    "name": "Вакцинация и регулярные осмотры",
+                    "unique_name": "vaccinations_check_ups"
                 },
                 {
                     "id": 160816,
-                    "name": "Проблемы развития"
+                    "name": "Проблемы развития",
+                    "unique_name": "developmental_concerns"
                 },
                 {
-                    "id": 161586,
-                    "name": "Понимание поведения ребенка"
+                    "id": 161296,
+                    "name": "Рецепты еды",
+                    "unique_name": "food_recipes"
                 },
                 {
-                    "id": 161591,
-                    "name": "Связь между родителями и детьми"
+                    "id": 161301,
+                    "name": "Здоровое питание",
+                    "unique_name": "healthy_eating"
                 },
                 {
-                    "id": 161596,
-                    "name": "Семейные отношения"
+                    "id": 161306,
+                    "name": "Физическая активность",
+                    "unique_name": "physical_activity"
+                },
+                {
+                    "id": 161311,
+                    "name": "Социально- эмоциональные навыки",
+                    "unique_name": "socio_emotional_skills"
+                },
+                {
+                    "id": 161316,
+                    "name": "Язык и чтение",
+                    "unique_name": "language_reading"
+                },
+                {
+                    "id": 161321,
+                    "name": "Советы для игр",
+                    "unique_name": "play_tips"
                 },
                 {
                     "id": 161431,
-                    "name": "Первая помощь"
+                    "name": "Первая помощь",
+                    "unique_name": "first_aid"
                 },
                 {
                     "id": 161436,
-                    "name": "Предотвращение рисков"
-                },
-                {
-                    "id": 166816,
-                    "name": "0-12 недель"
-                },
-                {
-                    "id": 166821,
-                    "name": "13-28 недель"
-                },
-                {
-                    "id": 166826,
-                    "name": "29-40 недель"
-                },
-                {
-                    "id": 166831,
-                    "name": "Здоровые привычки"
-                },
-                {
-                    "id": 166836,
-                    "name": "Психическое здоровье"
-                },
-                {
-                    "id": 166841,
-                    "name": "Анализы и профилактические приемы"
-                },
-                {
-                    "id": 166846,
-                    "name": "Детские товары"
-                },
-                {
-                    "id": 166851,
-                    "name": "Работа и карьера"
-                },
-                {
-                    "id": 166856,
-                    "name": "Планирование беременности"
-                },
-                {
-                    "id": 166861,
-                    "name": "Поддержка партнера"
-                },
-                {
-                    "id": 166866,
-                    "name": "Отношения между партнерами"
-                },
-                {
-                    "id": 166871,
-                    "name": "Планирование"
-                },
-                {
-                    "id": 166876,
-                    "name": "Виды родов"
+                    "name": "Предотвращение рисков",
+                    "unique_name": "preventing_risks"
                 },
                 {
                     "id": 161501,
-                    "name": "Защита детей"
-                },
-                {
-                    "id": 166881,
-                    "name": "Восстановление"
+                    "name": "Защита детей",
+                    "unique_name": "child_protection"
                 },
                 {
                     "id": 161506,
-                    "name": "Чрезвычайные ситуации"
-                },
-                {
-                    "id": 166886,
-                    "name": "Первые недели"
-                },
-                {
-                    "id": 166891,
-                    "name": "Преждевременные роды"
+                    "name": "Чрезвычайные ситуации",
+                    "unique_name": "emergencies"
                 },
                 {
                     "id": 161516,
-                    "name": "Стратегии воспитания"
-                },
-                {
-                    "id": 166896,
-                    "name": "Выкидыш или мертворождение"
-                },
-                {
-                    "id": 166901,
-                    "name": "Проблемы здоровья"
+                    "name": "Стратегии воспитания",
+                    "unique_name": "parenting_strategies"
                 },
                 {
                     "id": 161526,
-                    "name": "Основы грудного вскармливания"
-                },
-                {
-                    "id": 166906,
-                    "name": "Ментальное здоровье"
+                    "name": "Основы грудного вскармливания",
+                    "unique_name": "breastfeeding_basics"
                 },
                 {
                     "id": 161531,
-                    "name": "Проблемы грудного вскармливания"
+                    "name": "Проблемы грудного вскармливания",
+                    "unique_name": "breastfeeding_challenges"
+                },
+                {
+                    "id": 161536,
+                    "name": "Первый прикорм",
+                    "unique_name": "first_foods"
+                },
+                {
+                    "id": 161586,
+                    "name": "Понимание поведения ребенка",
+                    "unique_name": "understanding_child_behaviour"
+                },
+                {
+                    "id": 161591,
+                    "name": "Связь между родителями и детьми",
+                    "unique_name": "parent_child_bond"
+                },
+                {
+                    "id": 161596,
+                    "name": "Семейные отношения",
+                    "unique_name": "family_relationships"
+                },
+                {
+                    "id": 166816,
+                    "name": "0-12 недель",
+                    "unique_name": "0_12_weeks"
+                },
+                {
+                    "id": 166821,
+                    "name": "13-28 недель",
+                    "unique_name": "13_28_weeks"
+                },
+                {
+                    "id": 166826,
+                    "name": "29-40 недель",
+                    "unique_name": "29_40_weeks"
+                },
+                {
+                    "id": 166831,
+                    "name": "Здоровые привычки",
+                    "unique_name": "healthy_habits"
+                },
+                {
+                    "id": 166836,
+                    "name": "Психическое здоровье",
+                    "unique_name": "mental_health"
+                },
+                {
+                    "id": 166841,
+                    "name": "Анализы и профилактические приемы",
+                    "unique_name": "tests_check_ups"
+                },
+                {
+                    "id": 166846,
+                    "name": "Детские товары",
+                    "unique_name": "baby_products"
+                },
+                {
+                    "id": 166851,
+                    "name": "Работа и карьера",
+                    "unique_name": "work_and_career"
+                },
+                {
+                    "id": 166856,
+                    "name": "Планирование беременности",
+                    "unique_name": "pregnancy_scenarios"
+                },
+                {
+                    "id": 166861,
+                    "name": "Поддержка партнера",
+                    "unique_name": "partner_support"
+                },
+                {
+                    "id": 166866,
+                    "name": "Отношения между партнерами",
+                    "unique_name": "partner_relations"
+                },
+                {
+                    "id": 166871,
+                    "name": "Планирование",
+                    "unique_name": "planning"
+                },
+                {
+                    "id": 166876,
+                    "name": "Виды родов",
+                    "unique_name": "birth_types"
+                },
+                {
+                    "id": 166881,
+                    "name": "Восстановление",
+                    "unique_name": "recovery"
+                },
+                {
+                    "id": 166886,
+                    "name": "Первые недели",
+                    "unique_name": "first_weeks"
+                },
+                {
+                    "id": 166891,
+                    "name": "Преждевременные роды",
+                    "unique_name": "premature_birth"
+                },
+                {
+                    "id": 166896,
+                    "name": "Выкидыш или мертворождение",
+                    "unique_name": "miscarriage_stillbirth"
+                },
+                {
+                    "id": 166901,
+                    "name": "Проблемы здоровья",
+                    "unique_name": "health_concerns"
+                },
+                {
+                    "id": 166906,
+                    "name": "Ментальное здоровье",
+                    "unique_name": "mental_health"
                 },
                 {
                     "id": 166911,
-                    "name": "Физическое здоровье"
+                    "name": "Физическое здоровье",
+                    "unique_name": "physical_health"
+                },
+                {
+                    "id": 166916,
+                    "name": "Баланс между работой и личной жизнью",
+                    "unique_name": "work_life_balance"
+                },
+                {
+                    "id": 166921,
+                    "name": "Партнерские отношения",
+                    "unique_name": "partner_relationships"
                 }
             ],
             "type_of_support": [
@@ -9610,100 +9725,110 @@ export const taxonomydata: any = {
                     "id": 1,
                     "name": "Nutriție și alăptare",
                     "unique_name": "nutrition_and_breastfeeding",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 2,
                     "name": "Sănătate",
                     "unique_name": "health_and_wellbeing",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 3,
                     "name": "Siguranța Copiilor",
                     "unique_name": "safety_and_protection",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 4,
                     "name": "Bunăstarea Părinților",
                     "unique_name": "parenting_corner",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 5,
                     "name": "Creșterea copilului",
                     "unique_name": "child_growth",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 6,
                     "name": "Dezvoltarea copilului",
                     "unique_name": "child_development",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 7,
                     "name": "Vizite le medic",
                     "unique_name": "health_check_ups",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 8,
                     "name": "Vaccinare",
                     "unique_name": "vaccination",
-                    "field_type_of_article": "Article for health and growth tools"
-                },
-                {
-                    "id": 166186,
-                    "name": "Evoluția sarcinii pe săptămâni",
-                    "unique_name": "week_by_week",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 55,
                     "name": "Joc și învățare",
                     "unique_name": "play_and_learning",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 56,
                     "name": "Îngrijirea receptivă",
                     "unique_name": "responsive_parenting",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
+                },
+                {
+                    "id": 166186,
+                    "name": "Evoluția sarcinii pe săptămâni",
+                    "unique_name": "week_by_week",
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166791,
                     "name": "Menținerea unui mod sănătos de viață",
                     "unique_name": "staying_healthy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166796,
                     "name": "Pregătirea pentru apariția unui copil",
                     "unique_name": "preparing_for_a_baby",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166801,
                     "name": "Sprijin în perioada sarcinii",
                     "unique_name": "support_during_pregnancy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166806,
                     "name": "Travaliul și Nașterea",
                     "unique_name": "labour_and_birth",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166811,
                     "name": "Complicații în sarcină",
                     "unique_name": "pregnancy_complications",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 }
             ],
             "chatbot_category": [
+                {
+                    "id": 110071,
+                    "name": "Dezvoltarea copilului",
+                    "unique_name": "child_development"
+                },
+                {
+                    "id": 110076,
+                    "name": "O mai bună educație parentală",
+                    "unique_name": "better_parenting"
+                },
                 {
                     "id": 110081,
                     "name": "Creșterea copiilor sănătoși",
@@ -9718,16 +9843,6 @@ export const taxonomydata: any = {
                     "id": 110091,
                     "name": "Menţinerea propriei stări de sănătate și fericire",
                     "unique_name": "taking_care_of_yourself"
-                },
-                {
-                    "id": 110071,
-                    "name": "Dezvoltarea copilului",
-                    "unique_name": "child_development"
-                },
-                {
-                    "id": 110076,
-                    "name": "O mai bună educație parentală",
-                    "unique_name": "better_parenting"
                 }
             ],
             "chatbot_child_age": [
@@ -10141,19 +10256,9 @@ export const taxonomydata: any = {
                     "vaccination_opens": 274
                 },
                 {
-                    "id": 135806,
-                    "name": "la 2-4 luni",
-                    "vaccination_opens": 60
-                },
-                {
                     "id": 6526,
                     "name": "la 10 luni împlinite",
                     "vaccination_opens": 305
-                },
-                {
-                    "id": 135041,
-                    "name": "la 1,5 luni",
-                    "vaccination_opens": 45
                 },
                 {
                     "id": 6531,
@@ -10181,11 +10286,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 486
                 },
                 {
-                    "id": 59016,
-                    "name": "între 5 și 6 ani",
-                    "vaccination_opens": 1460
-                },
-                {
                     "id": 6537,
                     "name": "la 21 de luni împlinite",
                     "vaccination_opens": 639
@@ -10194,16 +10294,6 @@ export const taxonomydata: any = {
                     "id": 6538,
                     "name": "la 2 ani",
                     "vaccination_opens": 730
-                },
-                {
-                    "id": 32906,
-                    "name": "la 5,5 ani împliniți",
-                    "vaccination_opens": 2007
-                },
-                {
-                    "id": 135051,
-                    "name": "între 7 și 8 luni",
-                    "vaccination_opens": 213
                 },
                 {
                     "id": 6540,
@@ -10251,11 +10341,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 1460
                 },
                 {
-                    "id": 135061,
-                    "name": "între 25 și 36 luni",
-                    "vaccination_opens": 761
-                },
-                {
                     "id": 6549,
                     "name": "la 54 de luni împlinite",
                     "vaccination_opens": 1642
@@ -10281,16 +10366,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 2190
                 },
                 {
-                    "id": 109721,
-                    "name": "la 15 zile",
-                    "vaccination_opens": 15
-                },
-                {
-                    "id": 135066,
-                    "name": "între 11 și 12 luni",
-                    "vaccination_opens": 335
-                },
-                {
                     "id": 6556,
                     "name": "la 6,5 ani împliniți",
                     "vaccination_opens": 2372
@@ -10306,14 +10381,19 @@ export const taxonomydata: any = {
                     "vaccination_opens": 547
                 },
                 {
+                    "id": 32906,
+                    "name": "la 5,5 ani împliniți",
+                    "vaccination_opens": 2007
+                },
+                {
+                    "id": 59016,
+                    "name": "între 5 și 6 ani",
+                    "vaccination_opens": 1460
+                },
+                {
                     "id": 59041,
                     "name": "între 37 și 48 de luni",
                     "vaccination_opens": 1126
-                },
-                {
-                    "id": 135081,
-                    "name": "între 22 și 24 luni",
-                    "vaccination_opens": 670
                 },
                 {
                     "id": 59051,
@@ -10331,6 +10411,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 547
                 },
                 {
+                    "id": 59076,
+                    "name": "între 12 și 18 luni",
+                    "vaccination_opens": 365
+                },
+                {
+                    "id": 59326,
+                    "name": "la 19-23 luni",
+                    "vaccination_opens": 578
+                },
+                {
+                    "id": 109721,
+                    "name": "la 15 zile",
+                    "vaccination_opens": 15
+                },
+                {
                     "id": 110006,
                     "name": "între 7 și 14 zile",
                     "vaccination_opens": 7
@@ -10341,31 +10436,51 @@ export const taxonomydata: any = {
                     "vaccination_opens": 1460
                 },
                 {
-                    "id": 59326,
-                    "name": "la 19-23 luni",
-                    "vaccination_opens": 578
-                },
-                {
                     "id": 110016,
                     "name": "la 21 de zile",
                     "vaccination_opens": 21
                 },
                 {
-                    "id": 59076,
-                    "name": "între 12 și 18 luni",
-                    "vaccination_opens": 365
+                    "id": 135041,
+                    "name": "la 1,5 luni",
+                    "vaccination_opens": 45
+                },
+                {
+                    "id": 135051,
+                    "name": "între 7 și 8 luni",
+                    "vaccination_opens": 213
+                },
+                {
+                    "id": 135061,
+                    "name": "între 25 și 36 luni",
+                    "vaccination_opens": 761
+                },
+                {
+                    "id": 135066,
+                    "name": "între 11 și 12 luni",
+                    "vaccination_opens": 335
+                },
+                {
+                    "id": 135081,
+                    "name": "între 22 și 24 luni",
+                    "vaccination_opens": 670
+                },
+                {
+                    "id": 135806,
+                    "name": "la 2-4 luni",
+                    "vaccination_opens": 60
                 }
             ],
             "growth_type": [
                 {
-                    "id": 32786,
-                    "name": "Înălțime în funcție de vârstă",
-                    "unique_name": "height_for_age"
-                },
-                {
                     "id": 6461,
                     "name": "Înălțime în funcție de greutate",
                     "unique_name": "height_for_weight"
+                },
+                {
+                    "id": 32786,
+                    "name": "Înălțime în funcție de vârstă",
+                    "unique_name": "height_for_age"
                 }
             ],
             "parent_gender": [
@@ -10409,10 +10524,6 @@ export const taxonomydata: any = {
             ],
             "standard_deviation_category": [
                 {
-                    "id": 32771,
-                    "name": "sub -3SD"
-                },
-                {
                     "id": 32736,
                     "name": "între -2SD și +2SD"
                 },
@@ -10435,223 +10546,227 @@ export const taxonomydata: any = {
                 {
                     "id": 32766,
                     "name": "sub -2SD"
+                },
+                {
+                    "id": 32771,
+                    "name": "sub -3SD"
                 }
             ],
             "subcategory": [
                 {
-                    "id": 161536,
-                    "name": "Primele alimente",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166916,
-                    "name": "Echilibrul viață-muncă",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166921,
-                    "name": "Relațiile dintre parteneri",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161296,
-                    "name": "Rețete de mâncare",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161301,
-                    "name": "Mâncare sănătoasă",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161306,
-                    "name": "Activitate fizică",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161311,
-                    "name": "Abilități socio-emoționale",
-                    "unique_name": ""
-                },
-                {
                     "id": 160801,
                     "name": "Somn",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161316,
-                    "name": "Limbaj și Citire",
-                    "unique_name": ""
+                    "unique_name": "sleep"
                 },
                 {
                     "id": 160806,
                     "name": "Îngrijire și Igienă",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161321,
-                    "name": "Sfaturi pentru jocuri",
-                    "unique_name": ""
+                    "unique_name": "care_hygiene"
                 },
                 {
                     "id": 160811,
                     "name": "Vaccinări și Controale",
-                    "unique_name": ""
+                    "unique_name": "vaccinations_check_ups"
                 },
                 {
                     "id": 160816,
                     "name": "Preocupări legate de dezvoltare",
-                    "unique_name": ""
+                    "unique_name": "developmental_concerns"
                 },
                 {
-                    "id": 161586,
-                    "name": "Înțelegerea comportamentului copilului",
-                    "unique_name": ""
+                    "id": 161296,
+                    "name": "Rețete de mâncare",
+                    "unique_name": "food_recipes"
                 },
                 {
-                    "id": 161591,
-                    "name": "Legătura părinte-copil",
-                    "unique_name": ""
+                    "id": 161301,
+                    "name": "Mâncare sănătoasă",
+                    "unique_name": "healthy_eating"
                 },
                 {
-                    "id": 161596,
-                    "name": "Relațiile de familie",
-                    "unique_name": ""
+                    "id": 161306,
+                    "name": "Activitate fizică",
+                    "unique_name": "physical_activity"
+                },
+                {
+                    "id": 161311,
+                    "name": "Abilități socio-emoționale",
+                    "unique_name": "socio_emotional_skills"
+                },
+                {
+                    "id": 161316,
+                    "name": "Limbaj și Citire",
+                    "unique_name": "language_reading"
+                },
+                {
+                    "id": 161321,
+                    "name": "Sfaturi pentru jocuri",
+                    "unique_name": "play_tips"
                 },
                 {
                     "id": 161431,
                     "name": "Primul ajutor",
-                    "unique_name": ""
+                    "unique_name": "first_aid"
                 },
                 {
                     "id": 161436,
                     "name": "Prevenirea riscurilor",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166816,
-                    "name": "0-12 săptămâni",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166821,
-                    "name": "12-28 săptămâni",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166826,
-                    "name": "29-40 săptămâni",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166831,
-                    "name": "Obiceiuri sănătoase",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166836,
-                    "name": "Sănătatea mintală",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166841,
-                    "name": "Analize și Controale",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166846,
-                    "name": "Produse pentru bebeluși",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166851,
-                    "name": "Lucru și carieră",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166856,
-                    "name": "Scenarii în sarcină",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166861,
-                    "name": "Sprijinul partenerului",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166866,
-                    "name": "Relațiile dintre parteneri",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166871,
-                    "name": "Planificarea",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166876,
-                    "name": "Tipuri de naștere",
-                    "unique_name": ""
+                    "unique_name": "preventing_risks"
                 },
                 {
                     "id": 161501,
                     "name": "Protecția copilului",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166881,
-                    "name": "Recuperarea",
-                    "unique_name": ""
+                    "unique_name": "child_protection"
                 },
                 {
                     "id": 161506,
                     "name": "Situații de urgență",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166886,
-                    "name": "Primele săptămâni",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166891,
-                    "name": "Naștere prematură",
-                    "unique_name": ""
+                    "unique_name": "emergencies"
                 },
                 {
                     "id": 161516,
                     "name": "Strategii pentru părinți",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166896,
-                    "name": "Avortul spontan și nașterea unui copil mort",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166901,
-                    "name": "Preocupări legate de sănătate",
-                    "unique_name": ""
+                    "unique_name": "parenting_strategies"
                 },
                 {
                     "id": 161526,
                     "name": "Elementele de bază ale alăptării",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166906,
-                    "name": "Sănătatea mintală",
-                    "unique_name": ""
+                    "unique_name": "breastfeeding_basics"
                 },
                 {
                     "id": 161531,
                     "name": "Provocări privind alăptarea",
-                    "unique_name": ""
+                    "unique_name": "breastfeeding_challenges"
+                },
+                {
+                    "id": 161536,
+                    "name": "Primele alimente",
+                    "unique_name": "first_foods"
+                },
+                {
+                    "id": 161586,
+                    "name": "Înțelegerea comportamentului copilului",
+                    "unique_name": "understanding_child_behaviour"
+                },
+                {
+                    "id": 161591,
+                    "name": "Legătura părinte-copil",
+                    "unique_name": "parent_child_bond"
+                },
+                {
+                    "id": 161596,
+                    "name": "Relațiile de familie",
+                    "unique_name": "family_relationships"
+                },
+                {
+                    "id": 166816,
+                    "name": "0-12 săptămâni",
+                    "unique_name": "0_12_weeks"
+                },
+                {
+                    "id": 166821,
+                    "name": "12-28 săptămâni",
+                    "unique_name": "13_28_weeks"
+                },
+                {
+                    "id": 166826,
+                    "name": "29-40 săptămâni",
+                    "unique_name": "29_40_weeks"
+                },
+                {
+                    "id": 166831,
+                    "name": "Obiceiuri sănătoase",
+                    "unique_name": "healthy_habits"
+                },
+                {
+                    "id": 166836,
+                    "name": "Sănătatea mintală",
+                    "unique_name": "mental_health"
+                },
+                {
+                    "id": 166841,
+                    "name": "Analize și Controale",
+                    "unique_name": "tests_check_ups"
+                },
+                {
+                    "id": 166846,
+                    "name": "Produse pentru bebeluși",
+                    "unique_name": "baby_products"
+                },
+                {
+                    "id": 166851,
+                    "name": "Lucru și carieră",
+                    "unique_name": "work_and_career"
+                },
+                {
+                    "id": 166856,
+                    "name": "Scenarii în sarcină",
+                    "unique_name": "pregnancy_scenarios"
+                },
+                {
+                    "id": 166861,
+                    "name": "Sprijinul partenerului",
+                    "unique_name": "partner_support"
+                },
+                {
+                    "id": 166866,
+                    "name": "Relațiile dintre parteneri",
+                    "unique_name": "partner_relations"
+                },
+                {
+                    "id": 166871,
+                    "name": "Planificarea",
+                    "unique_name": "planning"
+                },
+                {
+                    "id": 166876,
+                    "name": "Tipuri de naștere",
+                    "unique_name": "birth_types"
+                },
+                {
+                    "id": 166881,
+                    "name": "Recuperarea",
+                    "unique_name": "recovery"
+                },
+                {
+                    "id": 166886,
+                    "name": "Primele săptămâni",
+                    "unique_name": "first_weeks"
+                },
+                {
+                    "id": 166891,
+                    "name": "Naștere prematură",
+                    "unique_name": "premature_birth"
+                },
+                {
+                    "id": 166896,
+                    "name": "Avortul spontan și nașterea unui copil mort",
+                    "unique_name": "miscarriage_stillbirth"
+                },
+                {
+                    "id": 166901,
+                    "name": "Preocupări legate de sănătate",
+                    "unique_name": "health_concerns"
+                },
+                {
+                    "id": 166906,
+                    "name": "Sănătatea mintală",
+                    "unique_name": "mental_health"
                 },
                 {
                     "id": 166911,
                     "name": "Sănătatea fizică",
-                    "unique_name": ""
+                    "unique_name": "physical_health"
+                },
+                {
+                    "id": 166916,
+                    "name": "Echilibrul viață-muncă",
+                    "unique_name": "work_life_balance"
+                },
+                {
+                    "id": 166921,
+                    "name": "Relațiile dintre parteneri",
+                    "unique_name": "partner_relationships"
                 }
             ],
             "type_of_support": [
@@ -10701,100 +10816,110 @@ export const taxonomydata: any = {
                     "id": 1,
                     "name": "Ishrana i dojenje",
                     "unique_name": "nutrition_and_breastfeeding",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 2,
-                    "name": "Zdravlje i dobrobit",
+                    "name": "Zdravlje",
                     "unique_name": "health_and_wellbeing",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 3,
-                    "name": "Sigurnost i zaštita",
+                    "name": "Bezbjednost djece",
                     "unique_name": "safety_and_protection",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 4,
-                    "name": "Roditeljski kutak",
+                    "name": "Blagostanje roditelja",
                     "unique_name": "parenting_corner",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 5,
                     "name": "Rast djeteta",
                     "unique_name": "child_growth",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 6,
                     "name": "Razvoj djeteta",
                     "unique_name": "child_development",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 7,
                     "name": "Kontrolni zdravstveni pregledi",
                     "unique_name": "health_check_ups",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 8,
                     "name": "Vakcinacija",
                     "unique_name": "vaccination",
-                    "field_type_of_article": "Article for health and growth tools"
-                },
-                {
-                    "id": 166186,
-                    "name": "Sedmica po sedmica",
-                    "unique_name": "week_by_week",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 55,
                     "name": "Igra i učenje",
                     "unique_name": "play_and_learning",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 56,
                     "name": "Podsticajno roditeljstvo",
                     "unique_name": "responsive_parenting",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
+                },
+                {
+                    "id": 166186,
+                    "name": "Sedmica po sedmica",
+                    "unique_name": "week_by_week",
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166791,
                     "name": "Ostati zdrav",
                     "unique_name": "staying_healthy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166796,
                     "name": "Pripremanje za prinovu",
                     "unique_name": "preparing_for_a_baby",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166801,
                     "name": "Podrška tokom trudnoće",
                     "unique_name": "support_during_pregnancy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166806,
                     "name": "Porođaj i rođenje bebe",
                     "unique_name": "labour_and_birth",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166811,
                     "name": "Komplikacije trudnoće",
                     "unique_name": "pregnancy_complications",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 }
             ],
             "chatbot_category": [
+                {
+                    "id": 110071,
+                    "name": "Razvoj djeteta",
+                    "unique_name": "child_development"
+                },
+                {
+                    "id": 110076,
+                    "name": "Bolje roditeljstvo",
+                    "unique_name": "better_parenting"
+                },
                 {
                     "id": 110081,
                     "name": "Odgajanje zdrave djece",
@@ -10809,16 +10934,6 @@ export const taxonomydata: any = {
                     "id": 110091,
                     "name": "Briga o sebi",
                     "unique_name": "taking_care_of_yourself"
-                },
-                {
-                    "id": 110071,
-                    "name": "Razvoj djeteta",
-                    "unique_name": "child_development"
-                },
-                {
-                    "id": 110076,
-                    "name": "Bolje roditeljstvo",
-                    "unique_name": "better_parenting"
                 }
             ],
             "chatbot_child_age": [
@@ -10900,7 +11015,7 @@ export const taxonomydata: any = {
                 },
                 {
                     "id": 110141,
-                    "name": " Djetetovo povezivanje s drugima",
+                    "name": " Djetetovo povezivanje s drugima",
                     "parent_category_id": 110076,
                     "unique_name": "child_connecting_with_others"
                 },
@@ -10991,16 +11106,20 @@ export const taxonomydata: any = {
             ],
             "child_age": [
                 {
+                    "id": 166191,
+                    "name": "Trudnoća",
+                    "days_from": -300,
+                    "days_to": -1,
+                    "buffers_days": 0,
+                    "age_bracket": [166191]
+                },
+                {
                     "id": 43,
                     "name": "1. mjesec",
                     "days_from": 0,
                     "days_to": 31,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        43,
-                        44,
-                        45
-                    ]
+                    "age_bracket": [43, 44, 45]
                 },
                 {
                     "id": 44,
@@ -11008,11 +11127,7 @@ export const taxonomydata: any = {
                     "days_from": 32,
                     "days_to": 60,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        44,
-                        45,
-                        46
-                    ]
+                    "age_bracket": [44, 45, 46]
                 },
                 {
                     "id": 45,
@@ -11020,11 +11135,7 @@ export const taxonomydata: any = {
                     "days_from": 61,
                     "days_to": 121,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        45,
-                        46,
-                        47
-                    ]
+                    "age_bracket": [45, 46, 47]
                 },
                 {
                     "id": 46,
@@ -11032,11 +11143,7 @@ export const taxonomydata: any = {
                     "days_from": 122,
                     "days_to": 182,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        46,
-                        47,
-                        48
-                    ]
+                    "age_bracket": [46, 47, 48]
                 },
                 {
                     "id": 47,
@@ -11044,10 +11151,7 @@ export const taxonomydata: any = {
                     "days_from": 183,
                     "days_to": 274,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        47,
-                        48
-                    ]
+                    "age_bracket": [47, 48]
                 },
                 {
                     "id": 48,
@@ -11055,10 +11159,7 @@ export const taxonomydata: any = {
                     "days_from": 275,
                     "days_to": 365,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        48,
-                        49
-                    ]
+                    "age_bracket": [48, 49]
                 },
                 {
                     "id": 49,
@@ -11066,10 +11167,7 @@ export const taxonomydata: any = {
                     "days_from": 366,
                     "days_to": 547,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        49,
-                        50
-                    ]
+                    "age_bracket": [49, 50]
                 },
                 {
                     "id": 50,
@@ -11077,10 +11175,7 @@ export const taxonomydata: any = {
                     "days_from": 548,
                     "days_to": 730,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        50,
-                        51
-                    ]
+                    "age_bracket": [50, 51]
                 },
                 {
                     "id": 51,
@@ -11088,10 +11183,7 @@ export const taxonomydata: any = {
                     "days_from": 731,
                     "days_to": 1095,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        51,
-                        52
-                    ]
+                    "age_bracket": [51, 52]
                 },
                 {
                     "id": 52,
@@ -11099,10 +11191,7 @@ export const taxonomydata: any = {
                     "days_from": 1096,
                     "days_to": 1460,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        52,
-                        57
-                    ]
+                    "age_bracket": [52, 57]
                 },
                 {
                     "id": 57,
@@ -11110,10 +11199,7 @@ export const taxonomydata: any = {
                     "days_from": 1461,
                     "days_to": 1825,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        57,
-                        58
-                    ]
+                    "age_bracket": [57, 58]
                 },
                 {
                     "id": 58,
@@ -11121,9 +11207,7 @@ export const taxonomydata: any = {
                     "days_from": 1826,
                     "days_to": 2190,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        58
-                    ]
+                    "age_bracket": [58]
                 }
             ],
             "child_gender": [
@@ -11293,11 +11377,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 486
                 },
                 {
-                    "id": 59016,
-                    "name": "između 5. i 6. godine",
-                    "vaccination_opens": 1460
-                },
-                {
                     "id": 6537,
                     "name": "s navršenim 21 mjesecom",
                     "vaccination_opens": 639
@@ -11306,11 +11385,6 @@ export const taxonomydata: any = {
                     "id": 6538,
                     "name": "s navršene 2 godine",
                     "vaccination_opens": 730
-                },
-                {
-                    "id": 32906,
-                    "name": "s navršenih 5 i po godina",
-                    "vaccination_opens": 2007
                 },
                 {
                     "id": 6540,
@@ -11383,11 +11457,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 2190
                 },
                 {
-                    "id": 109721,
-                    "name": "s navršenih 15 dana",
-                    "vaccination_opens": 15
-                },
-                {
                     "id": 6556,
                     "name": "s navršenih 6 i po godina",
                     "vaccination_opens": 2372
@@ -11401,6 +11470,16 @@ export const taxonomydata: any = {
                     "id": 6560,
                     "name": "s navršenih 18 mjeseci",
                     "vaccination_opens": 547
+                },
+                {
+                    "id": 32906,
+                    "name": "s navršenih 5 i po godina",
+                    "vaccination_opens": 2007
+                },
+                {
+                    "id": 59016,
+                    "name": "između 5. i 6. godine",
+                    "vaccination_opens": 1460
                 },
                 {
                     "id": 59041,
@@ -11423,6 +11502,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 547
                 },
                 {
+                    "id": 59076,
+                    "name": "između 12. i 18. mjeseca",
+                    "vaccination_opens": 365
+                },
+                {
+                    "id": 59326,
+                    "name": "između 19. i 23. mjeseca",
+                    "vaccination_opens": 578
+                },
+                {
+                    "id": 109721,
+                    "name": "s navršenih 15 dana",
+                    "vaccination_opens": 15
+                },
+                {
                     "id": 110006,
                     "name": "između 7. i 14. dana",
                     "vaccination_opens": 7
@@ -11433,31 +11527,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 1460
                 },
                 {
-                    "id": 59326,
-                    "name": "između 19. i 23. mjeseca",
-                    "vaccination_opens": 578
-                },
-                {
                     "id": 110016,
                     "name": "s navršenim 21 danom",
                     "vaccination_opens": 21
-                },
-                {
-                    "id": 59076,
-                    "name": "između 12. i 18. mjeseca",
-                    "vaccination_opens": 365
                 }
             ],
             "growth_type": [
                 {
-                    "id": 32786,
-                    "name": "Visina za dati uzrast",
-                    "unique_name": "height_for_age"
-                },
-                {
                     "id": 6461,
                     "name": "Visina u odnosu na težinu",
                     "unique_name": "height_for_weight"
+                },
+                {
+                    "id": 32786,
+                    "name": "Visina za dati uzrast",
+                    "unique_name": "height_for_age"
                 }
             ],
             "parent_gender": [
@@ -11501,10 +11585,6 @@ export const taxonomydata: any = {
             ],
             "standard_deviation_category": [
                 {
-                    "id": 32771,
-                    "name": "ispod -3SD"
-                },
-                {
                     "id": 32736,
                     "name": "između -2SD i +2SD"
                 },
@@ -11527,180 +11607,227 @@ export const taxonomydata: any = {
                 {
                     "id": 32766,
                     "name": "ispod -2SD"
+                },
+                {
+                    "id": 32771,
+                    "name": "ispod -3SD"
                 }
             ],
             "subcategory": [
                 {
-                    "id": 161536,
-                    "name": "Prva hrana"
-                },
-                {
-                    "id": 166916,
-                    "name": "Ravnoteža između posla i privatnog života"
-                },
-                {
-                    "id": 166921,
-                    "name": "Partnerski odnosi"
-                },
-                {
-                    "id": 161296,
-                    "name": "Recepti"
-                },
-                {
-                    "id": 161301,
-                    "name": "Zdrava ishrana"
-                },
-                {
-                    "id": 161306,
-                    "name": "Fizička aktivnost"
-                },
-                {
-                    "id": 161311,
-                    "name": "Socio-emocionalne vještine"
-                },
-                {
                     "id": 160801,
-                    "name": "Spavanje"
-                },
-                {
-                    "id": 161316,
-                    "name": "Govor i čitanje"
+                    "name": "Spavanje",
+                    "unique_name": "sleep"
                 },
                 {
                     "id": 160806,
-                    "name": "Njega i higijena"
-                },
-                {
-                    "id": 161321,
-                    "name": "Savjeti za igru"
+                    "name": "Njega i higijena",
+                    "unique_name": "care_hygiene"
                 },
                 {
                     "id": 160811,
-                    "name": "Vakcinacije i kontrolni pregledi"
+                    "name": "Vakcinacije i kontrolni pregledi",
+                    "unique_name": "vaccinations_check_ups"
                 },
                 {
                     "id": 160816,
-                    "name": "Zabrinutost za razvoj djeteta"
+                    "name": "Zabrinutost za razvoj djeteta",
+                    "unique_name": "developmental_concerns"
                 },
                 {
-                    "id": 161586,
-                    "name": "Razumijevanje ponašanja djece"
+                    "id": 161296,
+                    "name": "Recepti",
+                    "unique_name": "food_recipes"
                 },
                 {
-                    "id": 161591,
-                    "name": "Povezivanje s djetetom"
+                    "id": 161301,
+                    "name": "Zdrava ishrana",
+                    "unique_name": "healthy_eating"
                 },
                 {
-                    "id": 161596,
-                    "name": "Porodični odnosi"
+                    "id": 161306,
+                    "name": "Fizička aktivnost",
+                    "unique_name": "physical_activity"
+                },
+                {
+                    "id": 161311,
+                    "name": "Socio-emocionalne vještine",
+                    "unique_name": "socio_emotional_skills"
+                },
+                {
+                    "id": 161316,
+                    "name": "Govor i čitanje",
+                    "unique_name": "language_reading"
+                },
+                {
+                    "id": 161321,
+                    "name": "Savjeti za igru",
+                    "unique_name": "play_tips"
                 },
                 {
                     "id": 161431,
-                    "name": "Prva pomoć"
+                    "name": "Prva pomoć",
+                    "unique_name": "first_aid"
                 },
                 {
                     "id": 161436,
-                    "name": "Prevencija rizika"
-                },
-                {
-                    "id": 166816,
-                    "name": "0-12 sedmica"
-                },
-                {
-                    "id": 166821,
-                    "name": "13-28 sedmica"
-                },
-                {
-                    "id": 166826,
-                    "name": "29-40 sedmica"
-                },
-                {
-                    "id": 166831,
-                    "name": "Zdrave navike"
-                },
-                {
-                    "id": 166836,
-                    "name": "Mentalno zdravlje"
-                },
-                {
-                    "id": 166841,
-                    "name": "Pregledi i kontrole"
-                },
-                {
-                    "id": 166846,
-                    "name": "Proizvodi za bebe"
-                },
-                {
-                    "id": 166851,
-                    "name": "Posao i karijera"
-                },
-                {
-                    "id": 166856,
-                    "name": "Tok trudnoće"
-                },
-                {
-                    "id": 166861,
-                    "name": "Podrška partnera"
-                },
-                {
-                    "id": 166866,
-                    "name": "Odnosi s partnerom"
-                },
-                {
-                    "id": 166871,
-                    "name": "Planiranje"
-                },
-                {
-                    "id": 166876,
-                    "name": "Vrste porođaja"
+                    "name": "Prevencija rizika",
+                    "unique_name": "preventing_risks"
                 },
                 {
                     "id": 161501,
-                    "name": "Zaštita djece"
-                },
-                {
-                    "id": 166881,
-                    "name": "Oporavak"
+                    "name": "Zaštita djece",
+                    "unique_name": "child_protection"
                 },
                 {
                     "id": 161506,
-                    "name": "Hitne situacije"
-                },
-                {
-                    "id": 166886,
-                    "name": "Prve sedmice"
-                },
-                {
-                    "id": 166891,
-                    "name": "Prijevremeno rođenje"
+                    "name": "Hitne situacije",
+                    "unique_name": "emergencies"
                 },
                 {
                     "id": 161516,
-                    "name": "Strategije roditeljstva"
-                },
-                {
-                    "id": 166896,
-                    "name": "Pobačaj i mrtvorođenje"
-                },
-                {
-                    "id": 166901,
-                    "name": "Zdravstvena pitanja"
+                    "name": "Strategije roditeljstva",
+                    "unique_name": "parenting_strategies"
                 },
                 {
                     "id": 161526,
-                    "name": "O dojenju"
-                },
-                {
-                    "id": 166906,
-                    "name": "Mentalno zdravlje"
+                    "name": "O dojenju",
+                    "unique_name": "breastfeeding_basics"
                 },
                 {
                     "id": 161531,
-                    "name": "Izazovi u dojenju"
+                    "name": "Izazovi u dojenju",
+                    "unique_name": "breastfeeding_challenges"
+                },
+                {
+                    "id": 161536,
+                    "name": "Prva hrana",
+                    "unique_name": "first_foods"
+                },
+                {
+                    "id": 161586,
+                    "name": "Razumijevanje ponašanja djece",
+                    "unique_name": "understanding_child_behaviour"
+                },
+                {
+                    "id": 161591,
+                    "name": "Povezivanje s djetetom",
+                    "unique_name": "parent_child_bond"
+                },
+                {
+                    "id": 161596,
+                    "name": "Porodični odnosi",
+                    "unique_name": "family_relationships"
+                },
+                {
+                    "id": 166816,
+                    "name": "0-12 sedmica",
+                    "unique_name": "0_12_weeks"
+                },
+                {
+                    "id": 166821,
+                    "name": "13-28 sedmica",
+                    "unique_name": "13_28_weeks"
+                },
+                {
+                    "id": 166826,
+                    "name": "29-40 sedmica",
+                    "unique_name": "29_40_weeks"
+                },
+                {
+                    "id": 166831,
+                    "name": "Zdrave navike",
+                    "unique_name": "healthy_habits"
+                },
+                {
+                    "id": 166836,
+                    "name": "Mentalno zdravlje",
+                    "unique_name": "mental_health"
+                },
+                {
+                    "id": 166841,
+                    "name": "Pregledi i kontrole",
+                    "unique_name": "tests_check_ups"
+                },
+                {
+                    "id": 166846,
+                    "name": "Proizvodi za bebe",
+                    "unique_name": "baby_products"
+                },
+                {
+                    "id": 166851,
+                    "name": "Posao i karijera",
+                    "unique_name": "work_and_career"
+                },
+                {
+                    "id": 166856,
+                    "name": "Tok trudnoće",
+                    "unique_name": "pregnancy_scenarios"
+                },
+                {
+                    "id": 166861,
+                    "name": "Podrška partnera",
+                    "unique_name": "partner_support"
+                },
+                {
+                    "id": 166866,
+                    "name": "Odnosi s partnerom",
+                    "unique_name": "partner_relations"
+                },
+                {
+                    "id": 166871,
+                    "name": "Planiranje",
+                    "unique_name": "planning"
+                },
+                {
+                    "id": 166876,
+                    "name": "Vrste porođaja",
+                    "unique_name": "birth_types"
+                },
+                {
+                    "id": 166881,
+                    "name": "Oporavak",
+                    "unique_name": "recovery"
+                },
+                {
+                    "id": 166886,
+                    "name": "Prve sedmice",
+                    "unique_name": "first_weeks"
+                },
+                {
+                    "id": 166891,
+                    "name": "Prijevremeno rođenje",
+                    "unique_name": "premature_birth"
+                },
+                {
+                    "id": 166896,
+                    "name": "Pobačaj i mrtvorođenje",
+                    "unique_name": "miscarriage_stillbirth"
+                },
+                {
+                    "id": 166901,
+                    "name": "Zdravstvena pitanja",
+                    "unique_name": "health_concerns"
+                },
+                {
+                    "id": 166906,
+                    "name": "Mentalno zdravlje",
+                    "unique_name": "mental_health"
                 },
                 {
                     "id": 166911,
-                    "name": "Fizičko zdravlje"
+                    "name": "Fizičko zdravlje",
+                    "unique_name": "physical_health"
+                },
+                {
+                    "id": 166916,
+                    "name": "Ravnoteža između posla i privatnog života",
+                    "unique_name": "work_life_balance"
+                },
+                {
+                    "id": 166921,
+                    "name": "Partnerski odnosi",
+                    "unique_name": "partner_relationships"
                 }
             ],
             "type_of_support": [
@@ -11750,100 +11877,110 @@ export const taxonomydata: any = {
                     "id": 1,
                     "name": "Исхрана и доење",
                     "unique_name": "nutrition_and_breastfeeding",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 2,
                     "name": "Здравје",
                     "unique_name": "health_and_wellbeing",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 3,
                     "name": "Безбедност на деца",
                     "unique_name": "safety_and_protection",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 4,
                     "name": "Благосостојба на родителите",
                     "unique_name": "parenting_corner",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 5,
                     "name": "Раст на дете",
                     "unique_name": "child_growth",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 6,
                     "name": "Развој на дете",
                     "unique_name": "child_development",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 7,
                     "name": "Прегледи",
                     "unique_name": "health_check_ups",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 8,
                     "name": "Вакцини",
                     "unique_name": "vaccination",
-                    "field_type_of_article": "Article for health and growth tools"
-                },
-                {
-                    "id": 166186,
-                    "name": "Недела по недела",
-                    "unique_name": "week_by_week",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 55,
                     "name": "Игра и учење",
                     "unique_name": "play_and_learning",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 56,
                     "name": "Родителство",
                     "unique_name": "responsive_parenting",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
+                },
+                {
+                    "id": 166186,
+                    "name": "Недела по недела",
+                    "unique_name": "week_by_week",
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166791,
                     "name": "Да се остане здрава",
                     "unique_name": "staying_healthy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166796,
                     "name": "Подготовка за принова",
                     "unique_name": "preparing_for_a_baby",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166801,
                     "name": "Поддршка во тек на бременост",
                     "unique_name": "support_during_pregnancy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166806,
                     "name": "Породување и рагање на бебе",
                     "unique_name": "labour_and_birth",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166811,
                     "name": "Компликации во тек на бременост",
                     "unique_name": "pregnancy_complications",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 }
             ],
             "chatbot_category": [
+                {
+                    "id": 110071,
+                    "name": "Детски развој",
+                    "unique_name": "child_development"
+                },
+                {
+                    "id": 110076,
+                    "name": "Подобро родителство",
+                    "unique_name": "better_parenting"
+                },
                 {
                     "id": 110081,
                     "name": "Воспитуваме здрави деца",
@@ -11858,16 +11995,6 @@ export const taxonomydata: any = {
                     "id": 110091,
                     "name": "Грижа за себе",
                     "unique_name": "taking_care_of_yourself"
-                },
-                {
-                    "id": 110071,
-                    "name": "Детски развој",
-                    "unique_name": "child_development"
-                },
-                {
-                    "id": 110076,
-                    "name": "Подобро родителство",
-                    "unique_name": "better_parenting"
                 }
             ],
             "chatbot_child_age": [
@@ -12311,11 +12438,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 486
                 },
                 {
-                    "id": 59016,
-                    "name": "oд 5 до 6 години",
-                    "vaccination_opens": 1460
-                },
-                {
                     "id": 6537,
                     "name": "со наполнети 21 месеци",
                     "vaccination_opens": 639
@@ -12324,11 +12446,6 @@ export const taxonomydata: any = {
                     "id": 6538,
                     "name": "со наполнети 2 години",
                     "vaccination_opens": 730
-                },
-                {
-                    "id": 32906,
-                    "name": "со наполнети пет и пол години",
-                    "vaccination_opens": 2007
                 },
                 {
                     "id": 6540,
@@ -12401,11 +12518,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 2190
                 },
                 {
-                    "id": 109721,
-                    "name": "cо наполнети 15 дена",
-                    "vaccination_opens": 15
-                },
-                {
                     "id": 6556,
                     "name": "со наполнети 6 и пол години",
                     "vaccination_opens": 2372
@@ -12419,6 +12531,16 @@ export const taxonomydata: any = {
                     "id": 6560,
                     "name": "со наполнети 18 месеци",
                     "vaccination_opens": 547
+                },
+                {
+                    "id": 32906,
+                    "name": "со наполнети пет и пол години",
+                    "vaccination_opens": 2007
+                },
+                {
+                    "id": 59016,
+                    "name": "oд 5 до 6 години",
+                    "vaccination_opens": 1460
                 },
                 {
                     "id": 59041,
@@ -12441,6 +12563,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 547
                 },
                 {
+                    "id": 59076,
+                    "name": "oд 12 до 18 месеци",
+                    "vaccination_opens": 365
+                },
+                {
+                    "id": 59326,
+                    "name": "oд 19 до 23 месеци",
+                    "vaccination_opens": 578
+                },
+                {
+                    "id": 109721,
+                    "name": "cо наполнети 15 дена",
+                    "vaccination_opens": 15
+                },
+                {
                     "id": 110006,
                     "name": "од 7 до 14 дена",
                     "vaccination_opens": 7
@@ -12451,31 +12588,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 1460
                 },
                 {
-                    "id": 59326,
-                    "name": "oд 19 до 23 месеци",
-                    "vaccination_opens": 578
-                },
-                {
                     "id": 110016,
                     "name": "cо наполнети 21 ден",
                     "vaccination_opens": 21
-                },
-                {
-                    "id": 59076,
-                    "name": "oд 12 до 18 месеци",
-                    "vaccination_opens": 365
                 }
             ],
             "growth_type": [
                 {
-                    "id": 32786,
-                    "name": "Висина за возраст",
-                    "unique_name": "height_for_age"
-                },
-                {
                     "id": 6461,
                     "name": "Висина за тежина",
                     "unique_name": "height_for_weight"
+                },
+                {
+                    "id": 32786,
+                    "name": "Висина за возраст",
+                    "unique_name": "height_for_age"
                 }
             ],
             "parent_gender": [
@@ -12519,10 +12646,6 @@ export const taxonomydata: any = {
             ],
             "standard_deviation_category": [
                 {
-                    "id": 32771,
-                    "name": "под -3SD"
-                },
-                {
                     "id": 32736,
                     "name": "помеѓу -2SD и +2SD"
                 },
@@ -12545,223 +12668,227 @@ export const taxonomydata: any = {
                 {
                     "id": 32766,
                     "name": "под -2SD"
+                },
+                {
+                    "id": 32771,
+                    "name": "под -3SD"
                 }
             ],
             "subcategory": [
                 {
-                    "id": 161536,
-                    "name": "Прва храна",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166916,
-                    "name": "Баланс работа/приватен живот",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166921,
-                    "name": "Односи со партнерот",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161296,
-                    "name": "Рецепти",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161301,
-                    "name": "Здрава исхрана",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161306,
-                    "name": "Физичка активност",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161311,
-                    "name": "Социо-емоционални вештини",
-                    "unique_name": ""
-                },
-                {
                     "id": 160801,
                     "name": "Спиење",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161316,
-                    "name": "Говор и читање",
-                    "unique_name": ""
+                    "unique_name": "sleep"
                 },
                 {
                     "id": 160806,
                     "name": "Нега и хигиена",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161321,
-                    "name": "Сугестии за игри",
-                    "unique_name": ""
+                    "unique_name": "care_hygiene"
                 },
                 {
                     "id": 160811,
                     "name": "Вакцини и редовни прегледи",
-                    "unique_name": ""
+                    "unique_name": "vaccinations_check_ups"
                 },
                 {
                     "id": 160816,
                     "name": "Загриженост за развојот",
-                    "unique_name": ""
+                    "unique_name": "developmental_concerns"
                 },
                 {
-                    "id": 161586,
-                    "name": "Однесување на детето",
-                    "unique_name": ""
+                    "id": 161296,
+                    "name": "Рецепти",
+                    "unique_name": "food_recipes"
                 },
                 {
-                    "id": 161591,
-                    "name": "Поврзување родител-дете",
-                    "unique_name": ""
+                    "id": 161301,
+                    "name": "Здрава исхрана",
+                    "unique_name": "healthy_eating"
                 },
                 {
-                    "id": 161596,
-                    "name": "Односи во семејството",
-                    "unique_name": ""
+                    "id": 161306,
+                    "name": "Физичка активност",
+                    "unique_name": "physical_activity"
+                },
+                {
+                    "id": 161311,
+                    "name": "Социо-емоционални вештини",
+                    "unique_name": "socio_emotional_skills"
+                },
+                {
+                    "id": 161316,
+                    "name": "Говор и читање",
+                    "unique_name": "language_reading"
+                },
+                {
+                    "id": 161321,
+                    "name": "Сугестии за игри",
+                    "unique_name": "play_tips"
                 },
                 {
                     "id": 161431,
                     "name": "Прва помош",
-                    "unique_name": ""
+                    "unique_name": "first_aid"
                 },
                 {
                     "id": 161436,
                     "name": "Превенција на ризици",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166816,
-                    "name": "0-12 недели",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166821,
-                    "name": "13-28 недели",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166826,
-                    "name": "29-40 недели",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166831,
-                    "name": "Здрави навики",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166836,
-                    "name": "Ментално здравје",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166841,
-                    "name": "Прегледи и контроли",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166846,
-                    "name": "Производи за бебиња",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166851,
-                    "name": "Работа и кариера",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166856,
-                    "name": "Сценарија во бременост",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166861,
-                    "name": "Поддршка од партнерот",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166866,
-                    "name": "Односи со партнерот",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166871,
-                    "name": "Планирање",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166876,
-                    "name": "Видови на породување",
-                    "unique_name": ""
+                    "unique_name": "preventing_risks"
                 },
                 {
                     "id": 161501,
                     "name": "Заштита на деца",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166881,
-                    "name": "Закрепнување",
-                    "unique_name": ""
+                    "unique_name": "child_protection"
                 },
                 {
                     "id": 161506,
                     "name": "Итни состојби",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166886,
-                    "name": "Први недели",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166891,
-                    "name": "Предвремено раѓање",
-                    "unique_name": ""
+                    "unique_name": "emergencies"
                 },
                 {
                     "id": 161516,
                     "name": "Стратегии за родителство",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166896,
-                    "name": "Абортус и мртвородено",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166901,
-                    "name": "Прашања за здравјето",
-                    "unique_name": ""
+                    "unique_name": "parenting_strategies"
                 },
                 {
                     "id": 161526,
                     "name": "Основи на доење",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166906,
-                    "name": "Ментално здравје",
-                    "unique_name": ""
+                    "unique_name": "breastfeeding_basics"
                 },
                 {
                     "id": 161531,
                     "name": "Предизвици при доење",
-                    "unique_name": ""
+                    "unique_name": "breastfeeding_challenges"
+                },
+                {
+                    "id": 161536,
+                    "name": "Прва храна",
+                    "unique_name": "first_foods"
+                },
+                {
+                    "id": 161586,
+                    "name": "Однесување на детето",
+                    "unique_name": "understanding_child_behaviour"
+                },
+                {
+                    "id": 161591,
+                    "name": "Поврзување родител-дете",
+                    "unique_name": "parent_child_bond"
+                },
+                {
+                    "id": 161596,
+                    "name": "Односи во семејството",
+                    "unique_name": "family_relationships"
+                },
+                {
+                    "id": 166816,
+                    "name": "0-12 недели",
+                    "unique_name": "0_12_weeks"
+                },
+                {
+                    "id": 166821,
+                    "name": "13-28 недели",
+                    "unique_name": "13_28_weeks"
+                },
+                {
+                    "id": 166826,
+                    "name": "29-40 недели",
+                    "unique_name": "29_40_weeks"
+                },
+                {
+                    "id": 166831,
+                    "name": "Здрави навики",
+                    "unique_name": "healthy_habits"
+                },
+                {
+                    "id": 166836,
+                    "name": "Ментално здравје",
+                    "unique_name": "mental_health"
+                },
+                {
+                    "id": 166841,
+                    "name": "Прегледи и контроли",
+                    "unique_name": "tests_check_ups"
+                },
+                {
+                    "id": 166846,
+                    "name": "Производи за бебиња",
+                    "unique_name": "baby_products"
+                },
+                {
+                    "id": 166851,
+                    "name": "Работа и кариера",
+                    "unique_name": "work_and_career"
+                },
+                {
+                    "id": 166856,
+                    "name": "Сценарија во бременост",
+                    "unique_name": "pregnancy_scenarios"
+                },
+                {
+                    "id": 166861,
+                    "name": "Поддршка од партнерот",
+                    "unique_name": "partner_support"
+                },
+                {
+                    "id": 166866,
+                    "name": "Односи со партнерот",
+                    "unique_name": "partner_relations"
+                },
+                {
+                    "id": 166871,
+                    "name": "Планирање",
+                    "unique_name": "planning"
+                },
+                {
+                    "id": 166876,
+                    "name": "Видови на породување",
+                    "unique_name": "birth_types"
+                },
+                {
+                    "id": 166881,
+                    "name": "Закрепнување",
+                    "unique_name": "recovery"
+                },
+                {
+                    "id": 166886,
+                    "name": "Први недели",
+                    "unique_name": "first_weeks"
+                },
+                {
+                    "id": 166891,
+                    "name": "Предвремено раѓање",
+                    "unique_name": "premature_birth"
+                },
+                {
+                    "id": 166896,
+                    "name": "Абортус и мртвородено",
+                    "unique_name": "miscarriage_stillbirth"
+                },
+                {
+                    "id": 166901,
+                    "name": "Прашања за здравјето",
+                    "unique_name": "health_concerns"
+                },
+                {
+                    "id": 166906,
+                    "name": "Ментално здравје",
+                    "unique_name": "mental_health"
                 },
                 {
                     "id": 166911,
                     "name": "Физичко здравје",
-                    "unique_name": ""
+                    "unique_name": "physical_health"
+                },
+                {
+                    "id": 166916,
+                    "name": "Баланс работа/приватен живот",
+                    "unique_name": "work_life_balance"
+                },
+                {
+                    "id": 166921,
+                    "name": "Односи со партнерот",
+                    "unique_name": "partner_relationships"
                 }
             ],
             "type_of_support": [
@@ -12811,100 +12938,110 @@ export const taxonomydata: any = {
                     "id": 1,
                     "name": "Ushqimi dhe gjidhënia",
                     "unique_name": "nutrition_and_breastfeeding",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 2,
                     "name": "Shëndeti",
                     "unique_name": "health_and_wellbeing",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 3,
                     "name": "Siguria e Fëmijëve",
                     "unique_name": "safety_and_protection",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 4,
                     "name": "Mirëqenia e Prindërve",
                     "unique_name": "parenting_corner",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 5,
                     "name": "Rritja e fëmijës",
                     "unique_name": "child_growth",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 6,
                     "name": "Zhvillimi i fëmijës",
                     "unique_name": "child_development",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 7,
                     "name": "Kontrollet shëndetësore",
                     "unique_name": "health_check_ups",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 8,
                     "name": "Vaksinimi",
                     "unique_name": "vaccination",
-                    "field_type_of_article": "Article for health and growth tools"
-                },
-                {
-                    "id": 166186,
-                    "name": "Javë pas Jave",
-                    "unique_name": "week_by_week",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 55,
                     "name": "Loja dhe mësimi",
                     "unique_name": "play_and_learning",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 56,
                     "name": "Prindërimi i përgjegjshëm",
                     "unique_name": "responsive_parenting",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
+                },
+                {
+                    "id": 166186,
+                    "name": "Javë pas Jave",
+                    "unique_name": "week_by_week",
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166791,
                     "name": "Të qëndruarit të shëndetshëm",
                     "unique_name": "staying_healthy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166796,
                     "name": "Planifikimi për fëmijë",
                     "unique_name": "preparing_for_a_baby",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166801,
                     "name": "Mbështetja gjatë shtatzënisë",
                     "unique_name": "support_during_pregnancy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166806,
                     "name": "Puna dhe Lindja",
                     "unique_name": "labour_and_birth",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166811,
                     "name": "Komplikimet e Shtatzënisë",
                     "unique_name": "pregnancy_complications",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 }
             ],
             "chatbot_category": [
+                {
+                    "id": 110071,
+                    "name": "Zhvillimi fëmijës",
+                    "unique_name": "child_development"
+                },
+                {
+                    "id": 110076,
+                    "name": "Prindërimi më i mirë",
+                    "unique_name": "better_parenting"
+                },
                 {
                     "id": 110081,
                     "name": "Rritja e fëmijëve të shëndoshë",
@@ -12919,16 +13056,6 @@ export const taxonomydata: any = {
                     "id": 110091,
                     "name": "Kujdesi për veten",
                     "unique_name": "taking_care_of_yourself"
-                },
-                {
-                    "id": 110071,
-                    "name": "Zhvillimi fëmijës",
-                    "unique_name": "child_development"
-                },
-                {
-                    "id": 110076,
-                    "name": "Prindërimi më i mirë",
-                    "unique_name": "better_parenting"
                 }
             ],
             "chatbot_child_age": [
@@ -13372,11 +13499,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 486
                 },
                 {
-                    "id": 59016,
-                    "name": "prej 5 deri në 6 vjet",
-                    "vaccination_opens": 1460
-                },
-                {
                     "id": 6537,
                     "name": "me 21 muaj të plotë",
                     "vaccination_opens": 639
@@ -13385,11 +13507,6 @@ export const taxonomydata: any = {
                     "id": 6538,
                     "name": "me 2 vjet të plota",
                     "vaccination_opens": 730
-                },
-                {
-                    "id": 32906,
-                    "name": "me 5 vjet e gjysmë të plota",
-                    "vaccination_opens": 2007
                 },
                 {
                     "id": 6540,
@@ -13462,11 +13579,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 2190
                 },
                 {
-                    "id": 109721,
-                    "name": "me 15 ditë",
-                    "vaccination_opens": 15
-                },
-                {
                     "id": 6556,
                     "name": "me 6 vjet e gjysmë të plota",
                     "vaccination_opens": 2372
@@ -13480,6 +13592,16 @@ export const taxonomydata: any = {
                     "id": 6560,
                     "name": "me 18 muaj të plotë",
                     "vaccination_opens": 547
+                },
+                {
+                    "id": 32906,
+                    "name": "me 5 vjet e gjysmë të plota",
+                    "vaccination_opens": 2007
+                },
+                {
+                    "id": 59016,
+                    "name": "prej 5 deri në 6 vjet",
+                    "vaccination_opens": 1460
                 },
                 {
                     "id": 59041,
@@ -13502,6 +13624,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 547
                 },
                 {
+                    "id": 59076,
+                    "name": "prej 12 deri në 18 muaj",
+                    "vaccination_opens": 365
+                },
+                {
+                    "id": 59326,
+                    "name": "prej 19 deri në 23 muaj",
+                    "vaccination_opens": 578
+                },
+                {
+                    "id": 109721,
+                    "name": "me 15 ditë",
+                    "vaccination_opens": 15
+                },
+                {
                     "id": 110006,
                     "name": "prej 7 deri në 14 ditë",
                     "vaccination_opens": 7
@@ -13512,31 +13649,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 1460
                 },
                 {
-                    "id": 59326,
-                    "name": "prej 19 deri në 23 muaj",
-                    "vaccination_opens": 578
-                },
-                {
                     "id": 110016,
                     "name": "me 21 ditë",
                     "vaccination_opens": 21
-                },
-                {
-                    "id": 59076,
-                    "name": "prej 12 deri në 18 muaj",
-                    "vaccination_opens": 365
                 }
             ],
             "growth_type": [
                 {
-                    "id": 32786,
-                    "name": "Lartësia për moshën",
-                    "unique_name": "height_for_age"
-                },
-                {
                     "id": 6461,
                     "name": "Lartësia për peshën",
                     "unique_name": "height_for_weight"
+                },
+                {
+                    "id": 32786,
+                    "name": "Lartësia për moshën",
+                    "unique_name": "height_for_age"
                 }
             ],
             "parent_gender": [
@@ -13580,10 +13707,6 @@ export const taxonomydata: any = {
             ],
             "standard_deviation_category": [
                 {
-                    "id": 32771,
-                    "name": "nën -3SD"
-                },
-                {
                     "id": 32736,
                     "name": "ndërmjet -2SD dhe +2SD"
                 },
@@ -13606,223 +13729,227 @@ export const taxonomydata: any = {
                 {
                     "id": 32766,
                     "name": "nën -2SD"
+                },
+                {
+                    "id": 32771,
+                    "name": "nën -3SD"
                 }
             ],
             "subcategory": [
                 {
-                    "id": 161536,
-                    "name": "Ushqimet e para",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166916,
-                    "name": "Balanca jetë-punë",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166921,
-                    "name": "Marrëdhëniet me partnerin",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161296,
-                    "name": "Receta ushqimi",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161301,
-                    "name": "Ushqyerje e shëndetshme",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161306,
-                    "name": "Aktiviteti fizik",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161311,
-                    "name": "Aftësitë socio-emocionale",
-                    "unique_name": ""
-                },
-                {
                     "id": 160801,
                     "name": "Gjumi",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161316,
-                    "name": "Gjuha dhe leximi",
-                    "unique_name": ""
+                    "unique_name": "sleep"
                 },
                 {
                     "id": 160806,
                     "name": "Kujdesi dhe Higjiena",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161321,
-                    "name": "Këshilla për lojë",
-                    "unique_name": ""
+                    "unique_name": "care_hygiene"
                 },
                 {
                     "id": 160811,
                     "name": "Vaksinimi dhe Kontrollet Shendetësore",
-                    "unique_name": ""
+                    "unique_name": "vaccinations_check_ups"
                 },
                 {
                     "id": 160816,
                     "name": "Zhvillimi i fëmijës",
-                    "unique_name": ""
+                    "unique_name": "developmental_concerns"
                 },
                 {
-                    "id": 161586,
-                    "name": "Kuptimi i sjelljes së fëmijëve",
-                    "unique_name": ""
+                    "id": 161296,
+                    "name": "Receta ushqimi",
+                    "unique_name": "food_recipes"
                 },
                 {
-                    "id": 161591,
-                    "name": "Lidhja prind-fëmijë",
-                    "unique_name": ""
+                    "id": 161301,
+                    "name": "Ushqyerje e shëndetshme",
+                    "unique_name": "healthy_eating"
                 },
                 {
-                    "id": 161596,
-                    "name": "Marrëdhëniet Familjare",
-                    "unique_name": ""
+                    "id": 161306,
+                    "name": "Aktiviteti fizik",
+                    "unique_name": "physical_activity"
+                },
+                {
+                    "id": 161311,
+                    "name": "Aftësitë socio-emocionale",
+                    "unique_name": "socio_emotional_skills"
+                },
+                {
+                    "id": 161316,
+                    "name": "Gjuha dhe leximi",
+                    "unique_name": "language_reading"
+                },
+                {
+                    "id": 161321,
+                    "name": "Këshilla për lojë",
+                    "unique_name": "play_tips"
                 },
                 {
                     "id": 161431,
                     "name": "Ndihma e parë",
-                    "unique_name": ""
+                    "unique_name": "first_aid"
                 },
                 {
                     "id": 161436,
                     "name": "Parandalimi i rreziqeve",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166816,
-                    "name": "0-12 javë",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166821,
-                    "name": "13-28 javë",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166826,
-                    "name": "29-40 javë",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166831,
-                    "name": "Zakonet e shëndetshme",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166836,
-                    "name": "Shëndeti mendor",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166841,
-                    "name": "Testet dhe Kontrollet shëndetësore",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166846,
-                    "name": "Produkte për fëmijë",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166851,
-                    "name": "Puna dhe karriera",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166856,
-                    "name": "Skenare të shtatëzanisë",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166861,
-                    "name": "Mbështetja nga partneri",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166866,
-                    "name": "Marrëdhëniet me partnerin",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166871,
-                    "name": "Planifikimi",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166876,
-                    "name": "Llojet e lindjes",
-                    "unique_name": ""
+                    "unique_name": "preventing_risks"
                 },
                 {
                     "id": 161501,
                     "name": "Mbrojtja e fëmijëve",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166881,
-                    "name": "Rikuperimi",
-                    "unique_name": ""
+                    "unique_name": "child_protection"
                 },
                 {
                     "id": 161506,
                     "name": "Emergjencat",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166886,
-                    "name": "Javët e Para",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166891,
-                    "name": "Lindja e parakohshme",
-                    "unique_name": ""
+                    "unique_name": "emergencies"
                 },
                 {
                     "id": 161516,
                     "name": "Strategjitë e prindërimit",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166896,
-                    "name": "Aborti dhe lindja e vdekur",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166901,
-                    "name": "Problemet Shëndetësore",
-                    "unique_name": ""
+                    "unique_name": "parenting_strategies"
                 },
                 {
                     "id": 161526,
                     "name": "Mbi gjidhënien",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166906,
-                    "name": "Shëndeti mendor",
-                    "unique_name": ""
+                    "unique_name": "breastfeeding_basics"
                 },
                 {
                     "id": 161531,
                     "name": "Sfidat e gjidhënies",
-                    "unique_name": ""
+                    "unique_name": "breastfeeding_challenges"
+                },
+                {
+                    "id": 161536,
+                    "name": "Ushqimet e para",
+                    "unique_name": "first_foods"
+                },
+                {
+                    "id": 161586,
+                    "name": "Kuptimi i sjelljes së fëmijëve",
+                    "unique_name": "understanding_child_behaviour"
+                },
+                {
+                    "id": 161591,
+                    "name": "Lidhja prind-fëmijë",
+                    "unique_name": "parent_child_bond"
+                },
+                {
+                    "id": 161596,
+                    "name": "Marrëdhëniet Familjare",
+                    "unique_name": "family_relationships"
+                },
+                {
+                    "id": 166816,
+                    "name": "0-12 javë",
+                    "unique_name": "0_12_weeks"
+                },
+                {
+                    "id": 166821,
+                    "name": "13-28 javë",
+                    "unique_name": "13_28_weeks"
+                },
+                {
+                    "id": 166826,
+                    "name": "29-40 javë",
+                    "unique_name": "29_40_weeks"
+                },
+                {
+                    "id": 166831,
+                    "name": "Zakonet e shëndetshme",
+                    "unique_name": "healthy_habits"
+                },
+                {
+                    "id": 166836,
+                    "name": "Shëndeti mendor",
+                    "unique_name": "mental_health"
+                },
+                {
+                    "id": 166841,
+                    "name": "Testet dhe Kontrollet shëndetësore",
+                    "unique_name": "tests_check_ups"
+                },
+                {
+                    "id": 166846,
+                    "name": "Produkte për fëmijë",
+                    "unique_name": "baby_products"
+                },
+                {
+                    "id": 166851,
+                    "name": "Puna dhe karriera",
+                    "unique_name": "work_and_career"
+                },
+                {
+                    "id": 166856,
+                    "name": "Skenare të shtatëzanisë",
+                    "unique_name": "pregnancy_scenarios"
+                },
+                {
+                    "id": 166861,
+                    "name": "Mbështetja nga partneri",
+                    "unique_name": "partner_support"
+                },
+                {
+                    "id": 166866,
+                    "name": "Marrëdhëniet me partnerin",
+                    "unique_name": "partner_relations"
+                },
+                {
+                    "id": 166871,
+                    "name": "Planifikimi",
+                    "unique_name": "planning"
+                },
+                {
+                    "id": 166876,
+                    "name": "Llojet e lindjes",
+                    "unique_name": "birth_types"
+                },
+                {
+                    "id": 166881,
+                    "name": "Rikuperimi",
+                    "unique_name": "recovery"
+                },
+                {
+                    "id": 166886,
+                    "name": "Javët e Para",
+                    "unique_name": "first_weeks"
+                },
+                {
+                    "id": 166891,
+                    "name": "Lindja e parakohshme",
+                    "unique_name": "premature_birth"
+                },
+                {
+                    "id": 166896,
+                    "name": "Aborti dhe lindja e vdekur",
+                    "unique_name": "miscarriage_stillbirth"
+                },
+                {
+                    "id": 166901,
+                    "name": "Problemet Shëndetësore",
+                    "unique_name": "health_concerns"
+                },
+                {
+                    "id": 166906,
+                    "name": "Shëndeti mendor",
+                    "unique_name": "mental_health"
                 },
                 {
                     "id": 166911,
                     "name": "Shëndeti fizik",
-                    "unique_name": ""
+                    "unique_name": "physical_health"
+                },
+                {
+                    "id": 166916,
+                    "name": "Balanca jetë-punë",
+                    "unique_name": "work_life_balance"
+                },
+                {
+                    "id": 166921,
+                    "name": "Marrëdhëniet me partnerin",
+                    "unique_name": "partner_relationships"
                 }
             ],
             "type_of_support": [
@@ -13872,100 +13999,110 @@ export const taxonomydata: any = {
                     "id": 1,
                     "name": "Nutriție și alăptare",
                     "unique_name": "nutrition_and_breastfeeding",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 2,
-                    "name": "Sănătate și bunăstare",
+                    "name": "Sănătate",
                     "unique_name": "health_and_wellbeing",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 3,
-                    "name": "Siguranță și protecție",
+                    "name": "Siguranța copilului",
                     "unique_name": "safety_and_protection",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 4,
-                    "name": "Clubul părinților",
+                    "name": "Bunăstarea părinților",
                     "unique_name": "parenting_corner",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 5,
                     "name": "Creșterea copilului",
                     "unique_name": "child_growth",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 6,
                     "name": "Dezvoltarea copilului",
                     "unique_name": "child_development",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 7,
                     "name": "Controale medicale",
                     "unique_name": "health_check_ups",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 8,
                     "name": "Vaccinare",
                     "unique_name": "vaccination",
-                    "field_type_of_article": "Article for health and growth tools"
-                },
-                {
-                    "id": 166186,
-                    "name": "Săptămână de săptămână",
-                    "unique_name": "week_by_week",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 55,
                     "name": "Joc și învățare",
                     "unique_name": "play_and_learning",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 56,
                     "name": "Părinți receptivi",
                     "unique_name": "responsive_parenting",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
+                },
+                {
+                    "id": 166186,
+                    "name": "Săptămână de săptămână",
+                    "unique_name": "week_by_week",
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166791,
                     "name": "Menținerea sănătății",
                     "unique_name": "staying_healthy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166796,
                     "name": "Pregătirea pentru un copil",
                     "unique_name": "preparing_for_a_baby",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166801,
                     "name": "Sprijin în timpul sarcinii",
                     "unique_name": "support_during_pregnancy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166806,
                     "name": "Naștere și travaliu",
                     "unique_name": "labour_and_birth",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166811,
                     "name": "Complicații în timpul sarcinii",
                     "unique_name": "pregnancy_complications",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 }
             ],
             "chatbot_category": [
+                {
+                    "id": 110071,
+                    "name": "Dezvoltarea copilului",
+                    "unique_name": "child_development"
+                },
+                {
+                    "id": 110076,
+                    "name": "O mai bună educație parentală",
+                    "unique_name": "better_parenting"
+                },
                 {
                     "id": 110081,
                     "name": "Creșterea copiilor sănătoși",
@@ -13980,16 +14117,6 @@ export const taxonomydata: any = {
                     "id": 110091,
                     "name": "Menţinerea propriei stări de sănătate și fericire",
                     "unique_name": "taking_care_of_yourself"
-                },
-                {
-                    "id": 110071,
-                    "name": "Dezvoltarea copilului",
-                    "unique_name": "child_development"
-                },
-                {
-                    "id": 110076,
-                    "name": "O mai bună educație parentală",
-                    "unique_name": "better_parenting"
                 }
             ],
             "chatbot_child_age": [
@@ -14162,16 +14289,20 @@ export const taxonomydata: any = {
             ],
             "child_age": [
                 {
+                    "id": 166191,
+                    "name": "Sarcină",
+                    "days_from": -300,
+                    "days_to": -1,
+                    "buffers_days": 0,
+                    "age_bracket": [166191]
+                },
+                {
                     "id": 43,
                     "name": "Prima lună",
                     "days_from": 0,
                     "days_to": 31,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        43,
-                        44,
-                        45
-                    ]
+                    "age_bracket": [43, 44, 45]
                 },
                 {
                     "id": 44,
@@ -14179,11 +14310,7 @@ export const taxonomydata: any = {
                     "days_from": 32,
                     "days_to": 60,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        44,
-                        45,
-                        46
-                    ]
+                    "age_bracket": [44, 45, 46]
                 },
                 {
                     "id": 45,
@@ -14191,11 +14318,7 @@ export const taxonomydata: any = {
                     "days_from": 61,
                     "days_to": 121,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        45,
-                        46,
-                        47
-                    ]
+                    "age_bracket": [45, 46, 47]
                 },
                 {
                     "id": 46,
@@ -14203,11 +14326,7 @@ export const taxonomydata: any = {
                     "days_from": 122,
                     "days_to": 182,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        46,
-                        47,
-                        48
-                    ]
+                    "age_bracket": [46, 47, 48]
                 },
                 {
                     "id": 47,
@@ -14215,10 +14334,7 @@ export const taxonomydata: any = {
                     "days_from": 183,
                     "days_to": 274,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        47,
-                        48
-                    ]
+                    "age_bracket": [47, 48]
                 },
                 {
                     "id": 48,
@@ -14226,10 +14342,7 @@ export const taxonomydata: any = {
                     "days_from": 275,
                     "days_to": 365,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        48,
-                        49
-                    ]
+                    "age_bracket": [48, 49]
                 },
                 {
                     "id": 49,
@@ -14237,10 +14350,7 @@ export const taxonomydata: any = {
                     "days_from": 366,
                     "days_to": 547,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        49,
-                        50
-                    ]
+                    "age_bracket": [49, 50]
                 },
                 {
                     "id": 50,
@@ -14248,10 +14358,7 @@ export const taxonomydata: any = {
                     "days_from": 548,
                     "days_to": 730,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        50,
-                        51
-                    ]
+                    "age_bracket": [50, 51]
                 },
                 {
                     "id": 51,
@@ -14259,10 +14366,7 @@ export const taxonomydata: any = {
                     "days_from": 731,
                     "days_to": 1095,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        51,
-                        52
-                    ]
+                    "age_bracket": [51, 52]
                 },
                 {
                     "id": 52,
@@ -14270,10 +14374,7 @@ export const taxonomydata: any = {
                     "days_from": 1096,
                     "days_to": 1460,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        52,
-                        57
-                    ]
+                    "age_bracket": [52, 57]
                 },
                 {
                     "id": 57,
@@ -14281,10 +14382,7 @@ export const taxonomydata: any = {
                     "days_from": 1461,
                     "days_to": 1825,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        57,
-                        58
-                    ]
+                    "age_bracket": [57, 58]
                 },
                 {
                     "id": 58,
@@ -14292,9 +14390,7 @@ export const taxonomydata: any = {
                     "days_from": 1826,
                     "days_to": 2190,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        58
-                    ]
+                    "age_bracket": [58]
                 }
             ],
             "child_gender": [
@@ -14318,56 +14414,56 @@ export const taxonomydata: any = {
                 {
                     "id": 10003,
                     "name": "1 lună",
-                    "body": null,
+                    "body": "",
                     "days_from": 0,
                     "days_to": 30
                 },
                 {
                     "id": 10004,
                     "name": "2 luni, 3 luni",
-                    "body": null,
+                    "body": "",
                     "days_from": 31,
                     "days_to": 91
                 },
                 {
                     "id": 10005,
                     "name": "5 luni (acoperă 4 și 5 luni)",
-                    "body": null,
+                    "body": "",
                     "days_from": 92,
                     "days_to": 152
                 },
                 {
                     "id": 10007,
                     "name": "6 luni",
-                    "body": null,
+                    "body": "",
                     "days_from": 153,
                     "days_to": 183
                 },
                 {
                     "id": 10008,
                     "name": "9 luni (acoperă 7 până la 9 luni)",
-                    "body": null,
+                    "body": "",
                     "days_from": 184,
                     "days_to": 274
                 },
                 {
                     "id": 10009,
                     "name": "12 luni (acoperă de la 10 la 12 luni)",
-                    "body": null,
+                    "body": "",
                     "days_from": 275,
                     "days_to": 365
                 },
                 {
                     "id": 10010,
                     "name": "18 luni (acoperă al doilea an)",
-                    "body": null,
+                    "body": "",
                     "days_from": 366,
                     "days_to": 730
                 },
                 {
                     "id": 10012,
                     "name": "Începând de la 3 ani (începând cu al treilea an)",
-                    "body": null,
+                    "body": "",
                     "days_from": 731,
                     "days_to": 2190
                 }
@@ -14434,11 +14530,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 274
                 },
                 {
-                    "id": 135806,
-                    "name": "la 2-4 luni",
-                    "vaccination_opens": 60
-                },
-                {
                     "id": 6526,
                     "name": "la 10 luni împlinite",
                     "vaccination_opens": 305
@@ -14469,11 +14560,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 486
                 },
                 {
-                    "id": 59016,
-                    "name": "între 5 și 6 ani",
-                    "vaccination_opens": 1460
-                },
-                {
                     "id": 6537,
                     "name": "la 21 de luni împlinite",
                     "vaccination_opens": 639
@@ -14482,11 +14568,6 @@ export const taxonomydata: any = {
                     "id": 6538,
                     "name": "la vârsta de 2 ani",
                     "vaccination_opens": 730
-                },
-                {
-                    "id": 32906,
-                    "name": "la 5,5 ani împliniți",
-                    "vaccination_opens": 2007
                 },
                 {
                     "id": 6540,
@@ -14559,11 +14640,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 2190
                 },
                 {
-                    "id": 109721,
-                    "name": "la 15 zile",
-                    "vaccination_opens": 15
-                },
-                {
                     "id": 6556,
                     "name": "la 6,5 ani împliniți",
                     "vaccination_opens": 2372
@@ -14577,6 +14653,16 @@ export const taxonomydata: any = {
                     "id": 6560,
                     "name": "la vârsta de 18 luni",
                     "vaccination_opens": 547
+                },
+                {
+                    "id": 32906,
+                    "name": "la 5,5 ani împliniți",
+                    "vaccination_opens": 2007
+                },
+                {
+                    "id": 59016,
+                    "name": "între 5 și 6 ani",
+                    "vaccination_opens": 1460
                 },
                 {
                     "id": 59041,
@@ -14599,6 +14685,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 547
                 },
                 {
+                    "id": 59076,
+                    "name": "între 12 și 18 luni",
+                    "vaccination_opens": 365
+                },
+                {
+                    "id": 59326,
+                    "name": "între 19 și 23 de luni",
+                    "vaccination_opens": 578
+                },
+                {
+                    "id": 109721,
+                    "name": "la 15 zile",
+                    "vaccination_opens": 15
+                },
+                {
                     "id": 110006,
                     "name": "între 7 și 14 zile",
                     "vaccination_opens": 7
@@ -14609,31 +14710,26 @@ export const taxonomydata: any = {
                     "vaccination_opens": 1460
                 },
                 {
-                    "id": 59326,
-                    "name": "între 19 și 23 de luni",
-                    "vaccination_opens": 578
-                },
-                {
                     "id": 110016,
                     "name": "la 21 de zile",
                     "vaccination_opens": 21
                 },
                 {
-                    "id": 59076,
-                    "name": "între 12 și 18 luni",
-                    "vaccination_opens": 365
+                    "id": 135806,
+                    "name": "la 2-4 luni",
+                    "vaccination_opens": 60
                 }
             ],
             "growth_type": [
                 {
-                    "id": 32786,
-                    "name": "Înălțime în funcție de vârstă",
-                    "unique_name": "height_for_age"
-                },
-                {
                     "id": 6461,
                     "name": "Înălțime în funcție de greutate",
                     "unique_name": "height_for_weight"
+                },
+                {
+                    "id": 32786,
+                    "name": "Înălțime în funcție de vârstă",
+                    "unique_name": "height_for_age"
                 }
             ],
             "parent_gender": [
@@ -14677,10 +14773,6 @@ export const taxonomydata: any = {
             ],
             "standard_deviation_category": [
                 {
-                    "id": 32771,
-                    "name": "sub -3SD"
-                },
-                {
                     "id": 32736,
                     "name": "între -2SD și +2SD"
                 },
@@ -14703,180 +14795,227 @@ export const taxonomydata: any = {
                 {
                     "id": 32766,
                     "name": "sub -2SD"
+                },
+                {
+                    "id": 32771,
+                    "name": "sub -3SD"
                 }
             ],
             "subcategory": [
                 {
-                    "id": 161536,
-                    "name": "Primele alimente"
-                },
-                {
-                    "id": 166916,
-                    "name": "Echilbrul dintre muncă și viața privată"
-                },
-                {
-                    "id": 166921,
-                    "name": "Relațiile dintre parteneri"
-                },
-                {
-                    "id": 161296,
-                    "name": "Rețete de mâncare"
-                },
-                {
-                    "id": 161301,
-                    "name": "Mâncare sănătoasă"
-                },
-                {
-                    "id": 161306,
-                    "name": "Activitate fizică"
-                },
-                {
-                    "id": 161311,
-                    "name": "Abilități socio-emoționale"
-                },
-                {
                     "id": 160801,
-                    "name": "Somn"
-                },
-                {
-                    "id": 161316,
-                    "name": "Limbaj și Citire"
+                    "name": "Somn",
+                    "unique_name": "sleep"
                 },
                 {
                     "id": 160806,
-                    "name": "Îngrijire și Igienă"
-                },
-                {
-                    "id": 161321,
-                    "name": "Sfaturi pentru joacă"
+                    "name": "Îngrijire și Igienă",
+                    "unique_name": "care_hygiene"
                 },
                 {
                     "id": 160811,
-                    "name": "Vaccinări și Controale"
+                    "name": "Vaccinări și Controale",
+                    "unique_name": "vaccinations_check_ups"
                 },
                 {
                     "id": 160816,
-                    "name": "Preocupări legate de dezvoltare"
+                    "name": "Preocupări legate de dezvoltare",
+                    "unique_name": "developmental_concerns"
                 },
                 {
-                    "id": 161586,
-                    "name": "Înțelegerea comportamentului copilului"
+                    "id": 161296,
+                    "name": "Rețete de mâncare",
+                    "unique_name": "food_recipes"
                 },
                 {
-                    "id": 161591,
-                    "name": "Legătura părinte-copil"
+                    "id": 161301,
+                    "name": "Mâncare sănătoasă",
+                    "unique_name": "healthy_eating"
                 },
                 {
-                    "id": 161596,
-                    "name": "Relațiile de familie"
+                    "id": 161306,
+                    "name": "Activitate fizică",
+                    "unique_name": "physical_activity"
+                },
+                {
+                    "id": 161311,
+                    "name": "Abilități socio-emoționale",
+                    "unique_name": "socio_emotional_skills"
+                },
+                {
+                    "id": 161316,
+                    "name": "Limbaj și Citire",
+                    "unique_name": "language_reading"
+                },
+                {
+                    "id": 161321,
+                    "name": "Sfaturi pentru joacă",
+                    "unique_name": "play_tips"
                 },
                 {
                     "id": 161431,
-                    "name": "Primul ajutor"
+                    "name": "Primul ajutor",
+                    "unique_name": "first_aid"
                 },
                 {
                     "id": 161436,
-                    "name": "Prevenirea riscurilor"
-                },
-                {
-                    "id": 166816,
-                    "name": "0-12 săptămâni"
-                },
-                {
-                    "id": 166821,
-                    "name": "12-28 săptămâni"
-                },
-                {
-                    "id": 166826,
-                    "name": "29-40 săptămâni"
-                },
-                {
-                    "id": 166831,
-                    "name": "Obiceiuri sănătoase"
-                },
-                {
-                    "id": 166836,
-                    "name": "Sănătatea mintală"
-                },
-                {
-                    "id": 166841,
-                    "name": "Analize și Controale"
-                },
-                {
-                    "id": 166846,
-                    "name": "Produse pentru bebeluși"
-                },
-                {
-                    "id": 166851,
-                    "name": "Muncă și carieră"
-                },
-                {
-                    "id": 166856,
-                    "name": "Scenarii privind sarcina"
-                },
-                {
-                    "id": 166861,
-                    "name": "Sprijinul partenerului"
-                },
-                {
-                    "id": 166866,
-                    "name": "Relațiile dintre parteneri"
-                },
-                {
-                    "id": 166871,
-                    "name": "Planificarea"
-                },
-                {
-                    "id": 166876,
-                    "name": "Tipuri de naștere"
+                    "name": "Prevenirea riscurilor",
+                    "unique_name": "preventing_risks"
                 },
                 {
                     "id": 161501,
-                    "name": "Protecția copilului"
-                },
-                {
-                    "id": 166881,
-                    "name": "Recuperarea"
+                    "name": "Protecția copilului",
+                    "unique_name": "child_protection"
                 },
                 {
                     "id": 161506,
-                    "name": "Situații de urgență"
-                },
-                {
-                    "id": 166886,
-                    "name": "Primele săptămâni"
-                },
-                {
-                    "id": 166891,
-                    "name": "Naștere prematură"
+                    "name": "Situații de urgență",
+                    "unique_name": "emergencies"
                 },
                 {
                     "id": 161516,
-                    "name": "Strategii parentale"
-                },
-                {
-                    "id": 166896,
-                    "name": "Avortul spontan și nașterea unui copil mort"
-                },
-                {
-                    "id": 166901,
-                    "name": "Preocupări legate de sănătate"
+                    "name": "Strategii parentale",
+                    "unique_name": "parenting_strategies"
                 },
                 {
                     "id": 161526,
-                    "name": "Elementele de bază ale alăptării"
-                },
-                {
-                    "id": 166906,
-                    "name": "Sănătatea mintală"
+                    "name": "Elementele de bază ale alăptării",
+                    "unique_name": "breastfeeding_basics"
                 },
                 {
                     "id": 161531,
-                    "name": "Provocări privind alăptarea"
+                    "name": "Provocări privind alăptarea",
+                    "unique_name": "breastfeeding_challenges"
+                },
+                {
+                    "id": 161536,
+                    "name": "Primele alimente",
+                    "unique_name": "first_foods"
+                },
+                {
+                    "id": 161586,
+                    "name": "Înțelegerea comportamentului copilului",
+                    "unique_name": "understanding_child_behaviour"
+                },
+                {
+                    "id": 161591,
+                    "name": "Legătura părinte-copil",
+                    "unique_name": "parent_child_bond"
+                },
+                {
+                    "id": 161596,
+                    "name": "Relațiile de familie",
+                    "unique_name": "family_relationships"
+                },
+                {
+                    "id": 166816,
+                    "name": "0-12 săptămâni",
+                    "unique_name": "0_12_weeks"
+                },
+                {
+                    "id": 166821,
+                    "name": "12-28 săptămâni",
+                    "unique_name": "13_28_weeks"
+                },
+                {
+                    "id": 166826,
+                    "name": "29-40 săptămâni",
+                    "unique_name": "29_40_weeks"
+                },
+                {
+                    "id": 166831,
+                    "name": "Obiceiuri sănătoase",
+                    "unique_name": "healthy_habits"
+                },
+                {
+                    "id": 166836,
+                    "name": "Sănătatea mintală",
+                    "unique_name": "mental_health"
+                },
+                {
+                    "id": 166841,
+                    "name": "Analize și Controale",
+                    "unique_name": "tests_check_ups"
+                },
+                {
+                    "id": 166846,
+                    "name": "Produse pentru bebeluși",
+                    "unique_name": "baby_products"
+                },
+                {
+                    "id": 166851,
+                    "name": "Muncă și carieră",
+                    "unique_name": "work_and_career"
+                },
+                {
+                    "id": 166856,
+                    "name": "Scenarii privind sarcina",
+                    "unique_name": "pregnancy_scenarios"
+                },
+                {
+                    "id": 166861,
+                    "name": "Sprijinul partenerului",
+                    "unique_name": "partner_support"
+                },
+                {
+                    "id": 166866,
+                    "name": "Relațiile dintre parteneri",
+                    "unique_name": "partner_relations"
+                },
+                {
+                    "id": 166871,
+                    "name": "Planificarea",
+                    "unique_name": "planning"
+                },
+                {
+                    "id": 166876,
+                    "name": "Tipuri de naștere",
+                    "unique_name": "birth_types"
+                },
+                {
+                    "id": 166881,
+                    "name": "Recuperarea",
+                    "unique_name": "recovery"
+                },
+                {
+                    "id": 166886,
+                    "name": "Primele săptămâni",
+                    "unique_name": "first_weeks"
+                },
+                {
+                    "id": 166891,
+                    "name": "Naștere prematură",
+                    "unique_name": "premature_birth"
+                },
+                {
+                    "id": 166896,
+                    "name": "Avortul spontan și nașterea unui copil mort",
+                    "unique_name": "miscarriage_stillbirth"
+                },
+                {
+                    "id": 166901,
+                    "name": "Preocupări legate de sănătate",
+                    "unique_name": "health_concerns"
+                },
+                {
+                    "id": 166906,
+                    "name": "Sănătatea mintală",
+                    "unique_name": "mental_health"
                 },
                 {
                     "id": 166911,
-                    "name": "Sănătatea fizică"
+                    "name": "Sănătatea fizică",
+                    "unique_name": "physical_health"
+                },
+                {
+                    "id": 166916,
+                    "name": "Echilbrul dintre muncă și viața privată",
+                    "unique_name": "work_life_balance"
+                },
+                {
+                    "id": 166921,
+                    "name": "Relațiile dintre parteneri",
+                    "unique_name": "partner_relationships"
                 }
             ],
             "type_of_support": [
@@ -14926,100 +15065,110 @@ export const taxonomydata: any = {
                     "id": 1,
                     "name": "Ishrana i dojenje",
                     "unique_name": "nutrition_and_breastfeeding",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 2,
                     "name": "Zdravlje",
                     "unique_name": "health_and_wellbeing",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 3,
                     "name": "Bezbednost",
                     "unique_name": "safety_and_protection",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 4,
                     "name": "Dobrobit roditelja",
                     "unique_name": "parenting_corner",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 5,
                     "name": "Rast deteta",
                     "unique_name": "child_growth",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 6,
                     "name": "Razvoj deteta",
                     "unique_name": "child_development",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 7,
                     "name": "Zdravstveni pregledi",
                     "unique_name": "health_check_ups",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 8,
                     "name": "Vakcinacija",
                     "unique_name": "vaccination",
-                    "field_type_of_article": "Article for health and growth tools"
-                },
-                {
-                    "id": 166186,
-                    "name": "Nedelju po nedelju",
-                    "unique_name": "week_by_week",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 55,
                     "name": "Igra i učenje",
                     "unique_name": "play_and_learning",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 56,
                     "name": "Responsivno roditeljstvo",
                     "unique_name": "responsive_parenting",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
+                },
+                {
+                    "id": 166186,
+                    "name": "Nedelju po nedelju",
+                    "unique_name": "week_by_week",
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166791,
                     "name": "Zdravlje tokom trudnoće",
                     "unique_name": "staying_healthy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166796,
                     "name": "Priprema za bebu",
                     "unique_name": "preparing_for_a_baby",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166801,
                     "name": "Podrška tokom trudnoće",
                     "unique_name": "support_during_pregnancy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166806,
                     "name": "Porođaj i rođenje",
                     "unique_name": "labour_and_birth",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166811,
                     "name": "Komplikacije u trudnoći",
                     "unique_name": "pregnancy_complications",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 }
             ],
             "chatbot_category": [
+                {
+                    "id": 110071,
+                    "name": "Razvoj deteta",
+                    "unique_name": "child_development"
+                },
+                {
+                    "id": 110076,
+                    "name": "Uspešno roditeljstvo",
+                    "unique_name": "better_parenting"
+                },
                 {
                     "id": 110081,
                     "name": "Zdravo detinjstvo",
@@ -15034,16 +15183,6 @@ export const taxonomydata: any = {
                     "id": 110091,
                     "name": "Briga o sebi",
                     "unique_name": "taking_care_of_yourself"
-                },
-                {
-                    "id": 110071,
-                    "name": "Razvoj deteta",
-                    "unique_name": "child_development"
-                },
-                {
-                    "id": 110076,
-                    "name": "Uspešno roditeljstvo",
-                    "unique_name": "better_parenting"
                 }
             ],
             "chatbot_child_age": [
@@ -15487,11 +15626,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 486
                 },
                 {
-                    "id": 59016,
-                    "name": "od 5 do 6 godina",
-                    "vaccination_opens": 1460
-                },
-                {
                     "id": 6537,
                     "name": "sa punim 21 mesecom",
                     "vaccination_opens": 639
@@ -15500,11 +15634,6 @@ export const taxonomydata: any = {
                     "id": 6538,
                     "name": "sa pune 2 godine",
                     "vaccination_opens": 730
-                },
-                {
-                    "id": 32906,
-                    "name": "sa punih 5 ipo godina",
-                    "vaccination_opens": 2007
                 },
                 {
                     "id": 6540,
@@ -15577,11 +15706,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 2190
                 },
                 {
-                    "id": 109721,
-                    "name": "sa 15 dana",
-                    "vaccination_opens": 15
-                },
-                {
                     "id": 6556,
                     "name": "od 6 do 6 ipo godina",
                     "vaccination_opens": 2372
@@ -15595,6 +15719,16 @@ export const taxonomydata: any = {
                     "id": 6560,
                     "name": "sa punih 18 meseci",
                     "vaccination_opens": 547
+                },
+                {
+                    "id": 32906,
+                    "name": "sa punih 5 ipo godina",
+                    "vaccination_opens": 2007
+                },
+                {
+                    "id": 59016,
+                    "name": "od 5 do 6 godina",
+                    "vaccination_opens": 1460
                 },
                 {
                     "id": 59041,
@@ -15617,6 +15751,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 547
                 },
                 {
+                    "id": 59076,
+                    "name": "od 12 do 18 meseci",
+                    "vaccination_opens": 365
+                },
+                {
+                    "id": 59326,
+                    "name": "od 19 do 23 meseca",
+                    "vaccination_opens": 578
+                },
+                {
+                    "id": 109721,
+                    "name": "sa 15 dana",
+                    "vaccination_opens": 15
+                },
+                {
                     "id": 110006,
                     "name": "od 7 do 14 godina",
                     "vaccination_opens": 7
@@ -15627,31 +15776,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 1460
                 },
                 {
-                    "id": 59326,
-                    "name": "od 19 do 23 meseca",
-                    "vaccination_opens": 578
-                },
-                {
                     "id": 110016,
                     "name": "sa 21 danom",
                     "vaccination_opens": 21
-                },
-                {
-                    "id": 59076,
-                    "name": "od 12 do 18 meseci",
-                    "vaccination_opens": 365
                 }
             ],
             "growth_type": [
                 {
-                    "id": 32786,
-                    "name": "Visina u odnosu na uzrast",
-                    "unique_name": "height_for_age"
-                },
-                {
                     "id": 6461,
                     "name": "Visina u odnosu na težinu",
                     "unique_name": "height_for_weight"
+                },
+                {
+                    "id": 32786,
+                    "name": "Visina u odnosu na uzrast",
+                    "unique_name": "height_for_age"
                 }
             ],
             "parent_gender": [
@@ -15695,10 +15834,6 @@ export const taxonomydata: any = {
             ],
             "standard_deviation_category": [
                 {
-                    "id": 32771,
-                    "name": "ispod -3SD"
-                },
-                {
                     "id": 32736,
                     "name": "između -2SD i +2SD"
                 },
@@ -15721,223 +15856,227 @@ export const taxonomydata: any = {
                 {
                     "id": 32766,
                     "name": "ispod -2SD"
+                },
+                {
+                    "id": 32771,
+                    "name": "ispod -3SD"
                 }
             ],
             "subcategory": [
                 {
-                    "id": 161536,
-                    "name": "Prva hrana",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166916,
-                    "name": "Balans između posla i porodice",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166921,
-                    "name": "Partnerski odnosi",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161296,
-                    "name": "Recepti",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161301,
-                    "name": "Zdrava ishrana",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161306,
-                    "name": "Fizička aktivnost",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161311,
-                    "name": "Socio-emocionalne veštine",
-                    "unique_name": ""
-                },
-                {
                     "id": 160801,
                     "name": "Spavanje",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161316,
-                    "name": "Govor i čitanje",
-                    "unique_name": ""
+                    "unique_name": "sleep"
                 },
                 {
                     "id": 160806,
                     "name": "Nega i higijena",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161321,
-                    "name": "Saveti za igru",
-                    "unique_name": ""
+                    "unique_name": "care_hygiene"
                 },
                 {
                     "id": 160811,
                     "name": "Vakcinacija i pregledi",
-                    "unique_name": ""
+                    "unique_name": "vaccinations_check_ups"
                 },
                 {
                     "id": 160816,
                     "name": "Zabrinutosti oko razvoja",
-                    "unique_name": ""
+                    "unique_name": "developmental_concerns"
                 },
                 {
-                    "id": 161586,
-                    "name": "Razumevanje detetova ponašanja",
-                    "unique_name": ""
+                    "id": 161296,
+                    "name": "Recepti",
+                    "unique_name": "food_recipes"
                 },
                 {
-                    "id": 161591,
-                    "name": "Privrženost roditelja i deteta",
-                    "unique_name": ""
+                    "id": 161301,
+                    "name": "Zdrava ishrana",
+                    "unique_name": "healthy_eating"
                 },
                 {
-                    "id": 161596,
-                    "name": "Porodični odnosi",
-                    "unique_name": ""
+                    "id": 161306,
+                    "name": "Fizička aktivnost",
+                    "unique_name": "physical_activity"
+                },
+                {
+                    "id": 161311,
+                    "name": "Socio-emocionalne veštine",
+                    "unique_name": "socio_emotional_skills"
+                },
+                {
+                    "id": 161316,
+                    "name": "Govor i čitanje",
+                    "unique_name": "language_reading"
+                },
+                {
+                    "id": 161321,
+                    "name": "Saveti za igru",
+                    "unique_name": "play_tips"
                 },
                 {
                     "id": 161431,
                     "name": "Prva pomoć",
-                    "unique_name": ""
+                    "unique_name": "first_aid"
                 },
                 {
                     "id": 161436,
                     "name": "Spečavanje povreda",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166816,
-                    "name": "0-12 nedelja",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166821,
-                    "name": "13-18 nedelja",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166826,
-                    "name": "29-40 nedelja",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166831,
-                    "name": "Zdrave navike",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166836,
-                    "name": "Mentalno zdravlje",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166841,
-                    "name": "Testovi i pregledi",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166846,
-                    "name": "Proizvodi za bebe",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166851,
-                    "name": "Posao i karijera",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166856,
-                    "name": "Tokovi trudnoće",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166861,
-                    "name": "Partnerska podrška",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166866,
-                    "name": "Partnerski odnosi",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166871,
-                    "name": "Planiranje",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166876,
-                    "name": "Vrste porođaja",
-                    "unique_name": ""
+                    "unique_name": "preventing_risks"
                 },
                 {
                     "id": 161501,
                     "name": "Bezbednost i zaštita",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166881,
-                    "name": "Oporavak",
-                    "unique_name": ""
+                    "unique_name": "child_protection"
                 },
                 {
                     "id": 161506,
                     "name": "Vanredne situacije",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166886,
-                    "name": "Prve nedelje",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166891,
-                    "name": "Prevremen porođaj",
-                    "unique_name": ""
+                    "unique_name": "emergencies"
                 },
                 {
                     "id": 161516,
                     "name": "Strategije roditeljstva",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166896,
-                    "name": "Pobačaj i komplikacije",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166901,
-                    "name": "Zdravstveni problemi",
-                    "unique_name": ""
+                    "unique_name": "parenting_strategies"
                 },
                 {
                     "id": 161526,
                     "name": "Dojenje",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166906,
-                    "name": "Mentalno zdravlje",
-                    "unique_name": ""
+                    "unique_name": "breastfeeding_basics"
                 },
                 {
                     "id": 161531,
                     "name": "Izazovi u dojenju",
-                    "unique_name": ""
+                    "unique_name": "breastfeeding_challenges"
+                },
+                {
+                    "id": 161536,
+                    "name": "Prva hrana",
+                    "unique_name": "first_foods"
+                },
+                {
+                    "id": 161586,
+                    "name": "Razumevanje detetova ponašanja",
+                    "unique_name": "understanding_child_behaviour"
+                },
+                {
+                    "id": 161591,
+                    "name": "Privrženost roditelja i deteta",
+                    "unique_name": "parent_child_bond"
+                },
+                {
+                    "id": 161596,
+                    "name": "Porodični odnosi",
+                    "unique_name": "family_relationships"
+                },
+                {
+                    "id": 166816,
+                    "name": "0-12 nedelja",
+                    "unique_name": "0_12_weeks"
+                },
+                {
+                    "id": 166821,
+                    "name": "13-18 nedelja",
+                    "unique_name": "13_28_weeks"
+                },
+                {
+                    "id": 166826,
+                    "name": "29-40 nedelja",
+                    "unique_name": "29_40_weeks"
+                },
+                {
+                    "id": 166831,
+                    "name": "Zdrave navike",
+                    "unique_name": "healthy_habits"
+                },
+                {
+                    "id": 166836,
+                    "name": "Mentalno zdravlje",
+                    "unique_name": "mental_health"
+                },
+                {
+                    "id": 166841,
+                    "name": "Testovi i pregledi",
+                    "unique_name": "tests_check_ups"
+                },
+                {
+                    "id": 166846,
+                    "name": "Proizvodi za bebe",
+                    "unique_name": "baby_products"
+                },
+                {
+                    "id": 166851,
+                    "name": "Posao i karijera",
+                    "unique_name": "work_and_career"
+                },
+                {
+                    "id": 166856,
+                    "name": "Tokovi trudnoće",
+                    "unique_name": "pregnancy_scenarios"
+                },
+                {
+                    "id": 166861,
+                    "name": "Partnerska podrška",
+                    "unique_name": "partner_support"
+                },
+                {
+                    "id": 166866,
+                    "name": "Partnerski odnosi",
+                    "unique_name": "partner_relations"
+                },
+                {
+                    "id": 166871,
+                    "name": "Planiranje",
+                    "unique_name": "planning"
+                },
+                {
+                    "id": 166876,
+                    "name": "Vrste porođaja",
+                    "unique_name": "birth_types"
+                },
+                {
+                    "id": 166881,
+                    "name": "Oporavak",
+                    "unique_name": "recovery"
+                },
+                {
+                    "id": 166886,
+                    "name": "Prve nedelje",
+                    "unique_name": "first_weeks"
+                },
+                {
+                    "id": 166891,
+                    "name": "Prevremen porođaj",
+                    "unique_name": "premature_birth"
+                },
+                {
+                    "id": 166896,
+                    "name": "Pobačaj i komplikacije",
+                    "unique_name": "miscarriage_stillbirth"
+                },
+                {
+                    "id": 166901,
+                    "name": "Zdravstveni problemi",
+                    "unique_name": "health_concerns"
+                },
+                {
+                    "id": 166906,
+                    "name": "Mentalno zdravlje",
+                    "unique_name": "mental_health"
                 },
                 {
                     "id": 166911,
                     "name": "Fizičko zdravlje",
-                    "unique_name": ""
+                    "unique_name": "physical_health"
+                },
+                {
+                    "id": 166916,
+                    "name": "Balans između posla i porodice",
+                    "unique_name": "work_life_balance"
+                },
+                {
+                    "id": 166921,
+                    "name": "Partnerski odnosi",
+                    "unique_name": "partner_relationships"
                 }
             ],
             "type_of_support": [
@@ -15987,100 +16126,110 @@ export const taxonomydata: any = {
                     "id": 1,
                     "name": "Nutrition and Breastfeeding",
                     "unique_name": "nutrition_and_breastfeeding",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 2,
                     "name": "Health",
                     "unique_name": "health_and_wellbeing",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 3,
                     "name": "Child Safety",
                     "unique_name": "safety_and_protection",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 4,
                     "name": "Parental Wellbeing",
                     "unique_name": "parenting_corner",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 5,
                     "name": "Child Growth",
                     "unique_name": "child_growth",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 6,
                     "name": "Child Development",
                     "unique_name": "child_development",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 7,
                     "name": "Health Check-ups",
                     "unique_name": "health_check_ups",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 8,
                     "name": "Vaccination",
                     "unique_name": "vaccination",
-                    "field_type_of_article": "Article for health and growth tools"
-                },
-                {
-                    "id": 166186,
-                    "name": "Week by Week",
-                    "unique_name": "week_by_week",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 55,
                     "name": "Play and Learning",
                     "unique_name": "play_and_learning",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 56,
                     "name": "Responsive Parenting",
                     "unique_name": "responsive_parenting",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
+                },
+                {
+                    "id": 166186,
+                    "name": "Week by Week",
+                    "unique_name": "week_by_week",
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166791,
                     "name": "Staying Healthy",
                     "unique_name": "staying_healthy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166796,
                     "name": "Preparing for a baby",
                     "unique_name": "preparing_for_a_baby",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166801,
                     "name": "Support during pregnancy",
                     "unique_name": "support_during_pregnancy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166806,
                     "name": "Labour and Birth",
                     "unique_name": "labour_and_birth",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166811,
                     "name": "Pregnancy Complications",
                     "unique_name": "pregnancy_complications",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 }
             ],
             "chatbot_category": [
+                {
+                    "id": 110071,
+                    "name": "Raising smart children",
+                    "unique_name": "child_development"
+                },
+                {
+                    "id": 110076,
+                    "name": "Better parenting",
+                    "unique_name": "better_parenting"
+                },
                 {
                     "id": 110081,
                     "name": "Raising healthy children",
@@ -16095,16 +16244,6 @@ export const taxonomydata: any = {
                     "id": 110091,
                     "name": "Taking care of yourself",
                     "unique_name": "taking_care_of_yourself"
-                },
-                {
-                    "id": 110071,
-                    "name": "Raising smart children",
-                    "unique_name": "child_development"
-                },
-                {
-                    "id": 110076,
-                    "name": "Better parenting",
-                    "unique_name": "better_parenting"
                 }
             ],
             "chatbot_child_age": [
@@ -16548,11 +16687,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 486
                 },
                 {
-                    "id": 59016,
-                    "name": "from 5 to 6 years",
-                    "vaccination_opens": 1460
-                },
-                {
                     "id": 6537,
                     "name": "with full 21 months",
                     "vaccination_opens": 639
@@ -16561,11 +16695,6 @@ export const taxonomydata: any = {
                     "id": 6538,
                     "name": "with full 2 years",
                     "vaccination_opens": 730
-                },
-                {
-                    "id": 32906,
-                    "name": "with full 5,5 years",
-                    "vaccination_opens": 2007
                 },
                 {
                     "id": 6540,
@@ -16638,11 +16767,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 2190
                 },
                 {
-                    "id": 109721,
-                    "name": "with 15 days",
-                    "vaccination_opens": 15
-                },
-                {
                     "id": 6556,
                     "name": "with full 6,5 years",
                     "vaccination_opens": 2372
@@ -16656,6 +16780,16 @@ export const taxonomydata: any = {
                     "id": 6560,
                     "name": "with full 18 months",
                     "vaccination_opens": 547
+                },
+                {
+                    "id": 32906,
+                    "name": "with full 5,5 years",
+                    "vaccination_opens": 2007
+                },
+                {
+                    "id": 59016,
+                    "name": "from 5 to 6 years",
+                    "vaccination_opens": 1460
                 },
                 {
                     "id": 59041,
@@ -16678,6 +16812,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 547
                 },
                 {
+                    "id": 59076,
+                    "name": "from 12 to 18 months",
+                    "vaccination_opens": 365
+                },
+                {
+                    "id": 59326,
+                    "name": "from 19 to 23 Months",
+                    "vaccination_opens": 578
+                },
+                {
+                    "id": 109721,
+                    "name": "with 15 days",
+                    "vaccination_opens": 15
+                },
+                {
                     "id": 110006,
                     "name": "from 7 to 14 days",
                     "vaccination_opens": 7
@@ -16688,31 +16837,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 1460
                 },
                 {
-                    "id": 59326,
-                    "name": "from 19 to 23 Months",
-                    "vaccination_opens": 578
-                },
-                {
                     "id": 110016,
                     "name": "with 21 days",
                     "vaccination_opens": 21
-                },
-                {
-                    "id": 59076,
-                    "name": "from 12 to 18 months",
-                    "vaccination_opens": 365
                 }
             ],
             "growth_type": [
                 {
-                    "id": 32786,
-                    "name": "Height for age",
-                    "unique_name": "height_for_age"
-                },
-                {
                     "id": 6461,
                     "name": "Height for weight",
                     "unique_name": "height_for_weight"
+                },
+                {
+                    "id": 32786,
+                    "name": "Height for age",
+                    "unique_name": "height_for_age"
                 }
             ],
             "parent_gender": [
@@ -16756,10 +16895,6 @@ export const taxonomydata: any = {
             ],
             "standard_deviation_category": [
                 {
-                    "id": 32771,
-                    "name": "below -3SD"
-                },
-                {
                     "id": 32736,
                     "name": "between -2SD to +2SD"
                 },
@@ -16782,223 +16917,227 @@ export const taxonomydata: any = {
                 {
                     "id": 32766,
                     "name": "below -2SD"
+                },
+                {
+                    "id": 32771,
+                    "name": "below -3SD"
                 }
             ],
             "subcategory": [
                 {
-                    "id": 161536,
-                    "name": "First foods",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166916,
-                    "name": "Work-life balance",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166921,
-                    "name": "Partner relationships",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161296,
-                    "name": "Food recipes",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161301,
-                    "name": "Healthy eating",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161306,
-                    "name": "Physical activity",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161311,
-                    "name": "Socio-emotional skills",
-                    "unique_name": ""
-                },
-                {
                     "id": 160801,
                     "name": "Sleep",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161316,
-                    "name": "Language & Reading",
-                    "unique_name": ""
+                    "unique_name": "sleep"
                 },
                 {
                     "id": 160806,
                     "name": "Care & Hygiene",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161321,
-                    "name": "Play tips",
-                    "unique_name": ""
+                    "unique_name": "care_hygiene"
                 },
                 {
                     "id": 160811,
                     "name": "Vaccinations & Check-ups",
-                    "unique_name": ""
+                    "unique_name": "vaccinations_check_ups"
                 },
                 {
                     "id": 160816,
                     "name": "Developmental concerns",
-                    "unique_name": ""
+                    "unique_name": "developmental_concerns"
                 },
                 {
-                    "id": 161586,
-                    "name": "Understanding child behaviour",
-                    "unique_name": ""
+                    "id": 161296,
+                    "name": "Food recipes",
+                    "unique_name": "food_recipes"
                 },
                 {
-                    "id": 161591,
-                    "name": "Parent-child bond",
-                    "unique_name": ""
+                    "id": 161301,
+                    "name": "Healthy eating",
+                    "unique_name": "healthy_eating"
                 },
                 {
-                    "id": 161596,
-                    "name": "Family relationships",
-                    "unique_name": ""
+                    "id": 161306,
+                    "name": "Physical activity",
+                    "unique_name": "physical_activity"
+                },
+                {
+                    "id": 161311,
+                    "name": "Socio-emotional skills",
+                    "unique_name": "socio_emotional_skills"
+                },
+                {
+                    "id": 161316,
+                    "name": "Language & Reading",
+                    "unique_name": "language_reading"
+                },
+                {
+                    "id": 161321,
+                    "name": "Play tips",
+                    "unique_name": "play_tips"
                 },
                 {
                     "id": 161431,
                     "name": "First aid",
-                    "unique_name": ""
+                    "unique_name": "first_aid"
                 },
                 {
                     "id": 161436,
                     "name": "Preventing risks",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166816,
-                    "name": "0-12 weeks",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166821,
-                    "name": "13-28 weeks",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166826,
-                    "name": "29-40 weeks",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166831,
-                    "name": "Healthy habits",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166836,
-                    "name": "Mental health",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166841,
-                    "name": "Tests & Check-ups",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166846,
-                    "name": "Baby products",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166851,
-                    "name": "Work and career",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166856,
-                    "name": "Pregnancy scenarios",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166861,
-                    "name": "Partner support",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166866,
-                    "name": "Partner relations",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166871,
-                    "name": "Planning",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166876,
-                    "name": "Birth types",
-                    "unique_name": ""
+                    "unique_name": "preventing_risks"
                 },
                 {
                     "id": 161501,
                     "name": "Child protection",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166881,
-                    "name": "Recovery",
-                    "unique_name": ""
+                    "unique_name": "child_protection"
                 },
                 {
                     "id": 161506,
                     "name": "Emergencies",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166886,
-                    "name": "First weeks",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166891,
-                    "name": "Premature birth",
-                    "unique_name": ""
+                    "unique_name": "emergencies"
                 },
                 {
                     "id": 161516,
                     "name": "Parenting strategies",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166896,
-                    "name": "Miscarriage & Stillbirth",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166901,
-                    "name": "Health concerns",
-                    "unique_name": ""
+                    "unique_name": "parenting_strategies"
                 },
                 {
                     "id": 161526,
                     "name": "Breastfeeding basics",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166906,
-                    "name": "Mental health",
-                    "unique_name": ""
+                    "unique_name": "breastfeeding_basics"
                 },
                 {
                     "id": 161531,
                     "name": "Breastfeeding challenges",
-                    "unique_name": ""
+                    "unique_name": "breastfeeding_challenges"
+                },
+                {
+                    "id": 161536,
+                    "name": "First foods",
+                    "unique_name": "first_foods"
+                },
+                {
+                    "id": 161586,
+                    "name": "Understanding child behaviour",
+                    "unique_name": "understanding_child_behaviour"
+                },
+                {
+                    "id": 161591,
+                    "name": "Parent-child bond",
+                    "unique_name": "parent_child_bond"
+                },
+                {
+                    "id": 161596,
+                    "name": "Family relationships",
+                    "unique_name": "family_relationships"
+                },
+                {
+                    "id": 166816,
+                    "name": "0-12 weeks",
+                    "unique_name": "0_12_weeks"
+                },
+                {
+                    "id": 166821,
+                    "name": "13-28 weeks",
+                    "unique_name": "13_28_weeks"
+                },
+                {
+                    "id": 166826,
+                    "name": "29-40 weeks",
+                    "unique_name": "29_40_weeks"
+                },
+                {
+                    "id": 166831,
+                    "name": "Healthy habits",
+                    "unique_name": "healthy_habits"
+                },
+                {
+                    "id": 166836,
+                    "name": "Mental health",
+                    "unique_name": "mental_health"
+                },
+                {
+                    "id": 166841,
+                    "name": "Tests & Check-ups",
+                    "unique_name": "tests_check_ups"
+                },
+                {
+                    "id": 166846,
+                    "name": "Baby products",
+                    "unique_name": "baby_products"
+                },
+                {
+                    "id": 166851,
+                    "name": "Work and career",
+                    "unique_name": "work_and_career"
+                },
+                {
+                    "id": 166856,
+                    "name": "Pregnancy scenarios",
+                    "unique_name": "pregnancy_scenarios"
+                },
+                {
+                    "id": 166861,
+                    "name": "Partner support",
+                    "unique_name": "partner_support"
+                },
+                {
+                    "id": 166866,
+                    "name": "Partner relations",
+                    "unique_name": "partner_relations"
+                },
+                {
+                    "id": 166871,
+                    "name": "Planning",
+                    "unique_name": "planning"
+                },
+                {
+                    "id": 166876,
+                    "name": "Birth types",
+                    "unique_name": "birth_types"
+                },
+                {
+                    "id": 166881,
+                    "name": "Recovery",
+                    "unique_name": "recovery"
+                },
+                {
+                    "id": 166886,
+                    "name": "First weeks",
+                    "unique_name": "first_weeks"
+                },
+                {
+                    "id": 166891,
+                    "name": "Premature birth",
+                    "unique_name": "premature_birth"
+                },
+                {
+                    "id": 166896,
+                    "name": "Miscarriage & Stillbirth",
+                    "unique_name": "miscarriage_stillbirth"
+                },
+                {
+                    "id": 166901,
+                    "name": "Health concerns",
+                    "unique_name": "health_concerns"
+                },
+                {
+                    "id": 166906,
+                    "name": "Mental health",
+                    "unique_name": "mental_health"
                 },
                 {
                     "id": 166911,
                     "name": "Physical health",
-                    "unique_name": ""
+                    "unique_name": "physical_health"
+                },
+                {
+                    "id": 166916,
+                    "name": "Work-life balance",
+                    "unique_name": "work_life_balance"
+                },
+                {
+                    "id": 166921,
+                    "name": "Partner relationships",
+                    "unique_name": "partner_relationships"
                 }
             ],
             "type_of_support": [
@@ -17048,100 +17187,110 @@ export const taxonomydata: any = {
                     "id": 1,
                     "name": "Ғизо ва синамаконӣ",
                     "unique_name": "nutrition_and_breastfeeding",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 2,
-                    "name": "Саломатӣ ва некуаҳволӣ",
+                    "name": "Саломатӣ",
                     "unique_name": "health_and_wellbeing",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 3,
-                    "name": "Бехатарӣ ва муҳофизат",
+                    "name": "Бехатарии кӯдак",
                     "unique_name": "safety_and_protection",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 4,
-                    "name": "Гӯшаи волидайн ",
+                    "name": "Некӯаҳволии волидон",
                     "unique_name": "parenting_corner",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 5,
                     "name": "Афзоиши кӯдак",
                     "unique_name": "child_growth",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 6,
                     "name": "Инкишофи кӯдак",
                     "unique_name": "child_development",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 7,
                     "name": "Муоинаи тиббӣ",
                     "unique_name": "health_check_ups",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 8,
                     "name": "Ваксинатсия",
                     "unique_name": "vaccination",
-                    "field_type_of_article": "Article for health and growth tools"
-                },
-                {
-                    "id": 166186,
-                    "name": "Ҳафтаҳо",
-                    "unique_name": "week_by_week",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 55,
                     "name": "Бозӣ ва омӯзиш",
                     "unique_name": "play_and_learning",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 56,
                     "name": "Волидайни ғамҳорона",
                     "unique_name": "responsive_parenting",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
+                },
+                {
+                    "id": 166186,
+                    "name": "Ҳафтаҳо",
+                    "unique_name": "week_by_week",
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166791,
                     "name": "Солим мондан",
                     "unique_name": "staying_healthy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166796,
                     "name": "Омада шудан ба таваллуди кӯдак",
                     "unique_name": "preparing_for_a_baby",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166801,
                     "name": "Кӯмак ҳангоми ҳомиладори",
                     "unique_name": "support_during_pregnancy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166806,
                     "name": "Зоиш ва таваллуд",
                     "unique_name": "labour_and_birth",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166811,
                     "name": "Оризаҳои ҳомиладорӣ",
                     "unique_name": "pregnancy_complications",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 }
             ],
             "chatbot_category": [
+                {
+                    "id": 110071,
+                    "name": "Инкишофи кӯдак",
+                    "unique_name": "child_development"
+                },
+                {
+                    "id": 110076,
+                    "name": "Тарбияи беҳтар",
+                    "unique_name": "better_parenting"
+                },
                 {
                     "id": 110081,
                     "name": "Тарбияи фарзандони солим",
@@ -17156,16 +17305,6 @@ export const taxonomydata: any = {
                     "id": 110091,
                     "name": "Нисбати худ ғамхорӣ намудан",
                     "unique_name": "taking_care_of_yourself"
-                },
-                {
-                    "id": 110071,
-                    "name": "Инкишофи кӯдак",
-                    "unique_name": "child_development"
-                },
-                {
-                    "id": 110076,
-                    "name": "Тарбияи беҳтар",
-                    "unique_name": "better_parenting"
                 }
             ],
             "chatbot_child_age": [
@@ -17338,16 +17477,20 @@ export const taxonomydata: any = {
             ],
             "child_age": [
                 {
+                    "id": 166191,
+                    "name": "Ҳомиладорӣ",
+                    "days_from": -300,
+                    "days_to": -1,
+                    "buffers_days": 0,
+                    "age_bracket": [166191]
+                },
+                {
                     "id": 43,
                     "name": "моҳи 1-ум ",
                     "days_from": 0,
                     "days_to": 31,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        43,
-                        44,
-                        45
-                    ]
+                    "age_bracket": [43, 44, 45]
                 },
                 {
                     "id": 44,
@@ -17355,11 +17498,7 @@ export const taxonomydata: any = {
                     "days_from": 32,
                     "days_to": 60,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        44,
-                        45,
-                        46
-                    ]
+                    "age_bracket": [44, 45, 46]
                 },
                 {
                     "id": 45,
@@ -17367,11 +17506,7 @@ export const taxonomydata: any = {
                     "days_from": 61,
                     "days_to": 121,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        45,
-                        46,
-                        47
-                    ]
+                    "age_bracket": [45, 46, 47]
                 },
                 {
                     "id": 46,
@@ -17379,11 +17514,7 @@ export const taxonomydata: any = {
                     "days_from": 122,
                     "days_to": 182,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        46,
-                        47,
-                        48
-                    ]
+                    "age_bracket": [46, 47, 48]
                 },
                 {
                     "id": 47,
@@ -17391,10 +17522,7 @@ export const taxonomydata: any = {
                     "days_from": 183,
                     "days_to": 274,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        47,
-                        48
-                    ]
+                    "age_bracket": [47, 48]
                 },
                 {
                     "id": 48,
@@ -17402,10 +17530,7 @@ export const taxonomydata: any = {
                     "days_from": 275,
                     "days_to": 365,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        48,
-                        49
-                    ]
+                    "age_bracket": [48, 49]
                 },
                 {
                     "id": 49,
@@ -17413,10 +17538,7 @@ export const taxonomydata: any = {
                     "days_from": 366,
                     "days_to": 547,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        49,
-                        50
-                    ]
+                    "age_bracket": [49, 50]
                 },
                 {
                     "id": 50,
@@ -17424,10 +17546,7 @@ export const taxonomydata: any = {
                     "days_from": 548,
                     "days_to": 730,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        50,
-                        51
-                    ]
+                    "age_bracket": [50, 51]
                 },
                 {
                     "id": 51,
@@ -17435,10 +17554,7 @@ export const taxonomydata: any = {
                     "days_from": 731,
                     "days_to": 1095,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        51,
-                        52
-                    ]
+                    "age_bracket": [51, 52]
                 },
                 {
                     "id": 52,
@@ -17446,10 +17562,7 @@ export const taxonomydata: any = {
                     "days_from": 1096,
                     "days_to": 1460,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        52,
-                        57
-                    ]
+                    "age_bracket": [52, 57]
                 },
                 {
                     "id": 57,
@@ -17457,10 +17570,7 @@ export const taxonomydata: any = {
                     "days_from": 1461,
                     "days_to": 1825,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        57,
-                        58
-                    ]
+                    "age_bracket": [57, 58]
                 },
                 {
                     "id": 58,
@@ -17468,9 +17578,7 @@ export const taxonomydata: any = {
                     "days_from": 1826,
                     "days_to": 2190,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        58
-                    ]
+                    "age_bracket": [58]
                 }
             ],
             "child_gender": [
@@ -17640,11 +17748,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 486
                 },
                 {
-                    "id": 59016,
-                    "name": "аз 5 то 6 солагӣ",
-                    "vaccination_opens": 1460
-                },
-                {
                     "id": 6537,
                     "name": "дар 21 моҳагии пурра",
                     "vaccination_opens": 639
@@ -17653,11 +17756,6 @@ export const taxonomydata: any = {
                     "id": 6538,
                     "name": "дар 2 солагии пурра",
                     "vaccination_opens": 730
-                },
-                {
-                    "id": 32906,
-                    "name": "дар панҷуним солагӣ",
-                    "vaccination_opens": 2007
                 },
                 {
                     "id": 6540,
@@ -17730,11 +17828,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 2190
                 },
                 {
-                    "id": 109721,
-                    "name": "аз 15 рӯзагӣ",
-                    "vaccination_opens": 15
-                },
-                {
                     "id": 6556,
                     "name": "дар шашуним солагии пурра",
                     "vaccination_opens": 2372
@@ -17748,6 +17841,16 @@ export const taxonomydata: any = {
                     "id": 6560,
                     "name": "дар 18 моҳагии пурра",
                     "vaccination_opens": 547
+                },
+                {
+                    "id": 32906,
+                    "name": "дар панҷуним солагӣ",
+                    "vaccination_opens": 2007
+                },
+                {
+                    "id": 59016,
+                    "name": "аз 5 то 6 солагӣ",
+                    "vaccination_opens": 1460
                 },
                 {
                     "id": 59041,
@@ -17770,6 +17873,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 547
                 },
                 {
+                    "id": 59076,
+                    "name": "аз 12 то 18 моҳагӣ",
+                    "vaccination_opens": 365
+                },
+                {
+                    "id": 59326,
+                    "name": "аз 19 то 23 моҳагӣ",
+                    "vaccination_opens": 578
+                },
+                {
+                    "id": 109721,
+                    "name": "аз 15 рӯзагӣ",
+                    "vaccination_opens": 15
+                },
+                {
                     "id": 110006,
                     "name": "аз 7 то 14 рӯзагӣ",
                     "vaccination_opens": 7
@@ -17780,31 +17898,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 1460
                 },
                 {
-                    "id": 59326,
-                    "name": "аз 19 то 23 моҳагӣ",
-                    "vaccination_opens": 578
-                },
-                {
                     "id": 110016,
                     "name": "аз 21 рӯзагӣ",
                     "vaccination_opens": 21
-                },
-                {
-                    "id": 59076,
-                    "name": "аз 12 то 18 моҳагӣ",
-                    "vaccination_opens": 365
                 }
             ],
             "growth_type": [
                 {
-                    "id": 32786,
-                    "name": "Мутобиқати афзоиш ба синну сол",
-                    "unique_name": "height_for_age"
-                },
-                {
                     "id": 6461,
                     "name": "Мутобиқати вазн ба синну сол",
                     "unique_name": "height_for_weight"
+                },
+                {
+                    "id": 32786,
+                    "name": "Мутобиқати афзоиш ба синну сол",
+                    "unique_name": "height_for_age"
                 }
             ],
             "parent_gender": [
@@ -17848,10 +17956,6 @@ export const taxonomydata: any = {
             ],
             "standard_deviation_category": [
                 {
-                    "id": 32771,
-                    "name": "пасттар аз -3SD"
-                },
-                {
                     "id": 32736,
                     "name": "байни -2SD то +2SD"
                 },
@@ -17874,180 +17978,227 @@ export const taxonomydata: any = {
                 {
                     "id": 32766,
                     "name": "пасттар  аз -2SD"
+                },
+                {
+                    "id": 32771,
+                    "name": "пасттар аз -3SD"
                 }
             ],
             "subcategory": [
                 {
-                    "id": 161536,
-                    "name": "Ғизои аввал"
-                },
-                {
-                    "id": 166916,
-                    "name": "Тавозуни кор ва зиндагӣ"
-                },
-                {
-                    "id": 166921,
-                    "name": "Муносибати байни волидон"
-                },
-                {
-                    "id": 161296,
-                    "name": "Дастури Ғизо"
-                },
-                {
-                    "id": 161301,
-                    "name": "Хӯрокхӯрии солим"
-                },
-                {
-                    "id": 161306,
-                    "name": "Фаъолияти ҷисмонӣ"
-                },
-                {
-                    "id": 161311,
-                    "name": "Малакаҳои иҷтимоию ҳиссиётӣ"
-                },
-                {
                     "id": 160801,
-                    "name": "Хоб"
-                },
-                {
-                    "id": 161316,
-                    "name": "Забон ва хониш"
+                    "name": "Хоб",
+                    "unique_name": "sleep"
                 },
                 {
                     "id": 160806,
-                    "name": "Нигоҳубин ва гигиена"
-                },
-                {
-                    "id": 161321,
-                    "name": "Маслиҳат барои бозӣ"
+                    "name": "Нигоҳубин ва гигиена",
+                    "unique_name": "care_hygiene"
                 },
                 {
                     "id": 160811,
-                    "name": "Иммунизатсия ва муоина"
+                    "name": "Иммунизатсия ва муоина",
+                    "unique_name": "vaccinations_check_ups"
                 },
                 {
                     "id": 160816,
-                    "name": "Мушкилиҳои инкишоф"
+                    "name": "Мушкилиҳои инкишоф",
+                    "unique_name": "developmental_concerns"
                 },
                 {
-                    "id": 161586,
-                    "name": "Дарки рафтори кӯдак"
+                    "id": 161296,
+                    "name": "Дастури Ғизо",
+                    "unique_name": "food_recipes"
                 },
                 {
-                    "id": 161591,
-                    "name": "Дилбастагии байни волидон ва кӯдак"
+                    "id": 161301,
+                    "name": "Хӯрокхӯрии солим",
+                    "unique_name": "healthy_eating"
                 },
                 {
-                    "id": 161596,
-                    "name": "Муносибат дар оила"
+                    "id": 161306,
+                    "name": "Фаъолияти ҷисмонӣ",
+                    "unique_name": "physical_activity"
+                },
+                {
+                    "id": 161311,
+                    "name": "Малакаҳои иҷтимоию ҳиссиётӣ",
+                    "unique_name": "socio_emotional_skills"
+                },
+                {
+                    "id": 161316,
+                    "name": "Забон ва хониш",
+                    "unique_name": "language_reading"
+                },
+                {
+                    "id": 161321,
+                    "name": "Маслиҳат барои бозӣ",
+                    "unique_name": "play_tips"
                 },
                 {
                     "id": 161431,
-                    "name": "Ёрии аввалия"
+                    "name": "Ёрии аввалия",
+                    "unique_name": "first_aid"
                 },
                 {
                     "id": 161436,
-                    "name": "Пешгирии хатар"
-                },
-                {
-                    "id": 166816,
-                    "name": "Ҳафтаи 0-12"
-                },
-                {
-                    "id": 166821,
-                    "name": "Ҳафтаи 13-28"
-                },
-                {
-                    "id": 166826,
-                    "name": "Ҳафтаи 29-40"
-                },
-                {
-                    "id": 166831,
-                    "name": "Одатҳои солим"
-                },
-                {
-                    "id": 166836,
-                    "name": "Солимии равонӣ"
-                },
-                {
-                    "id": 166841,
-                    "name": "Муоина"
-                },
-                {
-                    "id": 166846,
-                    "name": "Лавозимот барои кӯдак"
-                },
-                {
-                    "id": 166851,
-                    "name": "Кор ва пешравӣ дар фаъолият"
-                },
-                {
-                    "id": 166856,
-                    "name": "Ҳолатҳои ҳомиладорӣ"
-                },
-                {
-                    "id": 166861,
-                    "name": "Кӯмаки ҳамсар"
-                },
-                {
-                    "id": 166866,
-                    "name": "Муносибат байни волидон"
-                },
-                {
-                    "id": 166871,
-                    "name": "Банақшагирӣ"
-                },
-                {
-                    "id": 166876,
-                    "name": "Намудҳои таваллуд"
+                    "name": "Пешгирии хатар",
+                    "unique_name": "preventing_risks"
                 },
                 {
                     "id": 161501,
-                    "name": "Ҳифзи кӯдак"
-                },
-                {
-                    "id": 166881,
-                    "name": "Барқароршавӣ"
+                    "name": "Ҳифзи кӯдак",
+                    "unique_name": "child_protection"
                 },
                 {
                     "id": 161506,
-                    "name": "Ҳолатҳои фавқулода"
-                },
-                {
-                    "id": 166886,
-                    "name": "Ҳафтаҳои аввал"
-                },
-                {
-                    "id": 166891,
-                    "name": "Таваллуди бармаҳал"
+                    "name": "Ҳолатҳои фавқулода",
+                    "unique_name": "emergencies"
                 },
                 {
                     "id": 161516,
-                    "name": "Стратегияҳои волидон"
-                },
-                {
-                    "id": 166896,
-                    "name": "Исқоти ҷанин ва мурдатаваллуд"
-                },
-                {
-                    "id": 166901,
-                    "name": "Мушкилиҳои саломатӣ"
+                    "name": "Стратегияҳои волидон",
+                    "unique_name": "parenting_strategies"
                 },
                 {
                     "id": 161526,
-                    "name": "Асосҳои синамаконӣ"
-                },
-                {
-                    "id": 166906,
-                    "name": "Солимии равонӣ"
+                    "name": "Асосҳои синамаконӣ",
+                    "unique_name": "breastfeeding_basics"
                 },
                 {
                     "id": 161531,
-                    "name": "Мушкилиҳои синамаконӣ"
+                    "name": "Мушкилиҳои синамаконӣ",
+                    "unique_name": "breastfeeding_challenges"
+                },
+                {
+                    "id": 161536,
+                    "name": "Ғизои аввал",
+                    "unique_name": "first_foods"
+                },
+                {
+                    "id": 161586,
+                    "name": "Дарки рафтори кӯдак",
+                    "unique_name": "understanding_child_behaviour"
+                },
+                {
+                    "id": 161591,
+                    "name": "Дилбастагии байни волидон ва кӯдак",
+                    "unique_name": "parent_child_bond"
+                },
+                {
+                    "id": 161596,
+                    "name": "Муносибат дар оила",
+                    "unique_name": "family_relationships"
+                },
+                {
+                    "id": 166816,
+                    "name": "Ҳафтаи 0-12",
+                    "unique_name": "0_12_weeks"
+                },
+                {
+                    "id": 166821,
+                    "name": "Ҳафтаи 13-28",
+                    "unique_name": "13_28_weeks"
+                },
+                {
+                    "id": 166826,
+                    "name": "Ҳафтаи 29-40",
+                    "unique_name": "29_40_weeks"
+                },
+                {
+                    "id": 166831,
+                    "name": "Одатҳои солим",
+                    "unique_name": "healthy_habits"
+                },
+                {
+                    "id": 166836,
+                    "name": "Солимии равонӣ",
+                    "unique_name": "mental_health"
+                },
+                {
+                    "id": 166841,
+                    "name": "Муоина",
+                    "unique_name": "tests_check_ups"
+                },
+                {
+                    "id": 166846,
+                    "name": "Лавозимот барои кӯдак",
+                    "unique_name": "baby_products"
+                },
+                {
+                    "id": 166851,
+                    "name": "Кор ва пешравӣ дар фаъолият",
+                    "unique_name": "work_and_career"
+                },
+                {
+                    "id": 166856,
+                    "name": "Ҳолатҳои ҳомиладорӣ",
+                    "unique_name": "pregnancy_scenarios"
+                },
+                {
+                    "id": 166861,
+                    "name": "Кӯмаки ҳамсар",
+                    "unique_name": "partner_support"
+                },
+                {
+                    "id": 166866,
+                    "name": "Муносибат байни волидон",
+                    "unique_name": "partner_relations"
+                },
+                {
+                    "id": 166871,
+                    "name": "Банақшагирӣ",
+                    "unique_name": "planning"
+                },
+                {
+                    "id": 166876,
+                    "name": "Намудҳои таваллуд",
+                    "unique_name": "birth_types"
+                },
+                {
+                    "id": 166881,
+                    "name": "Барқароршавӣ",
+                    "unique_name": "recovery"
+                },
+                {
+                    "id": 166886,
+                    "name": "Ҳафтаҳои аввал",
+                    "unique_name": "first_weeks"
+                },
+                {
+                    "id": 166891,
+                    "name": "Таваллуди бармаҳал",
+                    "unique_name": "premature_birth"
+                },
+                {
+                    "id": 166896,
+                    "name": "Исқоти ҷанин ва мурдатаваллуд",
+                    "unique_name": "miscarriage_stillbirth"
+                },
+                {
+                    "id": 166901,
+                    "name": "Мушкилиҳои саломатӣ",
+                    "unique_name": "health_concerns"
+                },
+                {
+                    "id": 166906,
+                    "name": "Солимии равонӣ",
+                    "unique_name": "mental_health"
                 },
                 {
                     "id": 166911,
-                    "name": "Солимии ҷисмонӣ"
+                    "name": "Солимии ҷисмонӣ",
+                    "unique_name": "physical_health"
+                },
+                {
+                    "id": 166916,
+                    "name": "Тавозуни кор ва зиндагӣ",
+                    "unique_name": "work_life_balance"
+                },
+                {
+                    "id": 166921,
+                    "name": "Муносибати байни волидон",
+                    "unique_name": "partner_relationships"
                 }
             ],
             "type_of_support": [
@@ -18097,100 +18248,110 @@ export const taxonomydata: any = {
                     "id": 1,
                     "name": "Питание",
                     "unique_name": "nutrition_and_breastfeeding",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 2,
-                    "name": "Здоровье и благополучие",
+                    "name": "Здоровье",
                     "unique_name": "health_and_wellbeing",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 3,
-                    "name": "Безопасность и защита",
+                    "name": "Безопасность ребенка",
                     "unique_name": "safety_and_protection",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 4,
-                    "name": "Уголок для родителей",
+                    "name": "Благополучие родителей",
                     "unique_name": "parenting_corner",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 5,
                     "name": "Рост ребёнка",
                     "unique_name": "child_growth",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 6,
                     "name": "Развитие ребёнка",
                     "unique_name": "child_development",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 7,
                     "name": "Медицинский осмотр",
                     "unique_name": "health_check_ups",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 8,
                     "name": "Вакцинация",
                     "unique_name": "vaccination",
-                    "field_type_of_article": "Article for health and growth tools"
-                },
-                {
-                    "id": 166186,
-                    "name": "Недельный календарь",
-                    "unique_name": "week_by_week",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 55,
                     "name": "Игра и обучение",
                     "unique_name": "play_and_learning",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 56,
                     "name": "Отзывчивое родительство",
                     "unique_name": "responsive_parenting",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
+                },
+                {
+                    "id": 166186,
+                    "name": "Недельный календарь",
+                    "unique_name": "week_by_week",
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166791,
                     "name": "Поддержание здоровья",
                     "unique_name": "staying_healthy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166796,
                     "name": "Подготовка к рождению ребенка",
                     "unique_name": "preparing_for_a_baby",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166801,
                     "name": "Поддержка во время беременности",
                     "unique_name": "support_during_pregnancy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166806,
                     "name": "Роды и появление ребенка",
                     "unique_name": "labour_and_birth",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166811,
                     "name": "Осложнения беременности",
                     "unique_name": "pregnancy_complications",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 }
             ],
             "chatbot_category": [
+                {
+                    "id": 110071,
+                    "name": "Развитие Ребенка",
+                    "unique_name": "child_development"
+                },
+                {
+                    "id": 110076,
+                    "name": "Улучшение в воспитании/Хорошее родительство",
+                    "unique_name": "better_parenting"
+                },
                 {
                     "id": 110081,
                     "name": "Растить/Воспитание здоровых детей",
@@ -18205,16 +18366,6 @@ export const taxonomydata: any = {
                     "id": 110091,
                     "name": "Забота о себе",
                     "unique_name": "taking_care_of_yourself"
-                },
-                {
-                    "id": 110071,
-                    "name": "Развитие Ребенка",
-                    "unique_name": "child_development"
-                },
-                {
-                    "id": 110076,
-                    "name": "Улучшение в воспитании/Хорошее родительство",
-                    "unique_name": "better_parenting"
                 }
             ],
             "chatbot_child_age": [
@@ -18387,16 +18538,20 @@ export const taxonomydata: any = {
             ],
             "child_age": [
                 {
+                    "id": 166191,
+                    "name": "Беременность",
+                    "days_from": -300,
+                    "days_to": -1,
+                    "buffers_days": 0,
+                    "age_bracket": [166191]
+                },
+                {
                     "id": 43,
                     "name": "1 -ый месяц",
                     "days_from": 0,
                     "days_to": 31,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        43,
-                        44,
-                        45
-                    ]
+                    "age_bracket": [43, 44, 45]
                 },
                 {
                     "id": 44,
@@ -18404,11 +18559,7 @@ export const taxonomydata: any = {
                     "days_from": 32,
                     "days_to": 60,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        44,
-                        45,
-                        46
-                    ]
+                    "age_bracket": [44, 45, 46]
                 },
                 {
                     "id": 45,
@@ -18416,11 +18567,7 @@ export const taxonomydata: any = {
                     "days_from": 61,
                     "days_to": 121,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        45,
-                        46,
-                        47
-                    ]
+                    "age_bracket": [45, 46, 47]
                 },
                 {
                     "id": 46,
@@ -18428,11 +18575,7 @@ export const taxonomydata: any = {
                     "days_from": 122,
                     "days_to": 182,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        46,
-                        47,
-                        48
-                    ]
+                    "age_bracket": [46, 47, 48]
                 },
                 {
                     "id": 47,
@@ -18440,10 +18583,7 @@ export const taxonomydata: any = {
                     "days_from": 183,
                     "days_to": 274,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        47,
-                        48
-                    ]
+                    "age_bracket": [47, 48]
                 },
                 {
                     "id": 48,
@@ -18451,10 +18591,7 @@ export const taxonomydata: any = {
                     "days_from": 275,
                     "days_to": 365,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        48,
-                        49
-                    ]
+                    "age_bracket": [48, 49]
                 },
                 {
                     "id": 49,
@@ -18462,10 +18599,7 @@ export const taxonomydata: any = {
                     "days_from": 366,
                     "days_to": 547,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        49,
-                        50
-                    ]
+                    "age_bracket": [49, 50]
                 },
                 {
                     "id": 50,
@@ -18473,10 +18607,7 @@ export const taxonomydata: any = {
                     "days_from": 548,
                     "days_to": 730,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        50,
-                        51
-                    ]
+                    "age_bracket": [50, 51]
                 },
                 {
                     "id": 51,
@@ -18484,10 +18615,7 @@ export const taxonomydata: any = {
                     "days_from": 731,
                     "days_to": 1095,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        51,
-                        52
-                    ]
+                    "age_bracket": [51, 52]
                 },
                 {
                     "id": 52,
@@ -18495,10 +18623,7 @@ export const taxonomydata: any = {
                     "days_from": 1096,
                     "days_to": 1460,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        52,
-                        57
-                    ]
+                    "age_bracket": [52, 57]
                 },
                 {
                     "id": 57,
@@ -18506,10 +18631,7 @@ export const taxonomydata: any = {
                     "days_from": 1461,
                     "days_to": 1825,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        57,
-                        58
-                    ]
+                    "age_bracket": [57, 58]
                 },
                 {
                     "id": 58,
@@ -18517,9 +18639,7 @@ export const taxonomydata: any = {
                     "days_from": 1826,
                     "days_to": 2190,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        58
-                    ]
+                    "age_bracket": [58]
                 }
             ],
             "child_gender": [
@@ -18689,11 +18809,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 486
                 },
                 {
-                    "id": 59016,
-                    "name": "от 5 до 6 лет",
-                    "vaccination_opens": 1460
-                },
-                {
                     "id": 6537,
                     "name": "в полный 21 месяц",
                     "vaccination_opens": 639
@@ -18702,11 +18817,6 @@ export const taxonomydata: any = {
                     "id": 6538,
                     "name": "в полные 2 года",
                     "vaccination_opens": 730
-                },
-                {
-                    "id": 32906,
-                    "name": "в полные 5,5 лет",
-                    "vaccination_opens": 2007
                 },
                 {
                     "id": 6540,
@@ -18779,11 +18889,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 2190
                 },
                 {
-                    "id": 109721,
-                    "name": "с 15 дня",
-                    "vaccination_opens": 15
-                },
-                {
                     "id": 6556,
                     "name": "в полные 6,5 лет",
                     "vaccination_opens": 2372
@@ -18797,6 +18902,16 @@ export const taxonomydata: any = {
                     "id": 6560,
                     "name": "в полные 18 месяцев",
                     "vaccination_opens": 547
+                },
+                {
+                    "id": 32906,
+                    "name": "в полные 5,5 лет",
+                    "vaccination_opens": 2007
+                },
+                {
+                    "id": 59016,
+                    "name": "от 5 до 6 лет",
+                    "vaccination_opens": 1460
                 },
                 {
                     "id": 59041,
@@ -18819,6 +18934,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 547
                 },
                 {
+                    "id": 59076,
+                    "name": "от 12 до 18 месяцев",
+                    "vaccination_opens": 365
+                },
+                {
+                    "id": 59326,
+                    "name": "от 19 до 23 месяцев",
+                    "vaccination_opens": 578
+                },
+                {
+                    "id": 109721,
+                    "name": "с 15 дня",
+                    "vaccination_opens": 15
+                },
+                {
                     "id": 110006,
                     "name": "от 7 до 14 дней",
                     "vaccination_opens": 7
@@ -18829,31 +18959,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 1460
                 },
                 {
-                    "id": 59326,
-                    "name": "от 19 до 23 месяцев",
-                    "vaccination_opens": 578
-                },
-                {
                     "id": 110016,
                     "name": "с 21 дня",
                     "vaccination_opens": 21
-                },
-                {
-                    "id": 59076,
-                    "name": "от 12 до 18 месяцев",
-                    "vaccination_opens": 365
                 }
             ],
             "growth_type": [
                 {
-                    "id": 32786,
-                    "name": "Соответствие роста возрасту",
-                    "unique_name": "height_for_age"
-                },
-                {
                     "id": 6461,
                     "name": "Соответствие веса возрасту",
                     "unique_name": "height_for_weight"
+                },
+                {
+                    "id": 32786,
+                    "name": "Соответствие роста возрасту",
+                    "unique_name": "height_for_age"
                 }
             ],
             "parent_gender": [
@@ -18897,10 +19017,6 @@ export const taxonomydata: any = {
             ],
             "standard_deviation_category": [
                 {
-                    "id": 32771,
-                    "name": "ниже -3SD"
-                },
-                {
                     "id": 32736,
                     "name": "между -2SD до +2SD"
                 },
@@ -18923,180 +19039,227 @@ export const taxonomydata: any = {
                 {
                     "id": 32766,
                     "name": "ниже -2SD"
+                },
+                {
+                    "id": 32771,
+                    "name": "ниже -3SD"
                 }
             ],
             "subcategory": [
                 {
-                    "id": 161536,
-                    "name": "Первый прикорм"
-                },
-                {
-                    "id": 166916,
-                    "name": "Баланс между работой и личной жизнью"
-                },
-                {
-                    "id": 166921,
-                    "name": "Партнерские отношения"
-                },
-                {
-                    "id": 161296,
-                    "name": "Рецепты еды"
-                },
-                {
-                    "id": 161301,
-                    "name": "Здоровое питание"
-                },
-                {
-                    "id": 161306,
-                    "name": "Физическая активность"
-                },
-                {
-                    "id": 161311,
-                    "name": "Социально- эмоциональные навыки"
-                },
-                {
                     "id": 160801,
-                    "name": "Сон"
-                },
-                {
-                    "id": 161316,
-                    "name": "Язык и чтение"
+                    "name": "Сон",
+                    "unique_name": "sleep"
                 },
                 {
                     "id": 160806,
-                    "name": "Забота и гигиена"
-                },
-                {
-                    "id": 161321,
-                    "name": "Советы для игр"
+                    "name": "Забота и гигиена",
+                    "unique_name": "care_hygiene"
                 },
                 {
                     "id": 160811,
-                    "name": "Вакцинация и регулярные осмотры"
+                    "name": "Вакцинация и регулярные осмотры",
+                    "unique_name": "vaccinations_check_ups"
                 },
                 {
                     "id": 160816,
-                    "name": "Проблемы развития"
+                    "name": "Проблемы развития",
+                    "unique_name": "developmental_concerns"
                 },
                 {
-                    "id": 161586,
-                    "name": "Понимание поведения ребенка"
+                    "id": 161296,
+                    "name": "Рецепты еды",
+                    "unique_name": "food_recipes"
                 },
                 {
-                    "id": 161591,
-                    "name": "Связь между родителями и детьми"
+                    "id": 161301,
+                    "name": "Здоровое питание",
+                    "unique_name": "healthy_eating"
                 },
                 {
-                    "id": 161596,
-                    "name": "Семейные отношения"
+                    "id": 161306,
+                    "name": "Физическая активность",
+                    "unique_name": "physical_activity"
+                },
+                {
+                    "id": 161311,
+                    "name": "Социально- эмоциональные навыки",
+                    "unique_name": "socio_emotional_skills"
+                },
+                {
+                    "id": 161316,
+                    "name": "Язык и чтение",
+                    "unique_name": "language_reading"
+                },
+                {
+                    "id": 161321,
+                    "name": "Советы для игр",
+                    "unique_name": "play_tips"
                 },
                 {
                     "id": 161431,
-                    "name": "Первая помощь"
+                    "name": "Первая помощь",
+                    "unique_name": "first_aid"
                 },
                 {
                     "id": 161436,
-                    "name": "Предотвращение рисков"
-                },
-                {
-                    "id": 166816,
-                    "name": "0-12 недель"
-                },
-                {
-                    "id": 166821,
-                    "name": "13-28 недель"
-                },
-                {
-                    "id": 166826,
-                    "name": "29-40 недель"
-                },
-                {
-                    "id": 166831,
-                    "name": "Здоровые привычки"
-                },
-                {
-                    "id": 166836,
-                    "name": "Ментальное здоровье"
-                },
-                {
-                    "id": 166841,
-                    "name": "Тесты и регулярные осмотры"
-                },
-                {
-                    "id": 166846,
-                    "name": "Детские товары"
-                },
-                {
-                    "id": 166851,
-                    "name": "Работа и карьера"
-                },
-                {
-                    "id": 166856,
-                    "name": "Течение беременности"
-                },
-                {
-                    "id": 166861,
-                    "name": "Поддержка партнера"
-                },
-                {
-                    "id": 166866,
-                    "name": "Партнерские отношения"
-                },
-                {
-                    "id": 166871,
-                    "name": "Планирование"
-                },
-                {
-                    "id": 166876,
-                    "name": "Типы родов"
+                    "name": "Предотвращение рисков",
+                    "unique_name": "preventing_risks"
                 },
                 {
                     "id": 161501,
-                    "name": "Защита детей"
-                },
-                {
-                    "id": 166881,
-                    "name": "Восстановление"
+                    "name": "Защита детей",
+                    "unique_name": "child_protection"
                 },
                 {
                     "id": 161506,
-                    "name": "Чрезвычайные ситуации"
-                },
-                {
-                    "id": 166886,
-                    "name": "Первые недели"
-                },
-                {
-                    "id": 166891,
-                    "name": "Преждевременные роды"
+                    "name": "Чрезвычайные ситуации",
+                    "unique_name": "emergencies"
                 },
                 {
                     "id": 161516,
-                    "name": "Стратегии воспитания"
-                },
-                {
-                    "id": 166896,
-                    "name": "Выкидыш и мертворождение"
-                },
-                {
-                    "id": 166901,
-                    "name": "Проблемы со здоровьем"
+                    "name": "Стратегии воспитания",
+                    "unique_name": "parenting_strategies"
                 },
                 {
                     "id": 161526,
-                    "name": "Основы грудного вскармливания"
-                },
-                {
-                    "id": 166906,
-                    "name": "Ментальное здоровье"
+                    "name": "Основы грудного вскармливания",
+                    "unique_name": "breastfeeding_basics"
                 },
                 {
                     "id": 161531,
-                    "name": "Проблемы грудного вскармливания"
+                    "name": "Проблемы грудного вскармливания",
+                    "unique_name": "breastfeeding_challenges"
+                },
+                {
+                    "id": 161536,
+                    "name": "Первый прикорм",
+                    "unique_name": "first_foods"
+                },
+                {
+                    "id": 161586,
+                    "name": "Понимание поведения ребенка",
+                    "unique_name": "understanding_child_behaviour"
+                },
+                {
+                    "id": 161591,
+                    "name": "Связь между родителями и детьми",
+                    "unique_name": "parent_child_bond"
+                },
+                {
+                    "id": 161596,
+                    "name": "Семейные отношения",
+                    "unique_name": "family_relationships"
+                },
+                {
+                    "id": 166816,
+                    "name": "0-12 недель",
+                    "unique_name": "0_12_weeks"
+                },
+                {
+                    "id": 166821,
+                    "name": "13-28 недель",
+                    "unique_name": "13_28_weeks"
+                },
+                {
+                    "id": 166826,
+                    "name": "29-40 недель",
+                    "unique_name": "29_40_weeks"
+                },
+                {
+                    "id": 166831,
+                    "name": "Здоровые привычки",
+                    "unique_name": "healthy_habits"
+                },
+                {
+                    "id": 166836,
+                    "name": "Ментальное здоровье",
+                    "unique_name": "mental_health"
+                },
+                {
+                    "id": 166841,
+                    "name": "Тесты и регулярные осмотры",
+                    "unique_name": "tests_check_ups"
+                },
+                {
+                    "id": 166846,
+                    "name": "Детские товары",
+                    "unique_name": "baby_products"
+                },
+                {
+                    "id": 166851,
+                    "name": "Работа и карьера",
+                    "unique_name": "work_and_career"
+                },
+                {
+                    "id": 166856,
+                    "name": "Течение беременности",
+                    "unique_name": "pregnancy_scenarios"
+                },
+                {
+                    "id": 166861,
+                    "name": "Поддержка партнера",
+                    "unique_name": "partner_support"
+                },
+                {
+                    "id": 166866,
+                    "name": "Партнерские отношения",
+                    "unique_name": "partner_relations"
+                },
+                {
+                    "id": 166871,
+                    "name": "Планирование",
+                    "unique_name": "planning"
+                },
+                {
+                    "id": 166876,
+                    "name": "Типы родов",
+                    "unique_name": "birth_types"
+                },
+                {
+                    "id": 166881,
+                    "name": "Восстановление",
+                    "unique_name": "recovery"
+                },
+                {
+                    "id": 166886,
+                    "name": "Первые недели",
+                    "unique_name": "first_weeks"
+                },
+                {
+                    "id": 166891,
+                    "name": "Преждевременные роды",
+                    "unique_name": "premature_birth"
+                },
+                {
+                    "id": 166896,
+                    "name": "Выкидыш и мертворождение",
+                    "unique_name": "miscarriage_stillbirth"
+                },
+                {
+                    "id": 166901,
+                    "name": "Проблемы со здоровьем",
+                    "unique_name": "health_concerns"
+                },
+                {
+                    "id": 166906,
+                    "name": "Ментальное здоровье",
+                    "unique_name": "mental_health"
                 },
                 {
                     "id": 166911,
-                    "name": "Физическое здоровье"
+                    "name": "Физическое здоровье",
+                    "unique_name": "physical_health"
+                },
+                {
+                    "id": 166916,
+                    "name": "Баланс между работой и личной жизнью",
+                    "unique_name": "work_life_balance"
+                },
+                {
+                    "id": 166921,
+                    "name": "Партнерские отношения",
+                    "unique_name": "partner_relationships"
                 }
             ],
             "type_of_support": [
@@ -19146,100 +19309,110 @@ export const taxonomydata: any = {
                     "id": 1,
                     "name": "Харчування та грудне вигодовування",
                     "unique_name": "nutrition_and_breastfeeding",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 2,
-                    "name": "Здоров’я та добробут",
+                    "name": "Здоров’я",
                     "unique_name": "health_and_wellbeing",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 3,
-                    "name": "Безпека та захист",
+                    "name": "Безпека дитини",
                     "unique_name": "safety_and_protection",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 4,
-                    "name": "Батьківський куточок",
+                    "name": "Благополуччя батьків",
                     "unique_name": "parenting_corner",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 5,
                     "name": "Ріст дитини",
                     "unique_name": "child_growth",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 6,
                     "name": "Розвиток дитини",
                     "unique_name": "child_development",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 7,
                     "name": "Медичні огляди",
                     "unique_name": "health_check_ups",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 8,
                     "name": "Вакцинація",
                     "unique_name": "vaccination",
-                    "field_type_of_article": "Article for health and growth tools"
-                },
-                {
-                    "id": 166186,
-                    "name": "Тиждень за тижнем",
-                    "unique_name": "week_by_week",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 55,
                     "name": "Гра та навчання",
                     "unique_name": "play_and_learning",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 56,
                     "name": "Відповідальне батьківство",
                     "unique_name": "responsive_parenting",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
+                },
+                {
+                    "id": 166186,
+                    "name": "Тиждень за тижнем",
+                    "unique_name": "week_by_week",
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166791,
                     "name": "Підтримання здоров’я",
                     "unique_name": "staying_healthy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166796,
                     "name": "Підготовка до народження дитини",
                     "unique_name": "preparing_for_a_baby",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166801,
                     "name": "Підтримка під час вагітності",
                     "unique_name": "support_during_pregnancy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166806,
                     "name": "Пологи та народження",
                     "unique_name": "labour_and_birth",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166811,
                     "name": "Ускладнення під час вагітності",
                     "unique_name": "pregnancy_complications",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 }
             ],
             "chatbot_category": [
+                {
+                    "id": 110071,
+                    "name": "Розвиток дитини",
+                    "unique_name": "child_development"
+                },
+                {
+                    "id": 110076,
+                    "name": "Краще виховання",
+                    "unique_name": "better_parenting"
+                },
                 {
                     "id": 110081,
                     "name": "Виховання здорових дітей",
@@ -19254,16 +19427,6 @@ export const taxonomydata: any = {
                     "id": 110091,
                     "name": "Підтримка здорового стану та радісного настрою",
                     "unique_name": "taking_care_of_yourself"
-                },
-                {
-                    "id": 110071,
-                    "name": "Розвиток дитини",
-                    "unique_name": "child_development"
-                },
-                {
-                    "id": 110076,
-                    "name": "Краще виховання",
-                    "unique_name": "better_parenting"
                 }
             ],
             "chatbot_child_age": [
@@ -19436,16 +19599,20 @@ export const taxonomydata: any = {
             ],
             "child_age": [
                 {
+                    "id": 166191,
+                    "name": "Вагітність",
+                    "days_from": -300,
+                    "days_to": -1,
+                    "buffers_days": 0,
+                    "age_bracket": [166191]
+                },
+                {
                     "id": 43,
                     "name": "1-ий місяць",
                     "days_from": 0,
                     "days_to": 31,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        43,
-                        44,
-                        45
-                    ]
+                    "age_bracket": [43, 44, 45]
                 },
                 {
                     "id": 44,
@@ -19453,122 +19620,87 @@ export const taxonomydata: any = {
                     "days_from": 32,
                     "days_to": 60,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        44,
-                        45,
-                        46
-                    ]
+                    "age_bracket": [44, 45, 46]
                 },
                 {
                     "id": 45,
-                    "name": "3–4 місяці",
+                    "name": "3–4 місяці",
                     "days_from": 61,
                     "days_to": 121,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        45,
-                        46,
-                        47
-                    ]
+                    "age_bracket": [45, 46, 47]
                 },
                 {
                     "id": 46,
-                    "name": "5–6 місяців",
+                    "name": "5–6 місяців",
                     "days_from": 122,
                     "days_to": 182,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        46,
-                        47,
-                        48
-                    ]
+                    "age_bracket": [46, 47, 48]
                 },
                 {
                     "id": 47,
-                    "name": "7–9 місяців",
+                    "name": "7–9 місяців",
                     "days_from": 183,
                     "days_to": 274,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        47,
-                        48
-                    ]
+                    "age_bracket": [47, 48]
                 },
                 {
                     "id": 48,
-                    "name": "10–12 місяців",
+                    "name": "10–12 місяців",
                     "days_from": 275,
                     "days_to": 365,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        48,
-                        49
-                    ]
+                    "age_bracket": [48, 49]
                 },
                 {
                     "id": 49,
-                    "name": "13–18 місяців",
+                    "name": "13–18 місяців",
                     "days_from": 366,
                     "days_to": 547,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        49,
-                        50
-                    ]
+                    "age_bracket": [49, 50]
                 },
                 {
                     "id": 50,
-                    "name": "19–24 місяці",
+                    "name": "19–24 місяці",
                     "days_from": 548,
                     "days_to": 730,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        50,
-                        51
-                    ]
+                    "age_bracket": [50, 51]
                 },
                 {
                     "id": 51,
-                    "name": "25–36 місяців",
+                    "name": "25–36 місяців",
                     "days_from": 731,
                     "days_to": 1095,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        51,
-                        52
-                    ]
+                    "age_bracket": [51, 52]
                 },
                 {
                     "id": 52,
-                    "name": "37–48 місяців",
+                    "name": "37–48 місяців",
                     "days_from": 1096,
                     "days_to": 1460,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        52,
-                        57
-                    ]
+                    "age_bracket": [52, 57]
                 },
                 {
                     "id": 57,
-                    "name": "49–60 місяців",
+                    "name": "49–60 місяців",
                     "days_from": 1461,
                     "days_to": 1825,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        57,
-                        58
-                    ]
+                    "age_bracket": [57, 58]
                 },
                 {
                     "id": 58,
-                    "name": "61–72 місяці",
+                    "name": "61–72 місяці",
                     "days_from": 1826,
                     "days_to": 2190,
                     "buffers_days": 10,
-                    "age_bracket": [
-                        58
-                    ]
+                    "age_bracket": [58]
                 }
             ],
             "child_gender": [
@@ -19654,255 +19786,255 @@ export const taxonomydata: any = {
                 },
                 {
                     "id": 6471,
-                    "name": "з повним 1 місяцем",
+                    "name": "з повним 1 місяцем",
                     "vaccination_opens": 31
                 },
                 {
                     "id": 6476,
-                    "name": "з повними 2 місяцями",
+                    "name": "з повними 2 місяцями",
                     "vaccination_opens": 63
                 },
                 {
                     "id": 6481,
-                    "name": "з повними 3 місяцями",
+                    "name": "з повними 3 місяцями",
                     "vaccination_opens": 91
                 },
                 {
                     "id": 6486,
-                    "name": "з повними 3,5 місяцями",
+                    "name": "з повними 3,5 місяцями",
                     "vaccination_opens": 107
                 },
                 {
                     "id": 6491,
-                    "name": "з повними 4 місяцями",
+                    "name": "з повними 4 місяцями",
                     "vaccination_opens": 121
                 },
                 {
                     "id": 6496,
-                    "name": "з повними 5 місяцями",
+                    "name": "з повними 5 місяцями",
                     "vaccination_opens": 152
                 },
                 {
                     "id": 6501,
-                    "name": "з повними 6 місяцями",
+                    "name": "з повними 6 місяцями",
                     "vaccination_opens": 182
                 },
                 {
                     "id": 6506,
-                    "name": "від 16 до 23 місяців",
+                    "name": "від 16 до 23 місяців",
                     "vaccination_opens": 486
                 },
                 {
                     "id": 6511,
-                    "name": "з повними 7 місяцями",
+                    "name": "з повними 7 місяцями",
                     "vaccination_opens": 213
                 },
                 {
                     "id": 6516,
-                    "name": "з повними 8 місяцями",
+                    "name": "з повними 8 місяцями",
                     "vaccination_opens": 244
                 },
                 {
                     "id": 6521,
-                    "name": "з повними 9 місяцями",
+                    "name": "з повними 9 місяцями",
                     "vaccination_opens": 274
                 },
                 {
                     "id": 6526,
-                    "name": "з повними 10 місяцями",
+                    "name": "з повними 10 місяцями",
                     "vaccination_opens": 305
                 },
                 {
                     "id": 6531,
-                    "name": "з повними 11 місяцями",
+                    "name": "з повними 11 місяцями",
                     "vaccination_opens": 335
                 },
                 {
                     "id": 6532,
-                    "name": "з повними 12 місяцями",
+                    "name": "з повними 12 місяцями",
                     "vaccination_opens": 365
                 },
                 {
                     "id": 6533,
-                    "name": "від 12 до 15 місяців",
+                    "name": "від 12 до 15 місяців",
                     "vaccination_opens": 365
                 },
                 {
                     "id": 6534,
-                    "name": "з повними 15 місяцями",
+                    "name": "з повними 15 місяцями",
                     "vaccination_opens": 456
                 },
                 {
                     "id": 6535,
-                    "name": "з повними 16 місяцями",
+                    "name": "з повними 16 місяцями",
                     "vaccination_opens": 486
                 },
                 {
-                    "id": 59016,
-                    "name": "від 5 до 6 років",
-                    "vaccination_opens": 1460
-                },
-                {
                     "id": 6537,
-                    "name": "з повним 21 місяцем",
+                    "name": "з повним 21 місяцем",
                     "vaccination_opens": 639
                 },
                 {
                     "id": 6538,
-                    "name": "з повними 2 роками",
+                    "name": "з повними 2 роками",
                     "vaccination_opens": 730
                 },
                 {
-                    "id": 32906,
-                    "name": "з повними 5,5 роками",
-                    "vaccination_opens": 2007
-                },
-                {
                     "id": 6540,
-                    "name": "з повним 27 місяцями",
+                    "name": "з повним 27 місяцями",
                     "vaccination_opens": 821
                 },
                 {
                     "id": 6541,
-                    "name": "з повними 30 місяцями",
+                    "name": "з повними 30 місяцями",
                     "vaccination_opens": 912
                 },
                 {
                     "id": 6542,
-                    "name": "з повними 33 місяцями",
+                    "name": "з повними 33 місяцями",
                     "vaccination_opens": 1004
                 },
                 {
                     "id": 6543,
-                    "name": "з повними 3 роками",
+                    "name": "з повними 3 роками",
                     "vaccination_opens": 1095
                 },
                 {
                     "id": 6544,
-                    "name": "від 30 до 36 місяців",
+                    "name": "від 30 до 36 місяців",
                     "vaccination_opens": 912
                 },
                 {
                     "id": 6545,
-                    "name": "від 24 до 30 місяців",
+                    "name": "від 24 до 30 місяців",
                     "vaccination_opens": 730
                 },
                 {
                     "id": 6546,
-                    "name": "від 36 до 48 місяців",
+                    "name": "від 36 до 48 місяців",
                     "vaccination_opens": 1095
                 },
                 {
                     "id": 6547,
-                    "name": "з повним 42 місяцями",
+                    "name": "з повним 42 місяцями",
                     "vaccination_opens": 1277
                 },
                 {
                     "id": 6548,
-                    "name": "з повними 4 роками",
+                    "name": "з повними 4 роками",
                     "vaccination_opens": 1460
                 },
                 {
                     "id": 6549,
-                    "name": "з повними 54 місяцями",
+                    "name": "з повними 54 місяцями",
                     "vaccination_opens": 1642
                 },
                 {
                     "id": 6550,
-                    "name": "від 48 до 61 місяця",
+                    "name": "від 48 до 61 місяця",
                     "vaccination_opens": 1460
                 },
                 {
                     "id": 6551,
-                    "name": "з повними 5 роками",
+                    "name": "з повними 5 роками",
                     "vaccination_opens": 1825
                 },
                 {
                     "id": 6552,
-                    "name": "від 3 до 7 років",
+                    "name": "від 3 до 7 років",
                     "vaccination_opens": 1095
                 },
                 {
                     "id": 6553,
-                    "name": "з повним 6 роками",
+                    "name": "з повним 6 роками",
                     "vaccination_opens": 2190
                 },
                 {
-                    "id": 109721,
-                    "name": "з 15 днями",
-                    "vaccination_opens": 15
-                },
-                {
                     "id": 6556,
-                    "name": "з повними 6,5 роками",
+                    "name": "з повними 6,5 роками",
                     "vaccination_opens": 2372
                 },
                 {
                     "id": 6557,
-                    "name": "з повними 7 роками",
+                    "name": "з повними 7 роками",
                     "vaccination_opens": 2555
                 },
                 {
                     "id": 6560,
-                    "name": "з повними 18 місяцями",
+                    "name": "з повними 18 місяцями",
                     "vaccination_opens": 547
                 },
                 {
+                    "id": 32906,
+                    "name": "з повними 5,5 роками",
+                    "vaccination_opens": 2007
+                },
+                {
+                    "id": 59016,
+                    "name": "від 5 до 6 років",
+                    "vaccination_opens": 1460
+                },
+                {
                     "id": 59041,
-                    "name": "від 37 до 48 місяців",
+                    "name": "від 37 до 48 місяців",
                     "vaccination_opens": 1126
                 },
                 {
                     "id": 59051,
-                    "name": "з повними 13 місяцями",
+                    "name": "з повними 13 місяцями",
                     "vaccination_opens": 396
                 },
                 {
                     "id": 59056,
-                    "name": "від 6 до 7 років",
+                    "name": "від 6 до 7 років",
                     "vaccination_opens": 2190
                 },
                 {
                     "id": 59061,
-                    "name": "від 18 до 24 місяців",
+                    "name": "від 18 до 24 місяців",
                     "vaccination_opens": 547
                 },
                 {
+                    "id": 59076,
+                    "name": "від 12 до 18 місяців",
+                    "vaccination_opens": 365
+                },
+                {
+                    "id": 59326,
+                    "name": "від 19 до 23 місяців",
+                    "vaccination_opens": 578
+                },
+                {
+                    "id": 109721,
+                    "name": "з 15 днями",
+                    "vaccination_opens": 15
+                },
+                {
                     "id": 110006,
-                    "name": "від 7 до 14 днів",
+                    "name": "від 7 до 14 днів",
                     "vaccination_opens": 7
                 },
                 {
                     "id": 110011,
-                    "name": "від 4 до 6 років",
+                    "name": "від 4 до 6 років",
                     "vaccination_opens": 1460
                 },
                 {
-                    "id": 59326,
-                    "name": "від 19 до 23 місяців",
-                    "vaccination_opens": 578
-                },
-                {
                     "id": 110016,
-                    "name": "з 21 днем",
+                    "name": "з 21 днем",
                     "vaccination_opens": 21
-                },
-                {
-                    "id": 59076,
-                    "name": "від 12 до 18 місяців",
-                    "vaccination_opens": 365
                 }
             ],
             "growth_type": [
                 {
-                    "id": 32786,
-                    "name": "Зріст на вік",
-                    "unique_name": "height_for_age"
-                },
-                {
                     "id": 6461,
                     "name": "Зріст на вагу",
                     "unique_name": "height_for_weight"
+                },
+                {
+                    "id": 32786,
+                    "name": "Зріст на вік",
+                    "unique_name": "height_for_age"
                 }
             ],
             "parent_gender": [
@@ -19946,10 +20078,6 @@ export const taxonomydata: any = {
             ],
             "standard_deviation_category": [
                 {
-                    "id": 32771,
-                    "name": "нижче -3СВ"
-                },
-                {
                     "id": 32736,
                     "name": "від -2 СВ до +2СВ"
                 },
@@ -19976,180 +20104,227 @@ export const taxonomydata: any = {
                 {
                     "id": 32766,
                     "name": "нижче -2СВ"
+                },
+                {
+                    "id": 32771,
+                    "name": "нижче -3СВ"
                 }
             ],
             "subcategory": [
                 {
-                    "id": 161536,
-                    "name": "Перший прикорм"
-                },
-                {
-                    "id": 166916,
-                    "name": "Баланс між роботою та життям"
-                },
-                {
-                    "id": 166921,
-                    "name": "Стосунки із партнером"
-                },
-                {
-                    "id": 161296,
-                    "name": "Рецепти страв"
-                },
-                {
-                    "id": 161301,
-                    "name": "Здорове харчування"
-                },
-                {
-                    "id": 161306,
-                    "name": "Фізична активність"
-                },
-                {
-                    "id": 161311,
-                    "name": "Соціально-емоційні навичка"
-                },
-                {
                     "id": 160801,
-                    "name": "Сон"
-                },
-                {
-                    "id": 161316,
-                    "name": "Мова та читання"
+                    "name": "Сон",
+                    "unique_name": "sleep"
                 },
                 {
                     "id": 160806,
-                    "name": "Догляд та гігієна"
-                },
-                {
-                    "id": 161321,
-                    "name": "Поради щодо ігор"
+                    "name": "Догляд та гігієна",
+                    "unique_name": "care_hygiene"
                 },
                 {
                     "id": 160811,
-                    "name": "Вакцинація та медичні огляди"
+                    "name": "Вакцинація та медичні огляди",
+                    "unique_name": "vaccinations_check_ups"
                 },
                 {
                     "id": 160816,
-                    "name": "Питання розвитку"
+                    "name": "Питання розвитку",
+                    "unique_name": "developmental_concerns"
                 },
                 {
-                    "id": 161586,
-                    "name": "Розуміння поведінки дитини"
+                    "id": 161296,
+                    "name": "Рецепти страв",
+                    "unique_name": "food_recipes"
                 },
                 {
-                    "id": 161591,
-                    "name": "Зв'язок між батьками та дитиною"
+                    "id": 161301,
+                    "name": "Здорове харчування",
+                    "unique_name": "healthy_eating"
                 },
                 {
-                    "id": 161596,
-                    "name": "Сімейні відносини"
+                    "id": 161306,
+                    "name": "Фізична активність",
+                    "unique_name": "physical_activity"
+                },
+                {
+                    "id": 161311,
+                    "name": "Соціально-емоційні навичка",
+                    "unique_name": "socio_emotional_skills"
+                },
+                {
+                    "id": 161316,
+                    "name": "Мова та читання",
+                    "unique_name": "language_reading"
+                },
+                {
+                    "id": 161321,
+                    "name": "Поради щодо ігор",
+                    "unique_name": "play_tips"
                 },
                 {
                     "id": 161431,
-                    "name": "Перша домедична допомога"
+                    "name": "Перша домедична допомога",
+                    "unique_name": "first_aid"
                 },
                 {
                     "id": 161436,
-                    "name": "Запобігання ризикам"
-                },
-                {
-                    "id": 166816,
-                    "name": "0-12 тижнів"
-                },
-                {
-                    "id": 166821,
-                    "name": "13-28 тижнів"
-                },
-                {
-                    "id": 166826,
-                    "name": "29-40 тижнів"
-                },
-                {
-                    "id": 166831,
-                    "name": "Здорові звички"
-                },
-                {
-                    "id": 166836,
-                    "name": "Ментальне здоров'я"
-                },
-                {
-                    "id": 166841,
-                    "name": "Аналізи та медичні огляди"
-                },
-                {
-                    "id": 166846,
-                    "name": "Дитячі речі"
-                },
-                {
-                    "id": 166851,
-                    "name": "Робота та кар'єра"
-                },
-                {
-                    "id": 166856,
-                    "name": "Сценарії вагітності"
-                },
-                {
-                    "id": 166861,
-                    "name": "Підтримка партнера"
-                },
-                {
-                    "id": 166866,
-                    "name": "Парнерські стосунка"
-                },
-                {
-                    "id": 166871,
-                    "name": "Планування"
-                },
-                {
-                    "id": 166876,
-                    "name": "Типи пологів"
+                    "name": "Запобігання ризикам",
+                    "unique_name": "preventing_risks"
                 },
                 {
                     "id": 161501,
-                    "name": "Захист дитини"
-                },
-                {
-                    "id": 166881,
-                    "name": "Відновлення"
+                    "name": "Захист дитини",
+                    "unique_name": "child_protection"
                 },
                 {
                     "id": 161506,
-                    "name": "Надзвичайні ситуації"
-                },
-                {
-                    "id": 166886,
-                    "name": "Перші тижні"
-                },
-                {
-                    "id": 166891,
-                    "name": "Передчасні пологи"
+                    "name": "Надзвичайні ситуації",
+                    "unique_name": "emergencies"
                 },
                 {
                     "id": 161516,
-                    "name": "Стратегії виховання"
-                },
-                {
-                    "id": 166896,
-                    "name": "Викидень та мертвонародження"
-                },
-                {
-                    "id": 166901,
-                    "name": "Проблеми із здоров'ям"
+                    "name": "Стратегії виховання",
+                    "unique_name": "parenting_strategies"
                 },
                 {
                     "id": 161526,
-                    "name": "Основи грудного вигодовування"
-                },
-                {
-                    "id": 166906,
-                    "name": "Ментальне здоров'я"
+                    "name": "Основи грудного вигодовування",
+                    "unique_name": "breastfeeding_basics"
                 },
                 {
                     "id": 161531,
-                    "name": "Виклики грудного вигодовування"
+                    "name": "Виклики грудного вигодовування",
+                    "unique_name": "breastfeeding_challenges"
+                },
+                {
+                    "id": 161536,
+                    "name": "Перший прикорм",
+                    "unique_name": "first_foods"
+                },
+                {
+                    "id": 161586,
+                    "name": "Розуміння поведінки дитини",
+                    "unique_name": "understanding_child_behaviour"
+                },
+                {
+                    "id": 161591,
+                    "name": "Зв'язок між батьками та дитиною",
+                    "unique_name": "parent_child_bond"
+                },
+                {
+                    "id": 161596,
+                    "name": "Сімейні відносини",
+                    "unique_name": "family_relationships"
+                },
+                {
+                    "id": 166816,
+                    "name": "0-12 тижнів",
+                    "unique_name": "0_12_weeks"
+                },
+                {
+                    "id": 166821,
+                    "name": "13-28 тижнів",
+                    "unique_name": "13_28_weeks"
+                },
+                {
+                    "id": 166826,
+                    "name": "29-40 тижнів",
+                    "unique_name": "29_40_weeks"
+                },
+                {
+                    "id": 166831,
+                    "name": "Здорові звички",
+                    "unique_name": "healthy_habits"
+                },
+                {
+                    "id": 166836,
+                    "name": "Ментальне здоров'я",
+                    "unique_name": "mental_health"
+                },
+                {
+                    "id": 166841,
+                    "name": "Аналізи та медичні огляди",
+                    "unique_name": "tests_check_ups"
+                },
+                {
+                    "id": 166846,
+                    "name": "Дитячі речі",
+                    "unique_name": "baby_products"
+                },
+                {
+                    "id": 166851,
+                    "name": "Робота та кар'єра",
+                    "unique_name": "work_and_career"
+                },
+                {
+                    "id": 166856,
+                    "name": "Сценарії вагітності",
+                    "unique_name": "pregnancy_scenarios"
+                },
+                {
+                    "id": 166861,
+                    "name": "Підтримка партнера",
+                    "unique_name": "partner_support"
+                },
+                {
+                    "id": 166866,
+                    "name": "Парнерські стосунка",
+                    "unique_name": "partner_relations"
+                },
+                {
+                    "id": 166871,
+                    "name": "Планування",
+                    "unique_name": "planning"
+                },
+                {
+                    "id": 166876,
+                    "name": "Типи пологів",
+                    "unique_name": "birth_types"
+                },
+                {
+                    "id": 166881,
+                    "name": "Відновлення",
+                    "unique_name": "recovery"
+                },
+                {
+                    "id": 166886,
+                    "name": "Перші тижні",
+                    "unique_name": "first_weeks"
+                },
+                {
+                    "id": 166891,
+                    "name": "Передчасні пологи",
+                    "unique_name": "premature_birth"
+                },
+                {
+                    "id": 166896,
+                    "name": "Викидень та мертвонародження",
+                    "unique_name": "miscarriage_stillbirth"
+                },
+                {
+                    "id": 166901,
+                    "name": "Проблеми із здоров'ям",
+                    "unique_name": "health_concerns"
+                },
+                {
+                    "id": 166906,
+                    "name": "Ментальне здоров'я",
+                    "unique_name": "mental_health"
                 },
                 {
                     "id": 166911,
-                    "name": "Фізичне здоров'я"
+                    "name": "Фізичне здоров'я",
+                    "unique_name": "physical_health"
+                },
+                {
+                    "id": 166916,
+                    "name": "Баланс між роботою та життям",
+                    "unique_name": "work_life_balance"
+                },
+                {
+                    "id": 166921,
+                    "name": "Стосунки із партнером",
+                    "unique_name": "partner_relationships"
                 }
             ],
             "type_of_support": [
@@ -20199,100 +20374,110 @@ export const taxonomydata: any = {
                     "id": 1,
                     "name": "Ovqatlantirish va ko'krak suti bilan emizish",
                     "unique_name": "nutrition_and_breastfeeding",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 2,
                     "name": "Salomatlik",
                     "unique_name": "health_and_wellbeing",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 3,
                     "name": "Bolaning xavfsizligi",
                     "unique_name": "safety_and_protection",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 4,
                     "name": "Ota-onaning farovonligi",
                     "unique_name": "parenting_corner",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 5,
                     "name": "Bolaning o'sishi",
                     "unique_name": "child_growth",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 6,
                     "name": "Bolaning rivojlanishi",
                     "unique_name": "child_development",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 7,
                     "name": "Tibbiy ko'riklar",
                     "unique_name": "health_check_ups",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 8,
                     "name": "Emlash",
                     "unique_name": "vaccination",
-                    "field_type_of_article": "Article for health and growth tools"
-                },
-                {
-                    "id": 166186,
-                    "name": "Haftama-hafta",
-                    "unique_name": "week_by_week",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 55,
                     "name": "O'ynash va o'rganish",
                     "unique_name": "play_and_learning",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 56,
                     "name": "Sezgir tarbiya va g'amxo'rlik",
                     "unique_name": "responsive_parenting",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
+                },
+                {
+                    "id": 166186,
+                    "name": "Haftama-hafta",
+                    "unique_name": "week_by_week",
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166791,
                     "name": "Sog‘lom bo‘lish",
                     "unique_name": "staying_healthy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166796,
                     "name": "Chaqaloqqa tayyorgarlik",
                     "unique_name": "preparing_for_a_baby",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166801,
                     "name": "Homiladorlik davrida qo‘llab-quvvatlash",
                     "unique_name": "support_during_pregnancy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166806,
                     "name": "Tug‘ruq va tug‘ilish",
                     "unique_name": "labour_and_birth",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166811,
                     "name": "Homiladorlik asoratlari",
                     "unique_name": "pregnancy_complications",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 }
             ],
             "chatbot_category": [
+                {
+                    "id": 110071,
+                    "name": "Bola rivojlanishi",
+                    "unique_name": "child_development"
+                },
+                {
+                    "id": 110076,
+                    "name": "Bollalarni yaxshiroq tarbiyalash",
+                    "unique_name": "better_parenting"
+                },
                 {
                     "id": 110081,
                     "name": "Sogʻlom bolalarni tarbiyalash",
@@ -20307,16 +20492,6 @@ export const taxonomydata: any = {
                     "id": 110091,
                     "name": "Oʻz-oʻziga gʻamxoʻrlik qilish",
                     "unique_name": "taking_care_of_yourself"
-                },
-                {
-                    "id": 110071,
-                    "name": "Bola rivojlanishi",
-                    "unique_name": "child_development"
-                },
-                {
-                    "id": 110076,
-                    "name": "Bollalarni yaxshiroq tarbiyalash",
-                    "unique_name": "better_parenting"
                 }
             ],
             "chatbot_child_age": [
@@ -20488,6 +20663,14 @@ export const taxonomydata: any = {
                 }
             ],
             "child_age": [
+                {
+                    "id": 166191,
+                    "name": "Homiladorlik",
+                    "days_from": -300,
+                    "days_to": -1,
+                    "buffers_days": 0,
+                    "age_bracket": [166191]
+                },
                 {
                     "id": 43,
                     "name": "1-oy",
@@ -20752,11 +20935,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 486
                 },
                 {
-                    "id": 59016,
-                    "name": "5 yoshdan 6 yoshgacha",
-                    "vaccination_opens": 1460
-                },
-                {
                     "id": 6537,
                     "name": "to'liq 21 oydan",
                     "vaccination_opens": 639
@@ -20765,11 +20943,6 @@ export const taxonomydata: any = {
                     "id": 6538,
                     "name": "to'liq 2 yoshdan",
                     "vaccination_opens": 730
-                },
-                {
-                    "id": 32906,
-                    "name": "to'liq 5 yarim yosh davomida",
-                    "vaccination_opens": 2007
                 },
                 {
                     "id": 6540,
@@ -20842,11 +21015,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 2190
                 },
                 {
-                    "id": 109721,
-                    "name": "15 kundan boshlab",
-                    "vaccination_opens": 15
-                },
-                {
                     "id": 6556,
                     "name": "to'liq 6 yarim yosh davomida",
                     "vaccination_opens": 2372
@@ -20860,6 +21028,16 @@ export const taxonomydata: any = {
                     "id": 6560,
                     "name": "to'liq 18 oydan",
                     "vaccination_opens": 547
+                },
+                {
+                    "id": 32906,
+                    "name": "to'liq 5 yarim yosh davomida",
+                    "vaccination_opens": 2007
+                },
+                {
+                    "id": 59016,
+                    "name": "5 yoshdan 6 yoshgacha",
+                    "vaccination_opens": 1460
                 },
                 {
                     "id": 59041,
@@ -20882,6 +21060,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 547
                 },
                 {
+                    "id": 59076,
+                    "name": "12 oydan 18 oygacha",
+                    "vaccination_opens": 365
+                },
+                {
+                    "id": 59326,
+                    "name": "19 oydan 23 oygacha",
+                    "vaccination_opens": 578
+                },
+                {
+                    "id": 109721,
+                    "name": "15 kundan boshlab",
+                    "vaccination_opens": 15
+                },
+                {
                     "id": 110006,
                     "name": "7 kundan 14 kungacha",
                     "vaccination_opens": 7
@@ -20892,31 +21085,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 1460
                 },
                 {
-                    "id": 59326,
-                    "name": "19 oydan 23 oygacha",
-                    "vaccination_opens": 578
-                },
-                {
                     "id": 110016,
                     "name": "21 kundan boshlab",
                     "vaccination_opens": 21
-                },
-                {
-                    "id": 59076,
-                    "name": "12 oydan 18 oygacha",
-                    "vaccination_opens": 365
                 }
             ],
             "growth_type": [
                 {
-                    "id": 32786,
-                    "name": "Yoshiga nisbatan bo'yi",
-                    "unique_name": "height_for_age"
-                },
-                {
                     "id": 6461,
                     "name": "Vazniga nisbatan bo'yi",
                     "unique_name": "height_for_weight"
+                },
+                {
+                    "id": 32786,
+                    "name": "Yoshiga nisbatan bo'yi",
+                    "unique_name": "height_for_age"
                 }
             ],
             "parent_gender": [
@@ -20960,10 +21143,6 @@ export const taxonomydata: any = {
             ],
             "standard_deviation_category": [
                 {
-                    "id": 32771,
-                    "name": " - 3 SО dan past"
-                },
-                {
                     "id": 32736,
                     "name": " - 2 SО dan + 2 SО gacha"
                 },
@@ -20986,223 +21165,227 @@ export const taxonomydata: any = {
                 {
                     "id": 32766,
                     "name": " - 2 SО dan past"
+                },
+                {
+                    "id": 32771,
+                    "name": " - 3 SО dan past"
                 }
             ],
             "subcategory": [
                 {
-                    "id": 161536,
-                    "name": "Birinchi ozuqa",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166916,
-                    "name": "Ish va hayot muvozanati",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166921,
-                    "name": "Hamho'rlik munosabatlari",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161296,
-                    "name": "Oziq-ovqat retseptlari",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161301,
-                    "name": "Sog'lom ovqatlanish",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161306,
-                    "name": "Jismoniy faollik",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161311,
-                    "name": "Ijtimoiy-emotsional qobiliyatlar",
-                    "unique_name": ""
-                },
-                {
                     "id": 160801,
                     "name": "Uyqu",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161316,
-                    "name": "Til va o'qish",
-                    "unique_name": ""
+                    "unique_name": "sleep"
                 },
                 {
                     "id": 160806,
                     "name": "Parvarish va gigiyena",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161321,
-                    "name": "O'yin uchun maslahatlar",
-                    "unique_name": ""
+                    "unique_name": "care_hygiene"
                 },
                 {
                     "id": 160811,
                     "name": "Emlashlar va tekshiruvlar",
-                    "unique_name": ""
+                    "unique_name": "vaccinations_check_ups"
                 },
                 {
                     "id": 160816,
                     "name": "Rivojlanish muammolari",
-                    "unique_name": ""
+                    "unique_name": "developmental_concerns"
                 },
                 {
-                    "id": 161586,
-                    "name": "Bolaning xulq-atvorini tushunish",
-                    "unique_name": ""
+                    "id": 161296,
+                    "name": "Oziq-ovqat retseptlari",
+                    "unique_name": "food_recipes"
                 },
                 {
-                    "id": 161591,
-                    "name": "Ota-ona va bola munosabatlari",
-                    "unique_name": ""
+                    "id": 161301,
+                    "name": "Sog'lom ovqatlanish",
+                    "unique_name": "healthy_eating"
                 },
                 {
-                    "id": 161596,
-                    "name": "Oilaviy munosabatlar",
-                    "unique_name": ""
+                    "id": 161306,
+                    "name": "Jismoniy faollik",
+                    "unique_name": "physical_activity"
+                },
+                {
+                    "id": 161311,
+                    "name": "Ijtimoiy-emotsional qobiliyatlar",
+                    "unique_name": "socio_emotional_skills"
+                },
+                {
+                    "id": 161316,
+                    "name": "Til va o'qish",
+                    "unique_name": "language_reading"
+                },
+                {
+                    "id": 161321,
+                    "name": "O'yin uchun maslahatlar",
+                    "unique_name": "play_tips"
                 },
                 {
                     "id": 161431,
                     "name": "Birinchi yordam",
-                    "unique_name": ""
+                    "unique_name": "first_aid"
                 },
                 {
                     "id": 161436,
                     "name": "Xavflarni oldini olish",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166816,
-                    "name": "0-12  hafta",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166821,
-                    "name": "13-28 hafta",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166826,
-                    "name": "29-40 hafta",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166831,
-                    "name": "Sog'lom odatlar",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166836,
-                    "name": "Ruhiy salomatlik",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166841,
-                    "name": "Test va tekshiruvlar",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166846,
-                    "name": "Bolalar uchun mahsulotlar",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166851,
-                    "name": "Ish va martaba",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166856,
-                    "name": "Homiladorlik  kechishi",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166861,
-                    "name": "Turmush o'rtog' tomonidan qo'llab-quvvatlanishi",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166866,
-                    "name": "Oila munosabatlari",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166871,
-                    "name": "Rejalashtirish",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166876,
-                    "name": "Tug'ruq turlari",
-                    "unique_name": ""
+                    "unique_name": "preventing_risks"
                 },
                 {
                     "id": 161501,
                     "name": "Bolalarni himoya qilish",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166881,
-                    "name": "Tiklanish",
-                    "unique_name": ""
+                    "unique_name": "child_protection"
                 },
                 {
                     "id": 161506,
                     "name": "Favqulodda vaziyatlar",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166886,
-                    "name": "Birinchi haftalar",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166891,
-                    "name": "Erta tug'ilish",
-                    "unique_name": ""
+                    "unique_name": "emergencies"
                 },
                 {
                     "id": 161516,
                     "name": "Ota-onalik strategiyasi",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166896,
-                    "name": "Homilani yo'qotish va o'lik tug'ilish",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166901,
-                    "name": "Sog'liq muammolari",
-                    "unique_name": ""
+                    "unique_name": "parenting_strategies"
                 },
                 {
                     "id": 161526,
                     "name": "Ona suti bilan oziqlantirish asoslari",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166906,
-                    "name": "Ruhiy salomatlik",
-                    "unique_name": ""
+                    "unique_name": "breastfeeding_basics"
                 },
                 {
                     "id": 161531,
                     "name": "Ona suti bilan oziqlantirish muammolari",
-                    "unique_name": ""
+                    "unique_name": "breastfeeding_challenges"
+                },
+                {
+                    "id": 161536,
+                    "name": "Birinchi ozuqa",
+                    "unique_name": "first_foods"
+                },
+                {
+                    "id": 161586,
+                    "name": "Bolaning xulq-atvorini tushunish",
+                    "unique_name": "understanding_child_behaviour"
+                },
+                {
+                    "id": 161591,
+                    "name": "Ota-ona va bola munosabatlari",
+                    "unique_name": "parent_child_bond"
+                },
+                {
+                    "id": 161596,
+                    "name": "Oilaviy munosabatlar",
+                    "unique_name": "family_relationships"
+                },
+                {
+                    "id": 166816,
+                    "name": "0-12  hafta",
+                    "unique_name": "0_12_weeks"
+                },
+                {
+                    "id": 166821,
+                    "name": "13-28 hafta",
+                    "unique_name": "13_28_weeks"
+                },
+                {
+                    "id": 166826,
+                    "name": "29-40 hafta",
+                    "unique_name": "29_40_weeks"
+                },
+                {
+                    "id": 166831,
+                    "name": "Sog'lom odatlar",
+                    "unique_name": "healthy_habits"
+                },
+                {
+                    "id": 166836,
+                    "name": "Ruhiy salomatlik",
+                    "unique_name": "mental_health"
+                },
+                {
+                    "id": 166841,
+                    "name": "Test va tekshiruvlar",
+                    "unique_name": "tests_check_ups"
+                },
+                {
+                    "id": 166846,
+                    "name": "Bolalar uchun mahsulotlar",
+                    "unique_name": "baby_products"
+                },
+                {
+                    "id": 166851,
+                    "name": "Ish va martaba",
+                    "unique_name": "work_and_career"
+                },
+                {
+                    "id": 166856,
+                    "name": "Homiladorlik  kechishi",
+                    "unique_name": "pregnancy_scenarios"
+                },
+                {
+                    "id": 166861,
+                    "name": "Turmush o'rtog' tomonidan qo'llab-quvvatlanishi",
+                    "unique_name": "partner_support"
+                },
+                {
+                    "id": 166866,
+                    "name": "Oila munosabatlari",
+                    "unique_name": "partner_relations"
+                },
+                {
+                    "id": 166871,
+                    "name": "Rejalashtirish",
+                    "unique_name": "planning"
+                },
+                {
+                    "id": 166876,
+                    "name": "Tug'ruq turlari",
+                    "unique_name": "birth_types"
+                },
+                {
+                    "id": 166881,
+                    "name": "Tiklanish",
+                    "unique_name": "recovery"
+                },
+                {
+                    "id": 166886,
+                    "name": "Birinchi haftalar",
+                    "unique_name": "first_weeks"
+                },
+                {
+                    "id": 166891,
+                    "name": "Erta tug'ilish",
+                    "unique_name": "premature_birth"
+                },
+                {
+                    "id": 166896,
+                    "name": "Homilani yo'qotish va o'lik tug'ilish",
+                    "unique_name": "miscarriage_stillbirth"
+                },
+                {
+                    "id": 166901,
+                    "name": "Sog'liq muammolari",
+                    "unique_name": "health_concerns"
+                },
+                {
+                    "id": 166906,
+                    "name": "Ruhiy salomatlik",
+                    "unique_name": "mental_health"
                 },
                 {
                     "id": 166911,
                     "name": "Jismoniy salomatlik",
-                    "unique_name": ""
+                    "unique_name": "physical_health"
+                },
+                {
+                    "id": 166916,
+                    "name": "Ish va hayot muvozanati",
+                    "unique_name": "work_life_balance"
+                },
+                {
+                    "id": 166921,
+                    "name": "Hamho'rlik munosabatlari",
+                    "unique_name": "partner_relationships"
                 }
             ],
             "type_of_support": [
@@ -21252,100 +21435,110 @@ export const taxonomydata: any = {
                     "id": 1,
                     "name": "Питание и грудное вскармливание",
                     "unique_name": "nutrition_and_breastfeeding",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 2,
                     "name": "Здоровье",
                     "unique_name": "health_and_wellbeing",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 3,
                     "name": "Безопасность ребенка",
                     "unique_name": "safety_and_protection",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 4,
                     "name": "Благополучие родителей",
                     "unique_name": "parenting_corner",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 5,
                     "name": "Рост ребенка",
                     "unique_name": "child_growth",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 6,
                     "name": "Развитие ребенка",
                     "unique_name": "child_development",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 7,
                     "name": "Медицинские осмотры",
                     "unique_name": "health_check_ups",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 8,
                     "name": "Вакцинация",
                     "unique_name": "vaccination",
-                    "field_type_of_article": "Article for health and growth tools"
-                },
-                {
-                    "id": 166186,
-                    "name": "Недельный календарь",
-                    "unique_name": "week_by_week",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 55,
                     "name": "Играть и учиться",
                     "unique_name": "play_and_learning",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 56,
                     "name": "Чуткое воспитание и забота ",
                     "unique_name": "responsive_parenting",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
+                },
+                {
+                    "id": 166186,
+                    "name": "Недельный календарь",
+                    "unique_name": "week_by_week",
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166791,
                     "name": "Поддержание здоровья",
                     "unique_name": "staying_healthy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166796,
                     "name": "Подготовка к рождению ребенка",
                     "unique_name": "preparing_for_a_baby",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166801,
                     "name": "Поддержка во время беременности",
                     "unique_name": "support_during_pregnancy",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166806,
                     "name": "Роды и появление ребенка",
                     "unique_name": "labour_and_birth",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 },
                 {
                     "id": 166811,
                     "name": "Осложнения беременности",
                     "unique_name": "pregnancy_complications",
-                    "field_type_of_article": "Article for pregnancy"
+                    "field_type_of_article": "article_for_pregnancy"
                 }
             ],
             "chatbot_category": [
+                {
+                    "id": 110071,
+                    "name": "Развитие ребенка",
+                    "unique_name": "child_development"
+                },
+                {
+                    "id": 110076,
+                    "name": "Лучшее воспитание ребенка",
+                    "unique_name": "better_parenting"
+                },
                 {
                     "id": 110081,
                     "name": "Воспитание здорового ребенка",
@@ -21360,16 +21553,6 @@ export const taxonomydata: any = {
                     "id": 110091,
                     "name": "Забота о себе",
                     "unique_name": "taking_care_of_yourself"
-                },
-                {
-                    "id": 110071,
-                    "name": "Развитие ребенка",
-                    "unique_name": "child_development"
-                },
-                {
-                    "id": 110076,
-                    "name": "Лучшее воспитание ребенка",
-                    "unique_name": "better_parenting"
                 }
             ],
             "chatbot_child_age": [
@@ -21541,6 +21724,14 @@ export const taxonomydata: any = {
                 }
             ],
             "child_age": [
+                {
+                    "id": 166191,
+                    "name": "Беременность",
+                    "days_from": -300,
+                    "days_to": -1,
+                    "buffers_days": 0,
+                    "age_bracket": [166191]
+                },
                 {
                     "id": 43,
                     "name": "1-й месяц",
@@ -21805,11 +21996,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 486
                 },
                 {
-                    "id": 59016,
-                    "name": "c 5 до 6 лет",
-                    "vaccination_opens": 1460
-                },
-                {
                     "id": 6537,
                     "name": "в полный 21 месяц",
                     "vaccination_opens": 639
@@ -21818,11 +22004,6 @@ export const taxonomydata: any = {
                     "id": 6538,
                     "name": "в полных 2 года",
                     "vaccination_opens": 730
-                },
-                {
-                    "id": 32906,
-                    "name": "в полных 5,5 лет",
-                    "vaccination_opens": 2007
                 },
                 {
                     "id": 6540,
@@ -21895,11 +22076,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 2190
                 },
                 {
-                    "id": 109721,
-                    "name": "на 15-й день",
-                    "vaccination_opens": 15
-                },
-                {
                     "id": 6556,
                     "name": "в полных 6,5 лет",
                     "vaccination_opens": 2372
@@ -21913,6 +22089,16 @@ export const taxonomydata: any = {
                     "id": 6560,
                     "name": "в полных 18 месяцев",
                     "vaccination_opens": 547
+                },
+                {
+                    "id": 32906,
+                    "name": "в полных 5,5 лет",
+                    "vaccination_opens": 2007
+                },
+                {
+                    "id": 59016,
+                    "name": "c 5 до 6 лет",
+                    "vaccination_opens": 1460
                 },
                 {
                     "id": 59041,
@@ -21935,6 +22121,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 547
                 },
                 {
+                    "id": 59076,
+                    "name": "c 12 до 18 месяцев",
+                    "vaccination_opens": 365
+                },
+                {
+                    "id": 59326,
+                    "name": "c 19 до 23 месяцев",
+                    "vaccination_opens": 578
+                },
+                {
+                    "id": 109721,
+                    "name": "на 15-й день",
+                    "vaccination_opens": 15
+                },
+                {
                     "id": 110006,
                     "name": "c 7 до 14 дней",
                     "vaccination_opens": 7
@@ -21945,31 +22146,21 @@ export const taxonomydata: any = {
                     "vaccination_opens": 1460
                 },
                 {
-                    "id": 59326,
-                    "name": "c 19 до 23 месяцев",
-                    "vaccination_opens": 578
-                },
-                {
                     "id": 110016,
                     "name": "на 21-й день",
                     "vaccination_opens": 21
-                },
-                {
-                    "id": 59076,
-                    "name": "c 12 до 18 месяцев",
-                    "vaccination_opens": 365
                 }
             ],
             "growth_type": [
                 {
-                    "id": 32786,
-                    "name": "Рост к возрасту",
-                    "unique_name": "height_for_age"
-                },
-                {
                     "id": 6461,
                     "name": "Рост к весу",
                     "unique_name": "height_for_weight"
+                },
+                {
+                    "id": 32786,
+                    "name": "Рост к возрасту",
+                    "unique_name": "height_for_age"
                 }
             ],
             "parent_gender": [
@@ -22013,10 +22204,6 @@ export const taxonomydata: any = {
             ],
             "standard_deviation_category": [
                 {
-                    "id": 32771,
-                    "name": "ниже - 3 СО"
-                },
-                {
                     "id": 32736,
                     "name": "от - 2 СО до + 2 СО"
                 },
@@ -22039,223 +22226,227 @@ export const taxonomydata: any = {
                 {
                     "id": 32766,
                     "name": "ниже - 2 СО"
+                },
+                {
+                    "id": 32771,
+                    "name": "ниже - 3 СО"
                 }
             ],
             "subcategory": [
                 {
-                    "id": 161536,
-                    "name": "Первый прикорм",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166916,
-                    "name": "Баланс между работой и личной жизнью",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166921,
-                    "name": "Партнерские отношения",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161296,
-                    "name": "Рецепты еды",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161301,
-                    "name": "Здоровое питание",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161306,
-                    "name": "Физическая активность",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161311,
-                    "name": "Социально- эмоциональные навыки",
-                    "unique_name": ""
-                },
-                {
                     "id": 160801,
                     "name": "Сон",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161316,
-                    "name": "Язык и чтение",
-                    "unique_name": ""
+                    "unique_name": "sleep"
                 },
                 {
                     "id": 160806,
                     "name": "Забота и гигиена",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161321,
-                    "name": "Советы для игр",
-                    "unique_name": ""
+                    "unique_name": "care_hygiene"
                 },
                 {
                     "id": 160811,
                     "name": "Вакцинация и регулярные осмотры",
-                    "unique_name": ""
+                    "unique_name": "vaccinations_check_ups"
                 },
                 {
                     "id": 160816,
                     "name": "Проблемы развития",
-                    "unique_name": ""
+                    "unique_name": "developmental_concerns"
                 },
                 {
-                    "id": 161586,
-                    "name": "Понимание поведения ребенка",
-                    "unique_name": ""
+                    "id": 161296,
+                    "name": "Рецепты еды",
+                    "unique_name": "food_recipes"
                 },
                 {
-                    "id": 161591,
-                    "name": "Связь между родителями и детьми",
-                    "unique_name": ""
+                    "id": 161301,
+                    "name": "Здоровое питание",
+                    "unique_name": "healthy_eating"
                 },
                 {
-                    "id": 161596,
-                    "name": "Семейные отношения",
-                    "unique_name": ""
+                    "id": 161306,
+                    "name": "Физическая активность",
+                    "unique_name": "physical_activity"
+                },
+                {
+                    "id": 161311,
+                    "name": "Социально- эмоциональные навыки",
+                    "unique_name": "socio_emotional_skills"
+                },
+                {
+                    "id": 161316,
+                    "name": "Язык и чтение",
+                    "unique_name": "language_reading"
+                },
+                {
+                    "id": 161321,
+                    "name": "Советы для игр",
+                    "unique_name": "play_tips"
                 },
                 {
                     "id": 161431,
                     "name": "Первая помощь",
-                    "unique_name": ""
+                    "unique_name": "first_aid"
                 },
                 {
                     "id": 161436,
                     "name": "Предотвращение рисков",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166816,
-                    "name": "0-12 недель",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166821,
-                    "name": "13-28 недель",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166826,
-                    "name": "29-40 недель",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166831,
-                    "name": "Здоровые привычки",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166836,
-                    "name": "Ментальное здоровье",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166841,
-                    "name": "Тесты и регулярные осмотры",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166846,
-                    "name": "Детские товары",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166851,
-                    "name": "Работа и карьера",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166856,
-                    "name": "Течение беременности",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166861,
-                    "name": "Поддержка партнера",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166866,
-                    "name": "Партнерские отношения",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166871,
-                    "name": "Планирование",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166876,
-                    "name": "Типы родов",
-                    "unique_name": ""
+                    "unique_name": "preventing_risks"
                 },
                 {
                     "id": 161501,
                     "name": "Защита детей",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166881,
-                    "name": "Восстановление",
-                    "unique_name": ""
+                    "unique_name": "child_protection"
                 },
                 {
                     "id": 161506,
                     "name": "Чрезвычайные ситуации",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166886,
-                    "name": "Первые недели",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166891,
-                    "name": "Преждевременные роды",
-                    "unique_name": ""
+                    "unique_name": "emergencies"
                 },
                 {
                     "id": 161516,
                     "name": "Стратегии воспитания",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166896,
-                    "name": "Выкидыш и мертворождение",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166901,
-                    "name": "Проблемы со здоровьем",
-                    "unique_name": ""
+                    "unique_name": "parenting_strategies"
                 },
                 {
                     "id": 161526,
                     "name": "Основы грудного вскармливания",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166906,
-                    "name": "Ментальное здоровье",
-                    "unique_name": ""
+                    "unique_name": "breastfeeding_basics"
                 },
                 {
                     "id": 161531,
                     "name": "Проблемы грудного вскармливания",
-                    "unique_name": ""
+                    "unique_name": "breastfeeding_challenges"
+                },
+                {
+                    "id": 161536,
+                    "name": "Первый прикорм",
+                    "unique_name": "first_foods"
+                },
+                {
+                    "id": 161586,
+                    "name": "Понимание поведения ребенка",
+                    "unique_name": "understanding_child_behaviour"
+                },
+                {
+                    "id": 161591,
+                    "name": "Связь между родителями и детьми",
+                    "unique_name": "parent_child_bond"
+                },
+                {
+                    "id": 161596,
+                    "name": "Семейные отношения",
+                    "unique_name": "family_relationships"
+                },
+                {
+                    "id": 166816,
+                    "name": "0-12 недель",
+                    "unique_name": "0_12_weeks"
+                },
+                {
+                    "id": 166821,
+                    "name": "13-28 недель",
+                    "unique_name": "13_28_weeks"
+                },
+                {
+                    "id": 166826,
+                    "name": "29-40 недель",
+                    "unique_name": "29_40_weeks"
+                },
+                {
+                    "id": 166831,
+                    "name": "Здоровые привычки",
+                    "unique_name": "healthy_habits"
+                },
+                {
+                    "id": 166836,
+                    "name": "Ментальное здоровье",
+                    "unique_name": "mental_health"
+                },
+                {
+                    "id": 166841,
+                    "name": "Тесты и регулярные осмотры",
+                    "unique_name": "tests_check_ups"
+                },
+                {
+                    "id": 166846,
+                    "name": "Детские товары",
+                    "unique_name": "baby_products"
+                },
+                {
+                    "id": 166851,
+                    "name": "Работа и карьера",
+                    "unique_name": "work_and_career"
+                },
+                {
+                    "id": 166856,
+                    "name": "Течение беременности",
+                    "unique_name": "pregnancy_scenarios"
+                },
+                {
+                    "id": 166861,
+                    "name": "Поддержка партнера",
+                    "unique_name": "partner_support"
+                },
+                {
+                    "id": 166866,
+                    "name": "Партнерские отношения",
+                    "unique_name": "partner_relations"
+                },
+                {
+                    "id": 166871,
+                    "name": "Планирование",
+                    "unique_name": "planning"
+                },
+                {
+                    "id": 166876,
+                    "name": "Типы родов",
+                    "unique_name": "birth_types"
+                },
+                {
+                    "id": 166881,
+                    "name": "Восстановление",
+                    "unique_name": "recovery"
+                },
+                {
+                    "id": 166886,
+                    "name": "Первые недели",
+                    "unique_name": "first_weeks"
+                },
+                {
+                    "id": 166891,
+                    "name": "Преждевременные роды",
+                    "unique_name": "premature_birth"
+                },
+                {
+                    "id": 166896,
+                    "name": "Выкидыш и мертворождение",
+                    "unique_name": "miscarriage_stillbirth"
+                },
+                {
+                    "id": 166901,
+                    "name": "Проблемы со здоровьем",
+                    "unique_name": "health_concerns"
+                },
+                {
+                    "id": 166906,
+                    "name": "Ментальное здоровье",
+                    "unique_name": "mental_health"
                 },
                 {
                     "id": 166911,
                     "name": "Физическое здоровье",
-                    "unique_name": ""
+                    "unique_name": "physical_health"
+                },
+                {
+                    "id": 166916,
+                    "name": "Баланс между работой и личной жизнью",
+                    "unique_name": "work_life_balance"
+                },
+                {
+                    "id": 166921,
+                    "name": "Партнерские отношения",
+                    "unique_name": "partner_relationships"
                 }
             ],
             "type_of_support": [
@@ -22305,64 +22496,74 @@ export const taxonomydata: any = {
                     "id": 1,
                     "name": "Awqatlandırıw hám emiziw",
                     "unique_name": "nutrition_and_breastfeeding",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 2,
                     "name": "Densawlıq",
                     "unique_name": "health_and_wellbeing",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 3,
                     "name": "Bala qáwipsizligi",
                     "unique_name": "safety_and_protection",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 4,
                     "name": "Ata-ana saqlığı",
                     "unique_name": "parenting_corner",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 5,
                     "name": "Balanıń ósiwi",
                     "unique_name": "child_growth",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 6,
                     "name": "Balanıń rawajlanıwı",
                     "unique_name": "child_development",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 7,
                     "name": "Densawlıq boyınsha tekseriwler",
                     "unique_name": "health_check_ups",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 8,
                     "name": "Vakcinaciya",
                     "unique_name": "vaccination",
-                    "field_type_of_article": "Article for health and growth tools"
+                    "field_type_of_article": "article_for_health_and_growth_tools"
                 },
                 {
                     "id": 55,
                     "name": "Oyın hám úyreniw",
                     "unique_name": "play_and_learning",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 },
                 {
                     "id": 56,
                     "name": "Juwapkershilikli tárbiya",
                     "unique_name": "responsive_parenting",
-                    "field_type_of_article": "Article for birth to 6 years"
+                    "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                 }
             ],
             "chatbot_category": [
+                {
+                    "id": 110071,
+                    "name": "Balanıń rawajlanıwı",
+                    "unique_name": "child_development"
+                },
+                {
+                    "id": 110076,
+                    "name": "Jaqsı tárbiya",
+                    "unique_name": "better_parenting"
+                },
                 {
                     "id": 110081,
                     "name": "Salamat balalardı tárbiyalaw",
@@ -22377,16 +22578,6 @@ export const taxonomydata: any = {
                     "id": 110091,
                     "name": "Ózińizdiń salamatlıǵıńızdı hám baxtıńızdı saqlaw",
                     "unique_name": "taking_care_of_yourself"
-                },
-                {
-                    "id": 110071,
-                    "name": "Balanıń rawajlanıwı",
-                    "unique_name": "child_development"
-                },
-                {
-                    "id": 110076,
-                    "name": "Jaqsı tárbiya",
-                    "unique_name": "better_parenting"
                 }
             ],
             "chatbot_child_age": [
@@ -22558,6 +22749,14 @@ export const taxonomydata: any = {
                 }
             ],
             "child_age": [
+                {
+                    "id": 166191,
+                    "name": "Júktilik",
+                    "days_from": -300,
+                    "days_to": -1,
+                    "buffers_days": 0,
+                    "age_bracket": [166191]
+                },
                 {
                     "id": 43,
                     "name": "1-ay",
@@ -22832,11 +23031,6 @@ export const taxonomydata: any = {
                     "vaccination_opens": 730
                 },
                 {
-                    "id": 32906,
-                    "name": "5 járim jasta",
-                    "vaccination_opens": 2007
-                },
-                {
                     "id": 6540,
                     "name": "tolıq 27 aylıqta",
                     "vaccination_opens": 821
@@ -22922,6 +23116,11 @@ export const taxonomydata: any = {
                     "vaccination_opens": 547
                 },
                 {
+                    "id": 32906,
+                    "name": "5 járim jasta",
+                    "vaccination_opens": 2007
+                },
+                {
                     "id": 59051,
                     "name": "tolıq 13 aylıqta",
                     "vaccination_opens": 396
@@ -22939,14 +23138,14 @@ export const taxonomydata: any = {
             ],
             "growth_type": [
                 {
-                    "id": 32786,
-                    "name": "Jasına qaray boyı",
-                    "unique_name": "height_for_age"
-                },
-                {
                     "id": 6461,
                     "name": "Boyına qaray salmaǵı",
                     "unique_name": "height_for_weight"
+                },
+                {
+                    "id": 32786,
+                    "name": "Jasına qaray boyı",
+                    "unique_name": "height_for_age"
                 }
             ],
             "parent_gender": [
@@ -22990,219 +23189,219 @@ export const taxonomydata: any = {
             ],
             "subcategory": [
                 {
-                    "id": 161536,
-                    "name": "Dáslepki awqatlar",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166916,
-                    "name": "Jumıs hám jeke ómir teńsalmaqlıǵı",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166921,
-                    "name": "Ómirlik joldas penen qatnasıqlar",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161296,
-                    "name": "Awqat receptleri",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161301,
-                    "name": "Salamat awqatlanıw",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161306,
-                    "name": "Fizikalıq iskerlik",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161311,
-                    "name": "Jámiyetlik-emocionallıq kónlikpeler",
-                    "unique_name": ""
-                },
-                {
                     "id": 160801,
                     "name": "Uyqı",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161316,
-                    "name": "Til hám oqıw",
-                    "unique_name": ""
+                    "unique_name": "sleep"
                 },
                 {
                     "id": 160806,
                     "name": "Kútim hám gigiena",
-                    "unique_name": ""
-                },
-                {
-                    "id": 161321,
-                    "name": "Oyın boyınsha másláhátler",
-                    "unique_name": ""
+                    "unique_name": "care_hygiene"
                 },
                 {
                     "id": 160811,
                     "name": "Vakcinaciya hám tekseriwler",
-                    "unique_name": ""
+                    "unique_name": "vaccinations_check_ups"
                 },
                 {
                     "id": 160816,
                     "name": "Rawajlanıw máselesi",
-                    "unique_name": ""
+                    "unique_name": "developmental_concerns"
                 },
                 {
-                    "id": 161586,
-                    "name": "Bala minez-qulqın túsiniw",
-                    "unique_name": ""
+                    "id": 161296,
+                    "name": "Awqat receptleri",
+                    "unique_name": "food_recipes"
                 },
                 {
-                    "id": 161591,
-                    "name": "Ata-ana hám bala baylanısı",
-                    "unique_name": ""
+                    "id": 161301,
+                    "name": "Salamat awqatlanıw",
+                    "unique_name": "healthy_eating"
                 },
                 {
-                    "id": 161596,
-                    "name": "Shańaraq qatnasıqları",
-                    "unique_name": ""
+                    "id": 161306,
+                    "name": "Fizikalıq iskerlik",
+                    "unique_name": "physical_activity"
+                },
+                {
+                    "id": 161311,
+                    "name": "Jámiyetlik-emocionallıq kónlikpeler",
+                    "unique_name": "socio_emotional_skills"
+                },
+                {
+                    "id": 161316,
+                    "name": "Til hám oqıw",
+                    "unique_name": "language_reading"
+                },
+                {
+                    "id": 161321,
+                    "name": "Oyın boyınsha másláhátler",
+                    "unique_name": "play_tips"
                 },
                 {
                     "id": 161431,
                     "name": "Birinshi járdem",
-                    "unique_name": ""
+                    "unique_name": "first_aid"
                 },
                 {
                     "id": 161436,
                     "name": "Qáwip-qáterlerdiń aldın alıw",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166816,
-                    "name": "0-12 hápte",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166821,
-                    "name": "13-28 hápte",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166826,
-                    "name": "29-40 hápte",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166831,
-                    "name": "Salamat ádetler",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166836,
-                    "name": "Ruwxıy salamatlıq",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166841,
-                    "name": "Testler hám tekseriwler",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166846,
-                    "name": "Náreste ushın ónimler",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166851,
-                    "name": "Jumıs hám karyera",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166856,
-                    "name": "Hámledarlıq jaǵdayları",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166861,
-                    "name": "Ómirlik joldastıń qollap-quwatlawı",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166866,
-                    "name": "Ómirlik joldas penen qatnasıqlar",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166871,
-                    "name": "Jobalastırıw",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166876,
-                    "name": "Tuwılıw túrleri",
-                    "unique_name": ""
+                    "unique_name": "preventing_risks"
                 },
                 {
                     "id": 161501,
                     "name": "Balanı qorǵaw",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166881,
-                    "name": "Qayta tikleniw",
-                    "unique_name": ""
+                    "unique_name": "child_protection"
                 },
                 {
                     "id": 161506,
                     "name": "Ayrıqsha jaǵdaylar",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166886,
-                    "name": "Dáslepki hápteler",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166891,
-                    "name": "Waqtınan burın tuwılıw",
-                    "unique_name": ""
+                    "unique_name": "emergencies"
                 },
                 {
                     "id": 161516,
                     "name": "Ata-analıq strategiyaları",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166896,
-                    "name": "Túsik hám óli tuwılıw",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166901,
-                    "name": "Densawlıq máselesi",
-                    "unique_name": ""
+                    "unique_name": "parenting_strategies"
                 },
                 {
                     "id": 161526,
                     "name": "Emiziw tiykarları",
-                    "unique_name": ""
-                },
-                {
-                    "id": 166906,
-                    "name": "Ruwxıy salamatlıq",
-                    "unique_name": ""
+                    "unique_name": "breastfeeding_basics"
                 },
                 {
                     "id": 161531,
                     "name": "Emiziwdegi qıyınshılıqlar",
-                    "unique_name": ""
+                    "unique_name": "breastfeeding_challenges"
+                },
+                {
+                    "id": 161536,
+                    "name": "Dáslepki awqatlar",
+                    "unique_name": "first_foods"
+                },
+                {
+                    "id": 161586,
+                    "name": "Bala minez-qulqın túsiniw",
+                    "unique_name": "understanding_child_behaviour"
+                },
+                {
+                    "id": 161591,
+                    "name": "Ata-ana hám bala baylanısı",
+                    "unique_name": "parent_child_bond"
+                },
+                {
+                    "id": 161596,
+                    "name": "Shańaraq qatnasıqları",
+                    "unique_name": "family_relationships"
+                },
+                {
+                    "id": 166816,
+                    "name": "0-12 hápte",
+                    "unique_name": "0_12_weeks"
+                },
+                {
+                    "id": 166821,
+                    "name": "13-28 hápte",
+                    "unique_name": "13_28_weeks"
+                },
+                {
+                    "id": 166826,
+                    "name": "29-40 hápte",
+                    "unique_name": "29_40_weeks"
+                },
+                {
+                    "id": 166831,
+                    "name": "Salamat ádetler",
+                    "unique_name": "healthy_habits"
+                },
+                {
+                    "id": 166836,
+                    "name": "Ruwxıy salamatlıq",
+                    "unique_name": "mental_health"
+                },
+                {
+                    "id": 166841,
+                    "name": "Testler hám tekseriwler",
+                    "unique_name": "tests_check_ups"
+                },
+                {
+                    "id": 166846,
+                    "name": "Náreste ushın ónimler",
+                    "unique_name": "baby_products"
+                },
+                {
+                    "id": 166851,
+                    "name": "Jumıs hám karyera",
+                    "unique_name": "work_and_career"
+                },
+                {
+                    "id": 166856,
+                    "name": "Hámledarlıq jaǵdayları",
+                    "unique_name": "pregnancy_scenarios"
+                },
+                {
+                    "id": 166861,
+                    "name": "Ómirlik joldastıń qollap-quwatlawı",
+                    "unique_name": "partner_support"
+                },
+                {
+                    "id": 166866,
+                    "name": "Ómirlik joldas penen qatnasıqlar",
+                    "unique_name": "partner_relations"
+                },
+                {
+                    "id": 166871,
+                    "name": "Jobalastırıw",
+                    "unique_name": "planning"
+                },
+                {
+                    "id": 166876,
+                    "name": "Tuwılıw túrleri",
+                    "unique_name": "birth_types"
+                },
+                {
+                    "id": 166881,
+                    "name": "Qayta tikleniw",
+                    "unique_name": "recovery"
+                },
+                {
+                    "id": 166886,
+                    "name": "Dáslepki hápteler",
+                    "unique_name": "first_weeks"
+                },
+                {
+                    "id": 166891,
+                    "name": "Waqtınan burın tuwılıw",
+                    "unique_name": "premature_birth"
+                },
+                {
+                    "id": 166896,
+                    "name": "Túsik hám óli tuwılıw",
+                    "unique_name": "miscarriage_stillbirth"
+                },
+                {
+                    "id": 166901,
+                    "name": "Densawlıq máselesi",
+                    "unique_name": "health_concerns"
+                },
+                {
+                    "id": 166906,
+                    "name": "Ruwxıy salamatlıq",
+                    "unique_name": "mental_health"
                 },
                 {
                     "id": 166911,
                     "name": "Dene salamatlıǵı",
-                    "unique_name": ""
+                    "unique_name": "physical_health"
+                },
+                {
+                    "id": 166916,
+                    "name": "Jumıs hám jeke ómir teńsalmaqlıǵı",
+                    "unique_name": "work_life_balance"
+                },
+                {
+                    "id": 166921,
+                    "name": "Ómirlik joldas penen qatnasıqlar",
+                    "unique_name": "partner_relationships"
                 }
             ],
             "type_of_support": [
@@ -23253,100 +23452,110 @@ export const taxonomydata: any = {
                         "id": 1,
                         "name": "Výživa a dojčenie",
                         "unique_name": "nutrition_and_breastfeeding",
-                        "field_type_of_article": "Article for birth to 6 years"
+                        "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                     },
                     {
                         "id": 2,
-                        "name": "Zdravie a prospievanie",
+                        "name": "Zdravie",
                         "unique_name": "health_and_wellbeing",
-                        "field_type_of_article": "Article for birth to 6 years"
+                        "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                     },
                     {
                         "id": 3,
-                        "name": "Bezpečnosť a ochrana",
+                        "name": "Bezpečnosť dieťaťa",
                         "unique_name": "safety_and_protection",
-                        "field_type_of_article": "Article for birth to 6 years"
+                        "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                     },
                     {
                         "id": 4,
-                        "name": "Rodičovský kútik",
+                        "name": "Pohoda v rodičovstve",
                         "unique_name": "parenting_corner",
-                        "field_type_of_article": "Article for birth to 6 years"
+                        "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                     },
                     {
                         "id": 5,
                         "name": "Rast dieťaťa",
                         "unique_name": "child_growth",
-                        "field_type_of_article": "Article for health and growth tools"
+                        "field_type_of_article": "article_for_health_and_growth_tools"
                     },
                     {
                         "id": 6,
                         "name": "Vývoj dieťaťa",
                         "unique_name": "child_development",
-                        "field_type_of_article": "Article for health and growth tools"
+                        "field_type_of_article": "article_for_health_and_growth_tools"
                     },
                     {
                         "id": 7,
                         "name": "Preventívne prehliadky",
                         "unique_name": "health_check_ups",
-                        "field_type_of_article": "Article for health and growth tools"
+                        "field_type_of_article": "article_for_health_and_growth_tools"
                     },
                     {
                         "id": 8,
                         "name": "Očkovanie",
                         "unique_name": "vaccination",
-                        "field_type_of_article": "Article for health and growth tools"
-                    },
-                    {
-                        "id": 166186,
-                        "name": "Týždeň po týždni",
-                        "unique_name": "week_by_week",
-                        "field_type_of_article": "Article for pregnancy"
+                        "field_type_of_article": "article_for_health_and_growth_tools"
                     },
                     {
                         "id": 55,
                         "name": "Hra a učenie",
                         "unique_name": "play_and_learning",
-                        "field_type_of_article": "Article for birth to 6 years"
+                        "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
                     },
                     {
                         "id": 56,
                         "name": "Responzívne rodičovstvo",
                         "unique_name": "responsive_parenting",
-                        "field_type_of_article": "Article for birth to 6 years"
+                        "field_type_of_article": "tusitusiga_mo_le_fanau_mai_se_ia_oo_i_le_6_tausaga"
+                    },
+                    {
+                        "id": 166186,
+                        "name": "Týždeň po týždni",
+                        "unique_name": "week_by_week",
+                        "field_type_of_article": "article_for_pregnancy"
                     },
                     {
                         "id": 166791,
                         "name": "Zdravie",
                         "unique_name": "staying_healthy",
-                        "field_type_of_article": "Article for pregnancy"
+                        "field_type_of_article": "article_for_pregnancy"
                     },
                     {
                         "id": 166796,
                         "name": "Príprava na dieťa",
                         "unique_name": "preparing_for_a_baby",
-                        "field_type_of_article": "Article for pregnancy"
+                        "field_type_of_article": "article_for_pregnancy"
                     },
                     {
                         "id": 166801,
                         "name": "Podpora počas tehotenstva",
                         "unique_name": "support_during_pregnancy",
-                        "field_type_of_article": "Article for pregnancy"
+                        "field_type_of_article": "article_for_pregnancy"
                     },
                     {
                         "id": 166806,
                         "name": "Pôrod a narodenie dieťaťa",
                         "unique_name": "labour_and_birth",
-                        "field_type_of_article": "Article for pregnancy"
+                        "field_type_of_article": "article_for_pregnancy"
                     },
                     {
                         "id": 166811,
                         "name": "Komplikácie počas tehotenstva",
                         "unique_name": "pregnancy_complications",
-                        "field_type_of_article": "Article for pregnancy"
+                        "field_type_of_article": "article_for_pregnancy"
                     }
                 ],
                 "chatbot_category": [
+                    {
+                        "id": 110071,
+                        "name": "Vývin dieťaťa",
+                        "unique_name": "child_development"
+                    },
+                    {
+                        "id": 110076,
+                        "name": "Lepšie rodičovstvo",
+                        "unique_name": "better_parenting"
+                    },
                     {
                         "id": 110081,
                         "name": "Výchova zdravých detí",
@@ -23361,16 +23570,6 @@ export const taxonomydata: any = {
                         "id": 110091,
                         "name": "Ako sa udržať zdravý a šťastný",
                         "unique_name": "taking_care_of_yourself"
-                    },
-                    {
-                        "id": 110071,
-                        "name": "Vývin dieťaťa",
-                        "unique_name": "child_development"
-                    },
-                    {
-                        "id": 110076,
-                        "name": "Lepšie rodičovstvo",
-                        "unique_name": "better_parenting"
                     }
                 ],
                 "chatbot_child_age": [
@@ -23543,16 +23742,20 @@ export const taxonomydata: any = {
                 ],
                 "child_age": [
                     {
+                        "id": 166191,
+                        "name": "Tehotenstvo",
+                        "days_from": -300,
+                        "days_to": -1,
+                        "buffers_days": 0,
+                        "age_bracket": [166191]
+                    },
+                    {
                         "id": 43,
                         "name": "1. mesiac",
                         "days_from": 0,
                         "days_to": 31,
                         "buffers_days": 10,
-                        "age_bracket": [
-                            43,
-                            44,
-                            45
-                        ]
+                        "age_bracket": [43, 44, 45]
                     },
                     {
                         "id": 44,
@@ -23560,11 +23763,7 @@ export const taxonomydata: any = {
                         "days_from": 32,
                         "days_to": 60,
                         "buffers_days": 10,
-                        "age_bracket": [
-                            44,
-                            45,
-                            46
-                        ]
+                        "age_bracket": [44, 45, 46]
                     },
                     {
                         "id": 45,
@@ -23572,11 +23771,7 @@ export const taxonomydata: any = {
                         "days_from": 61,
                         "days_to": 121,
                         "buffers_days": 10,
-                        "age_bracket": [
-                            45,
-                            46,
-                            47
-                        ]
+                        "age_bracket": [45, 46, 47]
                     },
                     {
                         "id": 46,
@@ -23584,11 +23779,7 @@ export const taxonomydata: any = {
                         "days_from": 122,
                         "days_to": 182,
                         "buffers_days": 10,
-                        "age_bracket": [
-                            46,
-                            47,
-                            48
-                        ]
+                        "age_bracket": [46, 47, 48]
                     },
                     {
                         "id": 47,
@@ -23596,10 +23787,7 @@ export const taxonomydata: any = {
                         "days_from": 183,
                         "days_to": 274,
                         "buffers_days": 10,
-                        "age_bracket": [
-                            47,
-                            48
-                        ]
+                        "age_bracket": [47, 48]
                     },
                     {
                         "id": 48,
@@ -23607,10 +23795,7 @@ export const taxonomydata: any = {
                         "days_from": 275,
                         "days_to": 365,
                         "buffers_days": 10,
-                        "age_bracket": [
-                            48,
-                            49
-                        ]
+                        "age_bracket": [48, 49]
                     },
                     {
                         "id": 49,
@@ -23618,10 +23803,7 @@ export const taxonomydata: any = {
                         "days_from": 366,
                         "days_to": 547,
                         "buffers_days": 10,
-                        "age_bracket": [
-                            49,
-                            50
-                        ]
+                        "age_bracket": [49, 50]
                     },
                     {
                         "id": 50,
@@ -23629,10 +23811,7 @@ export const taxonomydata: any = {
                         "days_from": 548,
                         "days_to": 730,
                         "buffers_days": 10,
-                        "age_bracket": [
-                            50,
-                            51
-                        ]
+                        "age_bracket": [50, 51]
                     },
                     {
                         "id": 51,
@@ -23640,10 +23819,7 @@ export const taxonomydata: any = {
                         "days_from": 731,
                         "days_to": 1095,
                         "buffers_days": 10,
-                        "age_bracket": [
-                            51,
-                            52
-                        ]
+                        "age_bracket": [51, 52]
                     },
                     {
                         "id": 52,
@@ -23651,10 +23827,7 @@ export const taxonomydata: any = {
                         "days_from": 1096,
                         "days_to": 1460,
                         "buffers_days": 10,
-                        "age_bracket": [
-                            52,
-                            57
-                        ]
+                        "age_bracket": [52, 57]
                     },
                     {
                         "id": 57,
@@ -23662,10 +23835,7 @@ export const taxonomydata: any = {
                         "days_from": 1461,
                         "days_to": 1825,
                         "buffers_days": 10,
-                        "age_bracket": [
-                            57,
-                            58
-                        ]
+                        "age_bracket": [57, 58]
                     },
                     {
                         "id": 58,
@@ -23673,9 +23843,7 @@ export const taxonomydata: any = {
                         "days_from": 1826,
                         "days_to": 2190,
                         "buffers_days": 10,
-                        "age_bracket": [
-                            58
-                        ]
+                        "age_bracket": [58]
                     }
                 ],
                 "child_gender": [
@@ -23755,56 +23923,6 @@ export const taxonomydata: any = {
                 ],
                 "growth_period": [
                     {
-                        "id": 159491,
-                        "name": "8. až 11. týždeň života",
-                        "vaccination_opens": 49
-                    },
-                    {
-                        "id": 159496,
-                        "name": "3. až 5. mesiac života",
-                        "vaccination_opens": 70
-                    },
-                    {
-                        "id": 159501,
-                        "name": "5. až 7. mesiac života",
-                        "vaccination_opens": 122
-                    },
-                    {
-                        "id": 159506,
-                        "name": "7. až 9. mesiac života",
-                        "vaccination_opens": 183
-                    },
-                    {
-                        "id": 159511,
-                        "name": "9. až 11. mesiac života",
-                        "vaccination_opens": 274
-                    },
-                    {
-                        "id": 159516,
-                        "name": "11. až 13 mesiac života",
-                        "vaccination_opens": 305
-                    },
-                    {
-                        "id": 159521,
-                        "name": "3. až 4. rok života",
-                        "vaccination_opens": 913
-                    },
-                    {
-                        "id": 159531,
-                        "name": "6. až 8. rok života",
-                        "vaccination_opens": 1825
-                    },
-                    {
-                        "id": 159536,
-                        "name": "7. týždeň života",
-                        "vaccination_opens": 42
-                    },
-                    {
-                        "id": 159541,
-                        "name": "5. až 8. týždeň života",
-                        "vaccination_opens": 31
-                    },
-                    {
                         "id": 6466,
                         "name": "po narodení",
                         "vaccination_opens": 0
@@ -23870,11 +23988,6 @@ export const taxonomydata: any = {
                         "vaccination_opens": 305
                     },
                     {
-                        "id": 135811,
-                        "name": "15. až 18. mesiac života",
-                        "vaccination_opens": 427
-                    },
-                    {
                         "id": 6531,
                         "name": "po ukončenom  11. mesiaci",
                         "vaccination_opens": 335
@@ -23900,11 +24013,6 @@ export const taxonomydata: any = {
                         "vaccination_opens": 486
                     },
                     {
-                        "id": 59016,
-                        "name": "5. až 6. rok života",
-                        "vaccination_opens": 1460
-                    },
-                    {
                         "id": 6537,
                         "name": "po ukončenom  21. mesiaci",
                         "vaccination_opens": 639
@@ -23913,11 +24021,6 @@ export const taxonomydata: any = {
                         "id": 6538,
                         "name": "po ukončenom  24. mesiaci",
                         "vaccination_opens": 730
-                    },
-                    {
-                        "id": 32906,
-                        "name": "v 5 a pol roku",
-                        "vaccination_opens": 2007
                     },
                     {
                         "id": 6540,
@@ -24005,6 +24108,16 @@ export const taxonomydata: any = {
                         "vaccination_opens": 547
                     },
                     {
+                        "id": 32906,
+                        "name": "v 5 a pol roku",
+                        "vaccination_opens": 2007
+                    },
+                    {
+                        "id": 59016,
+                        "name": "5. až 6. rok života",
+                        "vaccination_opens": 1460
+                    },
+                    {
                         "id": 59051,
                         "name": "po ukončenom 13. mesiaci",
                         "vaccination_opens": 396
@@ -24025,6 +24138,11 @@ export const taxonomydata: any = {
                         "vaccination_opens": 7
                     },
                     {
+                        "id": 135811,
+                        "name": "15. až 18. mesiac života",
+                        "vaccination_opens": 427
+                    },
+                    {
                         "id": 159471,
                         "name": "do 24. alebo 32. týždňa života",
                         "vaccination_opens": 122
@@ -24043,18 +24161,68 @@ export const taxonomydata: any = {
                         "id": 159486,
                         "name": "prvých 5 týždňov",
                         "vaccination_opens": 35
+                    },
+                    {
+                        "id": 159491,
+                        "name": "8. až 11. týždeň života",
+                        "vaccination_opens": 49
+                    },
+                    {
+                        "id": 159496,
+                        "name": "3. až 5. mesiac života",
+                        "vaccination_opens": 70
+                    },
+                    {
+                        "id": 159501,
+                        "name": "5. až 7. mesiac života",
+                        "vaccination_opens": 122
+                    },
+                    {
+                        "id": 159506,
+                        "name": "7. až 9. mesiac života",
+                        "vaccination_opens": 183
+                    },
+                    {
+                        "id": 159511,
+                        "name": "9. až 11. mesiac života",
+                        "vaccination_opens": 274
+                    },
+                    {
+                        "id": 159516,
+                        "name": "11. až 13 mesiac života",
+                        "vaccination_opens": 305
+                    },
+                    {
+                        "id": 159521,
+                        "name": "3. až 4. rok života",
+                        "vaccination_opens": 913
+                    },
+                    {
+                        "id": 159531,
+                        "name": "6. až 8. rok života",
+                        "vaccination_opens": 1825
+                    },
+                    {
+                        "id": 159536,
+                        "name": "7. týždeň života",
+                        "vaccination_opens": 42
+                    },
+                    {
+                        "id": 159541,
+                        "name": "5. až 8. týždeň života",
+                        "vaccination_opens": 31
                     }
                 ],
                 "growth_type": [
                     {
-                        "id": 32786,
-                        "name": "Výška vzhľadom na vek",
-                        "unique_name": "height_for_age"
-                    },
-                    {
                         "id": 6461,
                         "name": "Výška vzhľadom k hmotnosti",
                         "unique_name": "height_for_weight"
+                    },
+                    {
+                        "id": 32786,
+                        "name": "Výška vzhľadom na vek",
+                        "unique_name": "height_for_age"
                     }
                 ],
                 "parent_gender": [
@@ -24098,10 +24266,6 @@ export const taxonomydata: any = {
                 ],
                 "standard_deviation_category": [
                     {
-                        "id": 32771,
-                        "name": "pod -3SD"
-                    },
-                    {
                         "id": 32736,
                         "name": "medzi -2SD až +2SD"
                     },
@@ -24128,180 +24292,227 @@ export const taxonomydata: any = {
                     {
                         "id": 32766,
                         "name": "pod -2SD"
+                    },
+                    {
+                        "id": 32771,
+                        "name": "pod -3SD"
                     }
                 ],
                 "subcategory": [
                     {
-                        "id": 161536,
-                        "name": "Prvé príkrmy"
-                    },
-                    {
-                        "id": 166916,
-                        "name": "Rovnováha medzi pracovným a súkromným životom"
-                    },
-                    {
-                        "id": 166921,
-                        "name": "Partnerské vzťahy"
-                    },
-                    {
-                        "id": 161296,
-                        "name": "Recepty"
-                    },
-                    {
-                        "id": 161301,
-                        "name": "Zdravá strava"
-                    },
-                    {
-                        "id": 161306,
-                        "name": "Fyzická aktivita"
-                    },
-                    {
-                        "id": 161311,
-                        "name": "Sociálna a emocionálna výbava"
-                    },
-                    {
                         "id": 160801,
-                        "name": "Spánok"
-                    },
-                    {
-                        "id": 161316,
-                        "name": "Jazyk a čítanie"
+                        "name": "Spánok",
+                        "unique_name": "sleep"
                     },
                     {
                         "id": 160806,
-                        "name": "Hygiena & starostlivosť"
-                    },
-                    {
-                        "id": 161321,
-                        "name": "Tipy na hranie"
+                        "name": "Hygiena & starostlivosť",
+                        "unique_name": "care_hygiene"
                     },
                     {
                         "id": 160811,
-                        "name": "Očkovanie & prehliadky"
+                        "name": "Očkovanie & prehliadky",
+                        "unique_name": "vaccinations_check_ups"
                     },
                     {
                         "id": 160816,
-                        "name": "Vývinové poruchy"
+                        "name": "Vývinové poruchy",
+                        "unique_name": "developmental_concerns"
                     },
                     {
-                        "id": 161586,
-                        "name": "Porozumenie správaniu dieťaťa"
+                        "id": 161296,
+                        "name": "Recepty",
+                        "unique_name": "food_recipes"
                     },
                     {
-                        "id": 161591,
-                        "name": "Vzťah medzi rodičom a dieťaťom"
+                        "id": 161301,
+                        "name": "Zdravá strava",
+                        "unique_name": "healthy_eating"
                     },
                     {
-                        "id": 161596,
-                        "name": "Rodinné vzťahy"
+                        "id": 161306,
+                        "name": "Fyzická aktivita",
+                        "unique_name": "physical_activity"
+                    },
+                    {
+                        "id": 161311,
+                        "name": "Sociálna a emocionálna výbava",
+                        "unique_name": "socio_emotional_skills"
+                    },
+                    {
+                        "id": 161316,
+                        "name": "Jazyk a čítanie",
+                        "unique_name": "language_reading"
+                    },
+                    {
+                        "id": 161321,
+                        "name": "Tipy na hranie",
+                        "unique_name": "play_tips"
                     },
                     {
                         "id": 161431,
-                        "name": "Prvá pomoc"
+                        "name": "Prvá pomoc",
+                        "unique_name": "first_aid"
                     },
                     {
                         "id": 161436,
-                        "name": "Prevencia rizík"
-                    },
-                    {
-                        "id": 166816,
-                        "name": "0-12 týždeň"
-                    },
-                    {
-                        "id": 166821,
-                        "name": "13-28 týždeň"
-                    },
-                    {
-                        "id": 166826,
-                        "name": "29-40 týždeň"
-                    },
-                    {
-                        "id": 166831,
-                        "name": "Zdravé návyky"
-                    },
-                    {
-                        "id": 166836,
-                        "name": "Duševné zdravie"
-                    },
-                    {
-                        "id": 166841,
-                        "name": "Vyšetrenia a prehliadky"
-                    },
-                    {
-                        "id": 166846,
-                        "name": "Výbava pre dieťa"
-                    },
-                    {
-                        "id": 166851,
-                        "name": "Práca a kariéra"
-                    },
-                    {
-                        "id": 166856,
-                        "name": "Vývoj tehotenstva"
-                    },
-                    {
-                        "id": 166861,
-                        "name": "Partnerská podpora"
-                    },
-                    {
-                        "id": 166866,
-                        "name": "Partnerské vzťahy"
-                    },
-                    {
-                        "id": 166871,
-                        "name": "Plánovanie"
-                    },
-                    {
-                        "id": 166876,
-                        "name": "Druhy pôrodov"
+                        "name": "Prevencia rizík",
+                        "unique_name": "preventing_risks"
                     },
                     {
                         "id": 161501,
-                        "name": "Ochrana detí"
-                    },
-                    {
-                        "id": 166881,
-                        "name": "Zotavenie"
+                        "name": "Ochrana detí",
+                        "unique_name": "child_protection"
                     },
                     {
                         "id": 161506,
-                        "name": "Prípady núdze"
-                    },
-                    {
-                        "id": 166886,
-                        "name": "Prvé týždne"
-                    },
-                    {
-                        "id": 166891,
-                        "name": "Predčasný pôrod"
+                        "name": "Prípady núdze",
+                        "unique_name": "emergencies"
                     },
                     {
                         "id": 161516,
-                        "name": "Stratégie výchovy"
-                    },
-                    {
-                        "id": 166896,
-                        "name": "Potrat a úmrtie dieťaťa"
-                    },
-                    {
-                        "id": 166901,
-                        "name": "Zdravotné problémy"
+                        "name": "Stratégie výchovy",
+                        "unique_name": "parenting_strategies"
                     },
                     {
                         "id": 161526,
-                        "name": "Základy dojčenia"
-                    },
-                    {
-                        "id": 166906,
-                        "name": "Duševné zdravie"
+                        "name": "Základy dojčenia",
+                        "unique_name": "breastfeeding_basics"
                     },
                     {
                         "id": 161531,
-                        "name": "Výzvy spojené s dojčením"
+                        "name": "Výzvy spojené s dojčením",
+                        "unique_name": "breastfeeding_challenges"
+                    },
+                    {
+                        "id": 161536,
+                        "name": "Prvé príkrmy",
+                        "unique_name": "first_foods"
+                    },
+                    {
+                        "id": 161586,
+                        "name": "Porozumenie správaniu dieťaťa",
+                        "unique_name": "understanding_child_behaviour"
+                    },
+                    {
+                        "id": 161591,
+                        "name": "Vzťah medzi rodičom a dieťaťom",
+                        "unique_name": "parent_child_bond"
+                    },
+                    {
+                        "id": 161596,
+                        "name": "Rodinné vzťahy",
+                        "unique_name": "family_relationships"
+                    },
+                    {
+                        "id": 166816,
+                        "name": "0-12 týždeň",
+                        "unique_name": "0_12_weeks"
+                    },
+                    {
+                        "id": 166821,
+                        "name": "13-28 týždeň",
+                        "unique_name": "13_28_weeks"
+                    },
+                    {
+                        "id": 166826,
+                        "name": "29-40 týždeň",
+                        "unique_name": "29_40_weeks"
+                    },
+                    {
+                        "id": 166831,
+                        "name": "Zdravé návyky",
+                        "unique_name": "healthy_habits"
+                    },
+                    {
+                        "id": 166836,
+                        "name": "Duševné zdravie",
+                        "unique_name": "mental_health"
+                    },
+                    {
+                        "id": 166841,
+                        "name": "Vyšetrenia a prehliadky",
+                        "unique_name": "tests_check_ups"
+                    },
+                    {
+                        "id": 166846,
+                        "name": "Výbava pre dieťa",
+                        "unique_name": "baby_products"
+                    },
+                    {
+                        "id": 166851,
+                        "name": "Práca a kariéra",
+                        "unique_name": "work_and_career"
+                    },
+                    {
+                        "id": 166856,
+                        "name": "Vývoj tehotenstva",
+                        "unique_name": "pregnancy_scenarios"
+                    },
+                    {
+                        "id": 166861,
+                        "name": "Partnerská podpora",
+                        "unique_name": "partner_support"
+                    },
+                    {
+                        "id": 166866,
+                        "name": "Partnerské vzťahy",
+                        "unique_name": "partner_relations"
+                    },
+                    {
+                        "id": 166871,
+                        "name": "Plánovanie",
+                        "unique_name": "planning"
+                    },
+                    {
+                        "id": 166876,
+                        "name": "Druhy pôrodov",
+                        "unique_name": "birth_types"
+                    },
+                    {
+                        "id": 166881,
+                        "name": "Zotavenie",
+                        "unique_name": "recovery"
+                    },
+                    {
+                        "id": 166886,
+                        "name": "Prvé týždne",
+                        "unique_name": "first_weeks"
+                    },
+                    {
+                        "id": 166891,
+                        "name": "Predčasný pôrod",
+                        "unique_name": "premature_birth"
+                    },
+                    {
+                        "id": 166896,
+                        "name": "Potrat a úmrtie dieťaťa",
+                        "unique_name": "miscarriage_stillbirth"
+                    },
+                    {
+                        "id": 166901,
+                        "name": "Zdravotné problémy",
+                        "unique_name": "health_concerns"
+                    },
+                    {
+                        "id": 166906,
+                        "name": "Duševné zdravie",
+                        "unique_name": "mental_health"
                     },
                     {
                         "id": 166911,
-                        "name": "Fyzické zdravie"
+                        "name": "Fyzické zdravie",
+                        "unique_name": "physical_health"
+                    },
+                    {
+                        "id": 166916,
+                        "name": "Rovnováha medzi pracovným a súkromným životom",
+                        "unique_name": "work_life_balance"
+                    },
+                    {
+                        "id": 166921,
+                        "name": "Partnerské vzťahy",
+                        "unique_name": "partner_relationships"
                     }
                 ],
                 "type_of_support": [

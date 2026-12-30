@@ -1,3 +1,5 @@
+import {DateTime} from 'luxon';
+
 /** Read both historical Android JSON-string exports and raw iOS/Drive bytes. */
 export function normaliseBackupCiphertext(input: string): string {
   if (typeof input !== 'string') throw new Error('Backup ciphertext is missing');
@@ -20,17 +22,40 @@ function validReminder(record: any): boolean {
   return Boolean(record && typeof record === 'object' && !Array.isArray(record) &&
     typeof record.uuid === 'string' && record.uuid.trim() &&
     typeof record.reminderType === 'string' && record.reminderType.trim() &&
-    ['reminderDate', 'reminderTime', 'reminderDateDefined', 'reminderTimeDefined'].every(key => Number.isSafeInteger(record[key])));
+    ['reminderDate', 'reminderTime', 'reminderDateDefined', 'reminderTimeDefined'].every(key =>
+      Number.isSafeInteger(record[key]) && DateTime.fromMillis(record[key]).isValid));
 }
 
 /** Unusable alarms must not prevent restoring usable child profiles. */
 export function normaliseBackupReminders(records: unknown): any[] {
   if (records == null || records === '') return [];
   if (!Array.isArray(records)) throw new Error('Backup contains invalid nested records');
-  return records.filter(validReminder);
+  return records.map(record => {
+    if (!record || typeof record !== 'object' || Array.isArray(record)) return undefined;
+    const historical = 'date' in record || 'time' in record;
+    const legacyMillis = (value: unknown) => typeof value === 'number' || typeof value === 'string' && value.trim()
+      ? Number(value) : NaN;
+    const date = historical ? legacyMillis(record.date) : record.reminderDate;
+    const time = historical ? legacyMillis(record.time) : record.reminderTime;
+    if (!Number.isSafeInteger(date) || !Number.isSafeInteger(time)) return undefined;
+    const explicitAlert = Number.isSafeInteger(record.reminderDateDefined) && Number.isSafeInteger(record.reminderTimeDefined);
+    let fallback: number | undefined;
+    if (!explicitAlert) {
+      const day = DateTime.fromMillis(date), clock = DateTime.fromMillis(time);
+      if (!day.isValid || !clock.isValid) return undefined;
+      const appointment = day.set({hour: clock.hour, minute: clock.minute, second: clock.second, millisecond: 0});
+      if (!appointment.isValid) return undefined;
+      fallback = appointment.minus({minutes: 1}).toMillis();
+    }
+    return {uuid: record.uuid, reminderType: historical ? 'healthCheckup' : record.reminderType,
+      reminderDate: date, reminderTime: time,
+      reminderDateDefined: explicitAlert ? record.reminderDateDefined : fallback,
+      reminderTimeDefined: explicitAlert ? record.reminderTimeDefined : fallback};
+  }).filter(validReminder);
 }
 
-export function validateBackupChildren(data: unknown, normalizedMeasurements = false): any[] {
+/** Local-snapshot mode is reserved for restoring the previous Realm dataset. */
+export function validateBackupChildren(data: unknown, normalizedMeasurements = false, origin: 'backup' | 'local-snapshot' = 'backup'): any[] {
   if (!Array.isArray(data) || !data.length || data.some(child =>
     !child || typeof child !== 'object' || typeof child.uuid !== 'string' || !/^[A-Za-z0-9_:-]{1,128}$/.test(child.uuid) ||
     (child.birthDate !== null && (!child.birthDate || !Number.isFinite(new Date(child.birthDate).getTime()))),
@@ -47,7 +72,7 @@ export function validateBackupChildren(data: unknown, normalizedMeasurements = f
       const source = child[field];
       if (source == null || source === '') continue;
       const records = typeof source === 'string' ? JSON.parse(source) : source;
-      if (!Array.isArray(records) || records.some(record => !record || typeof record !== 'object' || Array.isArray(record)))
+      if (!Array.isArray(records) || field === 'measures' && records.some(record => !record || typeof record !== 'object' || Array.isArray(record)))
         throw new Error('Backup contains invalid nested records');
       if (field === 'measures') {
         if (normalizedMeasurements) for (const record of records) {
@@ -60,13 +85,16 @@ export function validateBackupChildren(data: unknown, normalizedMeasurements = f
             throw new Error('Backup contains invalid measurement records');
           }
         }
-        for (const record of records) for (const name of ['weight', 'height', 'length']) {
+        // A rollback restores Realm's own snapshot, including text accepted by
+        // older versions. New backups still use complete numeric validation.
+        if (origin === 'backup') for (const record of records) for (const name of ['weight', 'height', 'length']) {
           validateBackupMeasurementValue(record[name]);
         }
       }
       if (field === 'reminders' && normalizedMeasurements && records.some(record => !validReminder(record)))
         throw new Error('Backup contains invalid reminder records');
-      const ids = records.filter(record => record.uuid != null).map(record => record.uuid);
+      const retained = field === 'reminders' ? normaliseBackupReminders(records) : records;
+      const ids = retained.filter(record => record.uuid != null).map(record => record.uuid);
       if (ids.some(id => typeof id !== 'string' || !id.trim()) || new Set(ids).size !== ids.length)
         throw new Error('Backup contains duplicate nested records');
     }

@@ -5,6 +5,7 @@ import {v4 as uuid} from 'uuid';
 // in the time value (and hidden seconds) when identifying the same message.
 const dateAndTime = (date: number, time: number): DateTime => {
   const clock = DateTime.fromMillis(Number(time));
+  if (!clock.isValid) return clock;
   return DateTime.fromMillis(Number(date)).set({
     hour: clock.hour, minute: clock.minute, second: clock.second, millisecond: 0,
   });
@@ -21,6 +22,7 @@ function uniqueMessages(items: any[]): any[] {
   const messages = new Map<string, any>();
   [...items].sort((a, b) => Number(new Date(a.notificationDate)) - Number(new Date(b.notificationDate)))
     .forEach(item => {
+      if (!dateAndTime(item.periodName, item.growth_period).isValid || !Number.isFinite(Number(new Date(item.notificationDate)))) return;
       const key = messageKey(item);
       const existing = messages.get(key);
       messages.set(key, existing ? {
@@ -44,6 +46,7 @@ export function getChildReminderNotifications(child: any, reminderNotis: any[], 
     const type = reminder.reminderType === 'vaccine' ? 'vcr' : 'hcr';
     const appointment = dateAndTime(reminder.reminderDate, reminder.reminderTime);
     const alert = dateAndTime(reminder.reminderDateDefined, reminder.reminderTimeDefined);
+    if (!appointment.isValid || !alert.isValid) continue;
     const birth = DateTime.fromJSDate(new Date(child.birthDate));
     const existing = history.filter(item => item.uuid === reminder.uuid && item.type === type);
 

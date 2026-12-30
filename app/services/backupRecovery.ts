@@ -37,9 +37,9 @@ export async function commitPortableRestore(children: any[], settings: Record<st
   try {await recoverPendingBackup();}
   catch {backupRuntime().recoveryRequired(); throw new Error('Restore interrupted: retry recovery or keep the previous data');}
 }
-function stateChildren(children: any[]): any[] {
+function stateChildren(children: any[], source: 'backup' | 'local-snapshot'): any[] {
   children = children.map(child => ({...child, reminders: normaliseBackupReminders(child.reminders)}));
-  if (children.length) validateBackupChildren(children, true);
+  if (children.length) validateBackupChildren(children, true, source);
   return children.map(c=>{
     const child = {...c};
     for (const key of ['birthDate','plannedTermDate','createdAt','updatedAt']) if (child[key]!=null) {child[key]=new Date(child[key]); if(!Number.isFinite(child[key].getTime()))throw new Error('Invalid recovery date');}
@@ -76,12 +76,14 @@ export async function recoverPendingBackup(rollback = false): Promise<void> {
     }
     const j: Journal = JSON.parse(row.value);
     if (j.version !== 1 || !['forward','rollback'].includes(j.direction)) throw new Error('Restore recovery journal is invalid');
-    if (rollback) {j.direction='rollback'; writeJournal(data,j);}
-    const target = j.direction==='rollback' ? j.before : j.after;
+    const direction = rollback ? 'rollback' : j.direction;
+    const target = direction==='rollback' ? j.before : j.after;
     validatePreferences(target.settings,target.preferences);
-    const children = stateChildren(target.children);
-    for (const c of children) if (j.direction !== 'rollback' && c.photoUri && !(await RNFS.exists(photoPath(c.photoUri)))) throw new Error('A restored photo is unavailable');
+    const children = stateChildren(target.children, direction === 'rollback' ? 'local-snapshot' : 'backup');
+    for (const c of children) if (direction !== 'rollback' && c.photoUri && !(await RNFS.exists(photoPath(c.photoUri)))) throw new Error('A restored photo is unavailable');
     const user: any = await userRealmCommon.openRealm(); if(!user)throw new Error('Restore storage unavailable');
+    // Validate the chosen target before making that recovery direction durable.
+    if (direction !== j.direction) {j.direction=direction; writeJournal(data,j);}
     user.write(()=>{user.deleteAll(); children.forEach(c=>user.create('ChildEntity',c,'modified'));});
     // Persist Redux before clearing the journal. If this fails, replay on restart.
     await backupRuntime().applyFlags(target.preferences);

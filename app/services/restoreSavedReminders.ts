@@ -13,7 +13,9 @@ export async function restoreSavedReminders(
     for (const child of children) {
       for (const reminder of child.reminders ?? []) {
         const clock = DateTime.fromMillis(Number(reminder.reminderTimeDefined));
-        const alert = DateTime.fromMillis(Number(reminder.reminderDateDefined)).set({
+        const day = DateTime.fromMillis(Number(reminder.reminderDateDefined));
+        if (!day.isValid || !clock.isValid) continue;
+        const alert = day.set({
           hour: clock.hour, minute: clock.minute, second: clock.second, millisecond: 0,
         });
         if (!alert.isValid || alert.toMillis() <= Date.now()) continue;
