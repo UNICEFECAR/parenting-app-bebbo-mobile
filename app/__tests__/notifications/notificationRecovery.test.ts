@@ -1,5 +1,5 @@
 /** @jest-environment-options {"customExportConditions":["node","node-addons"]} */
-import notificationReducer, {requestStartupNotificationGeneration, removeChildNotificationData} from '../../redux/reducers/notificationSlice';
+import notificationReducer, {requestStartupNotificationGeneration, removeChildNotificationData, toggleNotificationFlags, setAllNotificationData} from '../../redux/reducers/notificationSlice';
 import {repairSavedNotifications} from '../../services/repairSavedNotifications';
 import {AUTOMATIC_REPAIR, automaticRepairToken, markAutomaticRepairRequired, completeAutomaticRepair, markReminderDeletionRequired, pendingReminderDeletions} from '../../services/reminderRepair';
 import {completeReminderDeletions} from '../../services/reminderRepair';
@@ -148,4 +148,50 @@ test.each(['open','query'])('strict notification profile reads report %s failure
 test('strict notification profile reads accept a successfully verified empty database',async()=>{
  jest.mocked(openUserRealm).mockResolvedValue({objects:()=>[]} as any);
  await expect(userRealmCommon.getData(ChildEntitySchema,true)).resolves.toEqual([]);
+});
+
+
+test('preference, pending regeneration and future visibility persist together before asynchronous reads',async()=>{
+ await repairSavedNotifications(input());
+ const dismissed=JSON.parse(JSON.stringify(state.notifications[0].reminderNotis.find((row:any)=>row.subtype==='start')));
+ state={...state,localNotificationGenerateType:{generateFlag:false,generateType:'add',childuuid:'all'}};
+ dispatch(toggleNotificationFlags({key:'vchcEnabled',value:false}));
+ dispatch(toggleNotificationFlags({key:'vchcEnabled',value:true}));
+ // Simulate the process closing immediately after the preference reducer.
+ state=JSON.parse(JSON.stringify(state));
+ expect(state.localNotificationGenerateType).toEqual({generateFlag:true,generateType:'add',childuuid:'all'});
+ await repairSavedNotifications({...input(),flags:{...flags,vchcEnabled:state.vchcEnabled}});
+ expect(state.notifications[0].reminderNotis.filter((row:any)=>row.subtype!=='start').every((row:any)=>!row.isDeleted)).toBe(true);
+ expect(state.notifications[0].reminderNotis.find((row:any)=>row.subtype==='start')).toEqual(dismissed);
+});
+
+
+test('automatic history deduplication preserves dismissal and read flags across repeated regeneration',()=>{
+ const message={type:'vc',title:'vcNoti1',growth_period:6532,days_from:365,days_to:1460,isRead:false,isDeleted:false};
+ dispatch(setAllNotificationData([{childuuid:'a',vcnotis:[message,{...message,isRead:true,isDeleted:true}],hcnotis:[],gwcdnotis:[],reminderNotis:[]}]));
+ expect(state.notifications[0].vcnotis).toEqual([{...message,isRead:true,isDeleted:true}]);
+ dispatch(setAllNotificationData([{...state.notifications[0],vcnotis:[message,...state.notifications[0].vcnotis]}]));
+ expect(state.notifications[0].vcnotis).toHaveLength(1);expect(state.notifications[0].vcnotis[0]).toMatchObject({isRead:true,isDeleted:true});
+});
+
+test.each([false,true])('interrupted prematurity-only edits reset development only after the intended profile commits (%s)',async committed=>{
+ const current={...child(),isPremature:committed?'true':'false',plannedTermDate:committed?'2024-02-01':null};
+ const history={childuuid:'a',lastgwperiodid:1,gwcdnotis:[{type:'gw',isRead:true},{type:'cd',isDeleted:true}],vcnotis:[{type:'vc',isDeleted:true}],reminderNotis:[]};
+ state={...state,notifications:[history]};
+ await markAutomaticRepairRequired('a',true,current.birthDate,{developmentOnly:true,isPremature:'true',plannedTermDate:'2024-02-01T00:00:00.000Z'});
+ await repairSavedNotifications(input([current] as any));
+ expect(state.notifications[0].gwcdnotis).toEqual(committed?[{type:'gw',isRead:true}]:history.gwcdnotis);
+ expect(state.notifications[0].vcnotis).toEqual(history.vcnotis);
+ expect(await automaticRepairToken()).toBeDefined();
+});
+
+
+test('ordinary startup reconciles enabled future visibility without reviving already-due dismissals',async()=>{
+ await repairSavedNotifications(input());
+ const reminders=state.notifications[0].reminderNotis.map((row:any)=>({...row,isRead:true,isDeleted:true}));
+ state={...state,notifications:[{childuuid:'a',gwcdnotis:[{type:'gw',notificationDate:Date.now()+3600000,isDeleted:true},{type:'cd',notificationDate:Date.now()-60000,isDeleted:true}],reminderNotis:reminders}]};
+ await repairSavedNotifications(input());
+ expect(state.notifications[0].gwcdnotis.map((row:any)=>row.isDeleted)).toEqual([false,true]);
+ expect(state.notifications[0].reminderNotis.find((row:any)=>row.subtype==='start').isDeleted).toBe(true);
+ expect(state.notifications[0].reminderNotis.filter((row:any)=>row.subtype!=='start').every((row:any)=>!row.isDeleted&&row.isRead)).toBe(true);
 });

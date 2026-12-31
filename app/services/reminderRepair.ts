@@ -20,13 +20,15 @@ export async function automaticRepairToken(): Promise<string | undefined> {
   if (!realm) throw new Error('Notification repair storage unavailable');
   return realm.objects<any>('ConfigSettings').filtered('key == $0', AUTOMATIC_REPAIR)[0]?.value;
 }
-export async function markAutomaticRepairRequired(childUuid?: string, resetHistory = false, birthDate?: string): Promise<void> {
+export type AutomaticHistoryReset = {uuid: string; birthDate?: string; developmentOnly?: boolean; isPremature?: string; plannedTermDate?: string | null};
+export async function markAutomaticRepairRequired(childUuid?: string, resetHistory = false, birthDate?: string,
+  development?: Omit<AutomaticHistoryReset, 'uuid' | 'birthDate'>): Promise<void> {
   const realm = await dataRealmCommon.openRealm();
   if (!realm) throw new Error('Notification repair storage unavailable');
   realm.write(() => {
     const rows = realm.objects<any>('ConfigSettings').filtered('key == $0', AUTOMATIC_REPAIR);
-    const resetChildren: Array<{uuid: string; birthDate?: string}> = rows[0]?.value ? JSON.parse(rows[0].value).resetChildren : [];
-    if (childUuid && resetHistory) resetChildren.push({uuid: childUuid, birthDate});
+    const resetChildren: AutomaticHistoryReset[] = rows[0]?.value ? JSON.parse(rows[0].value).resetChildren : [];
+    if (childUuid && resetHistory) resetChildren.push({uuid: childUuid, birthDate, ...development});
     realm.delete(rows);
     realm.create('ConfigSettings', {key: AUTOMATIC_REPAIR, value: JSON.stringify({token: `${Date.now()}:${Math.random()}`, resetChildren}), createdAt: new Date(), updatedAt: new Date()});
   });

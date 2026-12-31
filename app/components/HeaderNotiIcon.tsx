@@ -148,7 +148,8 @@ const HeaderNotiIcon = (props: any): any => {
                     inputAllGrowthPeriods,
                     inputGrowthEnabledFlag,
                     inputDevelopmentEnabledFlag,
-                    inputVchcEnabledFlag
+                    inputVchcEnabledFlag,
+                    notiExist
                   );
                   ////  append new notifications for child
                   const allgwcdnotis: any = [];

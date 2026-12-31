@@ -1,5 +1,5 @@
 jest.mock('../../services/reminderRepair',()=>({markAutomaticRepairRequired:jest.fn().mockResolvedValue(undefined)}));
-import {addChild, getAllChildren, getAllChildrenDetails} from '../../services/childCRUD';
+import {addChild, getAllChildren, getAllChildrenDetails, getTaxonomyData} from '../../services/childCRUD';
 import {userRealmCommon} from '../../database/dbquery/userRealmCommon';
 import {dataRealmCommon} from '../../database/dbquery/dataRealmCommon';
 import getAllDataToStore from '../../assets/translations/appOfflineData/getDataToStore';
@@ -102,4 +102,31 @@ test('notification profile lookup propagates unavailable storage and distinguish
  expect(userRealmCommon.getData).toHaveBeenLastCalledWith(expect.objectContaining({name:'ChildEntity'}),true);
  jest.mocked(userRealmCommon.getData).mockResolvedValueOnce([]);
  await expect(getAllChildrenDetails(dispatch,ages,1,true)).resolves.toEqual([]);
+});
+
+
+test('two premature profiles receive isolated corrected-age taxonomy data',async()=>{
+ jest.useFakeTimers().setSystemTime(new Date('2027-01-01T00:00:00Z'));
+ try {
+  const age=require('../../instances/bebbo/assets/offlinecontent/taxonomies').taxonomydata['ro-ro'][0].allData.child_age;
+  const before=JSON.stringify(age);
+  const [a,b]=await Promise.all([getTaxonomyData(1,'2026-10-18',age,'2026-12-21','true'),getTaxonomyData(1,'2026-10-20',age,'2026-11-29','true')]);
+  expect(String(a.prematureTaxonomyId)).toBe('43');expect(String(b.prematureTaxonomyId)).toBe('44');
+  expect(a).not.toBe(b);expect(JSON.stringify(age)).toBe(before);
+ }finally{jest.useRealTimers();}
+});
+
+test.each([
+ ['false',undefined,'true','2024-12-20'],
+ ['true','2024-12-20','false','2024-12-20'],
+ ['true','2024-12-20','true','2024-12-25'],
+])('changing prematurity/planned term (%s %s to %s %s) preserves other history',async(oldPremature,oldPlanned,newPremature,newPlanned)=>{
+ const old={...child,isPremature:oldPremature,plannedTermDate:oldPlanned,reminders:[]};
+ mockNotificationRows=[{childuuid:'active',lastgwperiodid:1,gwcdnotis:[{type:'cd',isDeleted:true},{type:'gw',isRead:true}],vcnotis:[{type:'vc',isDeleted:true}],hcnotis:[],reminderNotis:[{uuid:'manual',isDeleted:true}]}];
+ jest.mocked(userRealmCommon.getFilteredData).mockResolvedValue([old] as any);
+ await addChild('en',true,2,[{...child,isPremature:newPremature,plannedTermDate:newPlanned}],dispatch,{},ages);
+ const reset=actions.find(action=>action.type==='notificationData')?.payload[0];
+ expect(reset?.gwcdnotis).toEqual([{type:'gw',isRead:true}]);
+ expect(reset?.vcnotis).toEqual(mockNotificationRows[0].vcnotis);expect(reset?.reminderNotis).toEqual(mockNotificationRows[0].reminderNotis);
+ expect(userRealmCommon.deleteNestedMeasures).not.toHaveBeenCalled();expect(userRealmCommon.deleteNestedReminders).not.toHaveBeenCalled();
 });

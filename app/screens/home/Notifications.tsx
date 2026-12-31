@@ -326,7 +326,7 @@ const Notifications = (): any => {
           item.type == notiItem.type
       );
       const newItem: any = { ...notiItem };
-      newItem.isDeleted = newItem.isDeleted == true ? false : true;
+      newItem.isDeleted = true;
       delete newItem.isChecked;
       const allgwcdnotis = [...currentChildNotis.gwcdnotis];
       allgwcdnotis[notitoUpdateIndex] = newItem;
@@ -343,7 +343,7 @@ const Notifications = (): any => {
           item.type == notiItem.type
       );
       const newItem: any = { ...notiItem };
-      newItem.isDeleted = newItem.isDeleted == true ? false : true;
+      newItem.isDeleted = true;
       delete newItem.isChecked;
       const allvcnotis = [...currentChildNotis.vcnotis];
       allvcnotis[notitoUpdateIndex] = newItem;
@@ -360,7 +360,7 @@ const Notifications = (): any => {
           item.type == notiItem.type
       );
       const newItem: any = { ...notiItem };
-      newItem.isDeleted = newItem.isDeleted == true ? false : true;
+      newItem.isDeleted = true;
       delete newItem.isChecked;
       const allhcnotis = [...currentChildNotis.hcnotis];
       allhcnotis[notitoUpdateIndex] = newItem;
@@ -412,7 +412,7 @@ const Notifications = (): any => {
         );
         if (notitoUpdateIndex < 0) return;
         const newItem: any = { ...notiItem };
-        newItem.isDeleted = newItem.isDeleted == true ? false : true;
+        newItem.isDeleted = true;
         delete newItem.isChecked;
         const allgwcdnotis = [...currentChildNotis.gwcdnotis];
         allgwcdnotis[notitoUpdateIndex] = newItem;
@@ -426,7 +426,7 @@ const Notifications = (): any => {
         );
         if (notitoUpdateIndex < 0) return;
         const newItem: any = { ...notiItem };
-        newItem.isDeleted = newItem.isDeleted == true ? false : true;
+        newItem.isDeleted = true;
         delete newItem.isChecked;
         const allvcnotis = [...currentChildNotis.vcnotis];
         allvcnotis[notitoUpdateIndex] = newItem;
@@ -440,7 +440,7 @@ const Notifications = (): any => {
         );
         if (notitoUpdateIndex < 0) return;
         const newItem: any = { ...notiItem };
-        newItem.isDeleted = newItem.isDeleted == true ? false : true;
+        newItem.isDeleted = true;
         delete newItem.isChecked;
         const allhcnotis = [...currentChildNotis.hcnotis];
         allhcnotis[notitoUpdateIndex] = newItem;
@@ -456,7 +456,7 @@ const Notifications = (): any => {
           );
           if (notitoUpdateIndex < 0) return;
         const newItem: any = { ...notiItem };
-          newItem.isDeleted = newItem.isDeleted == true ? false : true;
+          newItem.isDeleted = true;
           delete newItem.isChecked;
           const allremindenotis = [...currentChildNotis.reminderNotis];
           allremindenotis[notitoUpdateIndex] = newItem;

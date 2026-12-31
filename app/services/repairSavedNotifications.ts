@@ -1,4 +1,4 @@
-import {automaticRepairToken, markAutomaticRepairRequired, pendingReminderDeletions, completeReminderDeletions} from './reminderRepair';
+import {type AutomaticHistoryReset, automaticRepairToken, markAutomaticRepairRequired, pendingReminderDeletions, completeReminderDeletions} from './reminderRepair';
 import LocalNotifications from './LocalNotifications';
 import {restoreSavedReminders} from './restoreSavedReminders';
 import {getChildReminderNotifications} from './reminderNotifications';
@@ -16,7 +16,7 @@ export async function repairSavedNotifications(input: Input, fullRestore = false
   if (fullRestore && !(await automaticRepairToken())) await markAutomaticRepairRequired();
   const automatic = await automaticRepairToken();
   const rebuildAutomatic = fullRestore || Boolean(automatic);
-  const resetChildren: Array<{uuid: string; birthDate?: string}> = automatic ? JSON.parse(automatic).resetChildren : [];
+  const resetChildren: AutomaticHistoryReset[] = automatic ? JSON.parse(automatic).resetChildren : [];
   const deletions = await pendingReminderDeletions();
   const disabledTypes = [...(!flags.growthEnabled ? ['gw'] : []),
     ...(!flags.developmentEnabled ? ['cd'] : []), ...(!flags.vchcEnabled ? ['vc', 'hc', 'vcr', 'hcr'] : [])];
@@ -28,13 +28,17 @@ export async function repairSavedNotifications(input: Input, fullRestore = false
     const reminderHistory = (previous?.reminderNotis ?? []).filter((item: any) => !deletions.some(deletion =>
       deletion.childUuid === child.uuid && deletion.reminderUuid === item.uuid &&
       !(child.reminders ?? []).some((reminder: any) => reminder.uuid === item.uuid)));
-    const future = (rows: any[], enabled: boolean) => rows.map(item => !enabled && Number(new Date(item.notificationDate)) > Date.now() ? {...item, isDeleted: true} : item);
-    if (fullRestore || resetChildren.some(item => item.uuid === child.uuid && (!item.birthDate || Number(new Date(item.birthDate)) === Number(new Date(child.birthDate))))) return {childuuid: child.uuid,
-      reminderNotis: getChildReminderNotifications(child, reminderHistory, flags.vchcEnabled, fullRestore)};
+    const future = (rows: any[], enabled: boolean) => rows.map(item => Number(new Date(item.notificationDate)) > Date.now() ? {...item, isDeleted: !enabled} : item);
+    const reset = resetChildren.filter(item => item.uuid === child.uuid &&
+      (!item.birthDate || Number(new Date(item.birthDate)) === Number(new Date(child.birthDate))) &&
+      (!item.developmentOnly || (String(child.isPremature ?? 'false') === item.isPremature &&
+        (child.plannedTermDate ? new Date(child.plannedTermDate).toISOString() : null) === item.plannedTermDate)));
+    if (fullRestore || reset.some(item => !item.developmentOnly)) return {childuuid: child.uuid,
+      reminderNotis: getChildReminderNotifications(child, reminderHistory, flags.vchcEnabled, true)};
     return {...previous, childuuid: child.uuid,
-      gwcdnotis: (previous?.gwcdnotis ?? []).map((item: any) => future([item], item.type === 'gw' ? flags.growthEnabled : flags.developmentEnabled)[0]),
+      gwcdnotis: (previous?.gwcdnotis ?? []).filter((item: any) => !reset.length || item.type !== 'cd').map((item: any) => future([item], item.type === 'gw' ? flags.growthEnabled : flags.developmentEnabled)[0]),
       vcnotis: future(previous?.vcnotis ?? [], flags.vchcEnabled), hcnotis: future(previous?.hcnotis ?? [], flags.vchcEnabled),
-      reminderNotis: getChildReminderNotifications(child, reminderHistory, flags.vchcEnabled, fullRestore)};
+      reminderNotis: getChildReminderNotifications(child, reminderHistory, flags.vchcEnabled, true)};
   })));
   if (rebuildAutomatic) {
     // Old automatic identifiers must not survive alongside their replacements.

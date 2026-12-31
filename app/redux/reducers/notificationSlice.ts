@@ -1,3 +1,4 @@
+import {mergeAutomaticNotificationHistory} from '../../services/notificationHistory';
 import { createSlice, PayloadAction } from '@reduxjs/toolkit';
 interface NotiDataType {
   notifications: Array<any>;
@@ -49,7 +50,13 @@ export const notificationSlice = createSlice({
       state,
       action: PayloadAction<any>,
     ):any => {
-      state.notifications = (action.payload);
+      state.notifications = action.payload.map((row: any) => {
+        const normalized = {...row};
+        for (const key of ['gwcdnotis', 'vcnotis', 'hcnotis']) {
+          if (Array.isArray(row[key])) normalized[key] = mergeAutomaticNotificationHistory(row[key]);
+        }
+        return normalized;
+      });
     },
     removeReminderNotifications: (
       state,
@@ -64,7 +71,20 @@ export const notificationSlice = createSlice({
     },
     toggleNotificationFlags: (state: any,
       action: PayloadAction<any>,):any => {
-      state[action.payload.key] = action.payload.value;
+      const {key, value} = action.payload;
+      if (state[key] === value) return;
+      state[key] = value;
+      // Persist the preference, future visibility and regeneration request in
+      // one Redux update, before Settings starts any asynchronous profile read.
+      const types = key === 'growthEnabled' ? ['gw'] : key === 'developmentEnabled' ? ['cd'] : ['vc', 'hc', 'vcr', 'hcr'];
+      for (const row of state.notifications) {
+        for (const field of ['gwcdnotis', 'vcnotis', 'hcnotis', 'reminderNotis']) {
+          for (const item of row[field] ?? []) {
+            if (types.includes(item.type) && Number(new Date(item.notificationDate)) > Date.now()) item.isDeleted = !value;
+          }
+        }
+      }
+      state.localNotificationGenerateType = {generateFlag: true, generateType: 'add', childuuid: 'all'};
     },
     setAllLocalNotificationData: (
       state,

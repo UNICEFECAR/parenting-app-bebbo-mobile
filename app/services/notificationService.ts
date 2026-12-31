@@ -60,7 +60,8 @@ export const getVCNotis = (allVaccinePeriods: any, allGrowthPeriods: any, child:
 }
 export const getHCReminderNotis = (allHealthCheckupsData: any, allGrowthPeriods: any, child: any): any => {
   const noti: any[] = [];
-  allHealthCheckupsData.map((hcItem: any) => {
+  const calendar = allHealthCheckupsData.map((item: any) => ({...item}));
+  calendar.map((hcItem: any) => {
     // hcItem.vaccines = getVaccinesForHCPeriod(hcItem.growth_period) // this is to show which vaccines are given / not given in Healthchecks period
     // hcItem.vaccination_opens = getVaccineOpens(hcItem.growth_period).vaccination_opens;
     const item = allGrowthPeriods.find((item: any) => item.id == hcItem.growth_period);
@@ -68,7 +69,7 @@ export const getHCReminderNotis = (allHealthCheckupsData: any, allGrowthPeriods:
       hcItem.vaccination_opens = item?.vaccination_opens;
     }
   })
-  const allHCData = allHealthCheckupsData.sort(
+  const allHCData = calendar.sort(
     (a: any, b: any) => a.vaccination_opens - b.vaccination_opens,
   );
   allHCData.forEach((hcItem: any, index: number) => {
@@ -106,13 +107,18 @@ export const isPeriodsMovedAhead = (childAge: any, notiExist: any, child: any, a
     (a: any, b: any) => new Date(a.notificationDate).getTime() - new Date(b.notificationDate).getTime(),
   );
   const lastvcperiod = vcNotis.findIndex((item: any) => item.growth_period == notiExist.lastvcperiodid)
-  const currentvcperiod = vcNotis.findIndex((item: any) => item.days_from <= childAgeInDays && item.days_to >= childAgeInDays)
+  const currentvcperiod = vcNotis.findIndex((item: any) => item.days_from <= childAgeInDays && item.days_to > childAgeInDays)
 
   const hcNotis: any = getHCReminderNotis(allHealthCheckupsData, allGrowthPeriods, child);
   const lasthcperiod = hcNotis.findIndex((item: any) => item.growth_period == notiExist.lasthcperiodid)
-  const currenthcperiod = hcNotis.findIndex((item: any) => item.days_from <= childAgeInDays && item.days_to >= childAgeInDays)
+  const currenthcperiod = hcNotis.findIndex((item: any) => item.days_from <= childAgeInDays && item.days_to > childAgeInDays)
 
-  if (childAgeObj.findIndex((item: any) => item.id == notiExist.lastgwperiodid) <
+  const currentDevelopment = childAgeObj.findIndex((item: any) => String(item.id) === String(child.taxonomyData.prematureTaxonomyId ?? child.taxonomyData.id));
+  const lastDevelopment = Math.max(-1, ...(notiExist.gwcdnotis ?? []).filter((item: any) => item.type === 'cd')
+    .map((item: any) => childAgeObj.findIndex((period: any) => String(period.id) === String(item.growth_period))));
+  const staleDevelopmentLabels = (notiExist.gwcdnotis ?? []).some((item: any) => item.type === 'cd' &&
+    childAgeObj.some((period: any) => String(period.id) === String(item.growth_period) && period.name !== item.periodName));
+  if (staleDevelopmentLabels || lastDevelopment < currentDevelopment || childAgeObj.findIndex((item: any) => item.id == notiExist.lastgwperiodid) <
     childAgeObj.findIndex((item: any) => item.id == child.taxonomyData.id) || lastvcperiod < currentvcperiod || lasthcperiod < currenthcperiod) {
     return true
   } else {
@@ -148,7 +154,8 @@ export const getCDGWNotisForChild = (childTaxonomyData: any, child: any, prematu
   //if> 3months then add noti
   //check gap between days_to and days_from
   const childBirthDatePlanned = developmentBirthDate(child);
-  const activityTaxonomyId = child?.taxonomyData?.prematureTaxonomyId ?? child?.taxonomyData?.id;
+  const developmentPeriod = prematureTaxonomy ?? childTaxonomyData;
+  const activityTaxonomyId = developmentPeriod.id;
 
   if ((childDaysTo - childDaysFrom) <= appConfig.oneMonthDays) {
     noti.push(
@@ -161,7 +168,7 @@ export const getCDGWNotisForChild = (childTaxonomyData: any, child: any, prematu
         "notificationDate": DateTime.fromJSDate(new Date(childBirthDatePlanned)).plus({ days: childDaysFrom == 0 ? childDaysFrom + appConfig.afterDays + 1 : childDaysFrom + appConfig.afterDays }),
         "isRead": false,
         "isDeleted": false,
-        "periodName": childTaxonomyData.name,
+        "periodName": developmentPeriod.name,
         "growth_period": activityTaxonomyId
       },
       {
@@ -173,7 +180,7 @@ export const getCDGWNotisForChild = (childTaxonomyData: any, child: any, prematu
         "notificationDate": DateTime.fromJSDate(new Date(childBirthDatePlanned)).plus({ days: childDaysTo - appConfig.beforeDays }),
         "isRead": false,
         "isDeleted": false,
-        "periodName": childTaxonomyData.name,
+        "periodName": developmentPeriod.name,
         "growth_period": activityTaxonomyId
       },
     )
@@ -189,7 +196,7 @@ export const getCDGWNotisForChild = (childTaxonomyData: any, child: any, prematu
         "notificationDate": DateTime.fromJSDate(new Date(childBirthDatePlanned)).plus({ days: childDaysFrom + appConfig.afterDays }),
         "isRead": false,
         "isDeleted": false,
-        "periodName": childTaxonomyData.name,
+        "periodName": developmentPeriod.name,
         "growth_period": activityTaxonomyId
       })
     const diff = Math.round((childDaysTo - childDaysFrom) / appConfig.oneMonthDays);
@@ -198,7 +205,7 @@ export const getCDGWNotisForChild = (childTaxonomyData: any, child: any, prematu
       // check difference between today and notification date in days and if greater than or equal to appConfig.oneMonthDays then isDeleted=false
       let numOfDays: any;
       if (isFutureDateTime(notificationDate) == true) {
-        numOfDays = (notificationDate).diff((DateTime.now()), 'days').toObject().days
+        numOfDays = 0
       } else {
         numOfDays = (DateTime.now()).diff((notificationDate), 'days').toObject().days
       }
@@ -212,7 +219,7 @@ export const getCDGWNotisForChild = (childTaxonomyData: any, child: any, prematu
           "notificationDate": notificationDate,
           "isRead": false,
           "isDeleted": isNewChild == true ? numOfDays < appConfig.oneMonthDays - appConfig.beforeDays ? false : true : false,
-          "periodName": childTaxonomyData.name,
+          "periodName": developmentPeriod.name,
           "growth_period": activityTaxonomyId
         },
       )
@@ -229,7 +236,7 @@ export const getCDGWNotisForChild = (childTaxonomyData: any, child: any, prematu
         "notificationDate": DateTime.fromJSDate(new Date(childBirthDatePlanned)).plus({ days: childDaysFrom + appConfig.afterDays }),
         "isRead": false,
         "isDeleted": false,
-        "periodName": childTaxonomyData.name,
+        "periodName": developmentPeriod.name,
         "growth_period": activityTaxonomyId
       })
     const diff = Math.round((childDaysTo - childDaysFrom) / appConfig.twoMonthDays);
@@ -238,7 +245,7 @@ export const getCDGWNotisForChild = (childTaxonomyData: any, child: any, prematu
       // check difference between today and notification date in days and if greater than or equal to appConfig.twoMonthDays then isDeleted=false
       let numOfDays: any;
       if (isFutureDateTime(notificationDate) == true) {
-        numOfDays = (notificationDate).diff((DateTime.now()), 'days').toObject().days
+        numOfDays = 0
       } else {
         numOfDays = (DateTime.now()).diff((notificationDate), 'days').toObject().days
       }
@@ -252,14 +259,14 @@ export const getCDGWNotisForChild = (childTaxonomyData: any, child: any, prematu
           "notificationDate": notificationDate,
           "isRead": false,
           "isDeleted": isNewChild == true ? numOfDays < appConfig.twoMonthDays - appConfig.beforeDays ? false : true : false,
-          "periodName": childTaxonomyData.name,
+          "periodName": developmentPeriod.name,
           "growth_period": activityTaxonomyId
         },
       )
     }
   }
 
-  if ((childTaxonomyData.days_to - childTaxonomyData.days_from) >= appConfig.threeeMonthDays) {
+  if ((childTaxonomyData.days_to - childTaxonomyData.days_from) > appConfig.threeeMonthDays) {
     const diff = Math.round((childTaxonomyData.days_to - childTaxonomyData.days_from) / appConfig.twoMonthDays);
     for (let i = 0; i < diff; i++) {
       const notificationDate = DateTime.fromJSDate(new Date(child.birthDate)).plus({ days: (i == diff - 1) ? childTaxonomyData.days_to - 1 : childTaxonomyData.days_to < childTaxonomyData.days_from + (i * appConfig.twoMonthDays) + appConfig.twoMonthDays ? childTaxonomyData.days_to - 1 : childTaxonomyData.days_from + (i * appConfig.twoMonthDays) + appConfig.twoMonthDays - 2 });
@@ -268,7 +275,7 @@ export const getCDGWNotisForChild = (childTaxonomyData: any, child: any, prematu
       if (!isGrowthDataExist) {
         let numOfDays2: any;
         if (isFutureDateTime(notificationDate) == true) {
-          numOfDays2 = (notificationDate).diff((DateTime.now()), 'days').toObject().days
+          numOfDays2 = 0
         } else {
           numOfDays2 = (DateTime.now()).diff((notificationDate), 'days').toObject().days
         }
@@ -310,39 +317,42 @@ export const getCDGWNotisForChild = (childTaxonomyData: any, child: any, prematu
   }
   return noti;
 }
-export const getNextChildNotification = (gwperiodid: any, vcperiodid: any, hcperiodid: any, child: any, childAge: any, allHealthCheckupsData: any, allVaccinePeriods: any, allGrowthPeriods: any, growthEnabledFlag: boolean, developmentEnabledFlag: boolean, vchcEnabledFlag: boolean): any => {
+export const getNextChildNotification = (gwperiodid: any, vcperiodid: any, hcperiodid: any, child: any, childAge: any, allHealthCheckupsData: any, allVaccinePeriods: any, allGrowthPeriods: any, growthEnabledFlag: boolean, developmentEnabledFlag: boolean, vchcEnabledFlag: boolean, history?: any): any => {
   const childAgeInDays = getCurrentChildAgeInDays(
     DateTime.fromJSDate(new Date(child.birthDate)).toMillis(),
-  );
-  const childBirthDatePlanned = developmentBirthDate(child);
-  const childAgeInDaysForCD = getCurrentChildAgeInDays(
-    DateTime.fromJSDate(new Date(childBirthDatePlanned)).toMillis(),
   );
   const childAgeObj = [...(childAge ?? [])].sort(
     (a: any, b: any) => a.days_from - b.days_from,
   );
   const activityTaxonomyId = child?.taxonomyData?.prematureTaxonomyId || child?.taxonomyData?.id;
-  const lastchildgwperiod = childAgeObj.find((item: any) => String(item.id) == String(gwperiodid));
-  let vcnotis: any[] = [];
-  let hcnotis: any[] = [];
+  let vcnotis: any[] = [], hcnotis: any[] = [];
   let lastgwperiodid = gwperiodid, lastvcperiodid = vcperiodid, lasthcperiodid = hcperiodid;
+  const repairedDevelopment: any[] = (history?.gwcdnotis ?? []).filter((item: any) => item.type === 'cd').map((item: any) => {
+    const period = childAgeObj.find((row: any) => String(row.id) === String(item.growth_period));
+    return period ? {...item, periodName: period.name} : item;
+  });
   let gwcdnotis: any[] = [];
-  if (lastchildgwperiod != null && lastchildgwperiod != undefined && lastchildgwperiod != "") {
-    const lastchildgwperiodIndex = childAgeObj.findIndex((item: any) => String(item.id) == String(gwperiodid));
-    const currentchildgwperiodIndex = childAgeObj.findIndex((element: any) => element.days_from > lastchildgwperiod.days_from && element.days_to > childAgeInDaysForCD && element.days_from <= childAgeInDaysForCD);
-    const prematurechildgwperiod = childAgeObj.find((item: any) => String(item.id) == String(activityTaxonomyId));
-    //find next period and calculate for it and return for gw cd noti
-    for (let i = lastchildgwperiodIndex + 1; i <= currentchildgwperiodIndex; i++) {
-      const childDaysTo = child?.taxonomyData?.prematureTaxonomyId ? prematurechildgwperiod.days_to : childAgeObj[i].days_to;
-      const childDaysFrom = child?.taxonomyData?.prematureTaxonomyId ? prematurechildgwperiod.days_from : childAgeObj[i].days_from;
-      const currentgwPeriodNoti = getCDGWNotisForChild(childAgeObj[i], child, prematurechildgwperiod, childDaysTo, childDaysFrom, false);
-      lastgwperiodid = childAgeObj[i].id;
-      currentgwPeriodNoti.forEach((noti: any) => {
-        gwcdnotis.push(noti)
-      })
-    }
+  const lastGrowth = childAgeObj.findIndex((period: any) => String(period.id) === String(gwperiodid));
+  const currentGrowth = childAgeObj.findIndex((period: any) => String(period.id) === String(child.taxonomyData.id));
+  const currentDevelopment = childAgeObj.findIndex((period: any) => String(period.id) === String(activityTaxonomyId));
+  const priorDevelopment = history ? (history.gwcdnotis ?? []).filter((item: any) => item.type === 'cd') : undefined;
+  const lastDevelopment = priorDevelopment
+    ? Math.max(-1, ...priorDevelopment.map((item: any) => childAgeObj.findIndex((period: any) => String(period.id) === String(item.growth_period))))
+    : lastGrowth;
+  // A reset development history starts at its current corrected period. Growth
+  // and CD otherwise catch up independently, using each missed period's dates.
+  const firstDevelopment = lastDevelopment < 0 ? currentDevelopment : lastDevelopment + 1;
+  for (let index = firstDevelopment; index >= 0 && index <= currentDevelopment; index++) {
+    const period = childAgeObj[index];
+    gwcdnotis.push(...getCDGWNotisForChild(period, child, period, period.days_to, period.days_from, false)
+      .filter((item: any) => item.type === 'cd'));
   }
-  console.log(allVaccinePeriods, typeof allVaccinePeriods, "..getNextChildNotificationallVaccinePeriods.length")
+  for (let index = lastGrowth + 1; index >= 0 && index <= currentGrowth; index++) {
+    const period = childAgeObj[index];
+    gwcdnotis.push(...getCDGWNotisForChild(period, child, period, period.days_to, period.days_from, false)
+      .filter((item: any) => item.type === 'gw'));
+    lastgwperiodid = period.id;
+  }
 
   ///perform computation for hc,vc
   // get all notis between last period id to current running period
@@ -350,8 +360,8 @@ export const getNextChildNotification = (gwperiodid: any, vcperiodid: any, hcper
     (a: any, b: any) => new Date(a.notificationDate).getTime() - new Date(b.notificationDate).getTime(),
   );
   const lastvcperiod = vcNotis.findIndex((item: any) => item.growth_period == vcperiodid)
-  const currentvcperiod = vcNotis.findIndex((item: any) => item.days_from <= childAgeInDays && item.days_to >= childAgeInDays)
-  if (lastvcperiod >= 0) {
+  const currentvcperiod = vcNotis.findIndex((item: any) => item.days_from <= childAgeInDays && item.days_to > childAgeInDays)
+  if (currentvcperiod >= 0) {
     vcNotis.forEach((element: any, index: number) => {
       if (index > lastvcperiod && index <= currentvcperiod) {
         lastvcperiodid = element.growth_period;
@@ -362,8 +372,8 @@ export const getNextChildNotification = (gwperiodid: any, vcperiodid: any, hcper
 
   const hcNotis: any = getHCReminderNotis(allHealthCheckupsData, allGrowthPeriods, child);
   const lasthcperiod = hcNotis.findIndex((item: any) => item.growth_period == hcperiodid)
-  const currenthcperiod = hcNotis.findIndex((item: any) => item.days_from <= childAgeInDays && item.days_to >= childAgeInDays)
-  if (lasthcperiod >= 0) {
+  const currenthcperiod = hcNotis.findIndex((item: any) => item.days_from <= childAgeInDays && item.days_to > childAgeInDays)
+  if (currenthcperiod >= 0) {
     hcNotis.forEach((element: any, index: number) => {
       if (index > lasthcperiod && index <= currenthcperiod) {
         lasthcperiodid = element.growth_period;
@@ -398,7 +408,7 @@ export const getNextChildNotification = (gwperiodid: any, vcperiodid: any, hcper
     })
   }
   const notis = {
-    lastgwperiodid, gwcdnotis,
+    lastgwperiodid, gwcdnotis: [...repairedDevelopment, ...gwcdnotis],
     lastvcperiodid, vcnotis,
     lasthcperiodid, hcnotis,
   }
@@ -421,10 +431,10 @@ export const getChildNotification = (child: any, childAge: any, allHealthCheckup
 
       const vcNotis: any = getVCNotis(allVaccinePeriods, allGrowthPeriods, child);
       //sort by days_from => find days_from period id to
-      let currentvcPeriodNoti = vcNotis.filter((item: any) => item.days_from <= childAgeInDays && item.days_to >= childAgeInDays)
+      let currentvcPeriodNoti = vcNotis.filter((item: any) => item.days_from <= childAgeInDays && item.days_to > childAgeInDays)
 
       const hcNotis: any = getHCReminderNotis(allHealthCheckupsData, allGrowthPeriods, child);
-      let currenthcPeriodNoti = hcNotis.filter((item: any) => item.days_from <= childAgeInDays && item.days_to >= childAgeInDays)
+      let currenthcPeriodNoti = hcNotis.filter((item: any) => item.days_from <= childAgeInDays && item.days_to > childAgeInDays)
 
       if (vchcEnabledFlag == false) {
         if (currentvcPeriodNoti.length > 0) {

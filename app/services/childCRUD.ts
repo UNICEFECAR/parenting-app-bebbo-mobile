@@ -81,7 +81,7 @@ export const between = (x: any, min: any, max: any): any => {
 export const checkBetween = async (param: any, users: any, childAge: any): Promise<any> => {
   let ageData: any = [];
   const isPreg = isPregnancy() ? 2 : 1;
-  const sortedChildAge = [...childAge].sort((a, b) =>
+  const sortedChildAge = (childAge as any[]).map((item: any) => ({...item})).sort((a, b) =>
     a.name === "Pregnancy" ? 1 : b.name === "Pregnancy" ? -1 : 0
   );
   
@@ -376,6 +376,7 @@ export const dateTimesAreSameDay = (dateTime1: any, dateTime2: any): any => {
 
 export const addChild = async (languageCode: any, editScreen: boolean, param: number, data: any, dispatch: any, navigation: any, childAge: any, relationship?: any, userRelationToParent?: any, netInfo?: any, isDefaultChild?: boolean, isSibling?: boolean, parentName?: any): Promise<any> => {
   let oldBirthDate;
+  let developmentChanged = false;
   console.log(editScreen, "..editScreen..", data[0].isExpected);
   if (editScreen) {
     let oldChild = await userRealmCommon.getFilteredData<ChildEntity>(ChildEntitySchema, `uuid == '${data[0].uuid}'`);
@@ -383,9 +384,15 @@ export const addChild = async (languageCode: any, editScreen: boolean, param: nu
     if (oldChild?.length > 0) {
       oldChild = oldChild.map((item: any) => item)[0];
       oldBirthDate = oldChild.birthDate;
+      const day = (value: any): string | null => value ? DateTime.fromJSDate(new Date(value)).toISODate() : null;
+      developmentChanged = String(oldChild.isPremature ?? 'false') !== String(data[0].isPremature ?? 'false') ||
+        day(oldChild.plannedTermDate) !== day(data[0].plannedTermDate);
     }
     try {
-      await markAutomaticRepairRequired(data[0].uuid, !dateTimesAreSameDay(new Date(oldBirthDate), new Date(data[0].birthDate)), new Date(data[0].birthDate).toISOString());
+      const birthChanged = !dateTimesAreSameDay(new Date(oldBirthDate), new Date(data[0].birthDate));
+      await markAutomaticRepairRequired(data[0].uuid, birthChanged || developmentChanged, new Date(data[0].birthDate).toISOString(),
+        developmentChanged && !birthChanged ? {developmentOnly: true, isPremature: String(data[0].isPremature ?? 'false'),
+          plannedTermDate: data[0].plannedTermDate ? new Date(data[0].plannedTermDate).toISOString() : null} : undefined);
     } catch {
       Alert.alert('', i18n.t('generalError'));
       return;
@@ -394,6 +401,10 @@ export const addChild = async (languageCode: any, editScreen: boolean, param: nu
     if (!Array.isArray(updated) || !updated.length) {
       Alert.alert('', i18n.t('generalError'));
       return;
+    }
+    if (developmentChanged && dateTimesAreSameDay(new Date(oldBirthDate), new Date(data[0].birthDate))) {
+      dispatch(setAllNotificationData(store.getState().notificationData.notifications.map((row: any) =>
+        row.childuuid === data[0].uuid ? {...row, gwcdnotis: (row.gwcdnotis ?? []).filter((item: any) => item.type !== 'cd')} : row)));
     }
     // Publish the committed profile before returning to Manage Profile. Its
     // idle refresh must not be responsible for making a successful edit visible.

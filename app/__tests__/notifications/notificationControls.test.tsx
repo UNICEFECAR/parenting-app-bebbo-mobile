@@ -243,3 +243,30 @@ test.each([false,true])('rapid master toggles retain the final enabled=%s state 
  expect([mockState.notificationData.growthEnabled,mockState.notificationData.developmentEnabled,mockState.notificationData.vchcEnabled]).toEqual([enabled,enabled,enabled]);
  expect(mockState.notificationData.notifications.flatMap((row:any)=>row.reminderNotis).every((item:any)=>item.isDeleted===!enabled)).toBe(true);
 });
+
+
+test('failed enabling still retains a full regeneration request and future visibility for startup',async()=>{
+ const warn=jest.spyOn(console,'warn').mockImplementation(()=>{});
+ try {
+  mockState.notificationData.localNotificationGenerateType={generateFlag:false,generateType:'add',childuuid:'all'};
+  mount('settings');await press('settings-notifications-health-vaccination');
+  jest.mocked(getAllChildrenDetails).mockRejectedValueOnce(new Error('temporary Realm failure'));
+  await press('settings-notifications-health-vaccination');
+  const persisted=JSON.parse(JSON.stringify(mockState.notificationData));
+  expect(persisted.vchcEnabled).toBe(true);
+  expect(persisted.localNotificationGenerateType).toEqual({generateFlag:true,generateType:'add',childuuid:'all'});
+  expect(persisted.notifications.every((row:any)=>row.reminderNotis.every((item:any)=>!item.isDeleted))).toBe(true);
+ }finally{warn.mockRestore();}
+});
+
+test.each(['vc','hc','gw'])('repeated deletion cannot revive an inherited duplicate %s message',type=>{
+ const message={type,title:type+'Noti1',growth_period:1,days_from:1,days_to:2,notificationDate:Date.now()-60000,isRead:false,isDeleted:false};
+ mockState.notificationData.notifications=[{childuuid:'a',gwcdnotis:type==='gw'?[message,{...message}]:[],vcnotis:type==='vc'?[message,{...message}]:[],hcnotis:type==='hc'?[message,{...message}]:[],reminderNotis:[]}];
+ mount('inbox');
+ const item=renderer.root.findAll(node=>node.props.testID==='inbox-item')[0];
+ const dismiss=item.props.onItemDeleteMarked,messageToDelete=item.props.item;
+ for(let i=0;i<3;i++)act(()=>dismiss(messageToDelete));
+ const row=mockState.notificationData.notifications[0];
+ const collection=type==='gw'?row.gwcdnotis:type==='vc'?row.vcnotis:row.hcnotis;
+ expect(collection).toHaveLength(1);expect(collection[0].isDeleted).toBe(true);
+});
