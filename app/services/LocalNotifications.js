@@ -273,7 +273,7 @@ class LocalNotifications {
       }
       // Persist desired ownership/cleanup without querying the native service.
       const stale = item => resetAutomatic || !allowed.has(String(item.data?.uuid)) ||
-        ['vcr', 'hcr'].includes(item.data?.notitype) || disabledTypes.includes(item.data?.notitype);
+        disabledTypes.includes(item.data?.notitype);
       for (const item of Object.values(reminders)) if (item.data?.uuid != null && !allowed.has(String(item.data.uuid))) {
         deleted.add(String(item.data.uuid));
       }
@@ -285,8 +285,11 @@ class LocalNotifications {
       this.deletedChildren = deleted;
       await AsyncStorage.setItem(MANUAL_IDS_KEY, '');
       this.manualReminderRepairRequired = true;
-      this.reminders = Object.fromEntries(Object.entries(reminders).filter(([, item]) => !stale(item)));
-      await this.persist();
+      // Ordinary startup keeps eligible manual and automatic alarms until the
+      // replacement batch is durable. Full dataset restore still retires them.
+      const replacement = Object.fromEntries(Object.entries(reminders).filter(([, item]) => !stale(item)));
+      await AsyncStorage.setItem(REMINDERS_KEY, JSON.stringify(replacement));
+      this.reminders = replacement;
     }, true, false);
   }
 

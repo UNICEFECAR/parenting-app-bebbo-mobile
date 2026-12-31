@@ -1,4 +1,5 @@
-import {manualReminderId} from '../../services/manualReminderId';
+import {restoreSavedReminders} from '../../services/restoreSavedReminders';
+import {getChildReminderNotifications} from '../../services/reminderNotifications';
 import {accessibilityLabel} from '../../components/shared/accessibilityLabels';
 import {useBackupOperationBusy} from "../../customHooks/useBackupOperationBusy";
 import ProfileEditIcon from "@components/shared/ProfileEditIcon";
@@ -67,7 +68,6 @@ import {
   ShiftFromTopBottom5,
   SideSpacing10,
 } from "@styles/typography";
-import { DateTime } from "luxon";
 import React, {
   useContext,
   useEffect,
@@ -99,7 +99,7 @@ import {
 } from "../../redux/reducers/notificationSlice";
 import { backup } from "../../services/backup";
 import {
-  getAllChildren,
+  getAllChildrenDetails,
   isFutureDateTime,
 } from "../../services/childCRUD";
 import { formatStringDate, formatStringTime } from "../../services/Utils";
@@ -118,7 +118,6 @@ import {
   selectGrowthEnabledFlag,
   selectIncrementalSyncDT,
   selectLanguageCode,
-  selectLocalNotifications,
   selectLowBandwidth,
   selectMonthlyDownloadDate,
   selectTaxonomyIds,
@@ -150,7 +149,6 @@ const SettingScreen = (props: any): any => {
   const taxonomyIds = useAppSelector(selectTaxonomyIds);
 
   const allDataDownloadFlag = useAppSelector(selectAllDataDownloadFlag);
-  const localNotifications = useAppSelector(selectLocalNotifications);
   const countryId = useAppSelector(selectCountryId);
   const allCountries = useAppSelector(selectAllCountries);
   const monthlyDownloadDate = useAppSelector(selectMonthlyDownloadDate);
@@ -267,348 +265,68 @@ const SettingScreen = (props: any): any => {
     }
   }, [vchcEnabledFlag, growthEnabledFlag, developmentEnabledFlag]);
 
-  const toggleGrowthFutureNotiData = async (
-    callCreateLocalNoti: boolean, enabled: boolean
-  ): Promise<any> => {
-    if (!enabled) await LocalNotifications.cancelReminderNotificationsByType(['gw']);
-    //toggle isDeleted flag from gwcdnotis where type = 'gw'
-    let currscheduledlocalNotifications = [...store.getState().notificationData.scheduledlocalNotifications];
-    const childList = await getAllChildren(dispatch, childAge, 1);
-    const storedata = store.getState();
-    const allnotis = [...storedata.notificationData.notifications];
-    childList?.map((child: any) => {
-      const currentChildNotis = {
-        ...allnotis.find((item) => item.childuuid == child.uuid),
-      };
-      const currentChildIndex = allnotis.findIndex(
-        (item) => item.childuuid == child.uuid
-      );
-      const notiExist = allnotis.find(
-        (item) => String(item.childuuid) == String(child.uuid)
-      );
-      if (notiExist) {
-        if ((currentChildNotis.gwcdnotis ?? []).length > 0) {
-          currentChildNotis.gwcdnotis = [...currentChildNotis.gwcdnotis]?.map(
-            (item) => {
-              if (item.type == "gw") {
-                const difftoToday = Math.round(
-                  DateTime.fromJSDate(new Date(item.notificationDate)).diff(
-                    DateTime.fromJSDate(new Date()),
-                    "days"
-                  ).days
-                );
-                // enabled checked because state update of previousEnabled istaking time
-                if (isFutureDateTime(item.notificationDate)) {
-                  return {
-                    ...item,
-                    isDeleted: !enabled,
-                  };
-                } else if (difftoToday == 0) {
-                  if (enabled) {
-                    return { ...item, isDeleted: false };
-                  } else {
-                    return { ...item };
-                  }
-                } else {
-                  return { ...item };
-                }
-              } else {
-                return { ...item };
-              }
-            }
-          );
+  const preferenceOperations = useRef({growthEnabled: 0, developmentEnabled: 0, vchcEnabled: 0});
+  const toggleCategoryFutureNotiData = async (
+    key: 'growthEnabled' | 'developmentEnabled' | 'vchcEnabled',
+    types: string[], callCreateLocalNoti: boolean, enabled: boolean
+  ): Promise<void> => {
+    const operation = ++preferenceOperations.current[key];
+    const ownsPreference = (): boolean => preferenceOperations.current[key] === operation &&
+      store.getState().notificationData[key] === enabled;
+    if (!ownsPreference()) return;
+    try {
+      let children: any[] | undefined;
+      if (!enabled) {
+        await LocalNotifications.cancelReminderNotificationsByType(types);
+      } else if (key === 'vchcEnabled') {
+        // Appointments in Realm are authoritative; inbox generation may lag an edit.
+        children = await getAllChildrenDetails(dispatch, childAge, 1, true);
+        if (!Array.isArray(children)) throw new Error('Notification profiles unavailable');
+      }
+      if (!ownsPreference()) return;
+      // Read only after asynchronous work, so newer dismissals/settings survive.
+      const latest = store.getState().notificationData;
+      const futureVisibility = (rows: any[] = []): any[] => rows.map(item =>
+        types.includes(item.type) && isFutureDateTime(item.notificationDate)
+          ? {...item, isDeleted: !enabled} : item);
+      const history = latest.notifications.map((row: any) => ({...row,
+        gwcdnotis: futureVisibility(row.gwcdnotis),
+        vcnotis: futureVisibility(row.vcnotis),
+        hcnotis: futureVisibility(row.hcnotis),
+        reminderNotis: futureVisibility(row.reminderNotis),
+      }));
+      if (children) {
+        for (const child of children) {
+          const index = history.findIndex((row: any) => row.childuuid === child.uuid);
+          const previous = history[index] ?? {childuuid: child.uuid};
+          const row = {...previous, reminderNotis: getChildReminderNotifications(child, previous.reminderNotis ?? [], true, true)};
+          if (index < 0) history.push(row); else history[index] = row;
         }
       }
-      localNotifications.map((y: any) => {
-        // !enabled checked because state update of previousEnabled istaking time
-        if (!enabled) {
-          const notiToDelete = y.data.filter((o: any) => o.type == "gw");
-          notiToDelete.map((n: any) => {
-            if (
-              currscheduledlocalNotifications.findIndex(
-                (m: any) => m.notiid == n.notiid
-              ) > -1
-            ) {
-              LocalNotifications.cancelReminderLocalNotification(n.notiid);
-              currscheduledlocalNotifications =
-                currscheduledlocalNotifications.filter(
-                  (m: any) => m.notiid != n.notiid
-                );
-              console.log("removed noti1---", currscheduledlocalNotifications);
-            }
-          });
-        }
-      });
-
-      allnotis[currentChildIndex] = currentChildNotis;
-    });
-    dispatch(
-      setAllScheduledLocalNotificationData(currscheduledlocalNotifications)
-    );
-    dispatch(setAllNotificationData(allnotis));
-    if (callCreateLocalNoti == true) {
-      const localnotiFlagObj = {
-        generateFlag: true,
-        generateType: "add",
-        childuuid: "all",
-      };
-      dispatch(setAllLocalNotificationGenerateType(localnotiFlagObj));
-    }
-  };
-
-  const togglecdFutureNotiData = async (
-    callCreateLocalNoti: boolean, enabled: boolean
-  ): Promise<any> => {
-    if (!enabled) await LocalNotifications.cancelReminderNotificationsByType(['cd']);
-    //toggle isDeleted flag from gwcdnotis where type = 'cd'
-    let currscheduledlocalNotifications = [...store.getState().notificationData.scheduledlocalNotifications];
-    const childList = await getAllChildren(dispatch, childAge, 1);
-    const storedata = store.getState();
-    const allnotis = [...storedata.notificationData.notifications];
-    childList?.map((child: any) => {
-      const currentChildNotis = {
-        ...allnotis.find((item) => item.childuuid == child.uuid),
-      };
-      const currentChildIndex = allnotis.findIndex(
-        (item) => item.childuuid == child.uuid
-      );
-      const notiExist = allnotis.find(
-        (item) => String(item.childuuid) == String(child.uuid)
-      );
-      if (notiExist) {
-        if ((currentChildNotis.gwcdnotis ?? []).length > 0) {
-          currentChildNotis.gwcdnotis = [...currentChildNotis.gwcdnotis]?.map(
-            (item) => {
-              if (item.type == "cd") {
-                const difftoToday = Math.round(
-                  DateTime.fromJSDate(new Date(item.notificationDate)).diff(
-                    DateTime.fromJSDate(new Date()),
-                    "days"
-                  ).days
-                );
-                // enabled checked because state update of previousEnabled istaking time
-                if (isFutureDateTime(new Date(item.notificationDate))) {
-                  return {
-                    ...item,
-                    isDeleted: !enabled,
-                  };
-                } else if (difftoToday == 0) {
-                  if (enabled) {
-                    return { ...item, isDeleted: false };
-                  } else {
-                    return { ...item };
-                  }
-                } else {
-                  return { ...item };
-                }
-              } else {
-                return { ...item };
-              }
-            }
-          );
-        }
+      dispatch(setAllNotificationData(history));
+      if (!enabled) {
+        const removed = new Set(latest.localNotifications.flatMap((row: any) => row.data)
+          .filter((item: any) => types.includes(item.type)).map((item: any) => String(item.notiid)));
+        dispatch(setAllScheduledLocalNotificationData(latest.scheduledlocalNotifications
+          .filter((item: any) => !removed.has(String(item.notiid)))));
       }
-      localNotifications.map((y: any) => {
-        // !enabled checked because state update of previousEnabled istaking time
-        if (!enabled) {
-          const notiToDelete = y.data.filter((o: any) => o.type == "cd");
-          notiToDelete.map((n: any) => {
-            if (
-              currscheduledlocalNotifications.findIndex(
-                (m: any) => m.notiid == n.notiid
-              ) > -1
-            ) {
-              LocalNotifications.cancelReminderLocalNotification(n.notiid);
-              currscheduledlocalNotifications =
-                currscheduledlocalNotifications.filter(
-                  (m: any) => m.notiid != n.notiid
-                );
-              console.log("removed noti---", currscheduledlocalNotifications);
-            }
-          });
-        }
-      });
-
-      allnotis[currentChildIndex] = currentChildNotis;
-    });
-    dispatch(
-      setAllScheduledLocalNotificationData(currscheduledlocalNotifications)
-    );
-    dispatch(setAllNotificationData(allnotis));
-    if (callCreateLocalNoti == true) {
-      const localnotiFlagObj = {
-        generateFlag: true,
-        generateType: "add",
-        childuuid: "all",
-      };
-      dispatch(setAllLocalNotificationGenerateType(localnotiFlagObj));
-    }
-  };
-
-  const toggleVCHCVCRHCRFutureNotiData = async (
-    callCreateLocalNoti: boolean, enabled: boolean
-  ): Promise<any> => {
-    //toggle isDeleted flag from reminderNotis,hcnotis,vchcnotis
-    let currscheduledlocalNotifications = [...store.getState().notificationData.scheduledlocalNotifications];
-    const childList = await getAllChildren(dispatch, childAge, 1);
-    const storedata = store.getState();
-    const allnotis = [...storedata.notificationData.notifications];
-    if (!enabled) {
-      await LocalNotifications.cancelReminderNotificationsByType(['vc', 'hc', 'vcr', 'hcr']);
-    }
-    childList?.map((child: any) => {
-      const currentChildNotis = {
-        ...allnotis.find((item) => item.childuuid == child.uuid),
-      };
-      const currentChildIndex = allnotis.findIndex(
-        (item) => item.childuuid == child.uuid
-      );
-      const notiExist = allnotis.find(
-        (item) => String(item.childuuid) == String(child.uuid)
-      );
-      if (notiExist) {
-        if ((currentChildNotis.vcnotis ?? []).length > 0) {
-          currentChildNotis.vcnotis = [...currentChildNotis.vcnotis]?.map(
-            (item) => {
-              const difftoToday = Math.round(
-                DateTime.fromJSDate(new Date(item.notificationDate)).diff(
-                  DateTime.fromJSDate(new Date()),
-                  "days"
-                ).days
-              );
-              // enabled checked because state update of previousEnabled istaking time
-              if (isFutureDateTime(new Date(item.notificationDate))) {
-                return {
-                  ...item,
-                  isDeleted: !enabled,
-                };
-              } else if (difftoToday == 0) {
-                if (enabled) {
-                  return { ...item, isDeleted: false };
-                } else {
-                  return { ...item };
-                }
-              } else {
-                return { ...item };
-              }
-            }
-          );
-        }
-        if ((notiExist.hcnotis ?? []).length > 0) {
-          currentChildNotis.hcnotis = [...currentChildNotis.hcnotis]?.map(
-            (item) => {
-              const difftoToday = Math.round(
-                DateTime.fromJSDate(new Date(item.notificationDate)).diff(
-                  DateTime.fromJSDate(new Date()),
-                  "days"
-                ).days
-              );
-              // enabled checked because state update of previousEnabled istaking time
-              if (isFutureDateTime(new Date(item.notificationDate))) {
-                return {
-                  ...item,
-                  isDeleted: !enabled,
-                };
-              } else if (difftoToday == 0) {
-                if (enabled) {
-                  return { ...item, isDeleted: false };
-                } else {
-                  return { ...item };
-                }
-              } else {
-                return { ...item };
-              }
-            }
-          );
-        }
-        if ((notiExist.reminderNotis ?? []).length > 0) {
-          currentChildNotis.reminderNotis = [
-            ...currentChildNotis.reminderNotis,
-          ]?.map((item) => {
-
-            // enabled checked because state update of previousEnabled istaking time
-            if (enabled) {
-              //enable future notifications
-              console.log(
-                item,
-                "---isfuture date4 ---",
-                isFutureDateTime(new Date(item.notificationDate))
-              );
-              if (
-                item.subtype == "reminder" &&
-                isFutureDateTime(new Date(item.notificationDate))
-              ) {
-                const titlevcr = t("vcrNoti2", {
-                  reminderDateTime:
-                    formatStringDate(item.periodName) +
-                    "," +
-                    formatStringTime(item.growth_period),
-                });
-                const titlehcr = t("hcrNoti2", {
-                  reminderDateTime:
-                    formatStringDate(item.periodName) +
-                    "," +
-                    formatStringTime(item.growth_period),
-                });
-                const message = item.type === "vcr" ? titlevcr : titlehcr;
-                LocalNotifications.schduleNotification(
-                  new Date(item.notificationDate),
-                  t("remindersAlertTitle"),
-                  message,
-                  manualReminderId(child.uuid, item.uuid),
-                  item.type === "vcr" ? "vcr" : "hcr",
-                  child.uuid
-                );
-              }
-            }
-            if (isFutureDateTime(new Date(item.notificationDate))) {
-              return {
-                ...item,
-                isDeleted: !enabled,
-              };
-            } else {
-              return { ...item };
-            }
-          });
-        }
-        localNotifications.map((y: any) => {
-          // !enabled checked because state update of previousEnabled istaking time
-          if (!enabled) {
-            const notiToDelete = y.data.filter(
-              (o: any) => o.type == "vc" || o.type == "hc"
-            );
-            notiToDelete.map((n: any) => {
-              if (
-                currscheduledlocalNotifications.findIndex(
-                  (m: any) => m.notiid == n.notiid
-                ) > -1
-              ) {
-                LocalNotifications.cancelReminderLocalNotification(n.notiid);
-                currscheduledlocalNotifications =
-                  currscheduledlocalNotifications.filter(
-                    (m: any) => m.notiid != n.notiid
-                  );
-                console.log("removed noti---", currscheduledlocalNotifications);
-              }
-            });
-          }
-        });
+      if (callCreateLocalNoti) {
+        dispatch(setAllLocalNotificationGenerateType({generateFlag: true, generateType: 'add', childuuid: 'all'}));
       }
-      allnotis[currentChildIndex] = currentChildNotis;
-    });
-    dispatch(
-      setAllScheduledLocalNotificationData(currscheduledlocalNotifications)
-    );
-    dispatch(setAllNotificationData(allnotis));
-    if (callCreateLocalNoti == true) {
-      const localnotiFlagObj = {
-        generateFlag: true,
-        generateType: "add",
-        childuuid: "all",
-      };
-      dispatch(setAllLocalNotificationGenerateType(localnotiFlagObj));
+      if (children) {
+        await restoreSavedReminders(children, true, (message, values) => t(message, values), formatStringDate, formatStringTime);
+      }
+    } catch {
+      // Keep the preference and existing history; startup repair retries from Realm.
+      console.warn('Notification preference scheduling deferred');
     }
   };
+  const toggleGrowthFutureNotiData = (create: boolean, enabled: boolean): Promise<void> =>
+    toggleCategoryFutureNotiData('growthEnabled', ['gw'], create, enabled);
+  const togglecdFutureNotiData = (create: boolean, enabled: boolean): Promise<void> =>
+    toggleCategoryFutureNotiData('developmentEnabled', ['cd'], create, enabled);
+  const toggleVCHCVCRHCRFutureNotiData = (create: boolean, enabled: boolean): Promise<void> =>
+    toggleCategoryFutureNotiData('vchcEnabled', ['vc', 'hc', 'vcr', 'hcr'], create, enabled);
 
   // Request the catalogue for this settings mount, not on child-profile edits.
 

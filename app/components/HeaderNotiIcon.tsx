@@ -409,7 +409,8 @@ const HeaderNotiIcon = (props: any): any => {
             } else {
               if (localNotificationGenerateType.childuuid == "all") {
                 const allChildNotis: any[] = [];
-                const resolvedPromises = childList.map(async (child: any) => {
+                // Reserve each completed child's IDs before generating the next sibling.
+                for (const child of childList) {
                   const noti = await createAllLocalNotificatoins(
                     child,
                     inputChildAge,
@@ -421,13 +422,11 @@ const HeaderNotiIcon = (props: any): any => {
                     inputAllGrowthPeriods,
                     inputAllHealthCheckupsData,
                     inputAllVaccineData,
-                    inputLocalNotifications
+                    [...inputLocalNotifications, ...allChildNotis]
                   );
-                  return noti;
-                });
-                const results = await Promise.all(resolvedPromises);
+                  allChildNotis.push(noti);
+                }
                 if (!(await canPublish())) return;
-                results.map((x: any) => allChildNotis.push(x));
                 inputDispatch(setAllScheduledLocalNotificationData([]));
                 automaticGenerationToken.current = generationToken;
                 inputDispatch(setAllLocalNotificationData(allChildNotis));

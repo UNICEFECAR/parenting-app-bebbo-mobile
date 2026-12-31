@@ -24,6 +24,7 @@ const mockDesired=[{notiid:101,notiDate:new Date(Date.now()+3600000).toISOString
 jest.mock('../../../App',()=>({store:{getState:()=>mockStore.getState()},useAppDispatch:()=>require('react-redux').useDispatch(),useAppSelector:(select:any)=>require('react-redux').useSelector(select)}));
 jest.mock('../../services/Utils',()=>({formatStringDate:String,formatStringTime:String}));
 jest.mock('react-native-popup-menu',()=>{const View=require('react-native').View;return {Menu:View,MenuOption:View,MenuOptions:View,MenuTrigger:View,renderers:{Popover:View}};});
+jest.mock('uuid',()=>({v4:()=>String(Math.random())}));
 jest.mock('../../instances',()=>({appConfig:{}}));
 jest.mock('react-i18next',()=>({useTranslation:()=>({t:mockT})}));
 jest.mock('@react-navigation/native',()=>({useNavigation:()=>({navigate:mockNavigate}),useFocusEffect:(callback:any)=>require('react').useEffect(callback,[callback])}));
@@ -222,4 +223,45 @@ test('a verified empty profile list clears obsolete history successfully',async(
  mount();await settle();
  expect(mockStore.getState().notificationData.notifications).toEqual([]);
  expect(mockStore.getState().utilsData.generateNotifications).toBe(false);
+});
+
+
+test('full generation reserves identifiers produced for earlier siblings in the same refresh',async()=>{
+ const children=[mockChild,{...mockChild,uuid:'b'}];
+ jest.mocked(getAllChildrenDetails).mockResolvedValue(children);
+ jest.mocked(userRealmCommon.openRealm).mockResolvedValue({objects:()=>children} as any);
+ jest.mocked(createAllLocalNotificatoins).mockImplementation(async(child:any,...args:any[])=>{
+  const existing=args[9];const used=new Set(existing.flatMap((row:any)=>row.data.map((item:any)=>item.notiid)));
+  let id=34773989;while(used.has(id))id++;
+  return {key:child.uuid,data:[{...mockDesired[0],childUuid:child.uuid,notiid:id}]};
+ });
+ mockStore.dispatch(setAllLocalNotificationGenerateType({generateFlag:true,generateType:'add',childuuid:'all'}));
+ mount();await settle();
+ const ids=mockStore.getState().notificationData.localNotifications.flatMap((row:any)=>row.data.map((item:any)=>item.notiid));
+ expect(ids).toHaveLength(2);expect(new Set(ids).size).toBe(2);
+ expect(LocalNotifications.replaceAutomaticNotificationSchedule).toHaveBeenLastCalledWith(expect.arrayContaining([expect.objectContaining({id:34773989}),expect.objectContaining({id:34773990})]));
+});
+
+
+test('real Romanian multi-child generation remains unique under repeated colliding random outputs',async()=>{
+ const taxonomy=require('../../instances/bebbo/assets/offlinecontent/taxonomies').taxonomydata['ro-ro'][0].allData;
+ const vaccines=require('../../instances/bebbo/assets/offlinecontent/vaccineData').vaccineData['ro-ro'];
+ const health=require('../../instances/bebbo/assets/offlinecontent/healthCheckupsData').healthCheckupsData['ro-ro'];
+ const config=require('../../instances').appConfig;
+ Object.assign(config,{oneMonthDays:30,twoMonthDays:60,threeeMonthDays:90,afterDays:5,beforeDays:6,maxPeriodDays:2920});
+ const birth=new Date(Date.now()-14*86400000).toISOString();
+ const children=['a','b'].map(uuid=>({uuid,childName:uuid,birthDate:birth,isPremature:'false',taxonomyData:taxonomy.child_age.find((row:any)=>row.days_from<=14&&row.days_to>=14),measures:[],reminders:[]}));
+ jest.mocked(getAllChildrenDetails).mockResolvedValue(children);
+ jest.mocked(userRealmCommon.openRealm).mockResolvedValue({objects:()=>children} as any);
+ const actual=jest.requireActual('../../services/notificationService').createAllLocalNotificatoins;
+ const random=jest.spyOn(Math,'random').mockReturnValueOnce(0.27526654976783926).mockReturnValue(0.27526655386236154);
+ try {
+  jest.mocked(createAllLocalNotificatoins).mockImplementation((child:any,...args:any[])=>actual(child,taxonomy.child_age,true,true,true,(key:string)=>key,vaccines,taxonomy.growth_period,health,vaccines,args[9]));
+  mockStore.dispatch(setAllLocalNotificationGenerateType({generateFlag:true,generateType:'add',childuuid:'all'}));
+  mount();await settle();
+  const records=mockStore.getState().notificationData.localNotifications;
+  const ids=records.flatMap((row:any)=>row.data.map((item:any)=>item.notiid));
+  expect(records.every((row:any)=>row.data.length>0)).toBe(true);
+  expect(ids.length).toBeGreaterThan(55);expect(new Set(ids).size).toBe(ids.length);
+ } finally {random.mockRestore();Object.keys(config).forEach(key=>delete config[key]);}
 });

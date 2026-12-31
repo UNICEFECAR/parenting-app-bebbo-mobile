@@ -547,3 +547,29 @@ test.each(['android','ios'])('a failed manual batch replacement also preserves t
  local.initializing=null;await local.getAllScheduledLocalNotifications();
  expect([...pending.keys()]).toEqual(['manual:a:old']);
 });
+
+
+test.each(['android','ios'])('ordinary startup retains both manual alarms if reconstructing the queue fails on %s',async platform=>{
+ require('react-native').Platform.OS=platform;
+ const now=Date.now(),alert=now+300000,appointment=now+3600000;
+ const children=['a','b'].map((uuid,index)=>({uuid,birthDate:'2024-01-01',reminders:[{uuid:'visit',reminderType:index?'healthCheckup':'vaccine',reminderDate:appointment,reminderTime:appointment,reminderDateDefined:alert,reminderTimeDefined:alert}]}));
+ for(const child of children)await local.schduleNotification(new Date(alert),'Existing','Existing','manual:'+child.uuid+':visit',child.uuid==='a'?'vcr':'hcr',child.uuid);
+ const asyncStorage=require('@react-native-async-storage/async-storage').default;let writes=0;
+ asyncStorage.setItem.mockImplementation(async(key:string,value:string)=>{if(key==='local-reminders-v2'&&++writes===2)throw new Error('replacement unavailable');storage.set(key,value);});
+ const {repairSavedNotifications}=require('../../services/repairSavedNotifications');
+ await expect(repairSavedNotifications({children,flags:{growthEnabled:true,developmentEnabled:true,vchcEnabled:true},history:[],dispatch:()=>{},flush:async()=>{},t:String,formatDate:String,formatTime:String})).rejects.toThrow('replacement unavailable');
+ await local.enqueue(()=>local.reconcile());local.initializing=null;await local.getAllScheduledLocalNotifications();
+ expect([...pending.keys()].sort()).toEqual(['manual:a:visit','manual:b:visit']);
+ expect(Object.keys(JSON.parse(storage.get('local-reminders-v2')!)).sort()).toEqual(['manual:a:visit','manual:b:visit']);
+});
+
+
+test.each(['android','ios'])('ordinary preparation still excludes disabled manual types and deleted children on %s',async platform=>{
+ require('react-native').Platform.OS=platform;
+ await local.schduleNotification(new Date(future()),'Keep','Keep','manual:a:keep','vcr','a');
+ await local.schduleNotification(new Date(future()),'Disabled','Disabled','manual:b:disabled','hcr','b');
+ await local.schduleNotification(new Date(future()),'Deleted','Deleted','manual:removed:old','vcr','removed');
+ await local.prepareChildReminderRestore(['a','b'],[],false,['hcr']);
+ local.initializing=null;await local.getAllScheduledLocalNotifications();
+ expect([...pending.keys()]).toEqual(['manual:a:keep']);
+});
