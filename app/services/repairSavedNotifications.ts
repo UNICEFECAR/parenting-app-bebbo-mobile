@@ -20,7 +20,9 @@ export async function repairSavedNotifications(input: Input, fullRestore = false
   const deletions = await pendingReminderDeletions();
   const disabledTypes = [...(!flags.growthEnabled ? ['gw'] : []),
     ...(!flags.developmentEnabled ? ['cd'] : []), ...(!flags.vchcEnabled ? ['vc', 'hc', 'vcr', 'hcr'] : [])];
-  await LocalNotifications.prepareChildReminderRestore(children.map(child => child.uuid), [], rebuildAutomatic, disabledTypes);
+  // Routine startup/profile repair keeps eligible alarms until their replacement
+  // is durable. Full backup replacement still retires the previous dataset.
+  await LocalNotifications.prepareChildReminderRestore(children.map(child => child.uuid), [], fullRestore, disabledTypes);
   dispatch(setAllNotificationData(children.map(child => {
     const previous = input.history.find(row => row.childuuid === child.uuid);
     const reminderHistory = (previous?.reminderNotis ?? []).filter((item: any) => !deletions.some(deletion =>

@@ -57,7 +57,7 @@ test('an interrupted profile edit regenerates alarms while preserving sibling an
  await repairSavedNotifications(input([child(),{...child(),uuid:'b'}]));
  expect(state.notifications[0].gwcdnotis).toBeUndefined();
  expect(state.notifications[1].gwcdnotis).toEqual(history[1].gwcdnotis);
- expect(LocalNotifications.prepareChildReminderRestore).toHaveBeenLastCalledWith(['a','b'],[],true,[]);
+ expect(LocalNotifications.prepareChildReminderRestore).toHaveBeenLastCalledWith(['a','b'],[],false,[]);
 });
 
 test('full restore enables future reminder messages without reviving dismissed history',async()=>{
@@ -134,4 +134,18 @@ test.each([false,true])('deletion intent is cleared only when the Realm write di
  jest.mocked(openUserRealm).mockResolvedValueOnce(realm as any);
  await expect(userRealmCommon.deleteChildReminders(ChildEntitySchema,{uuid:'visit'},'uuid == "a"',discard)).resolves.toBeNull();
  expect(await pendingReminderDeletions()).toHaveLength(committed?1:0);
+});
+
+
+test.each(['open','query'])('strict notification profile reads report %s failures instead of an empty database',async failure=>{
+ const realm={objects:()=>{throw new Error('query unavailable');}};
+ jest.mocked(openUserRealm).mockResolvedValue((failure==='open'?undefined:realm) as any);
+ await expect(userRealmCommon.getData(ChildEntitySchema,true)).rejects.toThrow();
+ // Existing callers retain their previous optional-read behaviour.
+ await expect(userRealmCommon.getData(ChildEntitySchema)).resolves.toEqual([]);
+});
+
+test('strict notification profile reads accept a successfully verified empty database',async()=>{
+ jest.mocked(openUserRealm).mockResolvedValue({objects:()=>[]} as any);
+ await expect(userRealmCommon.getData(ChildEntitySchema,true)).resolves.toEqual([]);
 });

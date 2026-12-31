@@ -416,7 +416,7 @@ class UserRealmCommon extends Component {
         // Retain this API for the existing synchronisation caller.
         return 'success';
     }
-    public async getData<Entity>(entitySchema: ObjectSchema): Promise<any> {
+    public async getData<Entity>(entitySchema: ObjectSchema, requireAvailable = false): Promise<any> {
         // return new Promise(async (resolve, reject) => {
         let result: any = '';
         try {
@@ -427,10 +427,12 @@ class UserRealmCommon extends Component {
                 return result;
             }
             else {
+                if (requireAvailable) throw new Error('User database unavailable');
                 result = [];
                 return result;
             }
-        } catch  {
+        } catch (error) {
+            if (requireAvailable) throw error;
             result = [];
             return result;
         }

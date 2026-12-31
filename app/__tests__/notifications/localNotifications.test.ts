@@ -510,3 +510,40 @@ test('automatic replenishment keeps distinct twin IDs at the same timestamp and 
     expect([...pending.values()].every((item:any)=>item.notification.data.uuid==='b')).toBe(true);
   } finally {jest.restoreAllMocks();}
 });
+
+
+test.each(['android','ios'])('interrupted profile recovery keeps eligible alarms until replacement is durable on %s',async platform=>{
+ require('react-native').Platform.OS=platform;
+ const {automaticRepairToken}=require('../../services/reminderRepair');
+ automaticRepairToken.mockResolvedValue(JSON.stringify({token:'edit',resetChildren:[]}));
+ await local.schduleNotification(new Date(future()),'Old','Old',101,'gw','a');
+ await local.schduleNotification(new Date(future()),'Disabled','Disabled',102,'cd','a');
+ await local.schduleNotification(new Date(future()),'Deleted child','Deleted child',103,'gw','removed');
+ const {repairSavedNotifications}=require('../../services/repairSavedNotifications');
+ await repairSavedNotifications({children:[{uuid:'a',reminders:[]}],flags:{growthEnabled:true,developmentEnabled:false,vchcEnabled:true},history:[],dispatch:()=>{},flush:async()=>{},t:String,formatDate:String,formatTime:String});
+ expect([...pending.keys()]).toEqual(['101']);
+ const asyncStorage=require('@react-native-async-storage/async-storage').default;
+ asyncStorage.setItem.mockImplementationOnce(async()=>{throw new Error('queue write failed');});
+ await expect(local.replaceAutomaticNotificationSchedule([{id:'201',timestamp:future(),title:'New',body:'New',data:{uuid:'a',notitype:'gw'}}])).rejects.toThrow('queue write failed');
+ expect([...pending.keys()]).toEqual(['101']);
+ // A later reconcile in the same process must not consume an uncommitted queue.
+ await local.enqueue(()=>local.reconcile());
+ expect([...pending.keys()]).toEqual(['101']);
+ local.initializing=null;await local.getAllScheduledLocalNotifications();
+ expect([...pending.keys()]).toEqual(['101']);
+ await local.replaceAutomaticNotificationSchedule([{id:'201',timestamp:future(),title:'New',body:'New',data:{uuid:'a',notitype:'gw'}}]);
+ expect([...pending.keys()]).toEqual(['201']);
+});
+
+
+test.each(['android','ios'])('a failed manual batch replacement also preserves the last committed queue on %s',async platform=>{
+ require('react-native').Platform.OS=platform;
+ await local.schduleNotification(new Date(future()),'Existing','Existing','manual:a:old','vcr','a');
+ const asyncStorage=require('@react-native-async-storage/async-storage').default;
+ asyncStorage.setItem.mockImplementationOnce(async()=>{throw new Error('queue write failed');});
+ await expect(local.replaceSavedChildReminders([{id:'manual:a:new',timestamp:future(),title:'New',body:'New',data:{uuid:'a',notitype:'vcr'}}])).rejects.toThrow('queue write failed');
+ await local.enqueue(()=>local.reconcile());
+ expect([...pending.keys()]).toEqual(['manual:a:old']);
+ local.initializing=null;await local.getAllScheduledLocalNotifications();
+ expect([...pending.keys()]).toEqual(['manual:a:old']);
+});

@@ -582,8 +582,8 @@ export const calc = async (value: any, childAge: any): Promise<any> => {
   return value;
 };
 
-export const getAllChildrenDetails = async (dispatch: any, childAge: any, param: any): Promise<any> => {
-  const allJsonDatanew = await userRealmCommon.getData<ChildEntity>(ChildEntitySchema);
+export const getAllChildrenDetails = async (dispatch: any, childAge: any, param: any, requireAvailable = false): Promise<any> => {
+  const allJsonDatanew = await userRealmCommon.getData<ChildEntity>(ChildEntitySchema, requireAvailable);
   let childId = await dataRealmCommon.getFilteredData<ConfigSettingsEntity>(ConfigSettingsSchema, "key='currentActiveChildId'");
   allJsonDatanew?.removeAllListeners?.();
   let childAllData: any = [];
@@ -613,11 +613,8 @@ export const getAllChildrenDetails = async (dispatch: any, childAge: any, param:
       if (keyA > keyB) return 1;
       return 0;
     });
-    if (param == 1) {
-      return childAllData;
-    }
   }
-
+  if (param == 1) return childAllData;
 }
 export const getAllChildren = async (dispatch: any, childAge: any, param: any, reloadContent = true): Promise<any> => {
   try {

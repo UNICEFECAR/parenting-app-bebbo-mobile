@@ -1,5 +1,5 @@
 jest.mock('../../services/reminderRepair',()=>({markAutomaticRepairRequired:jest.fn().mockResolvedValue(undefined)}));
-import {addChild, getAllChildren} from '../../services/childCRUD';
+import {addChild, getAllChildren, getAllChildrenDetails} from '../../services/childCRUD';
 import {userRealmCommon} from '../../database/dbquery/userRealmCommon';
 import {dataRealmCommon} from '../../database/dbquery/dataRealmCommon';
 import getAllDataToStore from '../../assets/translations/appOfflineData/getDataToStore';
@@ -93,4 +93,13 @@ test.each([true,false])('birth-date editing cancels only expired appointments an
     expect(old.reminders.map(r=>r.uuid)).toEqual(['future']);
     expect(navigation.navigate).toHaveBeenCalledWith('LoadingScreen',expect.objectContaining({prevPage:'AddEditChild'}));
   }
+});
+
+
+test('notification profile lookup propagates unavailable storage and distinguishes verified zero children',async()=>{
+ jest.mocked(userRealmCommon.getData).mockRejectedValueOnce(new Error('user database unavailable'));
+ await expect(getAllChildrenDetails(dispatch,ages,1,true)).rejects.toThrow('user database unavailable');
+ expect(userRealmCommon.getData).toHaveBeenLastCalledWith(expect.objectContaining({name:'ChildEntity'}),true);
+ jest.mocked(userRealmCommon.getData).mockResolvedValueOnce([]);
+ await expect(getAllChildrenDetails(dispatch,ages,1,true)).resolves.toEqual([]);
 });

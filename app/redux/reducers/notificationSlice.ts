@@ -83,7 +83,13 @@ export const notificationSlice = createSlice({
     setAllLocalNotificationGenerateType:( state:any,
       action: PayloadAction<any>,):any=>{
         console.log(JSON.stringify(action.payload),"action.payload---");
-        state.localNotificationGenerateType = action.payload;
+        const pending = state.localNotificationGenerateType;
+        const next = action.payload;
+        // One pending request represents all unfinished profile changes.
+        state.localNotificationGenerateType = next.generateFlag && pending.generateFlag
+          ? {...next, generateType: 'add', childuuid:
+              pending.childuuid === next.childuuid ? next.childuuid : 'all'}
+          : next;
       },
   },
 });

@@ -53,7 +53,6 @@ import {
   setuserIsFirstTime,
 } from "../redux/reducers/utilsSlice";
 import axiosService from "./axiosService";
-import LocalNotifications from "./LocalNotifications";
 import { getAllChildren, getAllConfigData, setActiveChild } from "./childCRUD";
 import { apiUrlDevelop } from "react-native-dotenv";
 
@@ -478,7 +477,6 @@ export const onHomeapiSuccess = async (
   ) {
     dispatch(setSyncDate({ key: "monthlyDownloadDate", value: currentDate }));
     if (prevPage == "ForceUpdate") {
-      LocalNotifications.cancelAutomaticReminderNotifications();
       dispatch(resetAutomaticNotificationHistory());
       const notiFlagObj = { key: "generateNotifications", value: true };
       dispatch(setInfoModalOpened(notiFlagObj));
@@ -540,7 +538,6 @@ export const onHomeapiSuccess = async (
     await userRealmCommon.verifyFavorites();
     // Import has already restored manual alarms from the committed profiles.
     // Automatic reminder generation does not recreate those manual alarms.
-    if (prevPage === "CountryLangChange" || prevPage === "AppVersionUpdate") LocalNotifications.cancelAutomaticReminderNotifications();
     dispatch(setDailyArticleGamesCategory({}));
     dispatch(setShowedDailyDataCategory({}));
     dispatch(resetAutomaticNotificationHistory());

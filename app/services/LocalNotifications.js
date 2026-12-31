@@ -185,7 +185,7 @@ class LocalNotifications {
   replaceAutomaticNotificationSchedule(reminders) {
     return this.enqueue(async () => {
       const manual = Object.entries(this.reminders).filter(([, item]) => ['vcr', 'hcr'].includes(item.data?.notitype));
-      this.reminders = Object.fromEntries(manual);
+      const replacement = Object.fromEntries(manual);
       const selected = new Map();
       for (const item of [...reminders].sort((a, b) => a.timestamp - b.timestamp)) {
         const id = normalizeId(item.id);
@@ -193,9 +193,11 @@ class LocalNotifications {
           selected.set(id, {...item, id});
         }
       }
-      for (const [id, item] of selected) this.reminders[id] = item;
-      // Propagate failures: callers must not record successful scheduling early.
-      await this.persist();
+      for (const [id, item] of selected) replacement[id] = item;
+      // Publish in memory only after persistence succeeds. Otherwise a later
+      // app-resume reconciliation could apply the failed replacement anyway.
+      await AsyncStorage.setItem(REMINDERS_KEY, JSON.stringify(replacement));
+      this.reminders = replacement;
       await this.reconcile();
       return [...selected.values()].map(item => ({notiid: item.id, notiDate: new Date(item.timestamp).toISOString()}));
     }, true);
@@ -317,15 +319,16 @@ class LocalNotifications {
     return this.enqueue(async () => {
       // Replace manual alarms from the committed dataset while preserving the
       // automatic reminder queue. Persist first so failed scheduling can retry.
-      this.reminders = Object.fromEntries(Object.entries(this.reminders)
+      const replacement = Object.fromEntries(Object.entries(this.reminders)
         .filter(([, item]) => !['vcr', 'hcr'].includes(item.data?.notitype)));
       for (const item of reminders) {
         if (item.timestamp > Date.now() && !this.deletedChildren.has(String(item.data?.uuid))) {
           const id = normalizeId(item.id);
-          this.reminders[id] = {...item, id};
+          replacement[id] = {...item, id};
         }
       }
-      await this.persist();
+      await AsyncStorage.setItem(REMINDERS_KEY, JSON.stringify(replacement));
+      this.reminders = replacement;
       await this.reconcile();
       await AsyncStorage.setItem(MANUAL_IDS_KEY, '1');
       this.manualReminderRepairRequired = false;

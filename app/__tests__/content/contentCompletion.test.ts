@@ -80,7 +80,7 @@ test('country/language refresh rebuilds automatic reminders without clearing man
   jest.mocked(userRealmCommon.verifyFavorites).mockResolvedValue('success');
   await finish('CountryLangChange');
   expect(LocalNotifications.cancelAllReminderLocalNotification).not.toHaveBeenCalled();
-  expect(LocalNotifications.cancelAutomaticReminderNotifications).toHaveBeenCalledTimes(1);
+  expect(LocalNotifications.cancelAutomaticReminderNotifications).not.toHaveBeenCalled();
 });
 
 test.each([undefined, null, ''])('no-change responses without a cursor (%s) preserve saved cursors', async datetime => {
@@ -197,7 +197,7 @@ test.each([true, false])('force refresh preserves manual alarms (download comple
   utilsData: {taxonomy: {allTaxonomyData: ''}}});
  await finish('ForceUpdate');
  expect(LocalNotifications.cancelAllReminderLocalNotification).not.toHaveBeenCalled();
- expect(LocalNotifications.cancelAutomaticReminderNotifications).toHaveBeenCalledTimes(complete ? 1 : 0);
+ expect(LocalNotifications.cancelAutomaticReminderNotifications).not.toHaveBeenCalled();
 });
 
 

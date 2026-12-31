@@ -1,7 +1,6 @@
 import {automaticRepairToken, completeAutomaticRepair} from '../services/reminderRepair';
 import {backupRuntime} from '../services/backupRuntime';
 import {accessibilityLabel} from './shared/accessibilityLabels';
-import {usePendingLocalNotifications} from "../customHooks/usePendingLocalNotifications";
 import {useCommittedRef} from "../customHooks/useCommittedRef";
 import { scheduleIdleTask } from "../services/scheduleIdleTask";
 import { useFocusEffect, useNavigation } from "@react-navigation/native";
@@ -91,17 +90,21 @@ const HeaderNotiIcon = (props: any): any => {
   const allVaccineData = useAppSelector(selectVaccineData);
   const { t } = useTranslation();
   const [notifications, setNotifications] = useState<any[]>([]);
-  const [newAllChildNotis, setAllChildNotis] = useState<any>([]);
-  const [flagValue, setFlagValue] = useState<boolean>(false);
-  const generationInputs = useCommittedRef({allGrowthPeriods, allHealthCheckupsData, allVaccinePeriods, allnotis, childAge, developmentEnabledFlag, dispatch, growthEnabledFlag, vchcEnabledFlag});
+  const generationInputs = useCommittedRef({allGrowthPeriods, allHealthCheckupsData, allVaccinePeriods, childAge, developmentEnabledFlag, dispatch, growthEnabledFlag, vchcEnabledFlag});
   useEffect(() => {
-      const {allGrowthPeriods: inputAllGrowthPeriods, allHealthCheckupsData: inputAllHealthCheckupsData, allVaccinePeriods: inputAllVaccinePeriods, allnotis: inputAllnotis, childAge: inputChildAge, developmentEnabledFlag: inputDevelopmentEnabledFlag, dispatch: inputDispatch, growthEnabledFlag: inputGrowthEnabledFlag, vchcEnabledFlag: inputVchcEnabledFlag} = generationInputs.current;
+      const {allGrowthPeriods: inputAllGrowthPeriods, allHealthCheckupsData: inputAllHealthCheckupsData, allVaccinePeriods: inputAllVaccinePeriods, childAge: inputChildAge, developmentEnabledFlag: inputDevelopmentEnabledFlag, dispatch: inputDispatch, growthEnabledFlag: inputGrowthEnabledFlag, vchcEnabledFlag: inputVchcEnabledFlag} = generationInputs.current;
 
-    console.log("firstuseeffect", generateNotificationsFlag);
+    let active = true;
     const task = scheduleIdleTask(() => {
       if (generateNotificationsFlag == true) {
         const fetchDataOfNotifications = async (): Promise<any> => {
-          const childList = await getAllChildrenDetails(inputDispatch, inputChildAge, 1);
+          const childList = await getAllChildrenDetails(inputDispatch, inputChildAge, 1, true);
+          if (!Array.isArray(childList)) throw new Error('Notification profiles unavailable');
+          if (!active || !store.getState().utilsData.generateNotifications ||
+              store.getState().notificationData.localNotificationGenerateType !== localNotificationGenerateType) return;
+          // Read after the async profile fetch. User dismissals/read actions may
+          // have changed while it was pending; publication below is synchronous.
+          const inputAllnotis = store.getState().notificationData.notifications;
           const allchildNotis: any[] = [];
           childList?.map((child: any) => {
             const notiExist = inputAllnotis.find(
@@ -264,12 +267,12 @@ const HeaderNotiIcon = (props: any): any => {
           const notiFlagObj = { key: "generateNotifications", value: false };
           inputDispatch(setInfoModalOpened(notiFlagObj));
         };
-        fetchDataOfNotifications();
+        void fetchDataOfNotifications().catch(() => console.warn('Notification history generation deferred'));
       }
     });
 
-    return () => task.cancel();
-  }, [generateNotificationsFlag, generationInputs]);
+    return () => {active = false; task.cancel();};
+  }, [generateNotificationsFlag, localNotificationGenerateType, growthEnabledFlag, developmentEnabledFlag, vchcEnabledFlag, generationInputs]);
 
   useFocusEffect(
     React.useCallback(() => {
@@ -393,11 +396,11 @@ const HeaderNotiIcon = (props: any): any => {
             const childList = await getAllChildrenDetails(
               inputDispatch,
               inputChildAge,
-              1
+              1,
+              true
             );
-            if (!childList?.length) {
-              const realm = await userRealmCommon.openRealm();
-              if (!realm || realm.objects('ChildEntity').length) throw new Error('Notification profiles unavailable');
+            if (!Array.isArray(childList)) throw new Error('Notification profiles unavailable');
+            if (!childList.length) {
               if (!(await canPublish())) return;
               automaticGenerationToken.current = generationToken;
               inputDispatch(setAllLocalNotificationData([]));
@@ -469,8 +472,11 @@ const HeaderNotiIcon = (props: any): any => {
                 }
                 if (!(await canPublish())) return;
                 automaticGenerationToken.current = generationToken;
-                setAllChildNotis(allChildNotis);
-                setFlagValue(true);
+                // Publish under the same ownership check as full generation.
+                // A second idle callback could overwrite a newer settings request.
+                inputDispatch(setAllScheduledLocalNotificationData([]));
+                inputDispatch(setAllLocalNotificationData(allChildNotis));
+                inputDispatch(setAllLocalNotificationGenerateType({generateFlag: false, generateType: 'add', childuuid: 'all'}));
               }
             }
             //make flag false at the end
@@ -483,7 +489,6 @@ const HeaderNotiIcon = (props: any): any => {
       return () => {active = false; task.cancel();};
     }, [localNotificationGenerateType, localGenerationInputs])
   );
-  usePendingLocalNotifications(flagValue, newAllChildNotis, setFlagValue, dispatch);
   useEffect(() => {
     let active = true;
     const fetchDataOfScheduled = async (): Promise<void> => {
